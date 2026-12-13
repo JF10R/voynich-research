@@ -1,0 +1,163 @@
+[
+  {
+    "digest": "44b64275cef4d4c14a38719e305a746f0b0f4b137b6552f26e8748a679193304",
+    "evidence": {
+      "dimension": 1,
+      "minors": [],
+      "p": 2,
+      "status": "movement",
+      "step": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "graph_size": 4,
+    "modulus": 4,
+    "paths": 1365,
+    "step": {
+      "a": 1,
+      "b": 2,
+      "c": -1,
+      "d": 0
+    },
+    "terminal": 2
+  },
+  {
+    "digest": "9439ea0e4eb4d8fd7a009dbc2902369b40b2b3a60a7814ea0ed5bf43ff2470f2",
+    "evidence": {
+      "dimension": 1,
+      "minors": [],
+      "p": 2,
+      "status": "movement",
+      "step": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "graph_size": 6,
+    "modulus": 6,
+    "paths": 924,
+    "step": {
+      "a": 1,
+      "b": 2,
+      "c": -1,
+      "d": 0
+    },
+    "terminal": 2
+  },
+  {
+    "digest": "3a8b55c34d4e5330686856ed5119934aac31f953ddf573c8bc86988081cc25d1",
+    "evidence": {
+      "dimension": 1,
+      "minors": [
+        {
+          "det": -9,
+          "ids": [
+            0,
+            1,
+            2,
+            5,
+            249
+          ]
+        }
+      ],
+      "p": 3,
+      "status": "movement",
+      "step": [
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    "graph_size": 9,
+    "modulus": 9,
+    "paths": 767,
+    "step": {
+      "a": 1,
+      "b": 2,
+      "c": -1,
+      "d": 0
+    },
+    "terminal": 2
+  },
+  {
+    "digest": "105b391cde0fc86048464fcf6ab4b6f52bcdc933041a9a926f392e6e80b3ed58",
+    "evidence": {
+      "dimension": 1,
+      "minors": [],
+      "p": 2,
+      "status": "movement",
+      "step": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "graph_size": 10,
+    "modulus": 10,
+    "paths": 762,
+    "step": {
+      "a": 1,
+      "b": 2,
+      "c": -1,
+      "d": 0
+    },
+    "terminal": 2
+  },
+  {
+    "digest": "1264cd371d9d40596eae11eb446f18f146c6579276180b50dd8f0bcda6bea132",
+    "evidence": {
+      "dimension": 1,
+      "minors": [],
+      "p": 2,
+      "status": "movement",
+      "step": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "graph_size": 9,
+    "modulus": 12,
+    "paths": 761,
+    "step": {
+      "a": 1,
+      "b": 2,
+      "c": -1,
+      "d": 0
+    },
+    "terminal": 2
+  },
+  {
+    "digest": "1264cd371d9d40596eae11eb446f18f146c6579276180b50dd8f0bcda6bea132",
+    "evidence": {
+      "dimension": 1,
+      "minors": [],
+      "p": 2,
+      "status": "movement",
+      "step": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "graph_size": 9,
+    "modulus": 25,
+    "paths": 761,
+    "step": {
+      "a": 1,
+      "b": 2,
+      "c": -1,
+      "d": 0
+    },
+    "terminal": 2
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "alphabet_per_state": [
+    {
+      "a": "F",
+      "b": "S",
+      "c": "J",
+      "d": "N",
+      "e": "B",
+      "f": "H",
+      "g": "C",
+      "h": "E",
+      "i": "G",
+      "l": "M",
+      "m": "V",
+      "n": "O",
+      "o": "I",
+      "p": "A",
+      "q": "T",
+      "r": "R",
+      "s": "D",
+      "t": "K",
+      "u": "L",
+      "x": "Q",
+      "y": "P",
+      "z": "U"
+    },
+    {
+      "a": "V",
+      "b": "O",
+      "c": "N",
+      "d": "M",
+      "e": "T",
+      "f": "S",
+      "g": "E",
+      "h": "U",
+      "i": "F",
+      "l": "D",
+      "m": "K",
+      "n": "P",
+      "o": "A",
+      "p": "G",
+      "q": "Q",
+      "r": "L",
+      "s": "H",
+      "t": "R",
+      "u": "I",
+      "x": "C",
+      "y": "B",
+      "z": "J"
+    },
+    {
+      "a": "I",
+      "b": "Q",
+      "c": "E",
+      "d": "O",
+      "e": "M",
+      "f": "D",
+      "g": "G",
+      "h": "F",
+      "i": "B",
+      "l": "N",
+      "m": "L",
+      "n": "R",
+      "o": "U",
+      "p": "V",
+      "q": "J",
+      "r": "C",
+      "s": "P",
+      "t": "A",
+      "u": "S",
+      "x": "K",
+      "y": "H",
+      "z": "T"
+    }
+  ],
+  "cases": [
+    {
+      "book": "albertanus",
+      "graph": "cd4894e2f6096150e6f5a2643bd7942af8c81b42f747ca25200df644b3c423a3",
+      "lines": 150,
+      "message": "66f4752fbdfa9b6376d16f53fc9f2672eb05b6f5fd4b8a7af039bc45bad55d6c",
+      "read_back": "66f4752fbdfa9b6376d16f53fc9f2672eb05b6f5fd4b8a7af039bc45bad55d6c",
+      "size": 4500,
+      "start": 108498,
+      "vertices": 4105,
+      "witness": "19587c36726f38816852f7ca85a437bb16d596e585f791baaa7b1d507fd7009c"
+    },
+    {
+      "book": "petrarca",
+      "graph": "3eef483ecf4da080043718ed5e3dde109ddcf5deff5b6129674bddc5474576c0",
+      "lines": 150,
+      "message": "b488bc2b06dc09bb9df7e7f5787d2b17a92587135e0e0750f1c8f81529338d69",
+      "read_back": "b488bc2b06dc09bb9df7e7f5787d2b17a92587135e0e0750f1c8f81529338d69",
+      "size": 4500,
+      "start": 119675,
+      "vertices": 4099,
+      "witness": "43292b69c77b287856d0394aa5d84a2c861b1bc59e81a2a0c0d68d18f376f5da"
+    },
+    {
+      "book": "dante",
+      "graph": "178b794bfaa850b436bd394a5570a1432342aed2516c225579700fd915639abf",
+      "lines": 150,
+      "message": "4cd66b28a1c30407cc30a832f0545fbe501680339a048534b4e274762edd12c9",
+      "read_back": "4cd66b28a1c30407cc30a832f0545fbe501680339a048534b4e274762edd12c9",
+      "size": 4500,
+      "start": 76142,
+      "vertices": 4130,
+      "witness": "06e384f851a546b2fd0a7ad2694227dbd8ad2e15415a094c004d851346c85cd1"
+    },
+    {
+      "book": "graf",
+      "graph": "b9e21c1c4f235c92f37531454dced4563c9e181f30a2a06f143ed5bc3325e7e2",
+      "lines": 150,
+      "message": "c9f137b6d536ea5f7d9ce16f268dcedc6ae50d2097e9bf33ffc80dc2cab1e7fe",
+      "read_back": "c9f137b6d536ea5f7d9ce16f268dcedc6ae50d2097e9bf33ffc80dc2cab1e7fe",
+      "size": 4500,
+      "start": 382395,
+      "vertices": 4110,
+      "witness": "23b184c7d39dcb3ba9ff4e3ac6e3acaf39988787ae8d100a02e46bb465cb3c0e"
+    }
+  ],
+  "table": {
+    "A": [
+      1,
+      0,
+      2
+    ],
+    "B": [
+      2,
+      1,
+      0
+    ],
+    "C": [
+      2,
+      0,
+      1
+    ],
+    "D": [
+      1,
+      2,
+      0
+    ],
+    "E": [
+      0,
+      2,
+      1
+    ],
+    "F": [
+      0,
+      1,
+      2
+    ],
+    "G": [
+      1,
+      0,
+      2
+    ],
+    "H": [
+      2,
+      1,
+      0
+    ],
+    "I": [
+      2,
+      0,
+      1
+    ],
+    "J": [
+      1,
+      2,
+      0
+    ],
+    "K": [
+      0,
+      2,
+      1
+    ],
+    "L": [
+      0,
+      1,
+      2
+    ],
+    "M": [
+      1,
+      0,
+      2
+    ],
+    "N": [
+      2,
+      1,
+      0
+    ],
+    "O": [
+      2,
+      0,
+      1
+    ],
+    "P": [
+      1,
+      2,
+      0
+    ],
+    "Q": [
+      0,
+      2,
+      1
+    ],
+    "R": [
+      0,
+      1,
+      2
+    ],
+    "S": [
+      1,
+      0,
+      2
+    ],
+    "T": [
+      2,
+      1,
+      0
+    ],
+    "U": [
+      2,
+      0,
+      1
+    ],
+    "V": [
+      1,
+      2,
+      0
+    ]
+  }
+}
