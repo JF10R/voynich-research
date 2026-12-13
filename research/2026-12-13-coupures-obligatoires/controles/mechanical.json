@@ -1,0 +1,11 @@
+{
+  "accepted": 2047,
+  "extensions": 7035,
+  "samples": 1407,
+  "sets": {
+    "free": 1033,
+    "prefix": 675,
+    "suffix": 675
+  },
+  "words": 3864
+}

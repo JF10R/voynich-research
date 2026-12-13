@@ -1,0 +1,700 @@
+{
+  "falcandus-delayed-positive": {},
+  "falcandus-delayed-shuffled": {},
+  "falcandus-ordinary-positive": {},
+  "falcandus-ordinary-shuffled": {},
+  "falcandus-prefix-positive": {},
+  "falcandus-prefix-shuffled": {},
+  "falcandus-suffix-positive": {},
+  "falcandus-suffix-shuffled": {},
+  "falcone-delayed-positive": {},
+  "falcone-delayed-shuffled": {
+    "assignments": {
+      "ba": "o",
+      "bb": "i",
+      "c": "r",
+      "cd": "c",
+      "dd": "u",
+      "e": "i",
+      "f": "d",
+      "g": "n",
+      "h": "e",
+      "i": "a",
+      "j": "i",
+      "k": "e",
+      "l": "p",
+      "m": "u",
+      "o": "m",
+      "p": "t",
+      "q": "e",
+      "r": "l",
+      "s": "s",
+      "t": "d"
+    },
+    "reader": {
+      "chosen": 1,
+      "starts": [
+        [
+          -62053.29631389408,
+          5.954471530642203,
+          "3a6690f992d5d6930397815f5b22d039137d49fddbf4dc9b2751b00192decb39"
+        ],
+        [
+          -61998.8852592718,
+          5.994164220267362,
+          "dc05d562afdaa7c3068b273e6cf6947cb12787ff5f404e654b3a8ef186c39033"
+        ],
+        [
+          -62500.10824746174,
+          6.052001503779239,
+          "02e034ec08e32fa59d2c69549276b39c7ecf86e7ce52de0e3c25488e81764884"
+        ]
+      ],
+      "training": "3c8d223fa4d995d22996d2184ce5185789eb47411da17bfd0c5190e63a3debca"
+    },
+    "scores": {
+      "bits": 6.1932140332817935,
+      "calls": 0,
+      "fifths": 3555,
+      "gain": 0.008424364187408884,
+      "key_hash": "dc05d562afdaa7c3068b273e6cf6947cb12787ff5f404e654b3a8ef186c39033",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 10097,
+      "pred": "ea407dcbbb2962e286f933155f4b147e0ce16923f13cc13928f02c07a8565407",
+      "test": "500f7754fffaec4dfef57aaf83ed35e8439da2e4193ec32b158c5010a5def41d",
+      "top": 1205,
+      "total": 3795,
+      "train5": 9457,
+      "types": 20
+    }
+  },
+  "falcone-ordinary-positive": {},
+  "falcone-ordinary-shuffled": {
+    "assignments": {
+      "a": "r",
+      "c": "a",
+      "d": "l",
+      "e": "i",
+      "f": "o",
+      "g": "e",
+      "h": "t",
+      "i": "u",
+      "j": "c",
+      "k": "a",
+      "l": "d",
+      "m": "n",
+      "n": "p",
+      "o": "s",
+      "p": "e",
+      "q": "t",
+      "s": "d",
+      "t": "m",
+      "u": "i",
+      "v": "u"
+    },
+    "reader": {
+      "chosen": 0,
+      "starts": [
+        [
+          -62030.98373562988,
+          5.980218815757104,
+          "2de530924150b3868dbefe309c9a28b88ab45a9fd58251f823a3d7114612373f"
+        ],
+        [
+          -62072.34390645425,
+          5.823509732062949,
+          "5798837666b7a762a02980a729a0fc5caadd0f426422d31f210a3aa4f099f85c"
+        ],
+        [
+          -62137.06240937552,
+          5.74206660447692,
+          "c2e048a79eced0c6ab61179bbe235a111edfa2e4c22695f9fd483a60f1840026"
+        ]
+      ],
+      "training": "bcc0df8a132e0fd852537dcd0b84a58bec985fd6eeb4bbcc2aa209b90ebd68d7"
+    },
+    "scores": {
+      "bits": 6.198489638370018,
+      "calls": 0,
+      "fifths": 3555,
+      "gain": -0.01803149999888287,
+      "key_hash": "2de530924150b3868dbefe309c9a28b88ab45a9fd58251f823a3d7114612373f",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 10097,
+      "pred": "6b2140d04356c3ed54fa0d3c373bdd2b4903699424750c90020fbbfc0df5464a",
+      "test": "5d5ddf55b9622917417ed248aea9fb95779f87619fdf0b4e5dd1a2b2aec597d9",
+      "top": 1205,
+      "total": 3795,
+      "train5": 9457,
+      "types": 20
+    }
+  },
+  "falcone-prefix-positive": {},
+  "falcone-prefix-shuffled": {
+    "assignments": {
+      "a": "s",
+      "b": "i",
+      "c": "i",
+      "d": "i",
+      "f": "m",
+      "g": "e",
+      "h": "p",
+      "i": "o",
+      "j": "e",
+      "ka": "u",
+      "kc": "r",
+      "kd": "n",
+      "ke": "a",
+      "kf": "u",
+      "lg": "d",
+      "lh": "t",
+      "lia": "c",
+      "lib": "l",
+      "ljc": "i",
+      "ljd": "o"
+    },
+    "reader": {
+      "chosen": 2,
+      "starts": [
+        [
+          -61786.98174940883,
+          5.870479972605078,
+          "1e7b5114fe8d918aa5501cf437e7eae2e1e00fddb4c53f85325b35e26c9db0d5"
+        ],
+        [
+          -62184.02585691484,
+          5.959863786260843,
+          "3fc50f39e9cf321bb8632ee36a49b0daeb679d8edbe1367bff0e18ed814788a3"
+        ],
+        [
+          -61569.77084368745,
+          5.920502926568829,
+          "ed3b71062b270edaa25e52903609c6138f8426e526e1a699816be83ce5e9352d"
+        ]
+      ],
+      "training": "e76bd1359eac1bd191085b1cd1f6b79783a6a977fce7697fc8a100413e9c6eac"
+    },
+    "scores": {
+      "bits": 6.2454260923235605,
+      "calls": 0,
+      "fifths": 3555,
+      "gain": -0.059621901011150946,
+      "key_hash": "ed3b71062b270edaa25e52903609c6138f8426e526e1a699816be83ce5e9352d",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 10097,
+      "pred": "f6d396c966278423286d084680935eadd585538697cc787bc063eebbf89dea46",
+      "test": "18c25f3d1bacbd6e167bd14dfee615c13896b5cde255aec95709d7cc38fd2463",
+      "top": 1205,
+      "total": 3795,
+      "train5": 9457,
+      "types": 20
+    }
+  },
+  "falcone-suffix-positive": {},
+  "falcone-suffix-shuffled": {
+    "assignments": {
+      "a": "i",
+      "ail": "c",
+      "ak": "n",
+      "b": "m",
+      "bil": "p",
+      "bk": "u",
+      "c": "i",
+      "cjl": "l",
+      "ck": "e",
+      "d": "o",
+      "djl": "e",
+      "dk": "i",
+      "ek": "u",
+      "f": "t",
+      "fk": "i",
+      "g": "r",
+      "gl": "i",
+      "h": "d",
+      "hl": "a",
+      "i": "s"
+    },
+    "reader": {
+      "chosen": 2,
+      "starts": [
+        [
+          -62098.38055476423,
+          5.880008743781834,
+          "458198a8dbb941f8beb339c3982560421c7af3c99aca63214917a816f0d1a937"
+        ],
+        [
+          -62149.54072707899,
+          5.802879152453269,
+          "16bb2fbf56f2e39519aaa3cb0ddd7cbba119dfbfbf55e4bdc36056921794fcc8"
+        ],
+        [
+          -61888.33612530209,
+          5.98142245356222,
+          "188ff5d2d81b4c94006bb9de3f6324e1daaa80b9e637a5645dccc6a83d1b27f9"
+        ]
+      ],
+      "training": "365c4e7ad652080a22feea40993c0aa14e383ba5a5052d8872066bcd78fdb486"
+    },
+    "scores": {
+      "bits": 6.164880512374467,
+      "calls": 0,
+      "fifths": 3555,
+      "gain": -0.05286361385461724,
+      "key_hash": "188ff5d2d81b4c94006bb9de3f6324e1daaa80b9e637a5645dccc6a83d1b27f9",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 10097,
+      "pred": "af61422b8baf02de19647792d840e00d077ad210dfd80e9412b26b781e26a462",
+      "test": "432cf4090acff4c0d37d5ef2da1f2771c029c88371b254fa8ff7ab6174df120a",
+      "top": 1205,
+      "total": 3795,
+      "train5": 9457,
+      "types": 20
+    }
+  },
+  "graf2-delayed-positive": {},
+  "graf2-delayed-shuffled": {
+    "assignments": {
+      "a": "l",
+      "ba": "p",
+      "bb": "g",
+      "cd": "o",
+      "dd": "a",
+      "e": "d",
+      "f": "u",
+      "g": "e",
+      "h": "a",
+      "i": "n",
+      "j": "e",
+      "k": "e",
+      "l": "i",
+      "lsclkqa": "h",
+      "m": "e",
+      "n": "m",
+      "o": "r",
+      "p": "c",
+      "q": "i",
+      "r": "o",
+      "s": "t",
+      "t": "s"
+    },
+    "reader": {
+      "chosen": 1,
+      "starts": [
+        [
+          -47612.4794168524,
+          6.11140639829274,
+          "48183a87b243bccd3b6b2023f604e98fa5326717bcba95b9ec2ea482d0d656ce"
+        ],
+        [
+          -47606.82950045294,
+          6.128158538156593,
+          "5afddd548b6e733a480290bbaf89afe19ced221b048fd829c431e609d38fffbb"
+        ],
+        [
+          -48235.14512556456,
+          6.296933934047101,
+          "0ef53ceb6d113a17bd8c324de18358defe2793ee7bcfb302bd6e470099178bc9"
+        ]
+      ],
+      "training": "398dfe036563c13f8cbecc285240eced2ecc85ab306cd08e2857928b4f208ab2"
+    },
+    "scores": {
+      "bits": 6.297251703286771,
+      "calls": 0,
+      "fifths": 2613,
+      "gain": 0.013842234489074734,
+      "key_hash": "5afddd548b6e733a480290bbaf89afe19ced221b048fd829c431e609d38fffbb",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 7755,
+      "pred": "6a2076b797c3b81d874a91de30582de19de430555f8ab6dccf6112e8d4010bb8",
+      "test": "6dbd299af52cba16e90b60c0150d03ee8d57c3a35732ecec2518a23dad692010",
+      "top": 883,
+      "total": 2853,
+      "train5": 7115,
+      "types": 22
+    }
+  },
+  "graf2-ordinary-positive": {},
+  "graf2-ordinary-shuffled": {
+    "assignments": {
+      "b": "s",
+      "c": "i",
+      "d": "o",
+      "e": "u",
+      "f": "a",
+      "g": "i",
+      "h": "p",
+      "i": "e",
+      "j": "e",
+      "k": "d",
+      "l": "l",
+      "m": "i",
+      "n": "o",
+      "o": "a",
+      "p": "c",
+      "q": "l",
+      "r": "r",
+      "s": "n",
+      "t": "t",
+      "tema": "g",
+      "u": "e",
+      "v": "m"
+    },
+    "reader": {
+      "chosen": 1,
+      "starts": [
+        [
+          -48305.44903786402,
+          6.167384391647025,
+          "e14ffd95689c6759ddb1e7031b46ccd0ccaf479990d9c2b50b12e6d9401b3440"
+        ],
+        [
+          -47476.91226518656,
+          6.08494750035009,
+          "a1f9e21fc45c15052247e0052f8ef158df873a65860676d5a7dd862e60062103"
+        ],
+        [
+          -48116.39211694568,
+          6.237600479106138,
+          "d170301fb98d94463bef13fa78602e6cc310d5726079687476a70dd03aad0e7b"
+        ]
+      ],
+      "training": "1e30bf5696165d7437411f7bf91664ff357ce5a4d0a2e5ea5a96b17e337316e1"
+    },
+    "scores": {
+      "bits": 6.422008836438749,
+      "calls": 0,
+      "fifths": 2613,
+      "gain": -0.06845815090651097,
+      "key_hash": "a1f9e21fc45c15052247e0052f8ef158df873a65860676d5a7dd862e60062103",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 7758,
+      "pred": "6ba65a3ea61dac5338f77fbaf6a87f5a150f572f6349885f5b7d65a05c29eda1",
+      "test": "a21da8b1e857d97ac2b411111ef85894fe25625576290d9a5a8542a828e7bc57",
+      "top": 884,
+      "total": 2853,
+      "train5": 7118,
+      "types": 22
+    }
+  },
+  "graf2-prefix-positive": {},
+  "graf2-prefix-shuffled": {},
+  "graf2-suffix-positive": {},
+  "graf2-suffix-shuffled": {
+    "assignments": {
+      "a": "u",
+      "ail": "a",
+      "ak": "p",
+      "b": "c",
+      "bil": "i",
+      "bk": "a",
+      "c": "n",
+      "cjl": "s",
+      "ck": "m",
+      "d": "o",
+      "djl": "l",
+      "dk": "s",
+      "e": "a",
+      "ek": "e",
+      "faek": "g",
+      "fk": "i",
+      "g": "d",
+      "gl": "e",
+      "h": "o",
+      "hl": "r",
+      "i": "t",
+      "j": "b"
+    },
+    "reader": {
+      "chosen": 0,
+      "starts": [
+        [
+          -47571.16007631597,
+          6.102897541176108,
+          "1ad981531e2a09f47311d596c4d2f52ecc81f3d032f7e15fcaa9fdb3e5c6fb54"
+        ],
+        [
+          -48144.30785835991,
+          6.274643158515797,
+          "3c3943ece282f637116fb1ae68d8d7b37fed80bf3d0cde006ae0b4a48b985dca"
+        ],
+        [
+          -48199.66933423972,
+          6.167829157129162,
+          "615a2d120e9d58edad2b8806bee37716d6434d29c0f85b34d09d1acc1422b7cc"
+        ]
+      ],
+      "training": "620cfddd851c81e95506c536f7af107f79c3e4211381edd540cdc7eaba1d271d"
+    },
+    "scores": {
+      "bits": 6.418113968469462,
+      "calls": 0,
+      "fifths": 2613,
+      "gain": 0.036112312226775245,
+      "key_hash": "1ad981531e2a09f47311d596c4d2f52ecc81f3d032f7e15fcaa9fdb3e5c6fb54",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 7759,
+      "pred": "12c968e3a66a26dd82f924b7796304c0223c30dfca6603752d99385750a09933",
+      "test": "8b3e9a77d09d6bc9007654b07c92b7bb5213f8e8e135125272997283fd3b2fa9",
+      "top": 883,
+      "total": 2853,
+      "train5": 7119,
+      "types": 22
+    }
+  },
+  "villani-delayed-positive": {},
+  "villani-delayed-shuffled": {
+    "assignments": {
+      "a": "i",
+      "ba": "l",
+      "bb": "e",
+      "c": "p",
+      "cd": "i",
+      "dd": "a",
+      "e": "r",
+      "f": "o",
+      "g": "g",
+      "h": "e",
+      "i": "c",
+      "j": "d",
+      "k": "m",
+      "l": "n",
+      "n": "n",
+      "o": "o",
+      "p": "t",
+      "q": "s",
+      "r": "u",
+      "s": "i"
+    },
+    "reader": {
+      "chosen": 0,
+      "starts": [
+        [
+          -46639.75458449378,
+          6.21334469331555,
+          "91c2ec97092675699112205173756dd940f5b1616df737b62de30019fa6b0236"
+        ],
+        [
+          -47207.95070279782,
+          6.198202795282433,
+          "f9384a329889bb773896cc10dc4db716c824e53d035e56de5f6ad622ecdeb75f"
+        ],
+        [
+          -46903.31669560076,
+          6.215929543781928,
+          "7a97ca38929bdbc41d353d0f2c4cc3d1ceb7c0372b2ca308b141ecda0ce947a3"
+        ]
+      ],
+      "training": "5d3b808132d02615a42315996c8b8b68b8bd5282d30ebe94d64c15c7106b483a"
+    },
+    "scores": {
+      "bits": 6.444690818062009,
+      "calls": 0,
+      "fifths": 2636,
+      "gain": 0.00505553382600521,
+      "key_hash": "91c2ec97092675699112205173756dd940f5b1616df737b62de30019fa6b0236",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 7601,
+      "pred": "e32080da650fa07e2a3fdcda027e0597f8f7012f6d24b8d512e0717a466be9db",
+      "test": "f72bb6a54970a8599285e97a0fbfe4a09dce3233f8f411d5265999dc777eb28a",
+      "top": 1024,
+      "total": 2876,
+      "train5": 6961,
+      "types": 20
+    }
+  },
+  "villani-ordinary-positive": {},
+  "villani-ordinary-shuffled": {
+    "assignments": {
+      "a": "c",
+      "b": "a",
+      "c": "g",
+      "d": "a",
+      "e": "e",
+      "f": "p",
+      "g": "d",
+      "h": "l",
+      "i": "s",
+      "j": "o",
+      "k": "e",
+      "n": "e",
+      "o": "t",
+      "p": "i",
+      "q": "m",
+      "r": "r",
+      "s": "i",
+      "t": "n",
+      "u": "u",
+      "v": "d"
+    },
+    "reader": {
+      "chosen": 2,
+      "starts": [
+        [
+          -46809.36465841936,
+          6.216572145449907,
+          "86b237fd9f15bcf1e04b3a7f4319bd6a154571f49dff9f3e4bc3a4c66885bbeb"
+        ],
+        [
+          -46833.94261361714,
+          6.093199405513598,
+          "1270aebc9a669e728018d3149252846e1bbb202e3cc877771eae6f0370fca6d7"
+        ],
+        [
+          -46773.85609475893,
+          6.221492462053007,
+          "622a1f59ee43ec8b2850f8d26fb69b5f1105a72d992733cbdc8a90bc0deb82ef"
+        ]
+      ],
+      "training": "a6f3e046ea07f85bdb10da686b0c2dc00590adf2fbfc6eda9a841e9285318c07"
+    },
+    "scores": {
+      "bits": 6.513650251326345,
+      "calls": 0,
+      "fifths": 2636,
+      "gain": 0.03661588844673602,
+      "key_hash": "622a1f59ee43ec8b2850f8d26fb69b5f1105a72d992733cbdc8a90bc0deb82ef",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 7601,
+      "pred": "400b392742fbee70ddde0784ed3e4eeb4dae5e147528823ecad81b3e5b6643d0",
+      "test": "1a8cd2e5f5bdf196d91cb18434200d29b9b01d4783fb0e34826a487fa7d2d2d7",
+      "top": 1024,
+      "total": 2876,
+      "train5": 6961,
+      "types": 20
+    }
+  },
+  "villani-prefix-positive": {},
+  "villani-prefix-shuffled": {
+    "assignments": {
+      "a": "l",
+      "b": "a",
+      "c": "m",
+      "d": "e",
+      "e": "e",
+      "f": "s",
+      "g": "t",
+      "h": "p",
+      "i": "n",
+      "j": "i",
+      "ka": "i",
+      "kb": "u",
+      "kc": "i",
+      "kd": "a",
+      "ke": "t",
+      "lg": "i",
+      "lh": "d",
+      "lia": "r",
+      "ljc": "c",
+      "ljd": "o"
+    },
+    "reader": {
+      "chosen": 1,
+      "starts": [
+        [
+          -47208.48697619355,
+          6.208026836711992,
+          "16e26cde1e888b49a4d8a3e217044e627ccf1245019317d406246cb51c60fbb8"
+        ],
+        [
+          -46804.56844397951,
+          6.269992583349825,
+          "9129a2232800f765cbdf84e793b7cbfc179cd24472cd1ca73149c735b85ef234"
+        ],
+        [
+          -46905.57735313142,
+          6.2085861048339135,
+          "43e4877a4741591a2870de02d5e1b2f2d649dd0ead229f51721ceb856e8ee59d"
+        ]
+      ],
+      "training": "0e9b1781199a48095de3df54b7da77e7c1d1e05e1fa7ca7d7dd8bf277aa427d5"
+    },
+    "scores": {
+      "bits": 6.533515317313944,
+      "calls": 0,
+      "fifths": 2636,
+      "gain": 0.004345522046636852,
+      "key_hash": "9129a2232800f765cbdf84e793b7cbfc179cd24472cd1ca73149c735b85ef234",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 7601,
+      "pred": "0f67a6b933af25263428b7df91f6a450e19ad61a6126dd8ea9706acde074b233",
+      "test": "c97da0be42296a3087326cebb82f3303cc6b7cddb2f19463c01a8381f4f142ca",
+      "top": 1024,
+      "total": 2876,
+      "train5": 6961,
+      "types": 20
+    }
+  },
+  "villani-suffix-positive": {},
+  "villani-suffix-shuffled": {
+    "assignments": {
+      "ail": "a",
+      "ak": "c",
+      "b": "a",
+      "bil": "i",
+      "bk": "o",
+      "c": "i",
+      "cjl": "e",
+      "ck": "i",
+      "d": "a",
+      "djl": "t",
+      "e": "n",
+      "ek": "d",
+      "f": "p",
+      "fk": "l",
+      "g": "r",
+      "gl": "s",
+      "h": "o",
+      "hl": "e",
+      "i": "u",
+      "j": "m"
+    },
+    "reader": {
+      "chosen": 1,
+      "starts": [
+        [
+          -46930.06373461194,
+          6.03527153213291,
+          "621ccf55fba9b0678199bee14def7c451f372d8a4547ddb46f638cce1a0772b5"
+        ],
+        [
+          -46746.13228436584,
+          6.184946436269618,
+          "81ef41e041c28fd2e151265ad2019439bd5c7b4a3f9770fb5272e315b613254b"
+        ],
+        [
+          -46817.32816312613,
+          6.15812027799197,
+          "ada53d4392c468d0447c3197346c96999e2dfb9be747c9ca1a0144c404e59ac5"
+        ]
+      ],
+      "training": "144551ef7e0c72cd7ad123938209ab3841d181bc303a6127906a16ce2fbb6879"
+    },
+    "scores": {
+      "bits": 6.375450013211062,
+      "calls": 0,
+      "fifths": 2636,
+      "gain": 0.06269246098876469,
+      "key_hash": "81ef41e041c28fd2e151265ad2019439bd5c7b4a3f9770fb5272e315b613254b",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 7601,
+      "pred": "8f6745db18747974e80cdb9d5c054d3b7416c026baaa9ef21fba056323d13741",
+      "test": "dd7672d6d738f937d712186611dcc388223b878cd0894d3919d56f941f8670e7",
+      "top": 1024,
+      "total": 2876,
+      "train5": 6961,
+      "types": 20
+    }
+  }
+}
