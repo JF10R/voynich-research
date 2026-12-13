@@ -9,7 +9,8 @@ import argparse
 
 
 ROOT = Path(__file__).resolve().parent
-AREAS = {86: ROOT.parent/"2026-12-13-signes-aux-espaces", 87: ROOT}
+AREAS = {86: ROOT.parent/"2026-12-13-signes-aux-espaces", 87: ROOT,
+         88: ROOT.parent/"2026-12-13-coupures-obligatoires"}
 STEPS = {
     86: [
         (None, "-m unittest -v"),
@@ -32,6 +33,12 @@ STEPS = {
         ("sens", "turns.py @sens --checks-dir @temoins-sens"),
         (None, "verify_turns.py @sens"),
         ("exemple", "example.py @exemple"),
+    ],
+    88: [
+        (None, "-m unittest toy -v"),
+        ("controles", "calibration.py @controles"),
+        ("manuscrit", "experiment.py @manuscrit --controls @controles"),
+        ("contradictions", "failures.py @contradictions --source @manuscrit"),
     ],
 }
 

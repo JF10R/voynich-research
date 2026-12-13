@@ -1,0 +1,2388 @@
+{
+  "prose-IT-A-plain": {
+    "children": {},
+    "word": "oc"
+  },
+  "prose-IT-B-plain": {
+    "children": {},
+    "word": "c"
+  },
+  "prose-ZL-A-plain": {
+    "children": {
+      "g": {
+        "children": {
+          "n": {
+            "children": {
+              "s": {
+                "children": {
+                  "m": {
+                    "children": {
+                      "h": {
+                        "children": {
+                          "e": {
+                            "children": {
+                              "k": {
+                                "children": {
+                                  "i": {
+                                    "children": {
+                                      "b": {
+                                        "children": {
+                                          "u": {
+                                            "children": {
+                                              "j": {
+                                                "children": {
+                                                  "q": {
+                                                    "children": {
+                                                      "cf": {
+                                                        "children": {
+                                                          "ck": {
+                                                            "children": {
+                                                              "cp": {
+                                                                "capacity": [
+                                                                  "vor",
+                                                                  "cthe",
+                                                                  "fcho"
+                                                                ]
+                                                              },
+                                                              "cph": {
+                                                                "capacity": [
+                                                                  "vor",
+                                                                  "cthe",
+                                                                  "fcho"
+                                                                ]
+                                                              }
+                                                            },
+                                                            "word": "cphy"
+                                                          },
+                                                          "ckh": {
+                                                            "children": {
+                                                              "cp": {
+                                                                "capacity": [
+                                                                  "vor",
+                                                                  "cthe",
+                                                                  "fcho"
+                                                                ]
+                                                              },
+                                                              "cph": {
+                                                                "capacity": [
+                                                                  "vor",
+                                                                  "cthe",
+                                                                  "fcho"
+                                                                ]
+                                                              }
+                                                            },
+                                                            "word": "cphy"
+                                                          }
+                                                        },
+                                                        "word": "ckhy"
+                                                      },
+                                                      "cfh": {
+                                                        "children": {
+                                                          "ck": {
+                                                            "children": {
+                                                              "cp": {
+                                                                "capacity": [
+                                                                  "vor",
+                                                                  "cthe",
+                                                                  "fcho"
+                                                                ]
+                                                              },
+                                                              "cph": {
+                                                                "capacity": [
+                                                                  "vor",
+                                                                  "cthe",
+                                                                  "fcho"
+                                                                ]
+                                                              }
+                                                            },
+                                                            "word": "cphy"
+                                                          },
+                                                          "ckh": {
+                                                            "children": {
+                                                              "cp": {
+                                                                "capacity": [
+                                                                  "vor",
+                                                                  "cthe",
+                                                                  "fcho"
+                                                                ]
+                                                              },
+                                                              "cph": {
+                                                                "capacity": [
+                                                                  "vor",
+                                                                  "cthe",
+                                                                  "fcho"
+                                                                ]
+                                                              }
+                                                            },
+                                                            "word": "cphy"
+                                                          }
+                                                        },
+                                                        "word": "ckhy"
+                                                      }
+                                                    },
+                                                    "word": "cfhy"
+                                                  },
+                                                  "qo": {
+                                                    "children": {
+                                                      "cf": {
+                                                        "children": {
+                                                          "ck": {
+                                                            "capacity": [
+                                                              "vor",
+                                                              "cphy",
+                                                              "fcho",
+                                                              "qkaiin"
+                                                            ]
+                                                          },
+                                                          "ckh": {
+                                                            "capacity": [
+                                                              "vor",
+                                                              "cphy",
+                                                              "fcho",
+                                                              "qkaiin"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "ckhy"
+                                                      },
+                                                      "cfh": {
+                                                        "children": {
+                                                          "ck": {
+                                                            "capacity": [
+                                                              "vor",
+                                                              "cphy",
+                                                              "fcho",
+                                                              "qkaiin"
+                                                            ]
+                                                          },
+                                                          "ckh": {
+                                                            "capacity": [
+                                                              "vor",
+                                                              "cphy",
+                                                              "fcho",
+                                                              "qkaiin"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "ckhy"
+                                                      }
+                                                    },
+                                                    "word": "cfhy"
+                                                  }
+                                                },
+                                                "word": "qo"
+                                              }
+                                            },
+                                            "word": "olchaj"
+                                          }
+                                        },
+                                        "word": "dareu"
+                                      }
+                                    },
+                                    "word": "cheeb"
+                                  }
+                                },
+                                "word": "okai"
+                              }
+                            },
+                            "word": "shok"
+                          }
+                        },
+                        "word": "she"
+                      }
+                    },
+                    "word": "sh"
+                  }
+                },
+                "word": "om"
+              }
+            },
+            "word": "s"
+          }
+        },
+        "word": "n"
+      }
+    },
+    "word": "g"
+  },
+  "stars-IT-all-avoid-ch": {
+    "forbidden": "ch"
+  },
+  "stars-IT-all-include-eee": {
+    "children": {
+      "s": {
+        "children": {
+          "m": {
+            "children": {
+              "ees": {
+                "children": {
+                  "ey": {
+                    "children": {
+                      "eeo": {
+                        "children": {
+                          "k": {
+                            "children": {
+                              "eec": {
+                                "children": {
+                                  "cp": {
+                                    "children": {
+                                      "h": {
+                                        "children": {
+                                          "ct": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "cth": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          }
+                                        },
+                                        "word": "cthyd"
+                                      },
+                                      "hy": {
+                                        "children": {
+                                          "ct": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "cth": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          }
+                                        },
+                                        "word": "cthyd"
+                                      }
+                                    },
+                                    "word": "cphy"
+                                  },
+                                  "cph": {
+                                    "children": {
+                                      "ct": {
+                                        "children": {
+                                          "ck": {
+                                            "children": {
+                                              "h": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "hy": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "ckh": {
+                                            "children": {
+                                              "i": {
+                                                "children": {
+                                                  "n": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "cthyd",
+                                                          "etocho",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "cthyd",
+                                                          "etocho",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odaiin"
+                                              },
+                                              "ir": {
+                                                "children": {
+                                                  "eo": {
+                                                    "capacity": [
+                                                      "cthyd",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "eor": {
+                                                    "capacity": [
+                                                      "cthyd",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "okeor"
+                                              }
+                                            },
+                                            "word": "odair"
+                                          }
+                                        },
+                                        "word": "ockhy"
+                                      },
+                                      "cth": {
+                                        "children": {
+                                          "ck": {
+                                            "children": {
+                                              "h": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "hy": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "ckh": {
+                                            "children": {
+                                              "i": {
+                                                "children": {
+                                                  "n": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "shchy",
+                                                          "etocho",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "shchy",
+                                                          "etocho",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odaiin"
+                                              },
+                                              "ir": {
+                                                "children": {
+                                                  "eo": {
+                                                    "capacity": [
+                                                      "shchy",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "eor": {
+                                                    "capacity": [
+                                                      "shchy",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "okeor"
+                                              }
+                                            },
+                                            "word": "odair"
+                                          }
+                                        },
+                                        "word": "ockhy"
+                                      }
+                                    },
+                                    "word": "cthyd"
+                                  }
+                                },
+                                "word": "cphy"
+                              }
+                            },
+                            "word": "okeechor"
+                          },
+                          "ky": {
+                            "children": {
+                              "cp": {
+                                "children": {
+                                  "h": {
+                                    "children": {
+                                      "ko": {
+                                        "children": {
+                                          "ct": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "cth": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          }
+                                        },
+                                        "word": "cthyd"
+                                      },
+                                      "kos": {
+                                        "children": {
+                                          "koa": {
+                                            "children": {
+                                              "kol": {
+                                                "children": {
+                                                  "kod": {
+                                                    "capacity": [
+                                                      "cthyd",
+                                                      "odair",
+                                                      "okeor",
+                                                      "etocho",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "okodaly"
+                                              }
+                                            },
+                                            "word": "okoldy"
+                                          }
+                                        },
+                                        "word": "okoaly"
+                                      }
+                                    },
+                                    "word": "okos"
+                                  },
+                                  "hy": {
+                                    "children": {
+                                      "ko": {
+                                        "children": {
+                                          "ct": {
+                                            "children": {
+                                              "ck": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              },
+                                              "ckh": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "cth": {
+                                            "children": {
+                                              "ck": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              },
+                                              "ckh": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          }
+                                        },
+                                        "word": "cthyd"
+                                      },
+                                      "kos": {
+                                        "children": {
+                                          "koa": {
+                                            "children": {
+                                              "kol": {
+                                                "capacity": [
+                                                  "cthyd",
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "okoldy"
+                                          }
+                                        },
+                                        "word": "okoaly"
+                                      }
+                                    },
+                                    "word": "okos"
+                                  }
+                                },
+                                "word": "cphy"
+                              },
+                              "cph": {
+                                "children": {
+                                  "ko": {
+                                    "children": {
+                                      "ct": {
+                                        "children": {
+                                          "ck": {
+                                            "children": {
+                                              "h": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "hy": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "ckh": {
+                                            "children": {
+                                              "i": {
+                                                "capacity": [
+                                                  "cthyd",
+                                                  "okeor",
+                                                  "etocho",
+                                                  "odaiin",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              },
+                                              "ir": {
+                                                "capacity": [
+                                                  "cthyd",
+                                                  "okeor",
+                                                  "etocho",
+                                                  "odaiin",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "odair"
+                                          }
+                                        },
+                                        "word": "ockhy"
+                                      },
+                                      "cth": {
+                                        "children": {
+                                          "ck": {
+                                            "children": {
+                                              "h": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "hy": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "ckh": {
+                                            "children": {
+                                              "i": {
+                                                "capacity": [
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "odaiin",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              },
+                                              "ir": {
+                                                "capacity": [
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "odaiin",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "odair"
+                                          }
+                                        },
+                                        "word": "ockhy"
+                                      }
+                                    },
+                                    "word": "cthyd"
+                                  },
+                                  "kos": {
+                                    "children": {
+                                      "koa": {
+                                        "children": {
+                                          "kol": {
+                                            "children": {
+                                              "kod": {
+                                                "capacity": [
+                                                  "cthyd",
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "okodaly"
+                                          }
+                                        },
+                                        "word": "okoldy"
+                                      }
+                                    },
+                                    "word": "okoaly"
+                                  }
+                                },
+                                "word": "okos"
+                              }
+                            },
+                            "word": "cphy"
+                          }
+                        },
+                        "word": "yky"
+                      }
+                    },
+                    "word": "toeeodcthy"
+                  }
+                },
+                "word": "olcheesey"
+              }
+            },
+            "word": "olcheesey"
+          }
+        },
+        "word": "otydm"
+      }
+    },
+    "word": "otys"
+  },
+  "stars-IT-all-include-or": {
+    "collision": [
+      "o",
+      "or"
+    ]
+  },
+  "stars-IT-all-include-sh": {
+    "children": {},
+    "word": "otys"
+  },
+  "stars-IT-other-avoid-ch": {
+    "forbidden": "ch"
+  },
+  "stars-IT-other-include-eee": {
+    "children": {
+      "s": {
+        "children": {
+          "m": {
+            "children": {
+              "ees": {
+                "children": {
+                  "ey": {
+                    "children": {
+                      "eeo": {
+                        "children": {
+                          "k": {
+                            "children": {
+                              "eec": {
+                                "children": {
+                                  "cp": {
+                                    "children": {
+                                      "h": {
+                                        "children": {
+                                          "ct": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "cth": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          }
+                                        },
+                                        "word": "cthyd"
+                                      },
+                                      "hy": {
+                                        "children": {
+                                          "ct": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "cth": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          }
+                                        },
+                                        "word": "cthyd"
+                                      }
+                                    },
+                                    "word": "cphy"
+                                  },
+                                  "cph": {
+                                    "children": {
+                                      "ct": {
+                                        "children": {
+                                          "ck": {
+                                            "children": {
+                                              "h": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "hy": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "ckh": {
+                                            "children": {
+                                              "i": {
+                                                "children": {
+                                                  "n": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "cthyd",
+                                                          "etocho",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "cthyd",
+                                                          "etocho",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odaiin"
+                                              },
+                                              "ir": {
+                                                "children": {
+                                                  "eo": {
+                                                    "capacity": [
+                                                      "cthyd",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "eor": {
+                                                    "capacity": [
+                                                      "cthyd",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "okeor"
+                                              }
+                                            },
+                                            "word": "odair"
+                                          }
+                                        },
+                                        "word": "ockhy"
+                                      },
+                                      "cth": {
+                                        "children": {
+                                          "ck": {
+                                            "children": {
+                                              "h": {
+                                                "children": {
+                                                  "i": {
+                                                    "children": {
+                                                      "n": {
+                                                        "children": {
+                                                          "eo": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          },
+                                                          "eor": {
+                                                            "capacity": [
+                                                              "etocho",
+                                                              "otcsdo",
+                                                              "ofcheor"
+                                                            ]
+                                                          }
+                                                        },
+                                                        "word": "okeor"
+                                                      }
+                                                    },
+                                                    "word": "odaiin"
+                                                  },
+                                                  "ir": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "etocho",
+                                                          "odaiin",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "hy": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "shchy",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "ckh": {
+                                            "children": {
+                                              "i": {
+                                                "children": {
+                                                  "n": {
+                                                    "children": {
+                                                      "eo": {
+                                                        "capacity": [
+                                                          "shchy",
+                                                          "etocho",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      },
+                                                      "eor": {
+                                                        "capacity": [
+                                                          "shchy",
+                                                          "etocho",
+                                                          "otcsdo",
+                                                          "ofcheor"
+                                                        ]
+                                                      }
+                                                    },
+                                                    "word": "okeor"
+                                                  }
+                                                },
+                                                "word": "odaiin"
+                                              },
+                                              "ir": {
+                                                "children": {
+                                                  "eo": {
+                                                    "capacity": [
+                                                      "shchy",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "eor": {
+                                                    "capacity": [
+                                                      "shchy",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "okeor"
+                                              }
+                                            },
+                                            "word": "odair"
+                                          }
+                                        },
+                                        "word": "ockhy"
+                                      }
+                                    },
+                                    "word": "cthyd"
+                                  }
+                                },
+                                "word": "cphy"
+                              }
+                            },
+                            "word": "okeechor"
+                          },
+                          "ky": {
+                            "children": {
+                              "cp": {
+                                "children": {
+                                  "h": {
+                                    "children": {
+                                      "ko": {
+                                        "children": {
+                                          "ct": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "cth": {
+                                            "children": {
+                                              "ck": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "ckh": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          }
+                                        },
+                                        "word": "cthyd"
+                                      },
+                                      "kos": {
+                                        "children": {
+                                          "koa": {
+                                            "children": {
+                                              "kol": {
+                                                "children": {
+                                                  "kod": {
+                                                    "capacity": [
+                                                      "cthyd",
+                                                      "odair",
+                                                      "okeor",
+                                                      "etocho",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "okodaly"
+                                              }
+                                            },
+                                            "word": "okoldy"
+                                          }
+                                        },
+                                        "word": "okoaly"
+                                      }
+                                    },
+                                    "word": "okos"
+                                  },
+                                  "hy": {
+                                    "children": {
+                                      "ko": {
+                                        "children": {
+                                          "ct": {
+                                            "children": {
+                                              "ck": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              },
+                                              "ckh": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "cth": {
+                                            "children": {
+                                              "ck": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              },
+                                              "ckh": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          }
+                                        },
+                                        "word": "cthyd"
+                                      },
+                                      "kos": {
+                                        "children": {
+                                          "koa": {
+                                            "children": {
+                                              "kol": {
+                                                "capacity": [
+                                                  "cthyd",
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "okoldy"
+                                          }
+                                        },
+                                        "word": "okoaly"
+                                      }
+                                    },
+                                    "word": "okos"
+                                  }
+                                },
+                                "word": "cphy"
+                              },
+                              "cph": {
+                                "children": {
+                                  "ko": {
+                                    "children": {
+                                      "ct": {
+                                        "children": {
+                                          "ck": {
+                                            "children": {
+                                              "h": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "hy": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "ckh": {
+                                            "children": {
+                                              "i": {
+                                                "capacity": [
+                                                  "cthyd",
+                                                  "okeor",
+                                                  "etocho",
+                                                  "odaiin",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              },
+                                              "ir": {
+                                                "capacity": [
+                                                  "cthyd",
+                                                  "okeor",
+                                                  "etocho",
+                                                  "odaiin",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "odair"
+                                          }
+                                        },
+                                        "word": "ockhy"
+                                      },
+                                      "cth": {
+                                        "children": {
+                                          "ck": {
+                                            "children": {
+                                              "h": {
+                                                "children": {
+                                                  "i": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  },
+                                                  "ir": {
+                                                    "capacity": [
+                                                      "okeor",
+                                                      "etocho",
+                                                      "odaiin",
+                                                      "otcsdo",
+                                                      "ofcheor"
+                                                    ]
+                                                  }
+                                                },
+                                                "word": "odair"
+                                              },
+                                              "hy": {
+                                                "capacity": [
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "ockhy"
+                                          },
+                                          "ckh": {
+                                            "children": {
+                                              "i": {
+                                                "capacity": [
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "odaiin",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              },
+                                              "ir": {
+                                                "capacity": [
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "odaiin",
+                                                  "otcsdo",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "odair"
+                                          }
+                                        },
+                                        "word": "ockhy"
+                                      }
+                                    },
+                                    "word": "cthyd"
+                                  },
+                                  "kos": {
+                                    "children": {
+                                      "koa": {
+                                        "children": {
+                                          "kol": {
+                                            "children": {
+                                              "kod": {
+                                                "capacity": [
+                                                  "cthyd",
+                                                  "odair",
+                                                  "okeor",
+                                                  "shchy",
+                                                  "etocho",
+                                                  "ofcheor"
+                                                ]
+                                              }
+                                            },
+                                            "word": "okodaly"
+                                          }
+                                        },
+                                        "word": "okoldy"
+                                      }
+                                    },
+                                    "word": "okoaly"
+                                  }
+                                },
+                                "word": "okos"
+                              }
+                            },
+                            "word": "cphy"
+                          }
+                        },
+                        "word": "yky"
+                      }
+                    },
+                    "word": "toeeodcthy"
+                  }
+                },
+                "word": "olcheesey"
+              }
+            },
+            "word": "olcheesey"
+          }
+        },
+        "word": "otydm"
+      }
+    },
+    "word": "otys"
+  },
+  "stars-IT-other-include-or": {
+    "collision": [
+      "o",
+      "or"
+    ]
+  },
+  "stars-IT-other-include-sh": {
+    "children": {},
+    "word": "otys"
+  },
+  "stars-ZL-all-avoid-ch": {
+    "forbidden": "ch"
+  },
+  "stars-ZL-all-include-ee": {
+    "children": {},
+    "word": "e"
+  },
+  "stars-ZL-all-include-eee": {
+    "children": {},
+    "word": "e"
+  },
+  "stars-ZL-all-include-or": {
+    "collision": [
+      "o",
+      "or"
+    ]
+  },
+  "stars-ZL-all-include-sh": {
+    "children": {},
+    "word": "otys"
+  },
+  "stars-ZL-other-avoid-ch": {
+    "forbidden": "ch"
+  },
+  "stars-ZL-other-include-ee": {
+    "children": {},
+    "word": "e"
+  },
+  "stars-ZL-other-include-eee": {
+    "children": {},
+    "word": "e"
+  },
+  "stars-ZL-other-include-or": {
+    "collision": [
+      "o",
+      "or"
+    ]
+  },
+  "stars-ZL-other-include-sh": {
+    "children": {},
+    "word": "otys"
+  },
+  "stars-both-all-avoid-ch": {
+    "forbidden": "ch"
+  },
+  "stars-both-all-include-or": {
+    "collision": [
+      "o",
+      "or"
+    ]
+  },
+  "stars-both-all-include-sh": {
+    "children": {},
+    "word": "otys"
+  },
+  "stars-both-other-avoid-ch": {
+    "forbidden": "ch"
+  },
+  "stars-both-other-include-or": {
+    "collision": [
+      "o",
+      "or"
+    ]
+  },
+  "stars-both-other-include-sh": {
+    "children": {},
+    "word": "otys"
+  }
+}
