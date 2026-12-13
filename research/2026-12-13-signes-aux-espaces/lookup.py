@@ -95,6 +95,7 @@ def exact(tmp,exe,out,seqs,metas,books):
     details=[]
     for (label,style),match in hits.items():
         res=summary(match)
+        res["first_book"]=res.pop("first")
         seq=seqs[label]
         n=sum(map(len,seq))
         assert res["windows"]==sum(max(0,len(s)-n+1) for s in books.values())
