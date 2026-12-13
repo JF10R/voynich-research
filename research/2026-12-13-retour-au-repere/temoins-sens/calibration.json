@@ -1,0 +1,214 @@
+{
+  "direct": [
+    {
+      "letters": "ab",
+      "nonstationary": 0,
+      "paths": [
+        "a",
+        "ab",
+        "b"
+      ],
+      "tested": 36
+    },
+    {
+      "letters": "abc",
+      "nonstationary": 4,
+      "paths": [
+        "aa",
+        "babc",
+        "bc",
+        "aba"
+      ],
+      "tested": 216
+    },
+    {
+      "letters": "abc",
+      "nonstationary": 16,
+      "paths": [
+        "ba",
+        "aba",
+        "aaba",
+        "bbc"
+      ],
+      "tested": 216
+    },
+    {
+      "letters": "abc",
+      "nonstationary": 0,
+      "paths": [
+        "bca",
+        "bc",
+        "ca",
+        "aa",
+        "bbba",
+        "bcbb"
+      ],
+      "tested": 216
+    },
+    {
+      "letters": "abcd",
+      "nonstationary": 6,
+      "paths": [
+        "bad",
+        "cab",
+        "baba",
+        "cd",
+        "abbd",
+        "dc"
+      ],
+      "tested": 1296
+    }
+  ],
+  "rotations": [
+    {
+      "candidates": {
+        "0": "stationary",
+        "1": "stationary",
+        "2": "stationary",
+        "3": "stationary",
+        "4": "stationary",
+        "5": "stationary",
+        "6": "movement",
+        "7": "stationary"
+      },
+      "count": 364,
+      "digest": "ad60586e3d558c2781850ce57ac2691ef155b05d19444ba3fe6f05261f8e1f33",
+      "mask": 6,
+      "modulus": 3,
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "three": {
+        "nonstationary": 2,
+        "tested": 216
+      }
+    },
+    {
+      "candidates": {
+        "0": "movement",
+        "1": "movement",
+        "2": "movement",
+        "3": "movement",
+        "4": "movement",
+        "5": "movement",
+        "6": "movement",
+        "7": "movement"
+      },
+      "count": 274,
+      "digest": "37d59bf5bcff64b911722e1d240472f76152938fb3f6b6896517e166cb781b90",
+      "mask": 6,
+      "modulus": 4,
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "three": {
+        "nonstationary": 2,
+        "tested": 216
+      }
+    },
+    {
+      "candidates": {
+        "0": "stationary",
+        "1": "stationary",
+        "2": "stationary",
+        "3": "stationary",
+        "4": "stationary",
+        "5": "stationary",
+        "6": "movement",
+        "7": "stationary"
+      },
+      "count": 222,
+      "digest": "62b55a63152936043b4acc76e44147cda18927936b0d0eecf52a199ae450aa77",
+      "mask": 6,
+      "modulus": 5,
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "three": {
+        "nonstationary": 0,
+        "tested": 216
+      }
+    },
+    {
+      "candidates": {
+        "0": "movement",
+        "1": "movement",
+        "2": "movement",
+        "3": "movement",
+        "4": "movement",
+        "5": "movement",
+        "6": "movement",
+        "7": "movement"
+      },
+      "count": 185,
+      "digest": "80a874b117a55400a590fd6d1e115eab23b973cae89162608434d880bae22835",
+      "mask": 6,
+      "modulus": 6,
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "three": {
+        "nonstationary": 4,
+        "tested": 216
+      }
+    },
+    {
+      "candidates": {
+        "0": "movement",
+        "1": "movement",
+        "2": "movement",
+        "3": "movement",
+        "4": "movement",
+        "5": "movement",
+        "6": "movement",
+        "7": "movement"
+      },
+      "count": 162,
+      "digest": "a69648d9d63b9d2d6defea18939ac68d2337d16c7ca1fc111ef63709fcf1ba44",
+      "mask": 6,
+      "modulus": 12,
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "three": {
+        "nonstationary": 4,
+        "tested": 216
+      }
+    },
+    {
+      "candidates": {
+        "0": "movement",
+        "1": "movement",
+        "2": "movement",
+        "3": "movement",
+        "4": "movement",
+        "5": "movement",
+        "6": "movement",
+        "7": "movement"
+      },
+      "count": 162,
+      "digest": "a69648d9d63b9d2d6defea18939ac68d2337d16c7ca1fc111ef63709fcf1ba44",
+      "mask": 6,
+      "modulus": 25,
+      "steps": [
+        1,
+        2,
+        0
+      ],
+      "three": {
+        "nonstationary": 4,
+        "tested": 216
+      }
+    }
+  ]
+}
