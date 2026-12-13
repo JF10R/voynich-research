@@ -1,0 +1,4402 @@
+{
+  "J-IT-A-albertanus-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "3b48017edb22fa3ea056b317603f4cdbd67eb3dcacd22c295ffa4e4b10be6a64",
+      "changed": [
+        10982,
+        14346
+      ],
+      "input_hash": "5fb7b5224496313a2bf7a2b7d1e77ee098fce33169b611590a3d1c3969e9b724",
+      "longer": 123,
+      "output_hash": "1b6cdd6b880a12203885790cf8b2c6600bc63c8fb3b85e8873b7b34d28118e20",
+      "seed": 13122649,
+      "table": "da0557f0f3226a244a93cc7dd8d6ca125473991d77dd31dc650402221147521a",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2810.731859503385,
+        2.612226039658155,
+        "da275e87b7588fb6cac3c8f8e7042dfe0bf19a700dc64ab3e6cf5226dc9616e6"
+      ],
+      [
+        -2810.731859503385,
+        2.612226039658155,
+        "da275e87b7588fb6cac3c8f8e7042dfe0bf19a700dc64ab3e6cf5226dc9616e6"
+      ],
+      [
+        -2810.731859503385,
+        2.612226039658155,
+        "da275e87b7588fb6cac3c8f8e7042dfe0bf19a700dc64ab3e6cf5226dc9616e6"
+      ]
+    ],
+    "training": "f7d9db3d63ab04a2410c99bd2cdabf02cec4681351c773bfd53fbb85a525d96e"
+  },
+  "J-IT-A-albertanus-22-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -6719.109459643213,
+        5.874700449096357,
+        "64f52280d6ae9a576f2cb4fd180e7c7a0b6a9ed4b16527ebbbf31b678a0fc9d6"
+      ],
+      [
+        -6874.20035844725,
+        5.795900545658135,
+        "610dd26ac5a88c7811bad0256e492e2203f38a916dbc505e59be068a4c472725"
+      ],
+      [
+        -6905.427202703876,
+        6.058205663838038,
+        "c4711f4b9fa133782e949234be9babef12ea8d35256deada349f8481960f75f6"
+      ]
+    ],
+    "training": "c55f3df89991fa42a5913dba117637161cf435939a794584eb4aacd0d9ddf4ab"
+  },
+  "J-IT-A-albertanus-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "9d696089e3bc0b4bc70616fc4f9aa8908956fc3522e1dc78b663272b416c9faf",
+      "changed": [
+        10954,
+        14256
+      ],
+      "input_hash": "8c5c4590c95481178ea6f53aaa80555074615053b9d08c11d1bc0f0193742131",
+      "longer": 127,
+      "output_hash": "1b6cdd6b880a12203885790cf8b2c6600bc63c8fb3b85e8873b7b34d28118e20",
+      "seed": 13122650,
+      "table": "01d69ec35a4bf81f04637cfc19aa9e1724a26be05ac57d4446e024f9bbb0bb82",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2810.731859503385,
+        2.612226039658155,
+        "5ee886106679bbeb2767d6eb79839144beadad7f34bcb0bebe27b7b6d59b097d"
+      ],
+      [
+        -2810.731859503385,
+        2.612226039658155,
+        "5ee886106679bbeb2767d6eb79839144beadad7f34bcb0bebe27b7b6d59b097d"
+      ],
+      [
+        -2810.731859503385,
+        2.612226039658155,
+        "5ee886106679bbeb2767d6eb79839144beadad7f34bcb0bebe27b7b6d59b097d"
+      ]
+    ],
+    "training": "e225ab88a65c602c3c4e71ac1bbc5fe6d371448bbcc0c62e4d6daf25d3a94402"
+  },
+  "J-IT-A-albertanus-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -5951.018081500846,
+        5.37095180362463,
+        "9f7fa9008b8f4d039c2cf327a215693dd193da99f8e4b933f1f54feddc3c65b4"
+      ],
+      [
+        -5985.773634061187,
+        5.540627261193061,
+        "d26c02b813b12c5f99679f1471fd7c4ed2f834c406c79793ce6f089ab8871668"
+      ],
+      [
+        -5976.323092332755,
+        5.3580615404448535,
+        "867a916c129534f897d1999655cf85fc44c9d943741db28180eef2a2fbe7c5d2"
+      ]
+    ],
+    "training": "75e139ddb09298904272bdec7732f5007c80c3ab81440604db0035c813e58c83"
+  },
+  "J-IT-A-albertanus-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "ec9fd65b885b348e6cd24c47d4b18ae3b4c58e7c53a3199db562d1af13a8a351",
+      "changed": [
+        10975,
+        14293
+      ],
+      "input_hash": "e464e20e27e6395885662814d5bc69229242f0cbb99db29c48125fe948a5cd72",
+      "longer": 120,
+      "output_hash": "1b6cdd6b880a12203885790cf8b2c6600bc63c8fb3b85e8873b7b34d28118e20",
+      "seed": 13122651,
+      "table": "7cef0eaa18f6c985b846d1eed7cb9c7dd9c3745653e909511811b420f1a8b306",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2810.731859503385,
+        2.612226039658155,
+        "c21f45c44147b9712344ee9473c63bcbaf8f24ca1b057d824a828196d855a4a8"
+      ],
+      [
+        -2810.731859503385,
+        2.612226039658155,
+        "c21f45c44147b9712344ee9473c63bcbaf8f24ca1b057d824a828196d855a4a8"
+      ],
+      [
+        -4792.515721723392,
+        4.515128373044838,
+        "9a62ee6cad4a6fec41b32a263eb092263e1e0c78c2589d7ebb5d45fda76ef24c"
+      ]
+    ],
+    "training": "e85b88c5aabcee7b23badf0c01cc7b14cd3f4da90a5b571d9a1d590749297a4e"
+  },
+  "J-IT-A-albertanus-96-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -5049.713240549759,
+        4.73858048826928,
+        "b030acb7db78142382338903530a35bc9d3418610f8a951f3e14aed8cfce014a"
+      ],
+      [
+        -5214.544133061848,
+        4.81879076098855,
+        "897efca445fa4e2c6160fc412c12859cc5dcbb630202d29f2a63f349805221f6"
+      ],
+      [
+        -5294.293138485063,
+        4.85378824448355,
+        "6049b04282b295e9c30bc79aecae1237768b97a36b3a9143ce63cda610dcce6c"
+      ]
+    ],
+    "training": "f6d8f0738ceee958ca8db417a18c6331efce1d99db7df9a2ed943195cb4193ef"
+  },
+  "J-IT-A-dante-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "47e2993905c10d6c8cd53de371316c437024a2da41829c9e09567636a00410d7",
+      "changed": [
+        10988,
+        14370
+      ],
+      "input_hash": "de32a7b14ea5ee746d1db89b9c2d30ef47ec35a1c87b5e464dee90f342a177d6",
+      "longer": 123,
+      "output_hash": "db196ca88e01d1123faf1b41750058078868598e920a976b6747926a345b434a",
+      "seed": 13122609,
+      "table": "84eeccc321f9c3933145bd70045149c6c8a1904e0cdc409afdb3d0082991be51",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2807.061315564259,
+        2.614547654832753,
+        "19642bc0aa3d96f07ed895962183c4710299c61bbf70f08d104b0500835bd38a"
+      ],
+      [
+        -2807.061315564259,
+        2.614547654832753,
+        "19642bc0aa3d96f07ed895962183c4710299c61bbf70f08d104b0500835bd38a"
+      ],
+      [
+        -2807.061315564259,
+        2.614547654832753,
+        "19642bc0aa3d96f07ed895962183c4710299c61bbf70f08d104b0500835bd38a"
+      ]
+    ],
+    "training": "49ab65f0aae6546d62f2921a35930455859b80487aac6bb7d03505adb5319957"
+  },
+  "J-IT-A-dante-22-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -7019.081841002901,
+        6.058694446777425,
+        "5c53e62368aaabf4ae1454e37d1db29ba6fec9c011057d4d386fea4f2a66e9fc"
+      ],
+      [
+        -6822.332603193751,
+        5.96275662308786,
+        "b95db35a8e3b1b91aa5d2bd6aa34ab39da5fbed851986281925b08fd3afb5fe5"
+      ],
+      [
+        -7040.068673426917,
+        6.1326844231193745,
+        "e9aca3d1e1013512aa72845046aafb4289205256597782a9e5e7f08723c7b6ed"
+      ]
+    ],
+    "training": "5a96bee3db07f506b315b0d8c656f5d0f6d7aba540077b1fefae59b13610f8d3"
+  },
+  "J-IT-A-dante-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "533f5e736535ee679046914ef74645b6236d35e4abfd1403627f1d5ee8bbfa90",
+      "changed": [
+        11003,
+        14324
+      ],
+      "input_hash": "d5ce179b327c1254d887ab70aa1cec2a3c1095a831b6742428629b33ded8c459",
+      "longer": 122,
+      "output_hash": "db196ca88e01d1123faf1b41750058078868598e920a976b6747926a345b434a",
+      "seed": 13122610,
+      "table": "1c3ac32f657f88cd689f4fe253335f46a0ff71279fc4f208817d33ec3487f5a2",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2807.061315564259,
+        2.614547654832753,
+        "005de2abaaa10cbeff1cdd116fcddbe9cee62881b0876a1e426c5cbd941292d1"
+      ],
+      [
+        -2807.061315564259,
+        2.614547654832753,
+        "005de2abaaa10cbeff1cdd116fcddbe9cee62881b0876a1e426c5cbd941292d1"
+      ],
+      [
+        -2807.061315564259,
+        2.614547654832753,
+        "005de2abaaa10cbeff1cdd116fcddbe9cee62881b0876a1e426c5cbd941292d1"
+      ]
+    ],
+    "training": "6da0776a392f3dc7d4ff9fe73dac1959c8d7b4af555321004f52f2614620e536"
+  },
+  "J-IT-A-dante-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -5925.948175298617,
+        5.405219373158747,
+        "3f2d30446fb05ef0d5075c474ddc8205de70846b28e8fb98bf08bcfac2423f1c"
+      ],
+      [
+        -6086.069723022633,
+        5.642540386766592,
+        "ea139f71a6779e64d3f20f8de9164ca1da869ee31480cd4293828f030beea9dc"
+      ],
+      [
+        -6034.133523010606,
+        5.576319466433147,
+        "9092218a4c24d4ce5933cac1e58de62d1e1350d5e393bab400898d747187c08f"
+      ]
+    ],
+    "training": "07e67967af71e916f2df747880ffa8fcd420b90963dd28ff9d11b9326aa32acd"
+  },
+  "J-IT-A-dante-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "1c3ecf0465cb5e27e7fa47667ab4f5e565729a7cd16897d71013ae5c11c386d8",
+      "changed": [
+        10950,
+        14308
+      ],
+      "input_hash": "b872db5b5e4ac21a5f68d28b66757400ef68c1e0eda31b7112405f7846abe009",
+      "longer": 120,
+      "output_hash": "db196ca88e01d1123faf1b41750058078868598e920a976b6747926a345b434a",
+      "seed": 13122611,
+      "table": "7cc0bc742438c7c492b4b1aa0b618db3932ca391ea3e905b8b2cb58efe2938db",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2801.218750936871,
+        2.652785287636582,
+        "a35e3c4e8aabc320c5948fc4a6de49f2119a85af106e04fb0093bf7fa5a901e4"
+      ],
+      [
+        -4578.476031453331,
+        4.185083070391926,
+        "218210d49063579f551385e61945b8cf1913b07dbfe421610e3199eb1d9124ad"
+      ],
+      [
+        -4734.060881927958,
+        4.349042363755586,
+        "295e6dbf247141703973a7eaa25359d95757c6f74ea50e067682e9ee287ec0d2"
+      ]
+    ],
+    "training": "67b6cf57fe7cce3beff15bb575fc41d0e6fe286c327a7718e2695087ddc70de7"
+  },
+  "J-IT-A-dante-96-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -5325.267796443725,
+        5.002548476968233,
+        "05c8508d071bb93ea496c95ff066974f48deb481a897f6d965ba6abfdb4ab1c2"
+      ],
+      [
+        -5234.284236816109,
+        4.866091658871382,
+        "4b6bc21e597e27758ab79b1b66eb091e153dab2707758916895c821147273e5d"
+      ],
+      [
+        -5234.975226573583,
+        4.884958757903518,
+        "716a679af08b285734d64bb19a6c95fa36c69db36f2a2e6bb68a28d4f9514991"
+      ]
+    ],
+    "training": "e31758a111802b8c73169edc777764dc5a341a59ea28151ba8acf901a3d06b5d"
+  },
+  "J-IT-A-graf-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "5d28219b89ee736cefb25a0fba297bc270a09996dfae82ff4af48eecfea086bc",
+      "changed": [
+        10799,
+        14159
+      ],
+      "input_hash": "ce9f7d4a54f02ecb6b1e468e913750d0f442f96ff07d510d273d6be040ec9870",
+      "longer": 123,
+      "output_hash": "a456e8032f618e07278dd9a05e5860a4a217528347b2bad9f8850ded114198b6",
+      "seed": 13122629,
+      "table": "5893a62bcc96ddd004f772ed194c2aa7d3df9e077fb659c651673b2417041b2c",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2781.679553903558,
+        2.67519244339781,
+        "7da1e05f5b9301aa2b6ce06d342056898f859c6266971df7512f9b5b7128339f"
+      ],
+      [
+        -2781.679553903558,
+        2.67519244339781,
+        "7da1e05f5b9301aa2b6ce06d342056898f859c6266971df7512f9b5b7128339f"
+      ],
+      [
+        -2781.679553903558,
+        2.67519244339781,
+        "7da1e05f5b9301aa2b6ce06d342056898f859c6266971df7512f9b5b7128339f"
+      ]
+    ],
+    "training": "7864fe2666b8a89ac2ba5f1f8c163f1b3689865df4bb5a8c186282de3a005db8"
+  },
+  "J-IT-A-graf-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -6885.494804398235,
+        5.996610173112372,
+        "b385b60eaf4fc7f0cd8bb47514392a3760df9349aad25da249dffdf35c6cd24f"
+      ],
+      [
+        -6853.211708549026,
+        5.971014905092193,
+        "12d01c58b43396d225e41cf88eff4e580b2ef254b9bf653e8607a975eba290a7"
+      ],
+      [
+        -6835.463588353583,
+        6.040294756869354,
+        "3ae5a93ca7c4079af7b2d60c828c43e0ba0b28790490ea7f781edd981cd5abc9"
+      ]
+    ],
+    "training": "f96ad2687c934db2dd86c68d6a592a5e95856779e926f8e9af9f8d835530e0cd"
+  },
+  "J-IT-A-graf-48-0": {
+    "chosen": 2,
+    "oracle": {
+      "carrier": "250cd3616a794b2957d81e4737ca4e4720f456f438c3bf6497c29decfedc92a1",
+      "changed": [
+        10954,
+        14301
+      ],
+      "input_hash": "275bfa2990aa588b5e7d20f92ca02ac649252ff75c7c95408ef514df80823ee3",
+      "longer": 121,
+      "output_hash": "a456e8032f618e07278dd9a05e5860a4a217528347b2bad9f8850ded114198b6",
+      "seed": 13122630,
+      "table": "ae09c1c1594a80527c43099658007ed3bf01758f68f3798d1c2aa7561be5b945",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -5125.688029015704,
+        4.573831689110617,
+        "390ae9313b641227bfe7882ac9fae8a4d842b35e91a2561435cf11f01a4ab3b8"
+      ],
+      [
+        -5009.135874677123,
+        4.471592159678297,
+        "39d270391f76c1b53d0a6484c497c89bbf0c3541cee1c77d9603716de63ec466"
+      ],
+      [
+        -2781.679553903558,
+        2.67519244339781,
+        "3dbebacca00f0b146a8001de04cbf84befb30ae48f556c82ab6e1dc6ad3b8ec7"
+      ]
+    ],
+    "training": "3e4ff00d195a1876ef4e2f085e90e95649e5525104e1faf28a82febd9d17f3f2"
+  },
+  "J-IT-A-graf-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -5943.301480950046,
+        5.406208179924999,
+        "1c3d4f4fc7fbcdab122929853173b67ad30aebd22b4ce82262e3c3b248de4ec6"
+      ],
+      [
+        -5995.321535771172,
+        5.30029476914464,
+        "6627c86f9917b847ebe994ac5beca8b51c5f2508db6a0b3adf6f26891708991f"
+      ],
+      [
+        -5950.820514056177,
+        5.464370204868113,
+        "b6e985a21b566f4a4b5becada1bb5bf37b86ae6fdde07b9c97b6989c2453508c"
+      ]
+    ],
+    "training": "b335969c2071b805f9a2a58b4a84fb16e1b0963a6d8fcf1bb18d7d3a37a843e5"
+  },
+  "J-IT-A-graf-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "1d7ff90df198bd1fe4c9811784baecb5548a5c84cdaf641035fcf83647aec02c",
+      "changed": [
+        11004,
+        14336
+      ],
+      "input_hash": "37e3f126d62ff5aace49d2d372ac7b02e02fd7dffe0f6909b4bc5cae59503292",
+      "longer": 121,
+      "output_hash": "a456e8032f618e07278dd9a05e5860a4a217528347b2bad9f8850ded114198b6",
+      "seed": 13122631,
+      "table": "f09fd27e14bc5997242972ede8c09a4067af71c97fe2b9e30801eaa22e04b696",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2781.679553903558,
+        2.67519244339781,
+        "ca9d4cd355dfd6e3c28d3ec99bdd530696adbbcf98fa008dded9c68eb92a8e7c"
+      ],
+      [
+        -4499.208185446674,
+        4.184748436721359,
+        "45048a6b00e02d7408c873822b7d8d15bff7d329fea393083f1d169a964c0395"
+      ],
+      [
+        -2781.679553903558,
+        2.67519244339781,
+        "ca9d4cd355dfd6e3c28d3ec99bdd530696adbbcf98fa008dded9c68eb92a8e7c"
+      ]
+    ],
+    "training": "156fe01aa69fd52dd8ca1254bc960d6e6886d5a534181205ede81c14789b3003"
+  },
+  "J-IT-A-graf-96-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -5217.607848461039,
+        4.860427874114092,
+        "b40a6b47e783d90354254f8c77ea8ed8100ae61a24de12699c2a41afa1d2d675"
+      ],
+      [
+        -5311.836873963118,
+        4.880371669120632,
+        "4d023d332194565b79b6c411024cfcfe5cf97003fddaab1ab621e7d452311b9c"
+      ],
+      [
+        -5207.524016804115,
+        4.825072921277819,
+        "dc8b6e9493c97ed91edbc3c53263d3193a81a74cd32ce3b071d9d257409ef426"
+      ]
+    ],
+    "training": "6544861a0ce07f103f2520682d008ee924d87ab0badf64073b11c7ae96b2c355"
+  },
+  "J-IT-A-petrarca-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "f95ebf49b60cafe54bc28bbffc568553266b091e9b349dd2f926ee303f994328",
+      "changed": [
+        10892,
+        14160
+      ],
+      "input_hash": "83df9163ce52881ac6f595535c760b966bb68efe738858798b5c7bbae9ad5d12",
+      "longer": 125,
+      "output_hash": "6d329bb2ca4fc0fad308fc93993a9fc3dfeadbe3a41d3798c09c6f685e240dd4",
+      "seed": 13122669,
+      "table": "b6fdd8578bcac4d22df5898605d9dd280c6bc48aada43541a66239fc10babc31",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2931.058770448089,
+        2.800415586562276,
+        "910c39b400dbbc58e6f277cab501af39d6e18aeed9da1c0a5f19d8afc5551ed0"
+      ],
+      [
+        -2931.058770448089,
+        2.800415586562276,
+        "910c39b400dbbc58e6f277cab501af39d6e18aeed9da1c0a5f19d8afc5551ed0"
+      ],
+      [
+        -2931.058770448089,
+        2.800415586562276,
+        "910c39b400dbbc58e6f277cab501af39d6e18aeed9da1c0a5f19d8afc5551ed0"
+      ]
+    ],
+    "training": "ce350c498de3de86163f7fac3aeb7750c30beaa6e4a716e73a03a39945bebc54"
+  },
+  "J-IT-A-petrarca-22-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -6592.185672690447,
+        5.680104215910158,
+        "114666f24d89db19993baf4b9a13cb2fa27ba720daaccd0a3128a0619258a0dd"
+      ],
+      [
+        -6726.767936382927,
+        5.730713314181421,
+        "b3a1f98433362176b643c994cd52b96ddee40cbc712a326f65b00b6ad152f6d5"
+      ],
+      [
+        -6705.376563277504,
+        5.969167681361844,
+        "b5766efe3bec209d682d6bdcd38e709da986468652e75f02f0053173fe765101"
+      ]
+    ],
+    "training": "9045ba398be2d4f5e18fd34094dce6faf71cf1685a78cf52cc86488b965d46f4"
+  },
+  "J-IT-A-petrarca-48-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "a018edb0922a9136c8c0c2acc44925c7c59a522bb430ca1cedb3e1b6877326df",
+      "changed": [
+        10985,
+        14326
+      ],
+      "input_hash": "b71a5729986c44c610d6d242bc75816b4ce1d62e0b17b970b08d49471040175a",
+      "longer": 127,
+      "output_hash": "6d329bb2ca4fc0fad308fc93993a9fc3dfeadbe3a41d3798c09c6f685e240dd4",
+      "seed": 13122670,
+      "table": "655c2dc6c0b2dcbb79695ea0e307a2c268ce765c29993c256963ba74fc99c47a",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -5320.235021942144,
+        4.783045934523007,
+        "a52ef6b74ffad3ed64340878b165c780239602fcbf19cfc88942dd6c7d60aaf3"
+      ],
+      [
+        -2931.058770448089,
+        2.800415586562276,
+        "1b95e52b273e2711325d2c7704e7b23a93f722791b12e097b197e0f76720d04f"
+      ],
+      [
+        -2931.058770448089,
+        2.800415586562276,
+        "1b95e52b273e2711325d2c7704e7b23a93f722791b12e097b197e0f76720d04f"
+      ]
+    ],
+    "training": "0a603b51ca8ac3086d16310d4454b587b0d018a0753d83d690ccb9bc14a1a74b"
+  },
+  "J-IT-A-petrarca-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -5987.763547989561,
+        5.393606021807688,
+        "d4be032af93f5143f0f445be2ed9476f45d5e91d139e4db5f5b7eea1b6c80acc"
+      ],
+      [
+        -5998.896237504657,
+        5.413741500928271,
+        "ec59735752f67a7f56f4f58b1115c5207cd0b31e87d18d3c4f4252621aa3c126"
+      ],
+      [
+        -6034.922481619582,
+        5.368138010580191,
+        "e5b567b70c94b169c678e34adcf7c0aebf1cff3b53e3f1d94f7035e2144ae443"
+      ]
+    ],
+    "training": "5638eb3764f5035183a45398987747b43a3374d81c30ff558c55671526896f55"
+  },
+  "J-IT-A-petrarca-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "10eb92934809fb916583b8ea125c7cb1f0bbd4a93f49fa0bd03b572b385a63d0",
+      "changed": [
+        10941,
+        14294
+      ],
+      "input_hash": "43044290f74bdbe25720186a0114b4c607788971840f84a36c8873927637da24",
+      "longer": 125,
+      "output_hash": "6d329bb2ca4fc0fad308fc93993a9fc3dfeadbe3a41d3798c09c6f685e240dd4",
+      "seed": 13122671,
+      "table": "75b2fb2fd1696d142525018eb4a787a4b4bc208137bb469a7752224bc6b49e82",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -2920.901076493269,
+        2.7988508013492712,
+        "27180bf824410aecfe32460b7d56fdb018b3e5bb9fdc3860e6e42a8fb5ae891c"
+      ],
+      [
+        -2920.901076493269,
+        2.7988508013492712,
+        "27180bf824410aecfe32460b7d56fdb018b3e5bb9fdc3860e6e42a8fb5ae891c"
+      ],
+      [
+        -2920.901076493269,
+        2.7988508013492712,
+        "27180bf824410aecfe32460b7d56fdb018b3e5bb9fdc3860e6e42a8fb5ae891c"
+      ]
+    ],
+    "training": "3bc1da2a7c9c577eb45996d34696853668168135f4b35ade04b5063e4a0a6a43"
+  },
+  "J-IT-A-petrarca-96-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -5091.300167874527,
+        4.714360634297397,
+        "0e717e79609b0937791c33568bf00af5249ae9291dce2480b318f227cb794783"
+      ],
+      [
+        -5256.21063800208,
+        4.889997732721996,
+        "c65735c4491c963b217e34e2f3070654379288d6e352ad496e02c98b9412d523"
+      ],
+      [
+        -5130.704455176662,
+        4.8553931275417845,
+        "99dc20e21ced5fec9c2974ba98827678a55fcaee143c98424fecec27e6bc5814"
+      ]
+    ],
+    "training": "809208a46e39560586903710ab9e178b88641d102d133052f9fc82a737bdaa94"
+  },
+  "J-IT-B-albertanus-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "ff4d1c48d5f3f7d27b90ab9b1ff34f7a899bae3b2ac8af27c58c053357312c46",
+      "changed": [
+        53470,
+        26754
+      ],
+      "input_hash": "480cc608eeb35402a6869d323bda40c97f0b065ee85dd0bb3268c0f9e0ffaf37",
+      "longer": 123,
+      "output_hash": "7793c3a14cc1afd1caee73a384ea1a597197546faf9249b8b2cf969e79e1acd2",
+      "seed": 13122652,
+      "table": "1d85c4f82e3675b44749f8318fcb44d4ba24120c7184e5f9cdb33d33b954a0c3",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -17896.12583741649,
+        2.682032166342791,
+        "ff5e88d300df36512fab5beeeccf7616a66524a6ee724155da24bae9473bee17"
+      ],
+      [
+        -17896.12583741649,
+        2.682032166342791,
+        "ff5e88d300df36512fab5beeeccf7616a66524a6ee724155da24bae9473bee17"
+      ],
+      [
+        -17896.12583741649,
+        2.682032166342791,
+        "ff5e88d300df36512fab5beeeccf7616a66524a6ee724155da24bae9473bee17"
+      ]
+    ],
+    "training": "f686b8c4dcf5e8738df309abe2439dc67eba43a374b017df7050163b148b4b47"
+  },
+  "J-IT-B-albertanus-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -43896.90986081331,
+        6.119513143014289,
+        "2394bfe244e38e082220d65cc9f0863959116f9f79a71a0e0c78b1f447d3e7b7"
+      ],
+      [
+        -44223.9992449585,
+        6.084261386264437,
+        "567526d4f363764489b922a9e7ed1adb9f075bf15dd194548a55ea0e50194458"
+      ],
+      [
+        -43810.26939270055,
+        5.9895469354877475,
+        "638317c3b19264ba19072c86ce1d09b8bc6c412f8f7dc29eee460c268c5fe5ba"
+      ]
+    ],
+    "training": "4f13436631db7c842810490cc3357e3d93e778402df74165c125ec15d551a2fc"
+  },
+  "J-IT-B-albertanus-48-0": {
+    "chosen": 2,
+    "oracle": {
+      "carrier": "b615e5687f7f9a5129bb1c572c1a5075b98630fee8ab002f2f24123a6e569394",
+      "changed": [
+        53280,
+        26683
+      ],
+      "input_hash": "619fa8a22d4ee8746ebf6024a5b991c04ca6e761be92bd71326925e9f96f7127",
+      "longer": 121,
+      "output_hash": "7793c3a14cc1afd1caee73a384ea1a597197546faf9249b8b2cf969e79e1acd2",
+      "seed": 13122653,
+      "table": "719b78b354d89a664212c8e9847a2c4a059c3679a59cdbd6d36a7988ec8e9497",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -35487.0802510042,
+        4.87503830624914,
+        "7694e113c1d44342cda634b320a2dc0ac2e10612bfa8a4cb7cf89a22e490788f"
+      ],
+      [
+        -35302.83807373109,
+        4.85913080875528,
+        "4d1fb2683d85dc15bae497d5d630c5b12d6ba61bc70cd92d604d7b13f385250f"
+      ],
+      [
+        -17896.12583741649,
+        2.682032166342791,
+        "f62fcae7e9f7bbf55a5b581254eb696a6335440206e8468691fb9776b68494ba"
+      ]
+    ],
+    "training": "ea2cbb062cc4fb71950f4288fdace269bb8985b85c4a0e59e485710a253b171d"
+  },
+  "J-IT-B-albertanus-48-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -42664.99484085581,
+        5.990568742189853,
+        "f703925b858912220e873e737033a62bd6d44970235a39f0914819f0e50d1392"
+      ],
+      [
+        -42555.02825935525,
+        5.995034068357484,
+        "36290a47fce8d1fdc38604afe519c18754b323e559ec1aa3dc30fade9af42ebb"
+      ],
+      [
+        -42021.81773582725,
+        5.871233464679292,
+        "6e62d79d4860a5fa083c392a28fb65e93aabcbea31680c75f2e3f56eb71281bc"
+      ]
+    ],
+    "training": "f85f746fb3a7016e3234e9de43e7d41c627d3a3b9f412043e15f6d9b048d5cc0"
+  },
+  "J-IT-B-albertanus-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "243b19333dcc99d1173413be9c6227d421afc38e7b8dbebdb8ea8264ef1c383c",
+      "changed": [
+        53170,
+        26555
+      ],
+      "input_hash": "57fe158b3f073895fd4b954c559a2387ff6aafd11d9a120c6a889540d52e882d",
+      "longer": 120,
+      "output_hash": "7793c3a14cc1afd1caee73a384ea1a597197546faf9249b8b2cf969e79e1acd2",
+      "seed": 13122654,
+      "table": "2b06144686e49d646efd5b2bd0cd68a0cefcf99198c330f9d0d2788c8b54d2c5",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -17896.12583741649,
+        2.682032166342791,
+        "1c5f6ca52b0e0dcc20e521ef5435743173d5bcc0404effc60fbede0d2901b8b1"
+      ],
+      [
+        -34282.82902464323,
+        4.795940118138467,
+        "23970491b6da293e3242669275d67bb5ea4f77a34d86c08511d18eb546d79ccd"
+      ],
+      [
+        -34368.57289052004,
+        4.802952522996062,
+        "736478b496551080f69dd6fca2172150f127db50e3ab85929f8ba2237c95d265"
+      ]
+    ],
+    "training": "a4fd5bf78b5de1669aff6c6ef53e100b1a1914f426aea92d481dd52cfba0b6e5"
+  },
+  "J-IT-B-albertanus-96-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -40759.58872349656,
+        5.721567100022988,
+        "b70e1d9047d5f17bd91a82822db5430d8aa570c503092bab0302f01f75188ef5"
+      ],
+      [
+        -40606.00756475032,
+        5.685860546792968,
+        "0c77adaed3854309b392abc2f8917415b027e9c9b5baa59bfb17fcc84dda5a2f"
+      ],
+      [
+        -40744.45222247867,
+        5.745466973247709,
+        "f9771194a411a9830bcb6380132471c105f340a83ae7e7654fd7983abe96e75f"
+      ]
+    ],
+    "training": "dd5d7ec263bdd47047d64f23277029db4e0539b06bcaa298e2d2660c478830d2"
+  },
+  "J-IT-B-dante-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "e8d6a11f6eb1410ff6a3764b385ffe9b918a4b29ffaa4ff2149f5d8abd80b693",
+      "changed": [
+        53040,
+        26543
+      ],
+      "input_hash": "a820b74a99ed6fe545c47919e897fac3234bd74ad7dc34061075e48929ca7126",
+      "longer": 114,
+      "output_hash": "42d11c4f2b74725bae7a7fb8b4ead81726c25c3585a1b4aab395221c3ef9acef",
+      "seed": 13122612,
+      "table": "777ce732878e9d34740fa993f9737da6d642ae3833430d6d205b4e9f21ce7388",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -16975.184538798,
+        2.534223827681393,
+        "b78687b00a21c7f1151fd4cd56351e20b03f5ab63191924257de369724773625"
+      ],
+      [
+        -16975.184538798,
+        2.534223827681393,
+        "b78687b00a21c7f1151fd4cd56351e20b03f5ab63191924257de369724773625"
+      ],
+      [
+        -16975.184538798,
+        2.534223827681393,
+        "b78687b00a21c7f1151fd4cd56351e20b03f5ab63191924257de369724773625"
+      ]
+    ],
+    "training": "0b129bc9fe6402f3f635be754b27d5dac94ef45c9f6037e6bbfb76e52dea566e"
+  },
+  "J-IT-B-dante-22-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -44455.02537566682,
+        6.213276007419521,
+        "4074761fb9dfe431c23f7412bc1b8d4761713856a5f004932ec80c84fa3efc1a"
+      ],
+      [
+        -44408.65337887142,
+        6.2212273764940145,
+        "fac2da73d006e9aeab6221de3911ce64dbcb06e2f520b224c518810d42bec1e4"
+      ],
+      [
+        -44570.87991475745,
+        6.2670973093318825,
+        "d2b1b78033399d9a13b5c592fc301ac4aa3379061d0cddb2c98028af049cd959"
+      ]
+    ],
+    "training": "a1711e59576816adb79b86499b732ec7f15aec5593ccef2d6e4f060876d1eb7e"
+  },
+  "J-IT-B-dante-48-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "c0f4dc5f4d0f2f735daa5411f01ab2ac0565d166e56ba440ba15895e01dd703f",
+      "changed": [
+        53262,
+        26666
+      ],
+      "input_hash": "2f601f86f2a0fadbf4b80ab6f8532d941a4688b277974d54ff798343ebf6b753",
+      "longer": 126,
+      "output_hash": "42d11c4f2b74725bae7a7fb8b4ead81726c25c3585a1b4aab395221c3ef9acef",
+      "seed": 13122613,
+      "table": "0227623be30be97db095727ec87e9b6a474fb6bd6e538977e4d0b2eae3b0a780",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -33669.54485213432,
+        4.704083564580489,
+        "20452ee460ee58abc18ebae1be242c851dade0a900bd0725a2bf1595998cfeda"
+      ],
+      [
+        -16975.184538798,
+        2.534223827681393,
+        "61a0fdf151aee3244fa98d317d04738cf2696471f9ff3eaa433da3b8948befd5"
+      ],
+      [
+        -16975.184538798,
+        2.534223827681393,
+        "61a0fdf151aee3244fa98d317d04738cf2696471f9ff3eaa433da3b8948befd5"
+      ]
+    ],
+    "training": "399b4408ea76548e268b1f81066d64ff4db3a9bd2929ff85527ac836b07c59a1"
+  },
+  "J-IT-B-dante-48-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -42958.84185522786,
+        6.0857596415550095,
+        "b03b93852c17d3b65b05f32d5ad99ddefa1a4a478d62a0ff0f2f3311fd5cb98f"
+      ],
+      [
+        -42716.13051494259,
+        5.987143796781786,
+        "c25903164a845468bad09eaeada9a46f58eb6de2fb10f215c745da1631bd7334"
+      ],
+      [
+        -42937.93921923793,
+        5.992452995966821,
+        "570c5fbd8b695cd388b033c351f86030c30a486abd06e1eebd9ba976b97216a7"
+      ]
+    ],
+    "training": "7fac4404abb190ec734a094fba880655fd2fbf10c4cf9a72af3dd8191ce27327"
+  },
+  "J-IT-B-dante-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "b09c6e41ed3987dbb852771c2cc627cace165e4db2dd4ae6aab9eab21013c633",
+      "changed": [
+        53181,
+        26578
+      ],
+      "input_hash": "ec5f6f78a4ba01810fb8c195fa59b3374c68a7ef36242c3648704d8606af8fed",
+      "longer": 117,
+      "output_hash": "42d11c4f2b74725bae7a7fb8b4ead81726c25c3585a1b4aab395221c3ef9acef",
+      "seed": 13122614,
+      "table": "570d62e590d2d60695659ca4197ec0ffafa465392dc5ed32fe1bfc73e0659cca",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -16975.184538798,
+        2.534223827681393,
+        "77a829473b54c40b8538d18a8028b1a711b7c0fca411b2984921e5b6562c0278"
+      ],
+      [
+        -16975.184538798,
+        2.534223827681393,
+        "77a829473b54c40b8538d18a8028b1a711b7c0fca411b2984921e5b6562c0278"
+      ],
+      [
+        -16975.184538798,
+        2.534223827681393,
+        "77a829473b54c40b8538d18a8028b1a711b7c0fca411b2984921e5b6562c0278"
+      ]
+    ],
+    "training": "250ab3c1afade988e5104fb001d671ce0e0aa5e071d0bc6c3bdf4709680c9c60"
+  },
+  "J-IT-B-dante-96-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -40984.79561603054,
+        5.8919065876875765,
+        "59c80132d71f8dd5d27cc87fcc25adeb285f8b9c9289b71452c5951bf561a587"
+      ],
+      [
+        -40905.25513715923,
+        5.859743557564293,
+        "dfea3a10f9a58b2c0252cab4574ce1e2e898ac0e04eba759a05f27f0fbfec829"
+      ],
+      [
+        -40464.65259007236,
+        5.7080299482469,
+        "7989d384608614b63255783c3a503db5f850c66773cc6b4511e89986a740f37f"
+      ]
+    ],
+    "training": "51821df1b2a7a1a45233aaa27ffafb1cc6f1c79e5cd595710906d0b1bb502f5b"
+  },
+  "J-IT-B-graf-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "0015afc308d79864b367aae1bfc034fd5c9c3d6d1e3178e3b181d17a14f2818a",
+      "changed": [
+        53088,
+        26601
+      ],
+      "input_hash": "6c71aac5715be9d77e2db91b182a049b0cab56beabb079ae8e9d9280037095de",
+      "longer": 115,
+      "output_hash": "2e87cdc67466df8b430f444b752a4ef388d192bf8987127eb810aedbb36f41be",
+      "seed": 13122632,
+      "table": "5dc01d46d0157c27c08458e74ce6a1a20222ba2dd762fd9d8866faf7185ab1b7",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -19348.85848607162,
+        2.9254797092836156,
+        "600b3a699c276ada0d4733d23b4e7882037cd33629335465bea311b298495338"
+      ],
+      [
+        -19348.85848607162,
+        2.9254797092836156,
+        "600b3a699c276ada0d4733d23b4e7882037cd33629335465bea311b298495338"
+      ],
+      [
+        -19348.85848607162,
+        2.9254797092836156,
+        "600b3a699c276ada0d4733d23b4e7882037cd33629335465bea311b298495338"
+      ]
+    ],
+    "training": "11be6891fa9a9bd8f71ef25d1100381155550fbd0f75ff626a4d86fb5546794e"
+  },
+  "J-IT-B-graf-22-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -44992.69599305565,
+        6.342340326277625,
+        "c5e308841efd12100e37362290900be1d4ca6e7840887d1ec5b942bd5e8220d7"
+      ],
+      [
+        -44334.4989688792,
+        6.269269247382866,
+        "d2cff7d1537888ed4c83eaa9dcef25d1c2bef30e217a061982fa9a4a92ff6053"
+      ],
+      [
+        -44446.22278186452,
+        6.307568724686932,
+        "d00361be86a2cc7e911ca8b50d7545c1acb50a558af45df981625a8d9962ba1e"
+      ]
+    ],
+    "training": "1ad3e88c4317c5a2c4b591b76e23a1fc636fc5348a0b4ceb3f2bcc60a29b4511"
+  },
+  "J-IT-B-graf-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "8f34e947f6919bdaf1855b64b918a4761046a6b641673cb1ebf934576ae9f1c9",
+      "changed": [
+        52874,
+        26463
+      ],
+      "input_hash": "6e5d51ba21b8597c4f0494ba0ba17d1df2f482e0fd5766d5c290028fb5f43dde",
+      "longer": 115,
+      "output_hash": "2e87cdc67466df8b430f444b752a4ef388d192bf8987127eb810aedbb36f41be",
+      "seed": 13122633,
+      "table": "5738ce2f277173e411497538efdb4380099735a5824f07114e3f06c11b9c933e",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -19348.85848607162,
+        2.9254797092836156,
+        "92e78880092200837d1f7a39e5752b3897bc84dcfb1670181523a0ec678b513c"
+      ],
+      [
+        -33606.78642618586,
+        4.722895989547755,
+        "835194bf81ef6ec1e7e27ec54307ed35e4e88180cd9936f5160aff66d31bdb16"
+      ],
+      [
+        -19348.85848607162,
+        2.9254797092836156,
+        "92e78880092200837d1f7a39e5752b3897bc84dcfb1670181523a0ec678b513c"
+      ]
+    ],
+    "training": "92c398ab9b208ae325babe966e13011d64c058b1f471afa554e86a529fe1463c"
+  },
+  "J-IT-B-graf-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -42657.78892843438,
+        6.043175709589974,
+        "e3b4722ba6bc701b6f88b015a3815d4cf047e27056355ee48211009a501a6ae2"
+      ],
+      [
+        -42787.18960574509,
+        5.974676851983462,
+        "e0def64b28bace35adc3e8110a8c6451b2a16bbf892ab7a5a487c3fe733a4a46"
+      ],
+      [
+        -42893.69006767607,
+        6.044047502214429,
+        "9971a01c35c0e048d2b67a85109a512d073210a0fd3ec6bb1e8cd28dff25b9ba"
+      ]
+    ],
+    "training": "eb908ec8ce305759e75f9476c5b20d3cb074e5cd51d510ac6d67b714b0d0f38c"
+  },
+  "J-IT-B-graf-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "28de204e37633bf84a0a5ad92c80e5caac9fa18ec6353734c2d2f0ea6ed4852a",
+      "changed": [
+        53037,
+        26488
+      ],
+      "input_hash": "3cdaec84ab02d72e5d467343bae2eee677f986a552754de0ee28f4ab7fc17f96",
+      "longer": 120,
+      "output_hash": "2e87cdc67466df8b430f444b752a4ef388d192bf8987127eb810aedbb36f41be",
+      "seed": 13122634,
+      "table": "f4c3bb6a0b4378104692359b58dfb20436ef7bb72c62c8f29e91d922a4e68e28",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -19348.85848607162,
+        2.9254797092836156,
+        "cb914167fb9eaba80260a97cefabaafe5d8ae80a38910926aaf07a8852fa8399"
+      ],
+      [
+        -19348.85848607162,
+        2.9254797092836156,
+        "cb914167fb9eaba80260a97cefabaafe5d8ae80a38910926aaf07a8852fa8399"
+      ],
+      [
+        -19348.85848607162,
+        2.9254797092836156,
+        "cb914167fb9eaba80260a97cefabaafe5d8ae80a38910926aaf07a8852fa8399"
+      ]
+    ],
+    "training": "fabb6f229cb0232f9764d375659477f695eb3d75a58cf7e9dd82e63ebc468444"
+  },
+  "J-IT-B-graf-96-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -41155.12280133483,
+        5.866269197882469,
+        "cbaef948fc31847e230e4d29474cdec5485d6873163daeecb10e5e524a13f879"
+      ],
+      [
+        -40976.10928301032,
+        5.78520238369049,
+        "070466b1a0492e0cf149b913af2f08aa1c0f583098f38446f85fdf495df355f3"
+      ],
+      [
+        -40790.9432468334,
+        5.800283561414235,
+        "14e41e3a3a2b06ad9fcac2c977c18c5495b2aff0ccea985b3f7882cee09be764"
+      ]
+    ],
+    "training": "ee27823ca17cc87364e5ee222ef6873c2ae0d6ea1f86ad3e031382a3603e841d"
+  },
+  "J-IT-B-petrarca-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "f4b21b3cd5d836e45b6fc845e8b77a3fdc700bae7717e6bb640e58322d5b43da",
+      "changed": [
+        54142,
+        27107
+      ],
+      "input_hash": "21232bcd98e77ae92af8e4a736c987e6ee1c2f8236134236a0c5422bd2dc8496",
+      "longer": 118,
+      "output_hash": "bf2c75ae31f27087e0721ff30be3b1ce75d5482a446abf60608016caed1f406b",
+      "seed": 13122672,
+      "table": "27c221f0fe1c717cdc1f46d43a7fefde7933c5f9de8315d8869a6f55c9e3a686",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -19315.76277257648,
+        2.9193465428044267,
+        "cb390d9bf3fd9cc9fa4e0c8c29e52def4d2d1a3439f673569eec477f2f4acd2e"
+      ],
+      [
+        -19315.76277257648,
+        2.9193465428044267,
+        "cb390d9bf3fd9cc9fa4e0c8c29e52def4d2d1a3439f673569eec477f2f4acd2e"
+      ],
+      [
+        -19315.76277257648,
+        2.9193465428044267,
+        "cb390d9bf3fd9cc9fa4e0c8c29e52def4d2d1a3439f673569eec477f2f4acd2e"
+      ]
+    ],
+    "training": "5ebd5235577ddf80ea0828c87e5f0a2aac53a48c08839f3eb80ad16d6550fe08"
+  },
+  "J-IT-B-petrarca-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -44087.06477114232,
+        6.118644287061886,
+        "2fbb5639325a3427ea4ff367f6a0209c1d874148b923df1ec7377574438d4e1a"
+      ],
+      [
+        -43951.67396423304,
+        6.139870830610458,
+        "f2286ca3716e982de2f90077bf28cd91e90745ba5cd1ae9e465c4f8e5a95a47f"
+      ],
+      [
+        -43860.68122955308,
+        6.174100797264823,
+        "76bd375b574cd8cf7fa4959cf77fbe9ee85d6c59747438a84bc884c6d140bcf7"
+      ]
+    ],
+    "training": "937658515765483ccf8374707e6a600e8ab4010167809018a849bf262ff796c5"
+  },
+  "J-IT-B-petrarca-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "c766542ef7a2dc3346287391659cf0298e04e770ba37b2ad23d9f490bc4a5429",
+      "changed": [
+        53325,
+        26667
+      ],
+      "input_hash": "be75aaed96f82d74ba55f269be7d804defd4c95220d7ed03e69a4a5a45eb354c",
+      "longer": 120,
+      "output_hash": "bf2c75ae31f27087e0721ff30be3b1ce75d5482a446abf60608016caed1f406b",
+      "seed": 13122673,
+      "table": "e5ede0d6f832bbe8260b0676884cbc836958d0f8e7a051f4a56fd47f4b2f9a33",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -19315.76277257648,
+        2.9193465428044267,
+        "14993503819b6ce1bcc2147c7945dea02aa1a7443d78cd0bc3beb8c123ffe9f2"
+      ],
+      [
+        -19315.76277257648,
+        2.9193465428044267,
+        "14993503819b6ce1bcc2147c7945dea02aa1a7443d78cd0bc3beb8c123ffe9f2"
+      ],
+      [
+        -19315.76277257648,
+        2.9193465428044267,
+        "14993503819b6ce1bcc2147c7945dea02aa1a7443d78cd0bc3beb8c123ffe9f2"
+      ]
+    ],
+    "training": "d0c2234e31b91369ded10f363cdd4ae90af3299585e12d463a455fd102ec2fd0"
+  },
+  "J-IT-B-petrarca-48-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -42722.16761287485,
+        5.914883962794729,
+        "47ebdf309375fa6281f401d67a9fc60b573f31f4e55b79b6cfb1998ad6627e9e"
+      ],
+      [
+        -42523.63783267973,
+        5.863350614110471,
+        "6cc9f07d324a234f4c74f1e6fcd0fe89eab3644fa335f7867ac73b8f6a98a878"
+      ],
+      [
+        -42698.66124125569,
+        5.8544504046916055,
+        "ab49982b69914ac9dd6c178ca7e0be5c9364451ac492d0dacecd4a7ed31817ba"
+      ]
+    ],
+    "training": "cee15a07bbc6453b4b13a0da06705867ee87ec4c5914f76ecdca9fe2ff2b4f3d"
+  },
+  "J-IT-B-petrarca-96-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "741ae2a32938eb47b5e6449b407d26ec69cb61d84661872a04f36a8573e799f4",
+      "changed": [
+        53151,
+        26609
+      ],
+      "input_hash": "08790e704f38f8236a503438709c92b275e37fbc3bdda5aa2540212b87421c40",
+      "longer": 118,
+      "output_hash": "bf2c75ae31f27087e0721ff30be3b1ce75d5482a446abf60608016caed1f406b",
+      "seed": 13122674,
+      "table": "5e84b8da015a9b9ca5800de9f91ce12d76364f8dee914c7383d8ca0c0460ce5b",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -34477.52309538164,
+        4.803974839106035,
+        "215d587f1d0d204d8068ca0a2719a1d46731007b1728bf4c29f7ec0a3aa5145b"
+      ],
+      [
+        -19315.76277257648,
+        2.9193465428044267,
+        "81df58be1a19b4f2b5a80873bce134365f0b5298707d68305cbe630cf9f15ad5"
+      ],
+      [
+        -19315.76277257648,
+        2.9193465428044267,
+        "81df58be1a19b4f2b5a80873bce134365f0b5298707d68305cbe630cf9f15ad5"
+      ]
+    ],
+    "training": "d06d6404738fbe90d9cc892fba27f8d27d5f282c9fbde8c4fc59dec1423c02d9"
+  },
+  "J-IT-B-petrarca-96-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -40219.49957401664,
+        5.730796066105497,
+        "298e6cb7fbca43bf4cf9cf0cb0e1b04827ec723c86a48e6b301f9c4801f37e6f"
+      ],
+      [
+        -40314.28966237362,
+        5.653072601537847,
+        "8606a40092aec90372149803ac6640ee4b9a8426fac9e1f4f75d0aa0cdd05ac8"
+      ],
+      [
+        -40356.23895715549,
+        5.682855727106512,
+        "c6b82c967384b900282a1a9ad3b745c5fd06061929bf493c1db9e273a160349a"
+      ]
+    ],
+    "training": "1d78cc07d374c71f138e0f2dd626f85c46c73a2eff55f7c04c3cad81531feda1"
+  },
+  "J-ZL-A-albertanus-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "2fdf80b35deb6d00eb8d077758196e096d5083ed0f82943a4b2c2821c3ec54b5",
+      "changed": [
+        4358,
+        6766
+      ],
+      "input_hash": "20618e62d84691318f95ec7e3db45fbd4fbb7d195d5329ae271faa7e4255871a",
+      "longer": 48,
+      "output_hash": "d86bd3737dff1463c5c882e92dc112b0f9767af2e6da5219b79005e8adff4983",
+      "seed": 13122655,
+      "table": "986c39a81e145e6a5d4038a8a4a4d568ca37e532ba156ddaf95d6d71caa7158d",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -893.7220414443706,
+        2.679989885557726,
+        "0011bc3cbaa41dc9de392fd419dd140947c4dbbda0826618da622231cc881da2"
+      ],
+      [
+        -1916.075268744766,
+        4.696710689731364,
+        "c99e42bfde739c5469787312bf36e28dd0df1fd013ca9a896d309398430319cd"
+      ],
+      [
+        -1872.550092246623,
+        4.8184588112042475,
+        "e00c4866a3f3ddbf4c08465eb2201eb7dbd4ad950c4623a6a9f7ed75f61cc43c"
+      ]
+    ],
+    "training": "f14eb92f5f66b6c603c5bb95b6f36c830385a1f636e3dbe4062b314f96d1e2e6"
+  },
+  "J-ZL-A-albertanus-22-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -1904.208246534846,
+        5.215525958844859,
+        "814be1f31165bd1a65f0fd348971723a3be6da44813815d839a0421f2f23768e"
+      ],
+      [
+        -1943.857654029565,
+        5.720788102125526,
+        "4db78a12f3c49ad4cdd78db5585c0dcc26de6c62f88804ab5fb6687381dd6f2f"
+      ],
+      [
+        -1961.736701169586,
+        5.435151183933793,
+        "99bc9ad9498f57c7dcb5501c52e0f1ade1ebcc0722eecf53f81f57fe62520cd1"
+      ]
+    ],
+    "training": "0a499a08fdcd475d60827d2cf2c623077aceb6051ab9eae691cb73c261777ff6"
+  },
+  "J-ZL-A-albertanus-48-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "c424641f50c40d0e01f6da3b3a409223b2d15641cf56a1f8a414ac44d8c1da49",
+      "changed": [
+        4363,
+        6826
+      ],
+      "input_hash": "96e268caf6e5f72e8fe9117843d111097750fca357f3819c42d8389c35812648",
+      "longer": 46,
+      "output_hash": "d86bd3737dff1463c5c882e92dc112b0f9767af2e6da5219b79005e8adff4983",
+      "seed": 13122656,
+      "table": "b7451a66da79831b5bb10600327d57b30e0fd81c46170f9abd31f753a38cc187",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -1464.290790162409,
+        4.374937018297566,
+        "c8b957aa236d8d74ad6320e67320d63341334690004b94ef45f1e6f1253d2b6b"
+      ],
+      [
+        -893.7220414443706,
+        2.679989885557726,
+        "6fe6f7caba36dc2610faeab7a74473a01b0f208f928f483b5937b8ce0f80aa25"
+      ],
+      [
+        -893.7220414443706,
+        2.679989885557726,
+        "6fe6f7caba36dc2610faeab7a74473a01b0f208f928f483b5937b8ce0f80aa25"
+      ]
+    ],
+    "training": "0b637db912cdff93491b9f0e1737c8882ee248cb4379cff1a294341b2abeffbf"
+  },
+  "J-ZL-A-albertanus-48-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -1587.965647449071,
+        4.696827969708085,
+        "73f8aa27f8d90f886c48271cf317876820366d3bd2bf90f9fe839655af98efdc"
+      ],
+      [
+        -1575.09580002298,
+        4.631050164767829,
+        "b11a63d5772bcfc4002f33eab2ffa02fda9cbe55465f6437a49a5059bf408ff6"
+      ],
+      [
+        -1511.208138665661,
+        4.373422854351547,
+        "341044db783d301b9cb1b866990bf31fb4ea4c32a048b57fcfeaaabdd89e5012"
+      ]
+    ],
+    "training": "c46c04880bd77fdb3e92ce353fcc81e7b02890466ded9d4c28677f9d935fa603"
+  },
+  "J-ZL-A-albertanus-96-0": {
+    "chosen": 2,
+    "oracle": {
+      "carrier": "ef7a2cb23a8f158a852a0a6a1961cfe8296a3739ae08e3740981937824d8c220",
+      "changed": [
+        4360,
+        6814
+      ],
+      "input_hash": "98f888dd39d543f6d3616cc300c39969e934c5b35d48d90cf87e48877fa5e0fc",
+      "longer": 48,
+      "output_hash": "d86bd3737dff1463c5c882e92dc112b0f9767af2e6da5219b79005e8adff4983",
+      "seed": 13122657,
+      "table": "d6e6f47ae737f0c2167e89fc9da505e3c6cdb0cb51485bca70d00a679e0867db",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -1101.764017781963,
+        3.368896237392939,
+        "1f39f04a2c1035e32fdfd6a474648e2d2bef0dd935c2bf3c9702ea986703f126"
+      ],
+      [
+        -1143.69545379906,
+        3.4522512086178327,
+        "6942c8c87de3e03d9776f52c49a0947d43b2b47a432d909b7331c7632ef2021e"
+      ],
+      [
+        -1053.909275405475,
+        3.2319279335495956,
+        "4f75796dac840298594a52fa1f103faad1b252670641709a1a38a4150a78deb4"
+      ]
+    ],
+    "training": "d328f519789c6951c0a72db74bf60d1e36dbc9afdad72cad606b9b2cd45c5d15"
+  },
+  "J-ZL-A-albertanus-96-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -1216.807870056687,
+        3.7530934141404084,
+        "2f4cf6b21cd411d4f0d8b528573110ed1efb412395e450c38340e441f9badb3b"
+      ],
+      [
+        -1165.257167679888,
+        3.5414896317633073,
+        "51cab2d8b52a4617b5f2def6363f8beac455b0e6e712c2b873d28c2c45f3a266"
+      ],
+      [
+        -1210.878240456462,
+        3.7281421371981827,
+        "5d6151cb3d4fe0a2347e45360de6b1895a09441df0778216eac9384e8d6987ce"
+      ]
+    ],
+    "training": "e6aa0d1aadaabf185aa8c26e51851e7713cf7fa3e0474cef409554031abe490b"
+  },
+  "J-ZL-A-dante-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "b56217a6dbef89b75e47c9cf83074be63dddacc0e86e5fd0435cd1cec99e4bd2",
+      "changed": [
+        4380,
+        6825
+      ],
+      "input_hash": "19baa1e2e09872d762d0bca2ac9f4540dbccf9a49f40a961967707a0de58b26e",
+      "longer": 50,
+      "output_hash": "be2a25bf77597ab226c5278af978c7e99110810e87054483c8e36d510051fd55",
+      "seed": 13122615,
+      "table": "26e1eb3018015eb60ac292ef9bbb3aefd05f97fa4b7e9c5763a007e0762c559b",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -793.0660135187146,
+        2.3707501905273847,
+        "4c1dd217de59a9f0b006f6d205677f86ba5e00bb5e558aea58674bea759877c7"
+      ],
+      [
+        -793.0660135187146,
+        2.3707501905273847,
+        "4c1dd217de59a9f0b006f6d205677f86ba5e00bb5e558aea58674bea759877c7"
+      ],
+      [
+        -793.0660135187146,
+        2.3707501905273847,
+        "4c1dd217de59a9f0b006f6d205677f86ba5e00bb5e558aea58674bea759877c7"
+      ]
+    ],
+    "training": "b281701dc5bd6d3b1c3ca4d6a5366c02bc00ec8ff99aa3b9f7e9ed5507ff86a4"
+  },
+  "J-ZL-A-dante-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -1982.493586441627,
+        5.782361710643244,
+        "3df7eaf343d239f456be9f6acb6295ed19cc34b068082f20937b5a2168a45be5"
+      ],
+      [
+        -1987.254966772091,
+        5.693203309937468,
+        "f84c4f546c641920e612ffba09df4d4c77e67aa63fad888cb051e401f919ce2d"
+      ],
+      [
+        -1924.965432642945,
+        5.447645041089997,
+        "b2abaff95cc31fa625f649f774e57babbe9158c7c216188162b2949e92de9a98"
+      ]
+    ],
+    "training": "6cfe66853ade798cb9eaf3322a54c7511c7f7ed79226c991d166af4f0127091f"
+  },
+  "J-ZL-A-dante-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "431e0cae897241500d1f708da154d99a3487a29fd62981fb6eb29f5910d7be17",
+      "changed": [
+        4384,
+        6819
+      ],
+      "input_hash": "3c759aa6a987f550b0254432b43c3cb1f5431e79a3f811a4ecde58226e93e8b2",
+      "longer": 49,
+      "output_hash": "be2a25bf77597ab226c5278af978c7e99110810e87054483c8e36d510051fd55",
+      "seed": 13122616,
+      "table": "7242abea546513a67250b4ae01997e86c639dd29f50618f431b486225605ad42",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -793.0660135187146,
+        2.3707501905273847,
+        "a0d856280726c8a24e813cffb9b2b12ded9b7bf6947cc55fed58cf5b1eb42e78"
+      ],
+      [
+        -793.0660135187146,
+        2.3707501905273847,
+        "a0d856280726c8a24e813cffb9b2b12ded9b7bf6947cc55fed58cf5b1eb42e78"
+      ],
+      [
+        -1378.217989477398,
+        4.025149513200019,
+        "a883e69acd499d0e52561ccf0ff0a13d16378d7b98c689844d6c7c4aa52b3d59"
+      ]
+    ],
+    "training": "54c1cc5e07cca92ba8ce2d0d2621ec0d1afa283058dbacbe391a123abc8caaaa"
+  },
+  "J-ZL-A-dante-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -1569.529672813984,
+        4.762074560512724,
+        "c8f451c29465608f6fbf346f0c3617e7a26694aef86580b30f3bc0e1b4a3049f"
+      ],
+      [
+        -1589.864968337926,
+        4.645215757427578,
+        "7be99ee588a5b46367f7ac51d9ed2bb6d1f8dc0dd1f918c3668cf465cee64b41"
+      ],
+      [
+        -1600.69080813563,
+        4.707627808382301,
+        "d841847ea34bc369c09164a1f0c235903420e9871850336b61f7eb211467a2c3"
+      ]
+    ],
+    "training": "7277ec722da1824a2ef57a5f66f29804fda3829980ddeb85a2c31726322e84f1"
+  },
+  "J-ZL-A-dante-96-0": {
+    "chosen": 2,
+    "oracle": {
+      "carrier": "8c650d810e35f60c03eb13f371d8923e6e3c3f061dfe3b9ceb6ca56d8826f685",
+      "changed": [
+        4345,
+        6810
+      ],
+      "input_hash": "39e09637f4dc0231c1ed6448ef58aff78d7a13bcc7f8bdea41192c69a147359f",
+      "longer": 49,
+      "output_hash": "be2a25bf77597ab226c5278af978c7e99110810e87054483c8e36d510051fd55",
+      "seed": 13122617,
+      "table": "b9c97e88a7949b5a5aedca0e444032a2a495b4344cebc519cfbca03b5d0cdfc7",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -1046.1453541906,
+        3.18114426018031,
+        "76b18630bb855a0ff31ded35f42fd8a7b8b088dbb4f3c42c8f8d51fc76454f61"
+      ],
+      [
+        -1084.925094659511,
+        3.325385077039,
+        "333239025de000c301a2c9379f2ce8c8dbfe02be603b30744d50094b0b3c05d0"
+      ],
+      [
+        -1038.936232508053,
+        3.2072049981983306,
+        "4cf0d31a5c319928a96c8ab84b6782163ff685e3f31b311a62cdb36165d492f7"
+      ]
+    ],
+    "training": "3218d9cc5477de84ce555208c5d810d0818b32cd88f911419df3cc35e0f0f742"
+  },
+  "J-ZL-A-dante-96-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -1168.77201211227,
+        3.575836864370361,
+        "a0531b871b049d3b24aad823b277d4a8f3f9ae62e9ce9821514f5bfb8929c34a"
+      ],
+      [
+        -1170.00903275021,
+        3.63629590669272,
+        "91f1d4b27e126f0d2faea6e0aa81fe88e04f713e3e74d8eac3a6c57a2e883d7f"
+      ],
+      [
+        -1182.468365979828,
+        3.667550026937007,
+        "5631ac2288654a993a611a2861ef75ca63478d6160d6530dcf7f7409e548a012"
+      ]
+    ],
+    "training": "2bf04fbcea96bec5c5e5765bf19b3f305e5a75f318369ad2acb19155a96187a6"
+  },
+  "J-ZL-A-graf-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "c4181e5224148cbce3cf74e1eb588bda542e3d5eaa4a7d19b88afcbd218a7422",
+      "changed": [
+        4345,
+        6802
+      ],
+      "input_hash": "a1060f77697c16d894e1cbdb629b23dece87cc69beb44d283b95fe6ed06665b8",
+      "longer": 46,
+      "output_hash": "5f2e61be7c20392939b645a2fded3371379d172945a43d38c8dd44c502a65f40",
+      "seed": 13122635,
+      "table": "d687e916e8a654d23471120f0fd92e3762d9027298f3c2e3b1c7217ebcfc132d",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -825.5138068205333,
+        2.4590727767499527,
+        "8e94c5425cb9bfbdecce9666ca7c76d39f7ec2648f83865e8f3c921a6080f966"
+      ],
+      [
+        -825.5138068205333,
+        2.4590727767499527,
+        "8e94c5425cb9bfbdecce9666ca7c76d39f7ec2648f83865e8f3c921a6080f966"
+      ],
+      [
+        -825.5138068205333,
+        2.4590727767499527,
+        "8e94c5425cb9bfbdecce9666ca7c76d39f7ec2648f83865e8f3c921a6080f966"
+      ]
+    ],
+    "training": "3d94e41849c67083ae20d7169475e0ea2c06d86e827dbd4a51378c4e9e9722e3"
+  },
+  "J-ZL-A-graf-22-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -2087.016277362612,
+        5.655871974690905,
+        "a7ab4fc032aab40e716ca306a66246bffb251dd2c24f6dee4bd3a94ac9801b75"
+      ],
+      [
+        -2108.942398439412,
+        5.936512707141023,
+        "5e70083c4bbb380f49e2cee932bbfd6333268b384374e0f9f333e7e01384eb87"
+      ],
+      [
+        -2091.448630920138,
+        5.925123315257658,
+        "169ebb5efedad51e129820958d628acaac2383b6ea8c797c03633d36633a2c53"
+      ]
+    ],
+    "training": "5afb4589b18874878e8e56d26ea2ec86fd8ab29a85a8d5a0af629c5b41f0cdd2"
+  },
+  "J-ZL-A-graf-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "f91dc6cc1ef2d8e134cb3bf892af3389a1f3e00a8e401112be8fb7460920d00d",
+      "changed": [
+        4357,
+        6780
+      ],
+      "input_hash": "4429429adbb19190b731f745c9a85249261089d65ebf274d995a1c31af36c96a",
+      "longer": 48,
+      "output_hash": "5f2e61be7c20392939b645a2fded3371379d172945a43d38c8dd44c502a65f40",
+      "seed": 13122636,
+      "table": "ba2b86510a38efe09e6e80dd56eb36619cd44dd33c03359253662fff806203b6",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -825.5138068205333,
+        2.4590727767499527,
+        "3761d661b4e11df3cb9c15982f81e5057c501c28aeed13e6bbfc35ab7c5b75e0"
+      ],
+      [
+        -825.5138068205333,
+        2.4590727767499527,
+        "3761d661b4e11df3cb9c15982f81e5057c501c28aeed13e6bbfc35ab7c5b75e0"
+      ],
+      [
+        -825.5138068205333,
+        2.4590727767499527,
+        "3761d661b4e11df3cb9c15982f81e5057c501c28aeed13e6bbfc35ab7c5b75e0"
+      ]
+    ],
+    "training": "3f1fc660109062f95a6b9b57abd1d90242aac523f70b7761307ad018a9378702"
+  },
+  "J-ZL-A-graf-48-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -1630.748795297363,
+        4.770450770633651,
+        "95d8cdb2dd8f293647e220365917a5e342fc62db79533af8a45a95b06d1acd59"
+      ],
+      [
+        -1650.052428362515,
+        4.767758830643769,
+        "ec2c29106595c6c5d2d8f1dd8dd3e25e2b2a7649a692deb52937738940f540be"
+      ],
+      [
+        -1629.395984216712,
+        4.783401015653925,
+        "e9b160f22b61e91c4d7101193a0e4b9de830addc1f611cebb7865d83265da6d1"
+      ]
+    ],
+    "training": "248d25ef389f09af1ac28adbf8b7c524dcd084c3f6f8fe70f3c9db3110517785"
+  },
+  "J-ZL-A-graf-96-0": {
+    "chosen": 2,
+    "oracle": {
+      "carrier": "1d5d0bbed3f013c74bff81d4ff2df42600a9bc4a8b23a2ee1d6a1addb001c140",
+      "changed": [
+        4359,
+        6786
+      ],
+      "input_hash": "1e2d34c07913d5807f996e1cddbafb42535c88320435f8135177f30122c76b59",
+      "longer": 47,
+      "output_hash": "5f2e61be7c20392939b645a2fded3371379d172945a43d38c8dd44c502a65f40",
+      "seed": 13122637,
+      "table": "92622ba623386022cb9c62828f6d07a902b5c4632788028b539061fffcf90bd6",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -918.6620733092666,
+        2.805678874643742,
+        "5bd65debf263cf300655816af214b5154e17b271248048b3f200cec2afd7cfa4"
+      ],
+      [
+        -1074.137541623134,
+        3.2702504032546145,
+        "bef151621cb4dbd0936f82b25bc1eb2f250575d9e78770a6f2c66ed8930909d0"
+      ],
+      [
+        -871.2846260755352,
+        2.611345790083514,
+        "380882304fd82fe17c0f8c11704892e8a1821b34141a6d1e7148b1d5773f31f9"
+      ]
+    ],
+    "training": "648a7267a2af2c90bfa44dc12d0c17371f448de39700952daf29d8878a635ba7"
+  },
+  "J-ZL-A-graf-96-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -1165.403259471108,
+        3.5634069962532453,
+        "3b53d3c7d4e061acbf3c750c6d140e2cc758c6466574a31d69a08ca720d6dbef"
+      ],
+      [
+        -1209.306349417104,
+        3.718612580114255,
+        "c6d5ae48451ab6af1631ae831b8b6b635dec358e26b35bedaaf4770baf174180"
+      ],
+      [
+        -1190.33724223284,
+        3.6057345731500186,
+        "69079462bc74f96cf5374ae837a87def8ebbcfdc8c7e1fe725790e4193dd7841"
+      ]
+    ],
+    "training": "8d2a469d657a0e739deff07e2b0b938028dc9f1e6002de5e511eec18ba009f3f"
+  },
+  "J-ZL-A-petrarca-22-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "11146789c47c90bde0bd04d91deb792eb3f24a83e8a84af5d57dfd39ef6c6a55",
+      "changed": [
+        4409,
+        6889
+      ],
+      "input_hash": "caf0e1fb32ed5db04f09d365cd8d439e896fd2872f75f16468bf197ca89369f5",
+      "longer": 48,
+      "output_hash": "2ce7d51fe369c5321ee56110ab09813574a15327ecd8add97dc24e66b0f311e0",
+      "seed": 13122675,
+      "table": "1dcd53236385e5fe0456e7eb66c217eefbcc271b32e9af6c2d5071e6c21dc709",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -1695.522401702434,
+        4.686076776376404,
+        "37a8217c8fbe47058b37479760dfa2bcb38360ff4b2eda052745af4534322113"
+      ],
+      [
+        -922.9597808819852,
+        2.7113058513282473,
+        "1489c0b52629143331c16342848ae56db7629da02cf069e5aa78ab3d5c9d6ef9"
+      ],
+      [
+        -922.9597808819852,
+        2.7113058513282473,
+        "1489c0b52629143331c16342848ae56db7629da02cf069e5aa78ab3d5c9d6ef9"
+      ]
+    ],
+    "training": "68dd8a81460085b4a38aa026dd6c334a71a41418641400e648de820ef5fc220d"
+  },
+  "J-ZL-A-petrarca-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -1948.552687153298,
+        5.32575523453829,
+        "9f8727fc2eb8fd895d842b09876447b062ddbff1c9638bc90292b7725ee58637"
+      ],
+      [
+        -1933.915551929126,
+        5.442702229724203,
+        "9a0987ed0a072f6ec2e461714286d5d8ef015a4355bfb11842209a15fa6dd1fb"
+      ],
+      [
+        -1888.400551421497,
+        5.434363983916153,
+        "15bd921699653d6bebaff62b4602e038b93c6b2c1d8189efc782e5c9209a64b1"
+      ]
+    ],
+    "training": "dd0f23a594bdcdbfbac14e1b0b118dc504b58e6f61853014d1862f864b31f623"
+  },
+  "J-ZL-A-petrarca-48-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "6efecd9d50b000603a4a724aa2f97b0f2c780773898623312e9a2a3c3b8ad995",
+      "changed": [
+        4365,
+        6826
+      ],
+      "input_hash": "436bf4f82aa73eca1e78d45958ded5deaa33be10c31684925e6af15fe682bf46",
+      "longer": 45,
+      "output_hash": "2ce7d51fe369c5321ee56110ab09813574a15327ecd8add97dc24e66b0f311e0",
+      "seed": 13122676,
+      "table": "304695c69c4cfd5832a052bd892e2ab5be3ee239215d0301fc25d4820677b468",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -1441.933902496842,
+        4.146088467603374,
+        "d5dd12146b91d87f653ce9bc68d98b5d9b171fc218355f2b209acb5ce3c8b232"
+      ],
+      [
+        -922.9597808819852,
+        2.7113058513282473,
+        "ec8d2540e9d057481245c8b84ac73649281b07103642f7690242f5f56e7e4eb4"
+      ],
+      [
+        -922.9597808819852,
+        2.7113058513282473,
+        "ec8d2540e9d057481245c8b84ac73649281b07103642f7690242f5f56e7e4eb4"
+      ]
+    ],
+    "training": "4776900fc24d26a6d4d3950867e87a29e4f66f4bcdc749ec7e150ad025318567"
+  },
+  "J-ZL-A-petrarca-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -1593.592529094821,
+        4.6401798749963445,
+        "a5263827332f4051bc90f79fe91af47a1eae75c201fe382d609a1acd4316fb11"
+      ],
+      [
+        -1622.917439568778,
+        4.725040990929559,
+        "debbae701b4650b1724e50fd17027620966c988fa8e9d0fb6593d82486e24ec1"
+      ],
+      [
+        -1600.98709184997,
+        4.622762943120123,
+        "2de74fa227332c38b539576ee06c754a9ba00ab22f80127851b1a63b660e0dce"
+      ]
+    ],
+    "training": "49ba63e0cf198b320be3fbc65f9ae2df9daf98e046395fdd360a406abdd0dac0"
+  },
+  "J-ZL-A-petrarca-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "5809b6ecaa04d63f34b35e7a62d3477526ce76a81ed6b8eb3e36de19e37dc957",
+      "changed": [
+        4364,
+        6790
+      ],
+      "input_hash": "7fc0ce541b035d50c2b31f5dc85c52ff046d2f8e8a90cff07e3311003c8e1e9f",
+      "longer": 45,
+      "output_hash": "2ce7d51fe369c5321ee56110ab09813574a15327ecd8add97dc24e66b0f311e0",
+      "seed": 13122677,
+      "table": "3499dcd555aed81e736d92a039bab029a912cd3df1f457c004d6ef8f433ee9df",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -1086.462240857975,
+        3.325475139360498,
+        "32a18b399acffae03ebc2198fb095d3d9ea3e1e29dd044bb956988a4156b1f0e"
+      ],
+      [
+        -1144.991062649081,
+        3.474324798261243,
+        "5638462db7573bcb5877af939be3341125619e29ee1df725a0d1b484571ac5ae"
+      ],
+      [
+        -1134.133777733517,
+        3.4943462272783936,
+        "2a39fa26530531fdc5bd4bd92b041d57ae30ca8e9fc0b18033b1632e5911161b"
+      ]
+    ],
+    "training": "05b4f6db3c35b4f1d84483aaecd0b50d9552f469918536d538d73d6265ef7ff6"
+  },
+  "J-ZL-A-petrarca-96-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -1229.325151598804,
+        3.7453563209949365,
+        "3e3ddd01ac8e3cc3b9c8055635264fc22948f6405a0ec9cb56b5aac0d8c4ffab"
+      ],
+      [
+        -1211.67549948424,
+        3.723964691443263,
+        "888d9b5246a8a0bfe3bb017d620f03c4260016246550b0037d0592dac53d3b75"
+      ],
+      [
+        -1188.31734578791,
+        3.6444420945084537,
+        "fa198bde2b61a6be4f491efdbb959cc061751aea2b7e7f61d5341b685ebfaae1"
+      ]
+    ],
+    "training": "04f19711c559c14cbdb7b27da12b69467e26e539583794bfaaed2da2fe4b0c90"
+  },
+  "J-ZL-B-albertanus-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "42f4a0c92dd3a9f16a11ba4450b7b29cefadc59fb2c157552289e4b5e9b2dd9a",
+      "changed": [
+        21759,
+        11360
+      ],
+      "input_hash": "edab1245955d1d1e74bb10eb3db0c6eac3257240d5da45a9185345825e93a0a6",
+      "longer": 35,
+      "output_hash": "ecd8deea7658d7739bee469a67751d372e9c8a97d71a5d9b7c976ad5379f757d",
+      "seed": 13122658,
+      "table": "f530e268d514dc56babb4314ff98513d31a61a0c40a98c01f3687f0b72b69bad",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "05fc541b692b83b64ff0a3889a923e035b1bd8fc8390a2157d202b20d8b66991"
+      ],
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "05fc541b692b83b64ff0a3889a923e035b1bd8fc8390a2157d202b20d8b66991"
+      ],
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "05fc541b692b83b64ff0a3889a923e035b1bd8fc8390a2157d202b20d8b66991"
+      ]
+    ],
+    "training": "0bdae9cccb2f07b7e254a6ffe39c722437db3e43895815997ecd030f11b0cdd1"
+  },
+  "J-ZL-B-albertanus-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -15843.83533161813,
+        5.957768153491578,
+        "89d73d67fb5178d4534995e36c325fba27279f64b291619c48795b3d42f7ffe3"
+      ],
+      [
+        -15931.71290353852,
+        6.093927319661691,
+        "0de1099d0ef7b9fb885b98b0b87d396c1b4609e6949445fd08f305f457a0230f"
+      ],
+      [
+        -15704.73437077264,
+        5.881668545700954,
+        "a4f31cf61241a44b0050230a147896d121f625c04b7e7dfdf3814f224319e108"
+      ]
+    ],
+    "training": "69563efb0e20c762362a9cbd78857c7fa91a240c9c87d72e832224f28e0c6741"
+  },
+  "J-ZL-B-albertanus-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "a0c4c9d671438716a6de3df3bd0dd96e7a4f1231a623c00e5f0dc593ff72af90",
+      "changed": [
+        21585,
+        11291
+      ],
+      "input_hash": "e445ca128ad311d20712fe593b8d4fc029e51aecc7158f274d944c2372244ce6",
+      "longer": 36,
+      "output_hash": "ecd8deea7658d7739bee469a67751d372e9c8a97d71a5d9b7c976ad5379f757d",
+      "seed": 13122659,
+      "table": "41a8304d49cad011035d3155cb1fa4650e666782636fa9f3fc561b84104816e6",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "e59731fa3b1468b75b6efe9b0df2263ee003eeaea7ef8e6a894f262974a1c8d2"
+      ],
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "e59731fa3b1468b75b6efe9b0df2263ee003eeaea7ef8e6a894f262974a1c8d2"
+      ],
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "e59731fa3b1468b75b6efe9b0df2263ee003eeaea7ef8e6a894f262974a1c8d2"
+      ]
+    ],
+    "training": "6b03f93e4e825ac1f8922a9896e5ff155c899334e81aab60dc7855b7051d87e2"
+  },
+  "J-ZL-B-albertanus-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -14699.30707296698,
+        5.6483168844884935,
+        "8f69fb15b312e29b35530343ef248494ca3fe7734aa461f285b14f8f09a05645"
+      ],
+      [
+        -14790.87948257285,
+        5.693212168990877,
+        "66dd640ecb7b52c95b7f5b26387171c1d0049ee5bcbd01c98bb42f508a42051c"
+      ],
+      [
+        -14734.29566768386,
+        5.75867905300228,
+        "ec397d41569b3bd932033c57b50b40c8a103992f6fd7c2d1aa7e02cace619fa5"
+      ]
+    ],
+    "training": "bd028849a0714ca294b1330a3a12f4ba6a747c5d90c0a9fae1aea47442a45079"
+  },
+  "J-ZL-B-albertanus-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "9b5d03570449cbdbab7900ccd5908093debbf8c416bc203136d8596491675d5a",
+      "changed": [
+        21663,
+        11253
+      ],
+      "input_hash": "b1bf789acd7e99b57ab3231a1034dea1f97e24f47db6257e182729711d5a2773",
+      "longer": 33,
+      "output_hash": "ecd8deea7658d7739bee469a67751d372e9c8a97d71a5d9b7c976ad5379f757d",
+      "seed": 13122660,
+      "table": "3b9b7c6c99c70cc65a0762f75f9f3ccc4a529f2e8bc40636ba950a39616a0800",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "46943a3e97f544a5afe4ed88044f6caf234987a5d0a82174cecdf245f293b3fa"
+      ],
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "46943a3e97f544a5afe4ed88044f6caf234987a5d0a82174cecdf245f293b3fa"
+      ],
+      [
+        -6410.718252988168,
+        2.643387342344847,
+        "46943a3e97f544a5afe4ed88044f6caf234987a5d0a82174cecdf245f293b3fa"
+      ]
+    ],
+    "training": "fcf43a460c78393b31a6219719a4402bf29faef7e2552b9b7011d1d3ed44e777"
+  },
+  "J-ZL-B-albertanus-96-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -13455.97554169488,
+        5.28995996228069,
+        "f76ac47346d8267bebe660f2bd37b67d0a0a79fe75da13e1062f06be87337407"
+      ],
+      [
+        -13491.01946317712,
+        5.323027500150189,
+        "9e9c9f59b32695e13889238fe50e07920f70ab9cac70670eaeb474b13374fac2"
+      ],
+      [
+        -13612.61462402269,
+        5.3312658586507595,
+        "353bf02ee3817133aa67291ddc2e4252825b42d446ef778c279c6c02f5c5cb4e"
+      ]
+    ],
+    "training": "c53d66346b35005d1b8c80079ea035c053e1946dc4d9bbdaeb9e86acb812da60"
+  },
+  "J-ZL-B-dante-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "a08487f61d00451dea04fe7423f339cc0bc8ec20bab84dedf8034c77cdafae1f",
+      "changed": [
+        21633,
+        11248
+      ],
+      "input_hash": "edad420a2c74f7dd75428e70e649a43ea68dae502381e73395c40e571e7219bd",
+      "longer": 37,
+      "output_hash": "64b30356ff9bfa4d9caeaa39c3c642adeef8b811e0c17a1bf756c789d6873e01",
+      "seed": 13122618,
+      "table": "60ba832d13793ad5c52f1b6d989ac0d4da45cdf5472b5876ca5d638702d66781",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -6272.670876352374,
+        2.556473534592082,
+        "2b5b110424ce893311616c7ca7c1056c41a04400fea19e8b8ec1d57fc9e9c341"
+      ],
+      [
+        -6272.670876352374,
+        2.556473534592082,
+        "2b5b110424ce893311616c7ca7c1056c41a04400fea19e8b8ec1d57fc9e9c341"
+      ],
+      [
+        -6272.670876352374,
+        2.556473534592082,
+        "2b5b110424ce893311616c7ca7c1056c41a04400fea19e8b8ec1d57fc9e9c341"
+      ]
+    ],
+    "training": "e1af680e23d8ae5713d5b00b95135d91333882276aaa99f53bcb82c9f45dffdb"
+  },
+  "J-ZL-B-dante-22-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -15628.63009853182,
+        6.03497292010501,
+        "e11a8e236c4da7265b54913552d8bb552e12e340c973c4f348f6d16d11981a83"
+      ],
+      [
+        -15747.51020445987,
+        6.089648482215223,
+        "870d9380128a9d8d9d678ff3bcd8ed0c6d895af588b70019fa74f33eb014b4e9"
+      ],
+      [
+        -15815.15750299505,
+        6.114275542393272,
+        "dfa4e85d300f911bd22a935733f144ea85ed8936088258cf4969e13a2b66d9c8"
+      ]
+    ],
+    "training": "adbfbecff02aef788b0f399c449a108ef5a0e60a8a5959f650ea58093bf1561b"
+  },
+  "J-ZL-B-dante-48-0": {
+    "chosen": 2,
+    "oracle": {
+      "carrier": "17fb63d2af8efa2cadc5457a46baccb8116f5bed73bb9a5143422c8d17cec64a",
+      "changed": [
+        21593,
+        11274
+      ],
+      "input_hash": "1cd12c655d4d85251ff5dc30ff56e5d222964c70ec03001906d67e4198716695",
+      "longer": 37,
+      "output_hash": "64b30356ff9bfa4d9caeaa39c3c642adeef8b811e0c17a1bf756c789d6873e01",
+      "seed": 13122619,
+      "table": "88829252c158f1c4d3d66e6557a787742e9e8d45153ba270869516faf1837f5a",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -11979.84051365824,
+        4.611396918257996,
+        "6c9d797c742bad4c6163a842a9ce3d76c2ff8f0eff5052140e37ae4af6578ca1"
+      ],
+      [
+        -12153.56751777199,
+        4.696445206639224,
+        "e747f11a48853c39ccd78f9338f50d131daf49d138967aea7eb1bf775d1ea7d9"
+      ],
+      [
+        -6272.670876352374,
+        2.556473534592082,
+        "474bc29660bd30e6c63324cfa82221bab2e634fc4c9a335b7f4fd6ebb872410d"
+      ]
+    ],
+    "training": "6d72c8a00a0c9c2ae81654a7fa42afc771a47f69c1199d1faf50206098449f1b"
+  },
+  "J-ZL-B-dante-48-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -15134.38349385201,
+        5.849549254699915,
+        "8a9a054fb7849a9e32fe333e1dba4efabd360945d4cfb32861820b8c23009b52"
+      ],
+      [
+        -14649.76751637851,
+        5.73200556974273,
+        "13ad0d2cd797e8b962ae9646a9eaef73975be1d99e69d1ae5313237b57666c1f"
+      ],
+      [
+        -14962.46621432521,
+        5.82099175421568,
+        "240fcda39f0681efcfc728479f232e5b7cdccb27f882f1c55be068c90f545de7"
+      ]
+    ],
+    "training": "78485bad377f1c434a7c1d6cf0592e6b78524f25e42147d67be23cdacf1821f7"
+  },
+  "J-ZL-B-dante-96-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "2ce0539db2531d50b116d74709a23e409d2ff7ed13015e2c3c062d12f160142d",
+      "changed": [
+        21577,
+        11252
+      ],
+      "input_hash": "cd062abe842e3ad8ef83fd305e23676a71b74360faa3b29bfe59b263d98ca79b",
+      "longer": 35,
+      "output_hash": "64b30356ff9bfa4d9caeaa39c3c642adeef8b811e0c17a1bf756c789d6873e01",
+      "seed": 13122620,
+      "table": "80910be7725c30402166f2f2e16beaaddd4836b2a9d63f79499e8763d7e1383d",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -11230.97772237682,
+        4.393624710584326,
+        "3a528cd8ae61f2b18836c5f166349e8366e6a190dd8846afc26b5fcae32e1427"
+      ],
+      [
+        -6272.670876352374,
+        2.556473534592082,
+        "189a31827b82f9d22a085580e164e9c259eeaebb1c0081bb7fa6bb96070beee8"
+      ],
+      [
+        -6272.670876352374,
+        2.556473534592082,
+        "189a31827b82f9d22a085580e164e9c259eeaebb1c0081bb7fa6bb96070beee8"
+      ]
+    ],
+    "training": "112f83f3c1491a7f18f8274e5f205ddf7f25391872e1a031da6d94f0c862bf65"
+  },
+  "J-ZL-B-dante-96-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -13850.74007125751,
+        5.4528946303527706,
+        "38f2539b45b4d6e12717e4f90dbbb6869cd9d3a430c17339e4b6d164a97766d0"
+      ],
+      [
+        -13828.25172062976,
+        5.527982518264727,
+        "5fc2685d7d4ca00dbeee4c1ce4d8d398012c8e88e72c3cfb5e24f25d27d6ac1c"
+      ],
+      [
+        -13561.83339734812,
+        5.3656206457631095,
+        "6868ea284223eb257d69b3aca31c2003fe5a249cfd0fb2587ebd095809213a4b"
+      ]
+    ],
+    "training": "16eb3e67257296db7ee999ff65103bb7fae0396ba5855d2626cedf54d9f2f675"
+  },
+  "J-ZL-B-graf-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "b7d2ea4890e3689a7ecfa44f1ea661bfb9f6d31d01d0d7de5b347d3e3458cf3f",
+      "changed": [
+        21525,
+        11206
+      ],
+      "input_hash": "59abfa84ae9e6d7f7bd3123d0d06d41323bd40e776460f7d5d8380ef2109675c",
+      "longer": 39,
+      "output_hash": "8830fcc91da18b3fa44cc4f2582f7208d48cb23d61c9ac61fc0b7f8c6a64b32f",
+      "seed": 13122638,
+      "table": "1f8d8a20569d9effc6d88d20be65f36a06f2aa7d2fef9c04e53e8819573555ac",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -7656.621629101614,
+        3.1577032291154206,
+        "d3fbfaf6c47dd79a9f214c623df47695da7cea48d2a5af60f26104bef311a94c"
+      ],
+      [
+        -7656.621629101614,
+        3.1577032291154206,
+        "d3fbfaf6c47dd79a9f214c623df47695da7cea48d2a5af60f26104bef311a94c"
+      ],
+      [
+        -7656.621629101614,
+        3.1577032291154206,
+        "d3fbfaf6c47dd79a9f214c623df47695da7cea48d2a5af60f26104bef311a94c"
+      ]
+    ],
+    "training": "30108799b21905dccd79b50b21add1dedaa94379470a5da44f485516ee13cc43"
+  },
+  "J-ZL-B-graf-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -16062.92053670714,
+        6.153901790924558,
+        "0762951bd017949577128c10a06f46dc188ed85862f5f5d3018ede025884b928"
+      ],
+      [
+        -15804.02159143833,
+        6.076780950634529,
+        "211f7637fb0e3bc36858827cbe2555979d446225234328a02496bdca16701933"
+      ],
+      [
+        -15768.87195415503,
+        6.019417106471329,
+        "2a0ede13f044c19c9f4929ff5edf7c9a9406c36a7f94d3fb1f623838a2d58aa1"
+      ]
+    ],
+    "training": "d9fd21dff063bb4425807b683ff93ca0643d920ec446973c0f8621fdd8d82de6"
+  },
+  "J-ZL-B-graf-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "b3fd6ab26bbef07e48b923a83012348303ef9c3f4c19e5e372940b24ee605435",
+      "changed": [
+        21546,
+        11240
+      ],
+      "input_hash": "6b909fe1c0c85cd830c12e4a60c816f2189de9802dd388588124680c82b3514a",
+      "longer": 38,
+      "output_hash": "8830fcc91da18b3fa44cc4f2582f7208d48cb23d61c9ac61fc0b7f8c6a64b32f",
+      "seed": 13122639,
+      "table": "e98e57b95fe543915c41daa4e1ee558b4c1f538daa384e68396c51536698c399",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -7656.621629101614,
+        3.1577032291154206,
+        "fd0a89177b397d1f0b526601ef32a0bf832101d7c536b97b045824403d2656a7"
+      ],
+      [
+        -7656.621629101614,
+        3.1577032291154206,
+        "fd0a89177b397d1f0b526601ef32a0bf832101d7c536b97b045824403d2656a7"
+      ],
+      [
+        -7656.621629101614,
+        3.1577032291154206,
+        "fd0a89177b397d1f0b526601ef32a0bf832101d7c536b97b045824403d2656a7"
+      ]
+    ],
+    "training": "a875bb5476d5f3fe68de00141aecc3f73ab1d159d9b8ad2ebd44dcc2e398410f"
+  },
+  "J-ZL-B-graf-48-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -14993.82045924276,
+        5.831216839081295,
+        "b02611f6b43e2d3f9b604b38ef21cd8f0fa391ead56de13184ed412e2e79db16"
+      ],
+      [
+        -14879.74023923343,
+        5.9351593582453575,
+        "d77cd9b728cc9d8f4bc853c192199cbf21c1b09b3699eeed46b5707021cc009f"
+      ],
+      [
+        -14862.70435075026,
+        5.747221375651219,
+        "5c9874e56e47ed02ee1ce249febf4a02de8e8796f877ec7bf66da5d72b19f6bb"
+      ]
+    ],
+    "training": "eaac486db10b6c447093bfde55f5fc95340552865be29ed4e920b2ba77c24d36"
+  },
+  "J-ZL-B-graf-96-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "5ad7cfe72927f6f4096e555fd067e92e415c5f6afbd555b8178aca50c781c1b5",
+      "changed": [
+        21587,
+        11238
+      ],
+      "input_hash": "6d0957824f019d86d5b9214ae27989d56ae04de6fce1bd7e489eb8fc591b94c0",
+      "longer": 35,
+      "output_hash": "8830fcc91da18b3fa44cc4f2582f7208d48cb23d61c9ac61fc0b7f8c6a64b32f",
+      "seed": 13122640,
+      "table": "b06227d2b6a017b8b05c2ff0a4900c23018cf98b2d2a1a76a49c71f172a0d616",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -11547.68286746096,
+        4.547681383943545,
+        "0d2abe91bf6db6531b1c129ac22ea399d3d3d18d1cfd9a82d62ecf1c727815fa"
+      ],
+      [
+        -7656.621629101614,
+        3.1577032291154206,
+        "6ebd915ad186613dba1027db9c7091f0ca49d3804c2f8d02986292ada7a729e8"
+      ],
+      [
+        -7656.621629101614,
+        3.1577032291154206,
+        "6ebd915ad186613dba1027db9c7091f0ca49d3804c2f8d02986292ada7a729e8"
+      ]
+    ],
+    "training": "f5dcee241fa6f627f6780819015af554a527abdb768a87bae47fe0fc596f4d9e"
+  },
+  "J-ZL-B-graf-96-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -13713.24501678498,
+        5.417064930508383,
+        "2810e0d2e1371b02ccd3a3a69aa43949a24e90f479ef2ac886d70c3d92f837b2"
+      ],
+      [
+        -13548.45981540834,
+        5.421107840829161,
+        "a1e65cc412360ce0050d88646ef04c7638f8c5b2211a4b16998eb0c675662c86"
+      ],
+      [
+        -13897.8190451239,
+        5.423681230177837,
+        "0691bce8b990649b23185df7f1b6a7dfffbacee6f5b4aed3ca280b025230459d"
+      ]
+    ],
+    "training": "dbc7fd0a5ed6d772d972078ac5f5ce5311cdd77550c9062baa7ad063dcf16e73"
+  },
+  "J-ZL-B-petrarca-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "a9e430d4b3fa9f90b10a0475740487a8d23f646cf865edf0b30141eb9cbba1d0",
+      "changed": [
+        21797,
+        11349
+      ],
+      "input_hash": "6182a5a23c62b45327f7d13e83f0819f79c2613bbf546a2f02134cca6e67fc3d",
+      "longer": 38,
+      "output_hash": "61f412eadb1e5e7419637f6808895438b1bbf3b2f00223094300b131e3793027",
+      "seed": 13122678,
+      "table": "17ed9f213bbcae731fb6f8de999d93ebfeb2f49606f795cf7d178744c62e52c6",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -6982.485918348286,
+        2.888593409221025,
+        "4336f11ec8a9523dd5ef10e8937fcbdc83848cf419b8c5708c9623cc63e82af4"
+      ],
+      [
+        -6982.485918348286,
+        2.888593409221025,
+        "4336f11ec8a9523dd5ef10e8937fcbdc83848cf419b8c5708c9623cc63e82af4"
+      ],
+      [
+        -6982.485918348286,
+        2.888593409221025,
+        "4336f11ec8a9523dd5ef10e8937fcbdc83848cf419b8c5708c9623cc63e82af4"
+      ]
+    ],
+    "training": "96f6489e6b74e94141d261530655c272c1c8a65919f3cc19730b830e44d2cacd"
+  },
+  "J-ZL-B-petrarca-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -15276.73151399734,
+        5.799301191318796,
+        "9d3e6cd07e416ea28c936bb60ca28b5ee268c3d3da7c209775cfa70ccc3c33f7"
+      ],
+      [
+        -15235.63358423208,
+        5.85405820109451,
+        "41db152e87288c0b0787dc08e6a5a9c3a74d3b612dcafeab806de127b0088353"
+      ],
+      [
+        -15169.53993589198,
+        5.699357043010253,
+        "9ce6f12deab2bcb3c1ef095e44d9d34289029573e046e2ff3604862b64185573"
+      ]
+    ],
+    "training": "26ebef86655c60d5182da8828a255b982b3f27aa20804015fd6203949c3bb7b5"
+  },
+  "J-ZL-B-petrarca-48-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "3eb909bf1913dc60878c03530350d312b14cf358db24cf7ebcfed649f4c1b293",
+      "changed": [
+        21592,
+        11262
+      ],
+      "input_hash": "a5f2a41a2f75cb465d143919b79ef69971c08576fcc46740a0d3d2228086dcea",
+      "longer": 38,
+      "output_hash": "61f412eadb1e5e7419637f6808895438b1bbf3b2f00223094300b131e3793027",
+      "seed": 13122679,
+      "table": "8a97b3721b15fb2eca1b3a610b8e62939534568838e4cad57e93690060add61f",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -6982.485918348286,
+        2.888593409221025,
+        "5909de9ee79e68361ed676547cabcfe3c03c96ca97053cb623b67ba4a1bbe995"
+      ],
+      [
+        -6982.485918348286,
+        2.888593409221025,
+        "5909de9ee79e68361ed676547cabcfe3c03c96ca97053cb623b67ba4a1bbe995"
+      ],
+      [
+        -6982.485918348286,
+        2.888593409221025,
+        "5909de9ee79e68361ed676547cabcfe3c03c96ca97053cb623b67ba4a1bbe995"
+      ]
+    ],
+    "training": "05152f9d5a6d99fe158289c567acec5fd72d979285cff3e8ae95f1283b7af09b"
+  },
+  "J-ZL-B-petrarca-48-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -14508.6419448858,
+        5.530012188385389,
+        "37c94c361a254def33eca5b941420ba14ec7330b7c064fac2ee5c14e3561eebb"
+      ],
+      [
+        -14754.43625042825,
+        5.642444658918823,
+        "48a546cbc5e25d8ae9e292c92cac31046dd6b86251a3fb880f5c67f901e44228"
+      ],
+      [
+        -14538.46746447281,
+        5.595220418601931,
+        "63b1b4b20f1de7102dfdf1bea76ee72b839624cc309ac34a8b6de0a3c1b2d5bb"
+      ]
+    ],
+    "training": "1bb434e8528e4da8fffa88e6485e3a2787d0324cfbc4cc17a7715be3733bf9f4"
+  },
+  "J-ZL-B-petrarca-96-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "13d29a777df24b0c3f4b97bc102f7e6a30fd28a111493e3a6d9533c5f13bf41a",
+      "changed": [
+        21678,
+        11242
+      ],
+      "input_hash": "02a20de1ca42ae6877b6761d9930d19679dc77108c6afaa1b4f35cfcd8737cfd",
+      "longer": 35,
+      "output_hash": "61f412eadb1e5e7419637f6808895438b1bbf3b2f00223094300b131e3793027",
+      "seed": 13122680,
+      "table": "493b12d4a664ca311c40ec23fd64e368f621fa3c87228cafc275fc8ecadc16aa",
+      "true_rule": "J"
+    },
+    "starts": [
+      [
+        -6982.485918348286,
+        2.888593409221025,
+        "5533b255209b84260ae7c053f871b0af498cc02af5d96542ab180a236559d5b0"
+      ],
+      [
+        -6982.485918348286,
+        2.888593409221025,
+        "5533b255209b84260ae7c053f871b0af498cc02af5d96542ab180a236559d5b0"
+      ],
+      [
+        -11662.43724045745,
+        4.531382266205086,
+        "bf39d167681d13692f143bd8a19c3acde210770556b266a401082e0f176fbb15"
+      ]
+    ],
+    "training": "295b1ade45d7993583e725cc45aeb0dab4f111a9aeb0e6b72509ef23ee3da98e"
+  },
+  "J-ZL-B-petrarca-96-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -13452.42492871554,
+        5.320052815433944,
+        "5bacc17edbe36f777fc59f91398015dc8e523de380b7cfa2bfd811bf7372b830"
+      ],
+      [
+        -13384.62877971796,
+        5.188607402465956,
+        "2ff4e156d936ba2c963f2bb948a1a22afb04e6fa85a868fee30295f2571c3006"
+      ],
+      [
+        -13590.90848427877,
+        5.342764939302031,
+        "87a5d1522f74543e6584e01ea5a70144e3f1a8acad5c04159b3e7832a25d794c"
+      ]
+    ],
+    "training": "3eda52ef600c9b3fbce3e025758e1b25da0e072e3f94229e01711c50e0f2bc93"
+  },
+  "R-IT-A-albertanus-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "5631e0667da49e917f5305055af612a4926a22b1b0b8fe9403b0b192e75c9a9f",
+      "changed": [
+        1714,
+        2185
+      ],
+      "input_hash": "3a10d166bace734bb73b891d08ae19e486737d38018c18013e88a17a284a8ff4",
+      "longer": 0,
+      "output_hash": "17a84bd777b85ad8749511c6aee3c1ecbc989bd08aab647f2a123cdfd2b04fe1",
+      "seed": 13122661,
+      "table": "4e3cb9146505f3ce63ed5da8db8002238ac507e21d939b53e97d7d725abf87d8",
+      "true_rule": "0L1"
+    },
+    "starts": [
+      [
+        -1320.892922211396,
+        2.7077885470054865,
+        "53f4716d99dc607338a5cdd2dcd074e35b6129d8f62892267a0396380c0ca2aa"
+      ],
+      [
+        -1320.892922211396,
+        2.7077885470054865,
+        "53f4716d99dc607338a5cdd2dcd074e35b6129d8f62892267a0396380c0ca2aa"
+      ],
+      [
+        -1320.892922211396,
+        2.7077885470054865,
+        "53f4716d99dc607338a5cdd2dcd074e35b6129d8f62892267a0396380c0ca2aa"
+      ]
+    ],
+    "training": "dbf9b163f7080dc4a9af986e2bd823db7b11420c719ec0529212ebd8a5683782"
+  },
+  "R-IT-A-albertanus-22-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -2927.921123241338,
+        5.541248075791335,
+        "453a549edad6dc4acaa9feccd3e73e2778f5cdc83943f31122a52c7a2114490c"
+      ],
+      [
+        -2882.17574925735,
+        5.622491475664267,
+        "685ac002fba9d2fd89f01ff21d00ee73ff18c485f7fcff52304bca4f36aa5539"
+      ],
+      [
+        -2886.278714718985,
+        5.662986135055475,
+        "a399aa99f26807bc43ea36d296aa2632675a89358c4c47dfc28cc3a83b198236"
+      ]
+    ],
+    "training": "29a5a58196450d902d88e5bc5004c634ba0cabc41106c0cd939e5915e8b40868"
+  },
+  "R-IT-A-albertanus-22-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "c76f01eed1a9609cbcf4b4ee75a8a6a092d3a42481abde706f7af16b859f0b5a",
+      "changed": [
+        1643,
+        2162
+      ],
+      "input_hash": "aa885c60825388ebb4ad327fd386fac9e0936be958d48f75115d7b1b8e7ff06e",
+      "longer": 0,
+      "output_hash": "262ee9ad96bc44c99da37abd5be951fd6f263bfb1ab029d32e5e379d145adf99",
+      "seed": 13122662,
+      "table": "9549e5128f7bc4e9c3616ed6bbc20916bac82d3abff0fdc3c79383fb372182e5",
+      "true_rule": "1R2"
+    },
+    "starts": [
+      [
+        -1260.680431175375,
+        2.649435700217332,
+        "cf63c2e2605605e6437d9c1b50c2af5c89bab2733565afb35e0a704ce6ee371f"
+      ],
+      [
+        -1260.680431175375,
+        2.649435700217332,
+        "cf63c2e2605605e6437d9c1b50c2af5c89bab2733565afb35e0a704ce6ee371f"
+      ],
+      [
+        -1260.680431175375,
+        2.649435700217332,
+        "cf63c2e2605605e6437d9c1b50c2af5c89bab2733565afb35e0a704ce6ee371f"
+      ]
+    ],
+    "training": "8d2491671e1ba567a8097bcdf08bddac96dfb60fa76d567f99fea48893fe7013"
+  },
+  "R-IT-A-albertanus-22-1-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -2653.987315349854,
+        5.164614826954645,
+        "db95fce53503ab19e54fd11020c683656bbe21e8ec53eadbfacef47348af555d"
+      ],
+      [
+        -2704.422413505034,
+        5.339048770625658,
+        "ac5e071fd3db53d3a04c8ad5c3f1be16f5266ff9d5f38e8b1db82257849c7386"
+      ],
+      [
+        -2789.917113110628,
+        5.6229792874113755,
+        "c88b2ef16e909e5dd6454bb3394269644c2d40234f5900174ee85917256ab5b4"
+      ]
+    ],
+    "training": "cf48a5ae2f06aa6b865d956c94e52e75852c29d88f13b83b5f11585d6fa2e18a"
+  },
+  "R-IT-A-albertanus-32-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "b439bf83dae59bf9fb2254a4ca40dd9aa141fca1c18399885107691568ab0554",
+      "changed": [
+        1634,
+        2119
+      ],
+      "input_hash": "72e87589d21763949d41b3927d6dfecb9d81a65de6a2bc79d497fb0cb8e51601",
+      "longer": 0,
+      "output_hash": "17a84bd777b85ad8749511c6aee3c1ecbc989bd08aab647f2a123cdfd2b04fe1",
+      "seed": 13122663,
+      "table": "ae1653ff9a45b60c1097ee675c7c56ae20d3ed7e7253c7f69b3d1cd33388ad87",
+      "true_rule": "0L1"
+    },
+    "starts": [
+      [
+        -1320.892922211396,
+        2.7077885470054865,
+        "4dcb814230e7f78e34abe5e688d832390009f95b3fc9d42b79f04e16962860c4"
+      ],
+      [
+        -1320.892922211396,
+        2.7077885470054865,
+        "4dcb814230e7f78e34abe5e688d832390009f95b3fc9d42b79f04e16962860c4"
+      ],
+      [
+        -1320.892922211396,
+        2.7077885470054865,
+        "4dcb814230e7f78e34abe5e688d832390009f95b3fc9d42b79f04e16962860c4"
+      ]
+    ],
+    "training": "d271a24fa74fb602d86f3587edefb5c2a8f559519b9f53c30372c01f21e41393"
+  },
+  "R-IT-A-albertanus-32-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -2575.532591479525,
+        4.8749775354507845,
+        "d412bca48c6b27983cf2c8e1d3e638fb48b961f110fd0734b4bbcb34d24ffc51"
+      ],
+      [
+        -2594.695923512569,
+        5.126950721780793,
+        "7d9981061edfdfde8a9f41912306bfc561a6405a7d74a14482eff499d13e37c0"
+      ],
+      [
+        -2699.375835334539,
+        5.250098043426621,
+        "5675f1ac375467eacfc555ee9b17dff015c109492d2559cca1cf14bc6dfe5ea3"
+      ]
+    ],
+    "training": "557d18f1a78b7ee0813a660a03aba48f6346a86a017f4e81ad126bfa90fc90ba"
+  },
+  "R-IT-A-albertanus-32-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "ca6fefe615cda39022e75c0869543eb85b3998a82deade6f528687d0e656daa1",
+      "changed": [
+        1588,
+        1976
+      ],
+      "input_hash": "ba0e2f6dee544fb423ee6b0cadd00cd1d2c6cda5bf025cf0371e7fdae468a46b",
+      "longer": 0,
+      "output_hash": "262ee9ad96bc44c99da37abd5be951fd6f263bfb1ab029d32e5e379d145adf99",
+      "seed": 13122664,
+      "table": "db953dcd1f5461b200bb5c2ec306acff79023722dde7ea4f03bdba17b7010cc0",
+      "true_rule": "1R2"
+    },
+    "starts": [
+      [
+        -1260.680431175375,
+        2.649435700217332,
+        "34f8c7bc9832332b63dcf8efa8f38fc2f659db233c5b144ba888e5752eb80937"
+      ],
+      [
+        -1260.680431175375,
+        2.649435700217332,
+        "34f8c7bc9832332b63dcf8efa8f38fc2f659db233c5b144ba888e5752eb80937"
+      ],
+      [
+        -1260.680431175375,
+        2.649435700217332,
+        "34f8c7bc9832332b63dcf8efa8f38fc2f659db233c5b144ba888e5752eb80937"
+      ]
+    ],
+    "training": "9b9c088331a6d45b514df2ca5a24e485c06bc51bd68b5577dec02e0d11b71fc2"
+  },
+  "R-IT-A-albertanus-32-1-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -2462.946637028193,
+        4.931222847573883,
+        "a21582019ccfa1d5ab47aee37de71f91720463d0357ff42e2d9a92d5f654851b"
+      ],
+      [
+        -2511.943926601187,
+        4.974765353804004,
+        "62a756994b23fd9497567445564c523274174da335cdd4f6ebcdcc096bc8dfa5"
+      ],
+      [
+        -2580.97524586152,
+        4.9734095813192685,
+        "de0b01d792e6c0ad042394812f2f69c217accd372614fcc3dffe0ae3d65cfa72"
+      ]
+    ],
+    "training": "d91a491d3975a62ce5e6cb7516ada984604c03c29fac56ad170a68147282d128"
+  },
+  "R-IT-A-dante-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "65298d338a319e44a08b00e5c2a556b478824cae65e4015b2a0f5009eb89fd46",
+      "changed": [
+        1653,
+        2150
+      ],
+      "input_hash": "80faca630b7c05f12fdec97b01cf7ac71a0fb5e599d98973a1c1180957eb7d25",
+      "longer": 0,
+      "output_hash": "eb0a02a715a29146a4609705d9b0c4384222b22496dca03b5995e1c06612919e",
+      "seed": 13122621,
+      "table": "9a337211e51d0a4fd5278c304688e9128fcd9ad6e57f2a71d1aa655959aa2671",
+      "true_rule": "0L1"
+    },
+    "starts": [
+      [
+        -1361.913883167771,
+        2.7269554977609443,
+        "5ae407ebd648353a0b34900554970ad81bd66300e234762305018f461fe329ff"
+      ],
+      [
+        -1361.913883167771,
+        2.7269554977609443,
+        "5ae407ebd648353a0b34900554970ad81bd66300e234762305018f461fe329ff"
+      ],
+      [
+        -1361.913883167771,
+        2.7269554977609443,
+        "5ae407ebd648353a0b34900554970ad81bd66300e234762305018f461fe329ff"
+      ]
+    ],
+    "training": "34e03ef9035aca0d8d3d0f58e1090eb0bc5f0366b33e1263c168bb381a063a6c"
+  },
+  "R-IT-A-dante-22-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -2777.74141818932,
+        5.161996225035992,
+        "0dbcad83d1548a23b84cfb03238c20cc59832cea611ca0e9894e63a997315202"
+      ],
+      [
+        -2953.662920044434,
+        5.772209147429642,
+        "42b899cb9d88ea300fb1ca9e3dc8e0142dd029da34acac532113e10802eeee6e"
+      ],
+      [
+        -2858.249292749425,
+        5.4930373868208475,
+        "59f90d50bd76034679a03d697e2c05e2837ec78868ed37049a45423c9062fe18"
+      ]
+    ],
+    "training": "a64ce596709d86cc28bc13afd749a4f95acd8a55de294d12ba61bb83ba8c84fd"
+  },
+  "R-IT-A-dante-22-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "baadc49b6e587f6de6c1051ddae5ce24e1b99c52f46e30fa307a6efa06d195f2",
+      "changed": [
+        1599,
+        1977
+      ],
+      "input_hash": "452d0a6de047eeaaf34689321252923d00c79e900c171502b39f7ee7510b532a",
+      "longer": 0,
+      "output_hash": "2903bb317dab1197f0e80a76b496298c161c73ec720d2cbb963a69d62612e986",
+      "seed": 13122622,
+      "table": "60ac3005cf6ff466ef9d88bd4ec8f16796e402f8b60775af004154966def8b58",
+      "true_rule": "1R2"
+    },
+    "starts": [
+      [
+        -1296.242816092193,
+        2.66858543517385,
+        "0047173be0a0cab6649ef3bb2304b198606134887f76fa79bde2a5afa8d81a52"
+      ],
+      [
+        -1296.242816092193,
+        2.66858543517385,
+        "0047173be0a0cab6649ef3bb2304b198606134887f76fa79bde2a5afa8d81a52"
+      ],
+      [
+        -1296.242816092193,
+        2.66858543517385,
+        "0047173be0a0cab6649ef3bb2304b198606134887f76fa79bde2a5afa8d81a52"
+      ]
+    ],
+    "training": "a4e745ee9383e4cf79ff0ef830bedb54e52652f7f90044019b724d97dc45790b"
+  },
+  "R-IT-A-dante-22-1-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -2732.24201688399,
+        5.391002228491586,
+        "4b0a2aa7ace7f4b9b1a41cce21138a21e8c2b58d5354479a66c70616c0cf1df8"
+      ],
+      [
+        -2719.086625297749,
+        5.272179387823545,
+        "c97996f1cbcdc4033a84236558ed47996cf38d2d26406a41d50c19061947e3ed"
+      ],
+      [
+        -2778.375978223199,
+        5.3896620135658,
+        "0f78165d63b5966f0c64ea56e9091113a35a757fda28a84da081281172972ae9"
+      ]
+    ],
+    "training": "72f436005bb113cdffe305002932ab112e9496fd86e8c236240af8c421f53e3b"
+  },
+  "R-IT-A-dante-32-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "79fa5bd3c86c4412ce68699560703265f44107267c75e3f0d05b0beb6e3e84fe",
+      "changed": [
+        1753,
+        2228
+      ],
+      "input_hash": "6c3072176f812a87cbe4ba4be95284bd7bf8e1773461c4ee3a0b4c368107df59",
+      "longer": 0,
+      "output_hash": "eb0a02a715a29146a4609705d9b0c4384222b22496dca03b5995e1c06612919e",
+      "seed": 13122623,
+      "table": "4160730052dbba40694c59f1787f714c0d20e009e60bc5f061a9f707dbbbea16",
+      "true_rule": "0L1"
+    },
+    "starts": [
+      [
+        -1361.913883167771,
+        2.7269554977609443,
+        "931e169df7fae54d28ca09e633b6ca3090864c4c0bf1159c06c3ec15c3bf05d6"
+      ],
+      [
+        -1361.913883167771,
+        2.7269554977609443,
+        "931e169df7fae54d28ca09e633b6ca3090864c4c0bf1159c06c3ec15c3bf05d6"
+      ],
+      [
+        -2165.080051676561,
+        4.157052519472957,
+        "7b75f1697094be8ce8e3a0a22c438dcb7877b1973a90e3c6c929af3955cbcdac"
+      ]
+    ],
+    "training": "69a790b12d04714e1e41b4cf578cc5b936f9a3a5b3e3c6cfa478c559add7f379"
+  },
+  "R-IT-A-dante-32-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -2682.190314085808,
+        5.189538039173148,
+        "4a8a8fc44e6fafbb8afb14abd248355195862c0ace394e1152801ba01194c0fd"
+      ],
+      [
+        -2572.684721329753,
+        5.072960352086845,
+        "115ff4741e62804e0bce1f7e7ec19968551972940989881f11810714aefda474"
+      ],
+      [
+        -2570.34354112327,
+        5.018898613054399,
+        "cabf7766572996b5a0fd0a4dc3667b68e35bbbe290197720ec65f598793a23b6"
+      ]
+    ],
+    "training": "99a71e3cbe52185a1007528bffcebcf22c0a3bd04c84fc18400638006b187ae2"
+  },
+  "R-IT-A-dante-32-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "329e8d1e09b3b3b32ff4ca18df42c3ec4a46e0acbe3e9f63f25490193a11b893",
+      "changed": [
+        1608,
+        2027
+      ],
+      "input_hash": "beb0bd4c9279b54938ecead039b517ed4c45b583638b5db8ec13cbd20833016e",
+      "longer": 0,
+      "output_hash": "2903bb317dab1197f0e80a76b496298c161c73ec720d2cbb963a69d62612e986",
+      "seed": 13122624,
+      "table": "7f3648dcf4ee972c8352548db94449b0fbe771ef9052372699165d99556fb8b8",
+      "true_rule": "1R2"
+    },
+    "starts": [
+      [
+        -1296.242816092193,
+        2.66858543517385,
+        "acb9c48c5d83f15625aa75640ce9688f13f738e1dacf059f875ff027493aff23"
+      ],
+      [
+        -2225.000414215833,
+        4.412384011557903,
+        "39910958338ae6d5196ab2b9f39ab58774e86e9ded274291339871f3eca73c28"
+      ],
+      [
+        -1296.242816092193,
+        2.66858543517385,
+        "acb9c48c5d83f15625aa75640ce9688f13f738e1dacf059f875ff027493aff23"
+      ]
+    ],
+    "training": "4ef6882c57c5dd8dc3f0f10fa03ea39399a23533b5418f9178674ec77cb7892d"
+  },
+  "R-IT-A-dante-32-1-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -2617.422621803087,
+        5.142729437829734,
+        "fcf4d36132a7ac9b908ba4d34826e2d4018ee814c08b52d56a52e5319513b557"
+      ],
+      [
+        -2647.435692979325,
+        5.21493553224116,
+        "6e4e518ea9edda07b1ce83fa16dafd1cd618d6aac44b6aa8e83176380e5b399b"
+      ],
+      [
+        -2619.64101868977,
+        5.26868974512186,
+        "aa620c6adb3671a12e6b00d9e52078aea562350e932d20a5b26000a433bd4e1d"
+      ]
+    ],
+    "training": "07cf9550b9e97c71086f36604855835e84c2ad624f34f1cc67c7cfb19f2ae44c"
+  },
+  "R-IT-A-graf-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "24185e37e526f686b95db43bc655481c8ddc21404229308967ffbefa29ec6c21",
+      "changed": [
+        1617,
+        2021
+      ],
+      "input_hash": "8aaaaa1d5e456db37c7b28633ea43c70634d3a71d51c3a94493c23bdf25fe5fb",
+      "longer": 0,
+      "output_hash": "68a19fdf5929b7b6de25c0ce2e1842887abedfd37918742ede8bcad5d9be1800",
+      "seed": 13122641,
+      "table": "98900685be0b817f30b915dfe53d51ebab3897d38d3ddb4ba6857c41550fe816",
+      "true_rule": "2L3"
+    },
+    "starts": [
+      [
+        -1401.89352466933,
+        2.966091600835639,
+        "86cc89eac59409b78662b7e716f4d74577a8fcf06430c46e1a055fe9d578e443"
+      ],
+      [
+        -1401.89352466933,
+        2.966091600835639,
+        "86cc89eac59409b78662b7e716f4d74577a8fcf06430c46e1a055fe9d578e443"
+      ],
+      [
+        -1401.89352466933,
+        2.966091600835639,
+        "86cc89eac59409b78662b7e716f4d74577a8fcf06430c46e1a055fe9d578e443"
+      ]
+    ],
+    "training": "f687e58fd7c5806b545e6c81fee98145c2bc9b079e13f3b5309445739d7a3429"
+  },
+  "R-IT-A-graf-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -2760.557811103484,
+        5.489344608673102,
+        "fa503d6c353fdac2f1f67791f6186158493dcd30260cffc074aa7679b96765c0"
+      ],
+      [
+        -2766.335755903419,
+        5.374605405941508,
+        "ce230881a19b3ae09606964ccc13138636351cbdf28a83a3ec05dae69bf0cbf1"
+      ],
+      [
+        -2656.825730415418,
+        5.080371484697255,
+        "e8b4fc14fe894be104123456b7ccbf893c0546bfce2a9c2c28b901383f9ff3ed"
+      ]
+    ],
+    "training": "0b6b4ed5cdd61e52f97c4d8572331b4b2528d15f36572e4d85853d119e9f8300"
+  },
+  "R-IT-A-graf-22-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "62953db4cd48e79f021cd050e40196ba1fccbb5909bd94b61af688009df954e7",
+      "changed": [
+        1583,
+        1966
+      ],
+      "input_hash": "ba22fb3901bdeee31c408321f57677090c334cca3545f9c1f6b7638f95764748",
+      "longer": 0,
+      "output_hash": "1d2f71dac377fc9620c4403c90c26b150832cafb0fa9c9a8295c8f4c7bb2404a",
+      "seed": 13122642,
+      "table": "7cc0fd634ada870962024c9cc57be869287456237b3338619d288fc9ddf14ff5",
+      "true_rule": "3R4"
+    },
+    "starts": [
+      [
+        -1364.40440540259,
+        2.9271451992089728,
+        "03e22cea9b5f234cc22f6147b3ad51ce1f6d849dfdc82dbb5f5db407882f3988"
+      ],
+      [
+        -1364.40440540259,
+        2.9271451992089728,
+        "03e22cea9b5f234cc22f6147b3ad51ce1f6d849dfdc82dbb5f5db407882f3988"
+      ],
+      [
+        -1364.40440540259,
+        2.9271451992089728,
+        "03e22cea9b5f234cc22f6147b3ad51ce1f6d849dfdc82dbb5f5db407882f3988"
+      ]
+    ],
+    "training": "0992cbf336bc1e21fd75b85dbc33430a167f244b9ad6ff6f7e8676a66c9be1cc"
+  },
+  "R-IT-A-graf-22-1-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -2707.80031851998,
+        5.509938054362406,
+        "b3f244c4a171f18f4af28b42b203cd248d1bf8d36b4bf505a3e91429506cb160"
+      ],
+      [
+        -2668.789490111208,
+        5.409540536108264,
+        "9f21ff871ec83e387137507142afab486d6fb301b2f5e9edcb88ecc00dba3cfa"
+      ],
+      [
+        -2689.513820433392,
+        5.375344299841323,
+        "edca80e5485c042e20adbc222880dfc815647828f4f81dbf142f26571c2c2ff6"
+      ]
+    ],
+    "training": "c028f6d2a77368e4332d3ad2e941eed18f9d0e84f1352286c51b399ac66f5d53"
+  },
+  "R-IT-A-graf-32-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "8d8581daa6c4749139112980272edefeddfe14c6cd7b300a9ec266b43e50fa5c",
+      "changed": [
+        1591,
+        1979
+      ],
+      "input_hash": "8e703e6c91b2d2aaaf91b19faabdb1981f98b4f64f80d00de99f2d4a75ce10fc",
+      "longer": 0,
+      "output_hash": "68a19fdf5929b7b6de25c0ce2e1842887abedfd37918742ede8bcad5d9be1800",
+      "seed": 13122643,
+      "table": "b4f8bbb2ea1baf411b60fd58600b2c361e5182fe249bf0880db7f98a8f06af97",
+      "true_rule": "2L3"
+    },
+    "starts": [
+      [
+        -2421.30080116109,
+        4.901720938789272,
+        "7100bb3cca91c7fc3a2dd4d63416f2f99fc1a52c9ef9334421309c6c8f86fefa"
+      ],
+      [
+        -1401.89352466933,
+        2.966091600835639,
+        "3edbcfdae24e53d87da6002b4c0507470d40afd3492abc997797074324a8ca06"
+      ],
+      [
+        -1401.89352466933,
+        2.966091600835639,
+        "3edbcfdae24e53d87da6002b4c0507470d40afd3492abc997797074324a8ca06"
+      ]
+    ],
+    "training": "72ca41b79cce048fc5c5d11d46078813e545e5c344170d5bd8a5ee9aa065ab22"
+  },
+  "R-IT-A-graf-32-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -2534.44391173309,
+        5.042359167701813,
+        "d7fed4b1d40e6a24436e926ca586400846ead52282ba2064cb84c9496ef9b83f"
+      ],
+      [
+        -2551.770852826637,
+        5.238940021340373,
+        "d4b52f235bf971bb7bd94900baa4151c18e0af3cb875e05910c6d1c6ef8a29f9"
+      ],
+      [
+        -2499.561297204704,
+        5.084381534103874,
+        "d685e336ccc0a20c43536cc1e079302b9a79841c30a5565a7a0e6a9c61c0ee43"
+      ]
+    ],
+    "training": "83caa1a1c842521148eef90cdc4ccc4cf288b8415d36a1016220eb9d07ddda4d"
+  },
+  "R-IT-A-graf-32-1": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "e16c1f989b26d80fab9a828787fa5e16b5e8f6a8b1e8326427a89f107a20a42b",
+      "changed": [
+        1564,
+        1979
+      ],
+      "input_hash": "64cf605ebe053b191a174865b526c92cd142b5454ff8be949c2754f19a34b2cc",
+      "longer": 0,
+      "output_hash": "1d2f71dac377fc9620c4403c90c26b150832cafb0fa9c9a8295c8f4c7bb2404a",
+      "seed": 13122644,
+      "table": "da628d5438b6c5265d10a1746ec67f9d9da90f6a77e5a27e900ed158538f51b9",
+      "true_rule": "3R4"
+    },
+    "starts": [
+      [
+        -2270.299696482992,
+        4.636279824126109,
+        "8cd5a15969f384182baca3a6d53ec6e258fb189b7ed7731ab090adc0564ba619"
+      ],
+      [
+        -1364.40440540259,
+        2.9271451992089728,
+        "858e06499a2d23e3203e5538850fc67d342fe7fd04e7ee6b722e93c9b88537c1"
+      ],
+      [
+        -2242.652282029645,
+        4.518478607384706,
+        "152fae6abf3378e3b9bc65d933b1308576b087723880df35f760c30201f40d53"
+      ]
+    ],
+    "training": "e26b3ed2d64ad68166a649420a539f20fc0814ff4aa91466d196d07f712df214"
+  },
+  "R-IT-A-graf-32-1-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -2471.321548634197,
+        5.135352707001284,
+        "7efc26c49a2d73fdfef3add2be94092a0af5085280d7a3eebd1a9985b8518954"
+      ],
+      [
+        -2492.20635152701,
+        5.1699525761453,
+        "6b36a670a3ff612268ba8b35e50a33996d9134927ff0fef18486cd1933932048"
+      ],
+      [
+        -2415.174593767985,
+        4.811043584065525,
+        "32e25bb6dfb0860848a4586e9ed8a24b098b85db8ed4fdd97b07bf7990723c45"
+      ]
+    ],
+    "training": "8b9e79416723160b51e049a9288379a3e8c4cf4a1780c31a3b95a169ab225249"
+  },
+  "R-IT-A-petrarca-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "c16f7f150e4c6f1e16ffbce5a6539da230599c222d79b4ca807e988ae2e87c21",
+      "changed": [
+        1582,
+        1971
+      ],
+      "input_hash": "1d700ae2a9bea9b4a1c74f03fe98fb0b25b17f422069768f6bf3da3633f1400a",
+      "longer": 0,
+      "output_hash": "d687fc76ac4dfb0225f429e12ce765a5ffd3025ab0ad61ff413e417795d554d4",
+      "seed": 13122681,
+      "table": "c29a8441ef81e5e44e418e278033b03d8a5f0387ede9a803233adea566944b22",
+      "true_rule": "2L3"
+    },
+    "starts": [
+      [
+        -1398.939190057528,
+        2.974388289331653,
+        "1b12e17830a8f0b652c250b95ef1927418d478c396ea348882af57b65ab3ed98"
+      ],
+      [
+        -1398.939190057528,
+        2.974388289331653,
+        "1b12e17830a8f0b652c250b95ef1927418d478c396ea348882af57b65ab3ed98"
+      ],
+      [
+        -1398.939190057528,
+        2.974388289331653,
+        "1b12e17830a8f0b652c250b95ef1927418d478c396ea348882af57b65ab3ed98"
+      ]
+    ],
+    "training": "9751b2668fc8361fcc13a2f78f4e84a5b05665584dc30f730ff6e927f107f82f"
+  },
+  "R-IT-A-petrarca-22-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -2808.392741307473,
+        5.424463016778133,
+        "c0e6b7c6caf1f1c3d701563a8109ce611e579e1d1285452ff63235d7012c871a"
+      ],
+      [
+        -2684.702292580711,
+        5.307434791690918,
+        "ae510a3f14e455b9cbe4bf2186e782d84a9d0758a18c54f001c03bae0e1d5946"
+      ],
+      [
+        -2702.482800216005,
+        5.289803866545088,
+        "e9fd12950d7cd4c8360e9c5e683a3d497bb98bb1e54df6e8902553b2b954dc03"
+      ]
+    ],
+    "training": "ab77e52d9c0f974c6dcab206ddabf624e6fedb71ab626f75ac196ff01d5cbfa5"
+  },
+  "R-IT-A-petrarca-22-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "e45f25e2eb66bb0b537cd430d4686d15856ede9d95aabb76b8d88f56e6f8321a",
+      "changed": [
+        1522,
+        1978
+      ],
+      "input_hash": "b5cdb74adc3676c4e659e76e991772b72601a03b52305de1a617876189434c6f",
+      "longer": 0,
+      "output_hash": "89bea1e10bf1f4cd8fe87689375d56d542cb1815c041c4ccd8468adb189eaeed",
+      "seed": 13122682,
+      "table": "d92149f9aa21e1baec75f3fa1fcb6e7908b87e25191bf97e6bf03b75b5973836",
+      "true_rule": "3R4"
+    },
+    "starts": [
+      [
+        -1347.023000430458,
+        2.8986300388846047,
+        "b44babe55c16441a109810a32d8a5fe113afbd3e331f87c96d4431451b9a4459"
+      ],
+      [
+        -1347.023000430458,
+        2.8986300388846047,
+        "b44babe55c16441a109810a32d8a5fe113afbd3e331f87c96d4431451b9a4459"
+      ],
+      [
+        -1347.023000430458,
+        2.8986300388846047,
+        "b44babe55c16441a109810a32d8a5fe113afbd3e331f87c96d4431451b9a4459"
+      ]
+    ],
+    "training": "6c1e8cf3722ca1a146ba9ed557c55672b589b1c049db7e88e00b16a6e7392d98"
+  },
+  "R-IT-A-petrarca-22-1-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -2688.75082743137,
+        5.301464178918081,
+        "10e8a1f8e2c45159931a48cd46ed6cc17f014e921d371aecef22e36487e41347"
+      ],
+      [
+        -2725.539237633039,
+        5.313177287430558,
+        "1afe3f519be44853b481164e56b7392d6e180ed6a3d0a6d09fbd5aa81d489607"
+      ],
+      [
+        -2745.374961198046,
+        5.501714536319867,
+        "63dfa895b3a2469f1928c453554f41ba89401575a38053c553c9ae3d27bd3a0b"
+      ]
+    ],
+    "training": "5910224108d3fe95d2b5b745dc45f8c031c9f81bdb3b36dfbdbc28dd27af358b"
+  },
+  "R-IT-A-petrarca-32-0": {
+    "chosen": 2,
+    "oracle": {
+      "carrier": "c7ff74ed23996a4bb2f6113ee0af4be2cb55ca752423cba68eb4d00462507d3f",
+      "changed": [
+        1544,
+        1997
+      ],
+      "input_hash": "4a42af675a6d00d5a2660f83798fec87cae61f7c631aa44e007eba11e902083c",
+      "longer": 0,
+      "output_hash": "d687fc76ac4dfb0225f429e12ce765a5ffd3025ab0ad61ff413e417795d554d4",
+      "seed": 13122683,
+      "table": "b35418aeebdafa93b9b1722f2215f23d7c902cf6cb895b2b21efbdf8672c40e6",
+      "true_rule": "2L3"
+    },
+    "starts": [
+      [
+        -2195.250124095588,
+        4.428284595463222,
+        "468093d7b184b18b01b82d309b5ab6de978e8c818dcf264b77c92b27bd64e73d"
+      ],
+      [
+        -2230.67864434506,
+        4.424248224152781,
+        "ab25e453bb9da46fcb8cb5d923b4eccdfa50e9654880cdec45ce62305750e962"
+      ],
+      [
+        -1398.939190057528,
+        2.974388289331653,
+        "d7ee9deddc23766c9a634176b74a3b2581d38e164694628d5c5ad02a3088bab1"
+      ]
+    ],
+    "training": "1fddc2dfcdb6565bc784e6f985dac1b44ab7a5a5ff8a4e69cb70216f469781b6"
+  },
+  "R-IT-A-petrarca-32-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -2545.634128768764,
+        5.127062191357063,
+        "a6b1b5a4d0fc0d1e253297ebdda788a97bc702a58863153e6ccf46d05881a596"
+      ],
+      [
+        -2492.17099677472,
+        5.010859133797702,
+        "cf4c1855140375bfb904309d3b4dda4b1c41854c60a4c2dfb0ba2b142f65cd1d"
+      ],
+      [
+        -2555.484146314334,
+        5.015007497083933,
+        "4fe6d32f602b22e7c3b9bae9477b11b86f4b3b269c88a3b7fa5b060860d75e38"
+      ]
+    ],
+    "training": "1714564361be534b34abf9593850e7f68c4a1c37c9d6e7dd2c150f7830077587"
+  },
+  "R-IT-A-petrarca-32-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "0c346ab7f6829532417edcd225146ac9465ffb00cff1ae2d458b314b132ae7ed",
+      "changed": [
+        1577,
+        1924
+      ],
+      "input_hash": "0c46f14b90e3c8909ae2c8fd97869f7456f9f50bec08cea2d958e825e5fb2ebc",
+      "longer": 0,
+      "output_hash": "89bea1e10bf1f4cd8fe87689375d56d542cb1815c041c4ccd8468adb189eaeed",
+      "seed": 13122684,
+      "table": "4086b476381aa228d9fa6f4b90f28432e8f8ceff7de91a9bda912081bd6ced4a",
+      "true_rule": "3R4"
+    },
+    "starts": [
+      [
+        -1347.023000430458,
+        2.8986300388846047,
+        "87b77d43506f76c7e2712b93f6c5a4f02464f5474f53ff9dc4aa3da518d78e1b"
+      ],
+      [
+        -1347.023000430458,
+        2.8986300388846047,
+        "87b77d43506f76c7e2712b93f6c5a4f02464f5474f53ff9dc4aa3da518d78e1b"
+      ],
+      [
+        -2157.889189950789,
+        4.392726583147286,
+        "ae2c57aad12cbc7ea20f008acbf1972e34dbd966f27e78ffa0b497a56dc0d331"
+      ]
+    ],
+    "training": "7bf51ef67bd06fe17cfa1bf294e8f2c01042955fc871b546d2fc4c192b6530a7"
+  },
+  "R-IT-A-petrarca-32-1-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -2519.700561078329,
+        5.00967176011856,
+        "6d22a2ec872b13f23e801a655e479285b29532d4c142c62d946fd701d9843e51"
+      ],
+      [
+        -2453.881877368412,
+        5.004230115587348,
+        "f9b7bba7c7c0bc7c27044aaafc748e66f4bfb76ad83379756cd488706d985033"
+      ],
+      [
+        -2443.441883423026,
+        4.965823754503764,
+        "e40c6028a1af9e147ecf6a558cd8087b3fc2ec4c5db133778b14990623435441"
+      ]
+    ],
+    "training": "09c0c3d4b421cf640796df9e5a42849ac939b8c19586126313a3d661f87c945f"
+  },
+  "R-IT-B-albertanus-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "a065cde948628a80cc2c0f8efb81b05cc1e9454369a7d0f8081ab0ea39cb5249",
+      "changed": [
+        9207,
+        4497
+      ],
+      "input_hash": "79eb555b04f2a98010226459938bc16168e81d9a4fa3e053d92cfe8262f77c5a",
+      "longer": 0,
+      "output_hash": "75f6334206f35b7dceec183d6e32d61cf77f1c7c1553e586adb192b1300e5e5f",
+      "seed": 13122665,
+      "table": "636f13089e6ab33d8232c4047673a41b1511a4d69982a0f6e59dee4e7ebfafcf",
+      "true_rule": "0L3"
+    },
+    "starts": [
+      [
+        -8392.386257263766,
+        2.6100999018751088,
+        "1c3dd26c094e7d51ec917a361b7f6af76b3db1e94b4d27b7ac67e08714c44c4c"
+      ],
+      [
+        -8392.386257263766,
+        2.6100999018751088,
+        "1c3dd26c094e7d51ec917a361b7f6af76b3db1e94b4d27b7ac67e08714c44c4c"
+      ],
+      [
+        -8392.386257263766,
+        2.6100999018751088,
+        "1c3dd26c094e7d51ec917a361b7f6af76b3db1e94b4d27b7ac67e08714c44c4c"
+      ]
+    ],
+    "training": "bb33153f4e22c8ac8cfd80cfe0c59671d7bedf4363577a64fe5ba53b485d56d6"
+  },
+  "R-IT-B-albertanus-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -20424.97329643914,
+        5.71834789670931,
+        "47131719b4cf329e80b83dea0036e0d05c5773ff60be8e50782fd36f53573832"
+      ],
+      [
+        -20500.49368084055,
+        5.986213580656434,
+        "0550ecb8739250d8d95f188480243a53d37595716185475be615062294e818d8"
+      ],
+      [
+        -20378.75567365781,
+        5.870192166836653,
+        "ff21d3efc9520bf28d9634b685e0ea2be0755e32251970aec2ad32351e30bf73"
+      ]
+    ],
+    "training": "2d0a45d360ff8bc5289f14fc11f889db70f18f8a8b0844715674a73ff06c7561"
+  },
+  "R-IT-B-albertanus-22-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "27b5470380e90a3b8f2ee118a1f9ce526057ac5853ac6b8d61317200f7901051",
+      "changed": [
+        8536,
+        4121
+      ],
+      "input_hash": "f6b532188bd9fdb892f735089bddc5c256eaad397872afc27036a38a6b7de7dc",
+      "longer": 0,
+      "output_hash": "9cdc8fdfa7bf995ecafdc9e1906e3e8202ce7fd601235f04e8736b64392ded35",
+      "seed": 13122666,
+      "table": "a4996aa185470b15c47f993bdeecd12170ac8801ae7dfa227eaa2e54871cc59d",
+      "true_rule": "1R4"
+    },
+    "starts": [
+      [
+        -8458.104421980004,
+        2.6361931699265377,
+        "88d790cadf00bcd2dc7c9d7d7ff79a68a0d4e1b581967286298241c47788ec49"
+      ],
+      [
+        -8458.104421980004,
+        2.6361931699265377,
+        "88d790cadf00bcd2dc7c9d7d7ff79a68a0d4e1b581967286298241c47788ec49"
+      ],
+      [
+        -8458.104421980004,
+        2.6361931699265377,
+        "88d790cadf00bcd2dc7c9d7d7ff79a68a0d4e1b581967286298241c47788ec49"
+      ]
+    ],
+    "training": "d09fea65c5c4f38f67461a88c0d129f849601eea7f1d96a773f233a323291c8e"
+  },
+  "R-IT-B-albertanus-22-1-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -20096.92287245756,
+        5.848641441723606,
+        "5989f752cb4afdd965e57e99cb356ccc581e9d02355b4f776ffe4ba0348c0916"
+      ],
+      [
+        -20195.25007715713,
+        5.740988311514046,
+        "b178be32d373e5c4bd687d2959df20339f9193faa8f12bccc836838364cd1105"
+      ],
+      [
+        -20204.26650449578,
+        5.928419522022112,
+        "de3b4f5384e8689351afd618adddf89923b0214164557f5a6ac2ae957de9bb10"
+      ]
+    ],
+    "training": "d0c1778328c90dcfdbe8a477f9be373f203239e49d36e87e4989678fcc9d7d0d"
+  },
+  "R-IT-B-albertanus-32-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "328929f4c7d3719954741ea3984b460d1df84d62db12f29b8d5e2094e11002d3",
+      "changed": [
+        8352,
+        4102
+      ],
+      "input_hash": "52056fafbf81dfd7ac0e579b25400ae4cc0b2082cd5d4c17e4bc820b44cfb4ee",
+      "longer": 0,
+      "output_hash": "75f6334206f35b7dceec183d6e32d61cf77f1c7c1553e586adb192b1300e5e5f",
+      "seed": 13122667,
+      "table": "e5df38f1dee2ba7f9f3af3c08aa0c2a0fa947a1f45d500734a7f4cbb0724d59d",
+      "true_rule": "0L3"
+    },
+    "starts": [
+      [
+        -8392.386257263766,
+        2.6100999018751088,
+        "3ec40533e689f5eff7bd83bfa4a36f2f6b6b20d061cf879b43fdf81b882e1caf"
+      ],
+      [
+        -8392.386257263766,
+        2.6100999018751088,
+        "3ec40533e689f5eff7bd83bfa4a36f2f6b6b20d061cf879b43fdf81b882e1caf"
+      ],
+      [
+        -8392.386257263766,
+        2.6100999018751088,
+        "3ec40533e689f5eff7bd83bfa4a36f2f6b6b20d061cf879b43fdf81b882e1caf"
+      ]
+    ],
+    "training": "5dedee4deed2807ad45e5e78aa7976512a471f83e8d68463c9d540abff92e6fe"
+  },
+  "R-IT-B-albertanus-32-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -19739.73001943578,
+        5.760348924164003,
+        "f784a5fcbb9420b7740648d105108874d693126b8fcc4f572d162b40ceec0b7b"
+      ],
+      [
+        -19538.16613386217,
+        5.686125889088041,
+        "9fe214309b0c5bd29658f1026d173f6a51ee2dae7404d8c1ab1ee4548f6e8a97"
+      ],
+      [
+        -19522.89557440852,
+        5.525947954410523,
+        "2088e74fa99bc81a1a13dcdf263dbfd8faa334f1f8f40d10b3a3398c071dff3a"
+      ]
+    ],
+    "training": "f3798ad88e743dd4bbeef8040a2e3ca5e0eb3cf7c15555c0117321ff7e674469"
+  },
+  "R-IT-B-albertanus-32-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "e08497f7f941a1327e2ab40f5b3a4a289ba2a761ebb869b76dd7679c44f3a055",
+      "changed": [
+        8703,
+        4202
+      ],
+      "input_hash": "11315d5947dab5ffc1ce7679526ad1e7a0984d2a8f8580a46ee7285740f3c3ea",
+      "longer": 0,
+      "output_hash": "9cdc8fdfa7bf995ecafdc9e1906e3e8202ce7fd601235f04e8736b64392ded35",
+      "seed": 13122668,
+      "table": "28a229d35191481a0ce50a4d1c85e0db9ccf298a1532acfa8f9a51c3cd862b2a",
+      "true_rule": "1R4"
+    },
+    "starts": [
+      [
+        -8458.104421980004,
+        2.6361931699265377,
+        "fe90adfa654ce32ee40332934a20b79fd36730866a9730db038bddeeed3f7b94"
+      ],
+      [
+        -8458.104421980004,
+        2.6361931699265377,
+        "fe90adfa654ce32ee40332934a20b79fd36730866a9730db038bddeeed3f7b94"
+      ],
+      [
+        -8458.104421980004,
+        2.6361931699265377,
+        "fe90adfa654ce32ee40332934a20b79fd36730866a9730db038bddeeed3f7b94"
+      ]
+    ],
+    "training": "384527ae779d7970f5d4b45b2754f1b405688e721c35a0247079b8a6795b0e3f"
+  },
+  "R-IT-B-albertanus-32-1-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -19653.94397446449,
+        5.6979515200492585,
+        "7c11b43820fa1e3f1957ef83750c43cf6226de9e9b8fffcf70d33665c026c3c5"
+      ],
+      [
+        -19521.24313275694,
+        5.692382087529082,
+        "84627ee8a3c0175625feba11ade2589099fd8544a68d81c3ccfe2546118eda8b"
+      ],
+      [
+        -19659.46309704983,
+        5.777173765215546,
+        "a958d885bf4e8a967b4e8dffe0b0b0a4832e43225eab065a0848fddfbb908ee5"
+      ]
+    ],
+    "training": "3dd6c4762cb938c3392d7033df88c4dfd295df82be545f4a0c9fa65491537c19"
+  },
+  "R-IT-B-dante-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "20bb8dcd6b9a76428426dee8c3bf2a395ca227af4181e7b861d8d274b75307df",
+      "changed": [
+        8455,
+        4110
+      ],
+      "input_hash": "f250cef8afcc1b05234d0dc616bc8debd3b3368c2136a7a900c55b13d67aa8b5",
+      "longer": 0,
+      "output_hash": "7e5cdcf61437ab294b6360f937eef943e3c3639ab748d779759bc6465ed63b2f",
+      "seed": 13122625,
+      "table": "1ced1adff7768dd36221ac0a637a692223c1fde3a33e93735e88fe3920c4af31",
+      "true_rule": "0L3"
+    },
+    "starts": [
+      [
+        -8034.789461331815,
+        2.492417436673944,
+        "ba1ba9bd8cddf149f3db8e3200e72aa6a242beb80cefbf0ab6ef1e3bbc48c24e"
+      ],
+      [
+        -8034.789461331815,
+        2.492417436673944,
+        "ba1ba9bd8cddf149f3db8e3200e72aa6a242beb80cefbf0ab6ef1e3bbc48c24e"
+      ],
+      [
+        -8034.789461331815,
+        2.492417436673944,
+        "ba1ba9bd8cddf149f3db8e3200e72aa6a242beb80cefbf0ab6ef1e3bbc48c24e"
+      ]
+    ],
+    "training": "0c2fbee0ef1896dcf2aa3f38f7ad445768348b45d496b2ba4a73353465e28944"
+  },
+  "R-IT-B-dante-22-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -20709.33404614055,
+        6.001131725795649,
+        "2cd9f0ac80da6869ff3bc6430d3701016ca81574aad563d81f0357be7198f0df"
+      ],
+      [
+        -20799.13983431101,
+        6.061876257515865,
+        "b0f8b8d84ce507ac67f0470218e226f0eab2a5d7a12d10dce87a368614dac842"
+      ],
+      [
+        -20983.28033539814,
+        6.208297973401781,
+        "7ea571bcb1a30544d33c4766aca2202e8f1b5f30f2d1b283fc99d71a4b32658b"
+      ]
+    ],
+    "training": "1e7c1313b8521cb377af2308b98b10057bc566f41aaf4f69aa0309f76117845b"
+  },
+  "R-IT-B-dante-22-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "619ed6c5354a5a5f83354ee8aab4ba9e0a184048ff77b9fbfb55740a6a5a7270",
+      "changed": [
+        7956,
+        3915
+      ],
+      "input_hash": "c1dd1323701faa969a673d9a5bf5f8b3887a1b33025f1fe426809bf66d2cdb31",
+      "longer": 0,
+      "output_hash": "5ba1b32ba196354e0fed4582eece5629bc719f5ba0cdc6f296430197f6ba7f37",
+      "seed": 13122626,
+      "table": "1476a10c262c5c602307f3c648a123984404972fb999e0436c3b0789345cc868",
+      "true_rule": "1R4"
+    },
+    "starts": [
+      [
+        -8051.258022496902,
+        2.5028412506692685,
+        "b0309a65906cb2a3c4435c7449932f7c6a531ca498f2798119a629963d22b6bf"
+      ],
+      [
+        -8051.258022496902,
+        2.5028412506692685,
+        "b0309a65906cb2a3c4435c7449932f7c6a531ca498f2798119a629963d22b6bf"
+      ],
+      [
+        -8051.258022496902,
+        2.5028412506692685,
+        "b0309a65906cb2a3c4435c7449932f7c6a531ca498f2798119a629963d22b6bf"
+      ]
+    ],
+    "training": "1186d012e849b11eb4c4d2a418cec22c3c25e21d356a3ea1097013a42efead13"
+  },
+  "R-IT-B-dante-22-1-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -20840.43834389334,
+        6.04356560546075,
+        "aa0df003f39408d744b01f20aec368a61e0b2ea0bc3e02c4bfed2e07e348ccfb"
+      ],
+      [
+        -20829.22330646723,
+        5.978232544874787,
+        "f40d5b9221e543b69856428d77f4d1921a327e26d29b8ca7d69c56df51f3c0af"
+      ],
+      [
+        -20942.39256792062,
+        6.148880428360631,
+        "6777bd68a0195a8023f4005aa3de1749ce8d5440546e2c6476c7e3aaa8355925"
+      ]
+    ],
+    "training": "9c9d53149e54f25fa431be918115ea7d0b9adb61dc07e56451ceea85313b224c"
+  },
+  "R-IT-B-dante-32-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "593a52e3464a0e21468741eb7113dd2a1adbb05483287d8f0d6d8b91b5839083",
+      "changed": [
+        8419,
+        4176
+      ],
+      "input_hash": "07b1fac0a42a0c00d190159fc2a7fea4aa16a2aadaf8b983bed91389678165b9",
+      "longer": 0,
+      "output_hash": "7e5cdcf61437ab294b6360f937eef943e3c3639ab748d779759bc6465ed63b2f",
+      "seed": 13122627,
+      "table": "71fc464b3d589d84ba09185760ae9213bca79eb5a9779edb1408e3c40a2e282b",
+      "true_rule": "0L3"
+    },
+    "starts": [
+      [
+        -8034.789461331815,
+        2.492417436673944,
+        "6134807204a51c396870b159726d4a74a5f8f7cc7cd81b78767d9767710e5f48"
+      ],
+      [
+        -8034.789461331815,
+        2.492417436673944,
+        "6134807204a51c396870b159726d4a74a5f8f7cc7cd81b78767d9767710e5f48"
+      ],
+      [
+        -15785.1043085593,
+        4.6058643291305215,
+        "e31b31c3e7ba50ef0f8fe563986f4ee93836481b174eaf3f978723556a7bc29e"
+      ]
+    ],
+    "training": "5d942485998be1f70632f623f912b6b6cc695f6d6735ad309e06543b2d1b5293"
+  },
+  "R-IT-B-dante-32-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -20473.70805424053,
+        6.060362927560824,
+        "8a45c5ec32789c423f7e31d6b750cd5413443846043d7ba2681980b67af32d00"
+      ],
+      [
+        -20161.90768207073,
+        5.82630865680226,
+        "cc3ff9f892fa3f4e67be8471ffa48b381194717078c0e0abbb570381bfbe2859"
+      ],
+      [
+        -20174.7409248334,
+        5.7741113133794295,
+        "918c876ebb6d8d7466cb03352c3c331ac0752cbc7d73ca8f08442a91dcd5de89"
+      ]
+    ],
+    "training": "49e1d0fdc1c904c39ec8d0f1911db86516e2e4f7a2f24a6fe3ebc571b8dbaebf"
+  },
+  "R-IT-B-dante-32-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "90505deddafaf586aaa0113bd128b53c89d1257d2aa303da54ec2f1188fcd2ff",
+      "changed": [
+        8610,
+        4184
+      ],
+      "input_hash": "1c088f0d2351c0c1aca78a6788f943f96e1d3542bf7c63ffcd28c1e571383e0a",
+      "longer": 0,
+      "output_hash": "5ba1b32ba196354e0fed4582eece5629bc719f5ba0cdc6f296430197f6ba7f37",
+      "seed": 13122628,
+      "table": "eccf1484e103481575ec6a96eb9f62f78494189d99a014247e69f764b7e6963c",
+      "true_rule": "1R4"
+    },
+    "starts": [
+      [
+        -8051.258022496902,
+        2.5028412506692685,
+        "c7709aeba5f66107388cbe498ad38bd5da6f6d93ed0f672e7afcf8df7675e4a0"
+      ],
+      [
+        -8051.258022496902,
+        2.5028412506692685,
+        "c7709aeba5f66107388cbe498ad38bd5da6f6d93ed0f672e7afcf8df7675e4a0"
+      ],
+      [
+        -15923.40688395271,
+        4.60583754245186,
+        "9b82536e321e098e1331e4de84294bb099d07341afb26b0cb0f97339d94ee41f"
+      ]
+    ],
+    "training": "ddf8d63989caaa39c2e1b2a4df39ea555fdc56e5a7bc86695bfcad6daba4755c"
+  },
+  "R-IT-B-dante-32-1-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -20164.37460145337,
+        5.85370323059589,
+        "b72a536290dbc23e78db43e824ced683ce5eaf182bf1d323bd5368790bb15b9b"
+      ],
+      [
+        -20187.13313012341,
+        5.9403974466708505,
+        "181c2ba7070f42a16b23caaa25a1f629f00098797c01a49ab5d9bc00feee4be7"
+      ],
+      [
+        -20096.66397015443,
+        5.927856349121948,
+        "7ba73e26fdd1634f2826b698a53c345fc6ae1c1b028c2c36d217eff8737c7a2b"
+      ]
+    ],
+    "training": "1bce2552d142cecc7369d04dd84855e49a4822526443355b5bce9c5bbe7ee3e0"
+  },
+  "R-IT-B-graf-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "533b41a9e22e329d8712d845a1ed53320d661f7e1ba7220303cab8a1d8e42e0b",
+      "changed": [
+        8590,
+        4249
+      ],
+      "input_hash": "5c2870eb2e59369f34f70ab27ca0ca6ef44b9aa0856310584f37537be8e484b8",
+      "longer": 0,
+      "output_hash": "e0aa8883e4f025336ad9f5d71c75f37753e6d0fd7d5ffe1a7c41198711d4f79d",
+      "seed": 13122645,
+      "table": "960929ea3b0c8f22e44cf519e3e9aafd3e4cf166b7f7ffc9e50524a99067e93c",
+      "true_rule": "2L0"
+    },
+    "starts": [
+      [
+        -8296.66554871971,
+        2.572774112049856,
+        "261d49e34e36833dc932376834941eef799630107860eda5bc5efe898f1da5b2"
+      ],
+      [
+        -8296.66554871971,
+        2.572774112049856,
+        "261d49e34e36833dc932376834941eef799630107860eda5bc5efe898f1da5b2"
+      ],
+      [
+        -8296.66554871971,
+        2.572774112049856,
+        "261d49e34e36833dc932376834941eef799630107860eda5bc5efe898f1da5b2"
+      ]
+    ],
+    "training": "1b95c7e9f06a22901b6049f0950610a2e3cb5d6d8c2612dc8c53b5fe362acfa3"
+  },
+  "R-IT-B-graf-22-0-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -21183.8552415848,
+        6.131194992268387,
+        "508d19fb2a0e771ce3d2bb3b3ac11e79ad3f568111d47c731b2310fe77610173"
+      ],
+      [
+        -21266.83019845362,
+        6.079274345397521,
+        "c61367228d40eadb35a471581c5d0946610fae9f13ee6158a095da8e15b8acc5"
+      ],
+      [
+        -20974.29625974019,
+        5.92999549790847,
+        "b7c3695bc68d90f4317c23ad53fdb077a982b1d3ec3411038532ef793fe9357c"
+      ]
+    ],
+    "training": "f22bf6d31b90936ccc974a5eff765e71f6b6c6f04cda6cec798761e0a0408f7a"
+  },
+  "R-IT-B-graf-22-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "03ec10c6c6421858f7bbaa3ede6e72497259f66c02c08a87dd17ccd75b5ca10e",
+      "changed": [
+        8752,
+        4299
+      ],
+      "input_hash": "471e5a18905f9b918c1bbc681fbc0845555ad6c35917b46a9e3bf1b190c65583",
+      "longer": 0,
+      "output_hash": "372db67d1a5ee4b18c2bde6d02f1d385172b0e3b5526a74253fa519760436eb4",
+      "seed": 13122646,
+      "table": "8b894a94bf102fef1c994dac7a8e2083f43e53a8ad0d0c124f9e757dcc60c6a8",
+      "true_rule": "3R1"
+    },
+    "starts": [
+      [
+        -8294.050206747277,
+        2.5789187873279595,
+        "8e6d4587c43b3b100ba93e67d3cefcb7f20e5ba292c861dc48b5923cc8efdd95"
+      ],
+      [
+        -8294.050206747277,
+        2.5789187873279595,
+        "8e6d4587c43b3b100ba93e67d3cefcb7f20e5ba292c861dc48b5923cc8efdd95"
+      ],
+      [
+        -8294.050206747277,
+        2.5789187873279595,
+        "8e6d4587c43b3b100ba93e67d3cefcb7f20e5ba292c861dc48b5923cc8efdd95"
+      ]
+    ],
+    "training": "6af5c6c7c6f404ce961d7ff76a1870df7439186d3bf604fb05aac4f4258e0afb"
+  },
+  "R-IT-B-graf-22-1-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -20968.19527649297,
+        6.053270643094266,
+        "1a70f9944ec149e6fa52ed819c4e2d22c8c23a69deaf553f5deff79f8100a844"
+      ],
+      [
+        -20901.48709789572,
+        5.998437019996636,
+        "829316265f63235ce002b87e908f6f2a1bb77151856bd6b086114c14a9afab8b"
+      ],
+      [
+        -20845.09172574512,
+        5.894573032402423,
+        "0a2a2d0110a7bf6b21b7730b774eecf2ecca045b88728fec4d338d4570121950"
+      ]
+    ],
+    "training": "6d4b16e10e024fb9a38320af235544b6b3ce450d4ebd26c2c8534939beadd03d"
+  },
+  "R-IT-B-graf-32-0": {
+    "chosen": 1,
+    "oracle": {
+      "carrier": "3f8723d6b826f1a044948ede4b0e950e673f9fb955630bb259857b58ea4d0bb2",
+      "changed": [
+        8585,
+        4219
+      ],
+      "input_hash": "8b0fcc403e1bff2a60b8c1fc67063858a3e03cc7e96e21000fb69993ef37ad51",
+      "longer": 0,
+      "output_hash": "e0aa8883e4f025336ad9f5d71c75f37753e6d0fd7d5ffe1a7c41198711d4f79d",
+      "seed": 13122647,
+      "table": "69cf20b69e6bd713736287f1c3903795374b5b2e4ef03719c09f2dc4fd4ddb75",
+      "true_rule": "2L0"
+    },
+    "starts": [
+      [
+        -16436.17582736092,
+        4.642427435580349,
+        "d86e73e91fb4f44ea2a9149b574e74901f7ea1f141c655079b53bb213b85a819"
+      ],
+      [
+        -8296.66554871971,
+        2.572774112049856,
+        "f2a2d2c28b2da114f10ca523dd6d20ae5a78eefa8b084bdde68a4e9065fe9b2f"
+      ],
+      [
+        -8296.66554871971,
+        2.572774112049856,
+        "f2a2d2c28b2da114f10ca523dd6d20ae5a78eefa8b084bdde68a4e9065fe9b2f"
+      ]
+    ],
+    "training": "02738986bcf3e8373ffa95019f40470fa7143cacc54056afb71fe4d05407ed30"
+  },
+  "R-IT-B-graf-32-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -20494.76702811169,
+        5.938579257242405,
+        "1a9c46cd5faa6101badcab71d9dfc270dec938503bb772817c4449e9f176e4eb"
+      ],
+      [
+        -20559.31949144219,
+        5.998418103458952,
+        "2cbf310c044c78c2913e82e2975fb8c0b7727e41322e33ab57a2d9ba1867285a"
+      ],
+      [
+        -20524.73003944356,
+        5.989293357901115,
+        "4930abeed8a2f7d36bedf2f996bae8e019c74c07dc73ce51dc3142d591fc52ff"
+      ]
+    ],
+    "training": "de168505cb33bd99e143fd384cae0b82cb386d26397425bb016f0707eaaee482"
+  },
+  "R-IT-B-graf-32-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "1a3103d52e9075e943a0550fc80134fe3a8874b4500d0c31857f901c8e328ceb",
+      "changed": [
+        8678,
+        4253
+      ],
+      "input_hash": "6916b97218527e364a45e6133b7eb65b30eeb0800a002c0abaad47ee27c20543",
+      "longer": 0,
+      "output_hash": "372db67d1a5ee4b18c2bde6d02f1d385172b0e3b5526a74253fa519760436eb4",
+      "seed": 13122648,
+      "table": "40122ef8ac39ae3c5c6ad88e8a661d7196e61227453c8bee1015f2148b39db70",
+      "true_rule": "3R1"
+    },
+    "starts": [
+      [
+        -8294.050206747277,
+        2.5789187873279595,
+        "b3fcd2ecabc3aa95c906c3013a254b026ab4b8ad8e5621c984a7cd23d7958be6"
+      ],
+      [
+        -16474.31090858501,
+        4.76210688302856,
+        "724909eb69659b8970426bbb4fc88cfc083b4454ba0283b8f241c0cadb1cc798"
+      ],
+      [
+        -16536.88483060184,
+        4.733225739823074,
+        "c69db14b2e900d208648c80574194ddc1c2e9f3e75d16815deace22a8063cda5"
+      ]
+    ],
+    "training": "2f1a2cd81be86ea6dd6874e7ccc5b82205d8b2305501f54aa01e852afcc24873"
+  },
+  "R-IT-B-graf-32-1-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -20300.99033084797,
+        5.92967343709092,
+        "ce9780321ac12d6b8ea6330fa378698372dfa1fa45be621fca02585d81243950"
+      ],
+      [
+        -20377.98528048065,
+        5.8216979011328505,
+        "1638d64ea4dfa84b43a7e24c0f01e68c0ed7088815f89f22a20fcc9fb6eaea91"
+      ],
+      [
+        -20506.87132544893,
+        5.913142761009773,
+        "18fc25ba9676a63159fb6b2e532d5df85d6c9556b28eb73f4cf1e549c55dd8c2"
+      ]
+    ],
+    "training": "3800e11058e3b3ae7f86d15e9b2b74bde869d25ac4a3a3114b3d764ebbcc62a2"
+  },
+  "R-IT-B-petrarca-22-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "0acc83d1cccf0eaca88c55fed5d52a68c92da6c01c4d94b06b9d325dcee7da27",
+      "changed": [
+        8709,
+        4256
+      ],
+      "input_hash": "a8dcc33bfa366753675bd17bd9773f3ff547f074108607e95e990f703dddbb4e",
+      "longer": 0,
+      "output_hash": "99db077af0abdf75f4fdffaaff6f0114f21cf7b7f1a4f44647e26db0c4b6bc46",
+      "seed": 13122685,
+      "table": "a0bfa8e0efc2c31374ab14a5a72609162917246a20c2d5b8fbb83457e268d2e7",
+      "true_rule": "2L0"
+    },
+    "starts": [
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "803a70c6a7e9e90082c35c32d5bc4dbf07dfcd30716125a1e0e1a5bde49631c7"
+      ],
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "803a70c6a7e9e90082c35c32d5bc4dbf07dfcd30716125a1e0e1a5bde49631c7"
+      ],
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "803a70c6a7e9e90082c35c32d5bc4dbf07dfcd30716125a1e0e1a5bde49631c7"
+      ]
+    ],
+    "training": "e22a1da6a99fff5af9155d8aeb381000603291465fee55fb715d0a160dc5ad72"
+  },
+  "R-IT-B-petrarca-22-0-shuffle": {
+    "chosen": 1,
+    "starts": [
+      [
+        -20735.81534652282,
+        5.784918069906644,
+        "fd575100e202474a0496355b2c5922c1b97c0149797a6f6a6bb30410ee81f214"
+      ],
+      [
+        -20557.88935393818,
+        5.8198877018732444,
+        "7dd1c0851feaafa51d385732163b1fcd83f76ce523829099e31ea05cb653b1cf"
+      ],
+      [
+        -20561.74956570739,
+        5.724154226808735,
+        "bfe5e33ef40069cba9a756fda9251267ae206654f1a3d35cebe6482f08d1877b"
+      ]
+    ],
+    "training": "3b10211296acfa7f03c6e3bb72b9821eb09860e29f3c21bc0d960f0f6843a03b"
+  },
+  "R-IT-B-petrarca-22-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "438de12a0a87bfc0433ba93b56a4a984e4fe262244055f6da90cd7a4ffda4b25",
+      "changed": [
+        8193,
+        4029
+      ],
+      "input_hash": "53f938f3d525924e412f9824f7ab69255a144026bf03c248a1215650f7df69e1",
+      "longer": 0,
+      "output_hash": "11996345154f241705351dccb3118a3be4069057c06eb5359fd84d425ed49c20",
+      "seed": 13122686,
+      "table": "8abb12c347a084ee4b6655fcd351847953d409378d1d3063574507e08fcc1fc8",
+      "true_rule": "3R1"
+    },
+    "starts": [
+      [
+        -9514.349118210837,
+        2.952588403040213,
+        "0ccf43d6faa6e3232faa026e8180ec279ba75de88113769c043ff0287cf5fe54"
+      ],
+      [
+        -9514.349118210837,
+        2.952588403040213,
+        "0ccf43d6faa6e3232faa026e8180ec279ba75de88113769c043ff0287cf5fe54"
+      ],
+      [
+        -9514.349118210837,
+        2.952588403040213,
+        "0ccf43d6faa6e3232faa026e8180ec279ba75de88113769c043ff0287cf5fe54"
+      ]
+    ],
+    "training": "82a74fbd561b848ff3c8bedc57a1e84b4a9a28b8771745d4f031155b6e5b9bcb"
+  },
+  "R-IT-B-petrarca-22-1-shuffle": {
+    "chosen": 2,
+    "starts": [
+      [
+        -20508.51515345989,
+        5.680748892762933,
+        "861f9129cd704f630aeef4f7d99565a84dca8d21f47a7239efc84264c77ede86"
+      ],
+      [
+        -20533.47819087358,
+        5.850671353280918,
+        "fda063cfcb97993e8897e6cfe8046dd3875bd58296d0a7574ef70b6677296f5f"
+      ],
+      [
+        -20180.51614179345,
+        5.688837642118288,
+        "93bb17e62a84de4888981f622b64c7a463ab99a1bf64924b5328f0120e899b44"
+      ]
+    ],
+    "training": "7a386dd71f3c6010975e67e9582bc5bce8c598ebd7efe7d44b7ed04c94678a9d"
+  },
+  "R-IT-B-petrarca-32-0": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "e3e3c5bb13b40b81b54540cdc2f877c7aa9f833e003ba9705f626cbd18ad344d",
+      "changed": [
+        8574,
+        4253
+      ],
+      "input_hash": "496c43c8f41b0f277f0cc45f3997906b13f47bb1e36e92f9554a29610a15bf5b",
+      "longer": 0,
+      "output_hash": "99db077af0abdf75f4fdffaaff6f0114f21cf7b7f1a4f44647e26db0c4b6bc46",
+      "seed": 13122687,
+      "table": "4199dc45be96a1a7f197b302216276090156efa1ffdf92f2f1608e012eff053e",
+      "true_rule": "2L0"
+    },
+    "starts": [
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "5c9b94727e3b5fed17dc00742a8cec7c91dfa7ff13bc9a73f9153474e7258a69"
+      ],
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "5c9b94727e3b5fed17dc00742a8cec7c91dfa7ff13bc9a73f9153474e7258a69"
+      ],
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "5c9b94727e3b5fed17dc00742a8cec7c91dfa7ff13bc9a73f9153474e7258a69"
+      ]
+    ],
+    "training": "fd84d22cea0d96e0712a14d1466203a52723d77534f9fe5afa157e479a62b9e0"
+  },
+  "R-IT-B-petrarca-32-0-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -19840.70246949801,
+        5.7485534917241035,
+        "38f819805af8621aead0f3b9128c48c829ce23bea700079728c3210878154738"
+      ],
+      [
+        -20022.28596811335,
+        5.66318756835131,
+        "ba45dd2f5390b4648fd2598e708af5bf65af7e435320d40eef37e1d02a884cbd"
+      ],
+      [
+        -20120.01051365568,
+        5.715617843228152,
+        "2312fb3da503dbec91b042850d267811fd3a9b36cf9316df169d9f19d849cecf"
+      ]
+    ],
+    "training": "eb60fe31884249ea6da83f8a704e3357425d5061e5109e28f3cfa9b49117e8fd"
+  },
+  "R-IT-B-petrarca-32-1": {
+    "chosen": 0,
+    "oracle": {
+      "carrier": "bf886c98d9e251a9c0c9436b1f3a73f9881a0c4a53fa52bcd80ec8cc6051b4fe",
+      "changed": [
+        8639,
+        4301
+      ],
+      "input_hash": "7ed28dcbb7f219e4a74fc59933460539cfc5d530b4d0b8f680cd68cb99882139",
+      "longer": 0,
+      "output_hash": "11996345154f241705351dccb3118a3be4069057c06eb5359fd84d425ed49c20",
+      "seed": 13122688,
+      "table": "a7933e09e7e5eb7655150520f811bc11314d518384e38f17b100d66eb249ccff",
+      "true_rule": "3R1"
+    },
+    "starts": [
+      [
+        -9514.349118210837,
+        2.952588403040213,
+        "6d8524ad3b6525f3e487f57373e6cf17109f3a3efb3b1a8183d20f183ef2d7ff"
+      ],
+      [
+        -9514.349118210837,
+        2.952588403040213,
+        "6d8524ad3b6525f3e487f57373e6cf17109f3a3efb3b1a8183d20f183ef2d7ff"
+      ],
+      [
+        -16859.76146917763,
+        4.930794288267867,
+        "aecd8aa6460dce7f08f159f2a4104b46d2354ba2005fc8aa4f285383aa3bd525"
+      ]
+    ],
+    "training": "6b5dfbc568ed31a47ed511319e901603d43947ac56ddd11606c626dd3e463274"
+  },
+  "R-IT-B-petrarca-32-1-shuffle": {
+    "chosen": 0,
+    "starts": [
+      [
+        -19673.33619633782,
+        5.559039163985909,
+        "54d1af5027716f57c4fed63923c0a8d2fc9e82fd9d2b7f93b73f60d1d3396964"
+      ],
+      [
+        -20046.66879076265,
+        5.750483044988952,
+        "8aba7ad72576c799092407d8b0276bf89509b436ef8a6aec78a3e2e444cbec76"
+      ],
+      [
+        -19740.49659927876,
+        5.691982435379382,
+        "38c47bf1287bceedfd3ab55db591b7dee9711c0f085516b44ac77ec5feb9b3a4"
+      ]
+    ],
+    "training": "1f1f9a291c482f31bb46ebc6a26762e35fa5e6330fb74490298d2615b86fe5c5"
+  }
+}

@@ -1,0 +1,714 @@
+{
+  "J-*-timm-italien": {
+    "cert_digest": "563f189608692e6ee7cbf4b10dc6272f345f7e33ad436292e8348e00e2b14301",
+    "chosen": 0,
+    "edges": 8432,
+    "moves": null,
+    "starts": [
+      [
+        -19308.31061674592,
+        5.565999312181403,
+        "2481227ba3599a268d2daa3d517aabb0f408e76347aca3fe945d0ac04e548b47"
+      ],
+      [
+        -20090.38592230041,
+        5.7479788328321035,
+        "656ad15f844ac00e038c399e232ed5b18805831dad8ae5f7dc89911ced85ba1b"
+      ],
+      [
+        -19656.76635220616,
+        5.594362709723728,
+        "a1990eba44687bab4b6dd52905f3e4036b7bf034d5c5f60281ccea5bc1b29acc"
+      ]
+    ],
+    "training": "f267e5b1f4b4ad2aca9c4c21add73d381081a8cb601e8377e124a0e8eb0e5880",
+    "upper": 4866
+  },
+  "J-*-timm-latin": {
+    "cert_digest": "563f189608692e6ee7cbf4b10dc6272f345f7e33ad436292e8348e00e2b14301",
+    "chosen": 2,
+    "edges": 8432,
+    "moves": null,
+    "starts": [
+      [
+        -19312.04113283067,
+        5.521816551393589,
+        "58d14669abea44a2068ab2430b9f8a70a6eb1aa69a3d6872ecc16c0af51ee41d"
+      ],
+      [
+        -19393.94110704629,
+        5.556409029625408,
+        "b1f8134816c8951ce260de4117baddcefb27dcf1b3c7543c7be0dfae5f715c34"
+      ],
+      [
+        -19248.79784229579,
+        5.482165605519566,
+        "3843dbc39e76435817a2804400ae4d70b039344bc5d1bbae4044bbed893f1728"
+      ]
+    ],
+    "training": "f267e5b1f4b4ad2aca9c4c21add73d381081a8cb601e8377e124a0e8eb0e5880",
+    "upper": 4866
+  },
+  "J-IT-A-copy-italien": {
+    "cert_digest": "3b8ff829155d2ce68fa2adad1d5f8c5b5037a8e35cfe78d244b5fbbabc64cbff",
+    "chosen": 2,
+    "edges": 4874,
+    "moves": null,
+    "starts": [
+      [
+        -4857.799500233937,
+        4.558637210886653,
+        "5d464fe4a5a9f968cf68f040daeaffdac34e3e0fc5bb5ed3bdb5fda2b5510e85"
+      ],
+      [
+        -4848.37260666815,
+        4.557477021807086,
+        "895daa1af176256fb7b34822b0f922fa423ffc17fc933a277cc556a01800a67c"
+      ],
+      [
+        -4770.828256584731,
+        4.520656397110079,
+        "28e85737b1d997353654b06187bf8eaf595c94026ea35ce6689f12d48d0902ea"
+      ]
+    ],
+    "training": "93a937df88d1009e7e22924161fac4f907d57f294c8891095d1d91836ff6b4e8",
+    "upper": 2944
+  },
+  "J-IT-A-copy-latin": {
+    "cert_digest": "3b8ff829155d2ce68fa2adad1d5f8c5b5037a8e35cfe78d244b5fbbabc64cbff",
+    "chosen": 1,
+    "edges": 4874,
+    "moves": null,
+    "starts": [
+      [
+        -4628.073776043544,
+        4.357586307085235,
+        "d500168e955f25b1ea077b06cb189d3be992528858799ebf51c8e1ffedd7682d"
+      ],
+      [
+        -4626.639777213828,
+        4.336095305634663,
+        "c83403d63215ab8483cf0c41994ae5278379dc47cf864d094ee82d6042a24433"
+      ],
+      [
+        -4790.243000224284,
+        4.510032643473845,
+        "cfbf1f98e0061f16ef653462c61096a382abe3766ff6d032f8580ac98dcae22c"
+      ]
+    ],
+    "training": "93a937df88d1009e7e22924161fac4f907d57f294c8891095d1d91836ff6b4e8",
+    "upper": 2944
+  },
+  "J-IT-A-joints-italien": {
+    "cert_digest": "6c085c23e6b14dbbb044b2b0657a3fbdce587fdd54f6afc792233ff2ced19e6e",
+    "chosen": 1,
+    "edges": 4874,
+    "moves": null,
+    "starts": [
+      [
+        -5315.506035084038,
+        4.993048484897831,
+        "fbefe1c6031c25f51bb2b98be2f26c7dc9b8ce4918720d34ac3c29d66ee5ba51"
+      ],
+      [
+        -5193.105903246369,
+        4.889996363215557,
+        "307012c742839e5e5cdd31c49135e425bf217dbd7c5cf68a092b0fe05bbae931"
+      ],
+      [
+        -5368.207747401836,
+        5.006057131035387,
+        "975fbaa005e650d9409afb8cd19bc96f19ecb435fb8b42b78766c8d035008b7a"
+      ]
+    ],
+    "training": "fb350a023d7a8e23e71bd60f47b567e8e8aef3a86967556a5f42e7a1361180c4",
+    "upper": 2807
+  },
+  "J-IT-A-joints-latin": {
+    "cert_digest": "6c085c23e6b14dbbb044b2b0657a3fbdce587fdd54f6afc792233ff2ced19e6e",
+    "chosen": 0,
+    "edges": 4874,
+    "moves": null,
+    "starts": [
+      [
+        -5196.033067632305,
+        4.853109184165084,
+        "476513abc673ef75146f9269e890b521162f28a075e907e4f307c34788289188"
+      ],
+      [
+        -5203.725877982078,
+        4.8433629532160944,
+        "d4d252ab50272ffa533bde8d3bff109478ef0991498eb4889f56dd2970d5df55"
+      ],
+      [
+        -5266.09540590837,
+        4.929976634916752,
+        "7df05c3adb2f0fb634b9dc3d9a873f31ac4e97873c0c9bf3a721170ea93cdd97"
+      ]
+    ],
+    "training": "fb350a023d7a8e23e71bd60f47b567e8e8aef3a86967556a5f42e7a1361180c4",
+    "upper": 2807
+  },
+  "J-IT-B-copy-italien": {
+    "cert_digest": "a745599618c2847e864e73a025a538e0faef97dc310f0ac9400539758b40ce79",
+    "chosen": 0,
+    "edges": 16054,
+    "moves": null,
+    "starts": [
+      [
+        -39570.40048211347,
+        5.756086432334759,
+        "3d90f7285e7e7cbb717b27670ee74a01879aef6afe7d578456218ff67a10ed68"
+      ],
+      [
+        -40121.76574177239,
+        5.815857992154387,
+        "7021606578dd8867cc0fb3af451f3fcdc1f73fef89464de7288f8a3b31e4d16c"
+      ],
+      [
+        -40600.07203638436,
+        5.811022494092984,
+        "7e2b260cb1c5205e609ef105554b1960a6e036b87d6ee943656c60a400332138"
+      ]
+    ],
+    "training": "ca47e900c21e13227bc5c363d363553f28f2d002abedd8bc19720e3afcc3c416",
+    "upper": 8981
+  },
+  "J-IT-B-copy-latin": {
+    "cert_digest": "a745599618c2847e864e73a025a538e0faef97dc310f0ac9400539758b40ce79",
+    "chosen": 1,
+    "edges": 16054,
+    "moves": null,
+    "starts": [
+      [
+        -39410.21245490247,
+        5.672945450336144,
+        "978cae140946c6c6b77757fd0d2327d4c048347ea903d8c0152378e4093f0489"
+      ],
+      [
+        -38658.79284801514,
+        5.527669671648366,
+        "e3a4d789af62f0e10e90020c450dd7d508ffaa4861bbd533a33a84b938bf292d"
+      ],
+      [
+        -39264.4344413934,
+        5.657221962538584,
+        "d7f9a8332a24fb6344ed82a1574887c2e8fe625bfad03eaffc19f9dfa838af0a"
+      ]
+    ],
+    "training": "ca47e900c21e13227bc5c363d363553f28f2d002abedd8bc19720e3afcc3c416",
+    "upper": 8981
+  },
+  "J-IT-B-joints-italien": {
+    "cert_digest": "6e6c8f8cdf0a8082f51d62232b56f0dfef78dde4dfcaa8ac3450a92cf43e39f8",
+    "chosen": 1,
+    "edges": 16054,
+    "moves": null,
+    "starts": [
+      [
+        -42294.49822437436,
+        6.093399527320943,
+        "6e3f24852f7e105c0b2ee06a565271609b525e27dabf43c250474cb0aea8e95b"
+      ],
+      [
+        -41710.77454716181,
+        5.9672959405125106,
+        "d8e7ca7e7c165dff1251d9b479117e539fc2c0ef074d5a938c90dffab4a39875"
+      ],
+      [
+        -42416.21042436134,
+        6.134015499674121,
+        "2ebd44e984884b35e7274ce6b9d6cb256fa7774273038875d43f73490c0b8450"
+      ]
+    ],
+    "training": "b4026d99cccd529535e87fbc7a6aa8cf2dd44e6f0c639ebc0da9a676d11f7dd9",
+    "upper": 8526
+  },
+  "J-IT-B-joints-latin": {
+    "cert_digest": "6e6c8f8cdf0a8082f51d62232b56f0dfef78dde4dfcaa8ac3450a92cf43e39f8",
+    "chosen": 0,
+    "edges": 16054,
+    "moves": null,
+    "starts": [
+      [
+        -40941.23056686937,
+        5.788558540702086,
+        "a704da9785a09b3a60d609a84498ab43ce9fd5da2e0a51eae4b062134e481022"
+      ],
+      [
+        -42107.24855219502,
+        5.837051818044803,
+        "5e9bc7df71e38a1b367ae30755eea9219a15db956500f016a094cf273fff2287"
+      ],
+      [
+        -41430.53503344338,
+        5.908671631111047,
+        "3739b4437b821d949fd14ce46d6d221e4a240dee32d3b2706e32f330653dfbcb"
+      ]
+    ],
+    "training": "b4026d99cccd529535e87fbc7a6aa8cf2dd44e6f0c639ebc0da9a676d11f7dd9",
+    "upper": 8526
+  },
+  "J-ZL-A-copy-italien": {
+    "cert_digest": "26332cfa600765b920b891379c067b49169ddd57e8cafb0e4e61b180a1ecb596",
+    "chosen": 2,
+    "edges": 1997,
+    "moves": null,
+    "starts": [
+      [
+        -1141.499657566802,
+        3.5128643618807356,
+        "b971c66248f4d92d293a68518cbe6d082a1e961048500ac248c572bad63eafa9"
+      ],
+      [
+        -1088.473700167126,
+        3.343343036578133,
+        "4477d08acb95c7fe47e9d9c9e7407961705875ddc504171407145d779f074e60"
+      ],
+      [
+        -1068.819685498843,
+        3.3034724067346013,
+        "883730212cf2f0f7935e504b0b6a246a8dc7a6172e55634de96ccb563f6ed707"
+      ]
+    ],
+    "training": "2bf0f3caff766cd5f414d0c04c4508b7fc461bcf18f6461dc20266becbcb4db8",
+    "upper": 1298
+  },
+  "J-ZL-A-copy-latin": {
+    "cert_digest": "26332cfa600765b920b891379c067b49169ddd57e8cafb0e4e61b180a1ecb596",
+    "chosen": 2,
+    "edges": 1997,
+    "moves": null,
+    "starts": [
+      [
+        -1143.987212675022,
+        3.514334968904073,
+        "5c0b59ef605fa2a21fb9919c2629daaff8d1e0c501c95e1520622f27394b7285"
+      ],
+      [
+        -1158.229009883359,
+        3.5553084099593555,
+        "1f56624a276bbb4254918611caf9e1d56bd9595678b522e099901900ffa9350c"
+      ],
+      [
+        -1071.725588779064,
+        3.270683370776066,
+        "ef943be966c168bb0c6d7795bef4c4211eb36174958bacd3a49a747a993d74a2"
+      ]
+    ],
+    "training": "2bf0f3caff766cd5f414d0c04c4508b7fc461bcf18f6461dc20266becbcb4db8",
+    "upper": 1298
+  },
+  "J-ZL-A-joints-italien": {
+    "cert_digest": "5e57193653f222fa5cf0d21dd7565673fd29cc45d949b3277bc35943662f5337",
+    "chosen": 1,
+    "edges": 1997,
+    "moves": null,
+    "starts": [
+      [
+        -1428.563214243805,
+        4.290272970892313,
+        "8615ecba971096daaf3dcb0e3b2797421c8a3b6f33d7b3a317305402d26fca30"
+      ],
+      [
+        -1324.442377178358,
+        4.026318166797052,
+        "03cb0612f5753faf215d2966131d1fa34c1665a6bfbae41170e9578b3ae0f210"
+      ],
+      [
+        -1324.568158108209,
+        4.029496572879524,
+        "6a238eb5f4d3fab21b25649a96d5c19e0e1c12623b78cfbf94d474c8f8c4ab34"
+      ]
+    ],
+    "training": "6080bd6616fd486a86513f32da6a0e0a70e8abe7e2f047f9a05a580ae0437181",
+    "upper": 1213
+  },
+  "J-ZL-A-joints-latin": {
+    "cert_digest": "5e57193653f222fa5cf0d21dd7565673fd29cc45d949b3277bc35943662f5337",
+    "chosen": 2,
+    "edges": 1997,
+    "moves": null,
+    "starts": [
+      [
+        -1343.066593897389,
+        4.034766296203008,
+        "bba8cb590ff9024de5498ac057772a6c37a45444a1cc60d8512431c38b62d889"
+      ],
+      [
+        -1270.391063292751,
+        3.8693422029001003,
+        "60798ebc338f89df3f221a7e5b46b27fdeeea9164441f40108f7aca4a1d00ee2"
+      ],
+      [
+        -1263.648879420154,
+        3.8353445650482514,
+        "8c4c4693398c19307f955e41ecf84a3f21e0e1463e979145c1d872cf9e066792"
+      ]
+    ],
+    "training": "6080bd6616fd486a86513f32da6a0e0a70e8abe7e2f047f9a05a580ae0437181",
+    "upper": 1213
+  },
+  "J-ZL-B-copy-italien": {
+    "cert_digest": "9db333fdf05bc27855e11f2494cc922020b9dfdb8050e73a1824491fca05c88f",
+    "chosen": 1,
+    "edges": 6259,
+    "moves": null,
+    "starts": [
+      [
+        -13097.71939731302,
+        5.211673345980724,
+        "7c1a2a646aeda68b9cb52dea4c00ade67a6ad1d4dfe686ffe440ca8986953800"
+      ],
+      [
+        -12916.8530591602,
+        5.1670010664232,
+        "868fcf9ff48911f91cc873f8ef9ef09d080a5954cc79564cb71ead9e059f3464"
+      ],
+      [
+        -13108.11144737751,
+        5.28051633436575,
+        "84abff7234f1ccaa292c936f01f47c093d1eff6b64fc6437bf895b93848ec832"
+      ]
+    ],
+    "training": "88659d612e51a8ab497be51f84dc1df8ffe3b39d4fda4941997d23babce82fc5",
+    "upper": 3584
+  },
+  "J-ZL-B-copy-latin": {
+    "cert_digest": "9db333fdf05bc27855e11f2494cc922020b9dfdb8050e73a1824491fca05c88f",
+    "chosen": 1,
+    "edges": 6259,
+    "moves": null,
+    "starts": [
+      [
+        -13060.68220247263,
+        5.230858308639847,
+        "726455dfbd98e86efb7da95c25ef11e116b3de93c67d135b7ec4722b4cc5c14a"
+      ],
+      [
+        -12692.09249215672,
+        5.085178490868853,
+        "31afbb291355469124c3f8c932e793bfc97e7c2cd0fdff686feb459516ed0e6d"
+      ],
+      [
+        -13285.1541427819,
+        5.212155345419639,
+        "60da76da2beb0d5dcf7cffeb486b4f5bb096cad01f7ea32efa67ba003ed66eb1"
+      ]
+    ],
+    "training": "88659d612e51a8ab497be51f84dc1df8ffe3b39d4fda4941997d23babce82fc5",
+    "upper": 3584
+  },
+  "J-ZL-B-joints-italien": {
+    "cert_digest": "18eb4b9b56d4ed93b5c715c07ee6af2fa1d793de7670ae5e1f2080eeb6a4ddb2",
+    "chosen": 1,
+    "edges": 6259,
+    "moves": null,
+    "starts": [
+      [
+        -14459.10354850161,
+        5.6674160909398745,
+        "1a6045226b0a51cd9e529f76c2ab07872d778a256aef4251d523a8b3fd91ca3e"
+      ],
+      [
+        -14439.28662624703,
+        5.633595066319588,
+        "b6e05d9d26268ccd21361ff77eaf540f390acf3c6a57791451cd35bdd2a4b1b1"
+      ],
+      [
+        -14612.6556794511,
+        5.751861473531204,
+        "b7ef2af4f34829dfdc02e4fb7d92901eaa3a2c57f8c370de9c72e3acee62d6d5"
+      ]
+    ],
+    "training": "766aaca08bb9afdd9499156d2d17971fc8a599c255b84ae942a8d40652f11998",
+    "upper": 3421
+  },
+  "J-ZL-B-joints-latin": {
+    "cert_digest": "18eb4b9b56d4ed93b5c715c07ee6af2fa1d793de7670ae5e1f2080eeb6a4ddb2",
+    "chosen": 0,
+    "edges": 6259,
+    "moves": null,
+    "starts": [
+      [
+        -14169.7131322649,
+        5.553919103022922,
+        "01765b20c0de3f5372b091d2069d3a764fa90dbddd0ba9e4f74ab64857697784"
+      ],
+      [
+        -14659.7871986312,
+        5.741326936095478,
+        "bae72ad4ced89b84bc0311da0dcf77b9f1441dad02ee70face061884754c59e5"
+      ],
+      [
+        -14186.67021914802,
+        5.585354265057154,
+        "b2539e2087210a4f0929beaf1d2f46387f15770c9a23290ed4cca68663ef85a6"
+      ]
+    ],
+    "training": "766aaca08bb9afdd9499156d2d17971fc8a599c255b84ae942a8d40652f11998",
+    "upper": 3421
+  },
+  "R-*-timm-italien": {
+    "cert_digest": "74c9bc294a4338cee596a1c08c20267c91a5e4d2dd66333c64e7c1fe0f738f8c",
+    "chosen": 2,
+    "edges": 2048,
+    "moves": null,
+    "starts": [
+      [
+        -8394.12270022482,
+        5.472540603508241,
+        "77775cf05cc02ccec7edb3f1ec7a66d349a633b080759e526a8e97cd7061bee6"
+      ],
+      [
+        -8408.606067317474,
+        5.429664080776274,
+        "67fdfd35075be7dfe689398d12a10675054f61fafec43d219b4759d7cfbffd18"
+      ],
+      [
+        -8340.217719023256,
+        5.309303622649168,
+        "97f441ca4ea3b09e7d66723c5b1dfbdeaa423b2db756a78c50c78d3c6e096028"
+      ]
+    ],
+    "training": "1c164d31c2c24892d0f7876e4f0563e2f724607a50e1fc3d692ad3edb09af4cf",
+    "upper": 1053
+  },
+  "R-*-timm-latin": {
+    "cert_digest": "74c9bc294a4338cee596a1c08c20267c91a5e4d2dd66333c64e7c1fe0f738f8c",
+    "chosen": 1,
+    "edges": 2048,
+    "moves": null,
+    "starts": [
+      [
+        -7870.776365233124,
+        5.026769190200139,
+        "ea23521ef79c213041b7b6683331422f56de0cbdc46e69d9e14c8b30eb472e0f"
+      ],
+      [
+        -7790.217448348676,
+        4.895480074753141,
+        "03505f775b3192a30fe43a8b2a95086f214c1a5a5940acac1b962920e9bce14d"
+      ],
+      [
+        -7847.223962675587,
+        4.961837333466974,
+        "dd8ca3a59aa88688ac40ed50409d418f4d78b303b87abf26fb3401e60ecade24"
+      ]
+    ],
+    "training": "1c164d31c2c24892d0f7876e4f0563e2f724607a50e1fc3d692ad3edb09af4cf",
+    "upper": 1053
+  },
+  "R-IT-A-copy-italien": {
+    "cert_digest": "a8724005651f5da4ae799cd85eb4f519fde4509cf79e44aff348eb8d20247a76",
+    "chosen": 0,
+    "edges": 1547,
+    "moves": null,
+    "starts": [
+      [
+        -3207.148510788283,
+        5.318037494310154,
+        "85131f9161d3b4f021abb3e81fca04b408a468e4f35e9ec7d0c5548c02f7e93c"
+      ],
+      [
+        -3301.510351483817,
+        5.347968631729968,
+        "e96d05393c4afd19f0d85ea37e8bde92e81e70ecb9705c4a3e4358fcd13d11a0"
+      ],
+      [
+        -3256.518415870419,
+        5.359879572202522,
+        "3193b93c3366d23816118688f07d98b3c14a6da92625e22da9e095ef0786882c"
+      ]
+    ],
+    "training": "c8b75fbe2a4acf6fff28a695b74c42d5effee44f11bb0f6ac411da350f3681cb",
+    "upper": 866
+  },
+  "R-IT-A-copy-latin": {
+    "cert_digest": "a8724005651f5da4ae799cd85eb4f519fde4509cf79e44aff348eb8d20247a76",
+    "chosen": 2,
+    "edges": 1547,
+    "moves": null,
+    "starts": [
+      [
+        -3228.600717892911,
+        5.285217432110211,
+        "f58eed15f34867bc007cf1734f8e5c55c64b5d1017ef12b5e8293e47ef503af2"
+      ],
+      [
+        -3193.360803861646,
+        5.000662060000594,
+        "8b36f630f5c536e5ad07af73b1b6b0d70ec933933ee94b18dc834f2110030a9f"
+      ],
+      [
+        -3123.444330154447,
+        5.128262003584486,
+        "07bd20c42664b141008b4b077ed6ae917da393dac1f4892991e78eda100d9abe"
+      ]
+    ],
+    "training": "c8b75fbe2a4acf6fff28a695b74c42d5effee44f11bb0f6ac411da350f3681cb",
+    "upper": 866
+  },
+  "R-IT-A-variants-italien": {
+    "cert_digest": "22a46958ce6476aafe1998774907679fdc1e9c454830fa05adf5329a8917bac0",
+    "chosen": 0,
+    "edges": 1339,
+    "moves": [
+      1156,
+      1458
+    ],
+    "starts": [
+      [
+        -2677.498478389915,
+        5.192351245720472,
+        "edce1335b18362d62ef1ee8c41ec65fc0de20edde34393e26b25d65d43ba8e9d"
+      ],
+      [
+        -2705.230312052755,
+        5.303482658362815,
+        "f4614b8214512c982992ce3c5bc3f406012543ccc27e220b43ff898c326f4355"
+      ],
+      [
+        -2726.340359385078,
+        5.162886200676195,
+        "13e9f9cf4d1c1b38889745613c5e11e33cad28c5af730ba3f459152dc7fa15bb"
+      ]
+    ],
+    "training": "ee3363cfaf684972d00d5a5cdb889d2ab24cbfe7a96f606add0b1f95013b1911",
+    "upper": 763
+  },
+  "R-IT-A-variants-latin": {
+    "cert_digest": "22a46958ce6476aafe1998774907679fdc1e9c454830fa05adf5329a8917bac0",
+    "chosen": 1,
+    "edges": 1339,
+    "moves": [
+      1156,
+      1458
+    ],
+    "starts": [
+      [
+        -2603.800290975183,
+        5.071198716900554,
+        "728c0c3d5799443800268986d106b425fdc3b6c665f47cb8b07ec3026c43591b"
+      ],
+      [
+        -2538.018985006016,
+        4.973320855845173,
+        "31f13dda3058728bb23d951f238213e9dc559fb4cdb4961b9498192d8d24492e"
+      ],
+      [
+        -2582.129154860778,
+        5.051517360471972,
+        "16ee866736d6423d5d8af1e27e3b8b6e1e23afb4d812f7c27462aac98c2a910c"
+      ]
+    ],
+    "training": "ee3363cfaf684972d00d5a5cdb889d2ab24cbfe7a96f606add0b1f95013b1911",
+    "upper": 763
+  },
+  "R-IT-B-copy-italien": {
+    "cert_digest": "bae509d8901516fe2d5fd2693e9995b8541cf68c5e35db284ac58d2301e1a03b",
+    "chosen": 1,
+    "edges": 5242,
+    "moves": null,
+    "starts": [
+      [
+        -22434.041497741,
+        6.059805296404972,
+        "0d0b491d7826b4bd4c2c49ad4d2e8eb75611a42e20cb9f92abdef4430b89ef24"
+      ],
+      [
+        -21756.91832053466,
+        5.960948132967309,
+        "ac7f0a53cf7b406a3744efaa77f62d99dab4bd096e2f3645b0d3a538b75d89e9"
+      ],
+      [
+        -22008.1771727908,
+        6.070768531991827,
+        "9bae490f2b83f88e65139314f88633d6f52e3862795e01cbb054b292d09c6e89"
+      ]
+    ],
+    "training": "3d60c3e87bf9cca73c98affbadadbdac12449350cfc8b67dff033d73da964207",
+    "upper": 2775
+  },
+  "R-IT-B-copy-latin": {
+    "cert_digest": "bae509d8901516fe2d5fd2693e9995b8541cf68c5e35db284ac58d2301e1a03b",
+    "chosen": 2,
+    "edges": 5242,
+    "moves": null,
+    "starts": [
+      [
+        -20754.39431648559,
+        5.509308045170029,
+        "8f613437f2f4d763e7d52c4d3a835463d66eab28d04f1d1bdfe3f4f40c2d85ce"
+      ],
+      [
+        -20919.77642633333,
+        5.613133021317302,
+        "94b44d429af762ab830cd1bf373b385b336bbce93ef67e8dcdaf1ed0895b6535"
+      ],
+      [
+        -20544.03992681699,
+        5.530168853869797,
+        "99b571eeaa8c35c5d4cee3b265f964ac3130a165d8c25879d497d5a32b6e9050"
+      ]
+    ],
+    "training": "3d60c3e87bf9cca73c98affbadadbdac12449350cfc8b67dff033d73da964207",
+    "upper": 2775
+  },
+  "R-IT-B-variants-italien": {
+    "cert_digest": "ef1608e3e4f65003ec4de93b570fa88e6eb2ddfdac94f8b6c214b64fca1246d3",
+    "chosen": 0,
+    "edges": 4966,
+    "moves": [
+      5122,
+      2572
+    ],
+    "starts": [
+      [
+        -20246.14452851865,
+        5.739202201857491,
+        "90d96c56156cd6aa7273e061e80903a1040969c155b37a223f8c7ae307e91b10"
+      ],
+      [
+        -21192.44722839286,
+        6.155244953262504,
+        "7d8bb9cf16dc9186234732fb3064fdbb310c24cadd87a6cc9e12f89f1795c5d4"
+      ],
+      [
+        -20367.74278952884,
+        5.930570350470666,
+        "7fda2ca03f21cc37364663143198ebdcd3dec444f14615072240f10d3e23b400"
+      ]
+    ],
+    "training": "92f81ca209ce3ffb1597f6e5458f1714f8576fdba505f9b89909ca6f62223e51",
+    "upper": 2664
+  },
+  "R-IT-B-variants-latin": {
+    "cert_digest": "ef1608e3e4f65003ec4de93b570fa88e6eb2ddfdac94f8b6c214b64fca1246d3",
+    "chosen": 2,
+    "edges": 4966,
+    "moves": [
+      5122,
+      2572
+    ],
+    "starts": [
+      [
+        -19900.36434271073,
+        5.661142976970146,
+        "191d3c565cdc139e8ff138d77b74ce4ec75889016fdfb151c99ec1378e7ea887"
+      ],
+      [
+        -19747.78203125251,
+        5.702867327560502,
+        "812758c70dec2a8341cf52c9987e358dfdce242f4a3c187ffa6da2cab61a06a7"
+      ],
+      [
+        -19725.72477509785,
+        5.630547205981857,
+        "0d4606bc10c25d544eb9e3b8152fd5528ae39d0c0e3201ce626b41c2757dcae7"
+      ]
+    ],
+    "training": "92f81ca209ce3ffb1597f6e5458f1714f8576fdba505f9b89909ca6f62223e51",
+    "upper": 2664
+  }
+}
