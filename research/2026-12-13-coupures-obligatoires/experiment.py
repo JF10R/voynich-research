@@ -8,7 +8,7 @@ import string
 
 from resources import HERE,MODES,ATOMS,FIXED,mark,rows,results,read_csv,save
 from samples import corpora,sky,extensions
-from hull import hull,solution,parse,cutset,candidate_unit
+from hull import hull,solution,parse,cutset,candidate_unit,at_offset
 from inspect_code import check,instant
 from extension import steps
 from rank import witness
@@ -23,7 +23,6 @@ def structure(out):
     inventory=[]
     checks=[]
     transfer=[]
-    positions=[]
     folder=results(out/"proofs")
     for name,pop in corpora():
         basis={}
@@ -69,6 +68,7 @@ def structure(out):
                     continue
                 for atom in ATOMS:
                     positions_here=[]
+                    segments=Counter()
                     cuts=0
                     examples=["",""]
                     for t in data:
@@ -84,15 +84,36 @@ def structure(out):
                             if not examples[cut]:
                                 examples[cut]=loc
                             cuts+=cut
+                            if not cut:
+                                start=max([0]+[v for v in seams if v<=j])
+                                stop=min([len(t.code)]+[v for v in seams if v>j])
+                                segments[t.code[start:stop],j-start]+=1
                     partition,more=candidate_unit(base,atom,mode)
                     check([*base,atom],more)
-                    assert not cuts or len(partition)>1
+                    assert sum(segments.values())+cuts==len(positions_here)
+                    exact=segments[atom,0]
+                    usable=0
+                    if len(partition)==1:
+                        enlarged=more["base"]
+                        parsed=solution(enlarged,[v[0] for v in segments])
+                        tests={}
+                        for (carrier,i),multiplicity in segments.items():
+                            assert carrier.startswith(atom,i)
+                            seam=cutset(parsed[carrier])
+                            if any(k in seam for k in range(i+1,i+len(atom))):
+                                continue
+                            left=max([0]+[v for v in seam if v<=i])
+                            right=min([len(carrier)]+[v for v in seam if v>i])
+                            pair=(carrier[left:right],i-left)
+                            if pair not in tests:
+                                tests[pair]=at_offset(enlarged,pair[0],atom,pair[1],mode)
+                            usable+=int(tests[pair])*multiplicity
+                    assert exact<=usable<=len(positions_here)-cuts
                     checks.append(dict(plan=name,phase=phase,mode=mode,atom=atom,n=len(positions_here),cut=cuts,
                                        possible=int(len(partition)==1),as_full=" ".join(partition),
+                                       in_base=exact,usable=usable,
                                        open_example=examples[0],cut_example=examples[1]))
-                    if phase=="all" and mode=="free":
-                        positions.append(dict(plan=name,atom=atom,affects=len(positions_here),example=examples[1],
-                                              explicit=examples[0]))
+                    # An individually usable position need not work simultaneously with another.
             save(folder/(key+".json"),packet)
             print(key,"rank",len(minor["columns"]),len(letters),"free",main[-3]["base"],main[-3]["optional"],flush=True)
     rows(out/"inventories.csv",inventory)

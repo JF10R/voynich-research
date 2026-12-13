@@ -133,3 +133,13 @@ def candidate_unit(base, w, mode):
     pieces=parse(w,set(proof["base"]))
     assert pieces
     return pieces,proof
+
+
+def at_offset(base, carrier, w, i, mode):
+    """Exact compatibility of w with this position inside a single forced piece."""
+    assert carrier in base and carrier.startswith(w,i)
+    if len(carrier)==len(w):
+        return True
+    left,right=carrier[:i],carrier[i+len(w):]
+    proof=hull([*base,w,*filter(None,(left,right))],mode)
+    return parse(w,set(proof["base"]))==(w,)

@@ -111,6 +111,17 @@ class Tests(unittest.TestCase):
         self.assertEqual(steps(["abc"],["a"],required=("ab",))["status"],"no")
         self.assertEqual(steps(["abc"],["a"],required=("b",),capacity=2)["status"],"no")
 
+    def test_overlap(self):
+        from hull import at_offset
+        sample=["ai","ii","aiii"]
+        code=hull(sample,"suffix")["base"]
+        self.assertEqual(set(code),{"ai","ii"})
+        self.assertEqual(solution(code,sample)["aiii"],("ai","ii"))
+        self.assertEqual(candidate_unit(code,"ii","suffix")[0],("ii",))
+        self.assertEqual(cutset(("ai","ii")),{2})
+        self.assertTrue(at_offset(["abc"],"abc","b",1,"free"))
+        self.assertFalse(at_offset(["aaa"],"aaa","aa",0,"free"))
+
     def test_bad_ambiguity(self):
         self.assertEqual(set(hull(["ab","ba"])["base"]),{"ab","ba"})
         self.assertEqual(set(hull(["aa","aaa"])["base"]),{"a"})
