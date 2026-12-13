@@ -1,0 +1,31 @@
+{
+  "differences": [],
+  "directories": {
+    "controles": {
+      "n": 5,
+      "sha256": "cffcb2adfb5192483539c4384b49fd6c05ddda42b60807f7d52b79a8163960a9"
+    },
+    "exemple": {
+      "n": 2,
+      "sha256": "84e2ec4cc20696c35a3c5a2c516f6c6c796badf66411c06859a30d924626bf86"
+    },
+    "manuscrit": {
+      "n": 18,
+      "sha256": "9d73dc496eaeaaa0e5afdcf42dffb5d6f2a20266246f7c53fa2e953e91ec8f55"
+    },
+    "mecanismes": {
+      "n": 2,
+      "sha256": "f8bc60aead290c8b3ddcfeaeac39deb1a24efa22a717f86ef60a0b891aa63e4c"
+    },
+    "sens": {
+      "n": 8,
+      "sha256": "5152d154ef4c15f623bc4a11aafd27f1de46f6f07521123e6cd1b6417f06e0d9"
+    },
+    "temoins-sens": {
+      "n": 1,
+      "sha256": "a63347e15198da82b2b3ede0c61b379000dad157bc84b3bf01dbf6655da086ed"
+    }
+  },
+  "files": 36,
+  "study": 87
+}
