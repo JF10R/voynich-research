@@ -1,0 +1,2114 @@
+{
+  "J-IT-A-albertanus-96-0-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -5148.487335418812,
+          4.756598651563031,
+          "a3fa6cbbf724518eaa6ddb4cda392d487cdeb67c02afa10d31171fa2bca51b39"
+        ],
+        [
+          -5190.115580906012,
+          4.811229697445907,
+          "9a212c155df0dc605a31063365821afed435f976a38a4bce8ec8f992698e1bff"
+        ],
+        [
+          -5150.018176817762,
+          4.772642545949713,
+          "5515c645fb0f3e63eec56a0135ab5c11b2221acef1ebe41bf69af6b9f76f589f"
+        ]
+      ],
+      "training": "68d201cd957efdf57be8d3c787e060e82f31bb41fcbde29f7899824a1e147520"
+    },
+    "noisy_scores": {
+      "bits": 7.080781568046002,
+      "calls": 0,
+      "fifths": 1088,
+      "gain": -0.022395711792854378,
+      "key_hash": "a3fa6cbbf724518eaa6ddb4cda392d487cdeb67c02afa10d31171fa2bca51b39",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 2582,
+      "pred": "53aed9427477af3ada31b826e21098f8f5baffcca03b27b24f164eb5fa6cd556",
+      "test": "d4647db72b21aed49dfc8f06ae15126f83b13defab708f4c4191d072cb5650d3",
+      "top": 143,
+      "total": 3339,
+      "train5": 1025,
+      "types": 153
+    },
+    "proof": {
+      "cap": 3577,
+      "edges": 4874,
+      "entries": 153,
+      "feasible": 3575,
+      "graph": "bfc5cb8eb3acb86a3529f0be7951e9ce86cd54ec07bcaa34a6d3bfe44f5776de",
+      "true_cut": 3566
+    },
+    "starts": [
+      [
+        -4694.634148380082,
+        4.400557887921537,
+        "6121c93b0c13411ef0d142d54df30f5b1ec04d126fc85ec57ce78f085bd66ed9"
+      ],
+      [
+        -4926.294132871263,
+        4.561333526368366,
+        "c28b59601c2885d351130d6d9d75405cad2299af00b08baa3713b9e4f0a7c8b0"
+      ],
+      [
+        -2674.264641560054,
+        2.536085657064443,
+        "3f2fb668225ae98c86c6ee0f44f04c014e298113873e9bae29b225027c36611c"
+      ]
+    ],
+    "training": "c775d573d8f303c59a1139aad58e6990fedd881cbef0e6841b51d82faf0f7f4b"
+  },
+  "J-IT-A-dante-96-0-profile": {
+    "chosen": 1,
+    "decoy": {
+      "chosen": 2,
+      "starts": [
+        [
+          -5254.607480199292,
+          4.840157124355731,
+          "a810cf20dd5b9d986d3073d95fae356ff0ae955044faff6ed37335a7bc8bae6b"
+        ],
+        [
+          -5486.923585422005,
+          5.111415608025996,
+          "4d4d2c7517c511afc594c62e5ea856f052b900794292de1da497f22cd78cb531"
+        ],
+        [
+          -5194.27579260526,
+          4.8220513933281435,
+          "b638e8a6bb0a795cefcad3f0eeb9182b0ada47077ee75ba2d66a22230ce3332f"
+        ]
+      ],
+      "training": "42c5395656f537c8f82105f959baebb9b5582fc8e2a99fa86111494bcaca1343"
+    },
+    "noisy_scores": {
+      "bits": 6.780980176634758,
+      "calls": 0,
+      "fifths": 1088,
+      "gain": 0.33771585569909046,
+      "key_hash": "b638e8a6bb0a795cefcad3f0eeb9182b0ada47077ee75ba2d66a22230ce3332f",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 2582,
+      "pred": "db296130db19acbe2030a535886b83ce1af21d59cfdc8d136d6445b99d85eebb",
+      "test": "da754e7a58fe494183cad81062fd1984768c50961997f32d8048ccfaaf409f2e",
+      "top": 143,
+      "total": 3339,
+      "train5": 1025,
+      "types": 153
+    },
+    "proof": {
+      "cap": 3632,
+      "edges": 4874,
+      "entries": 153,
+      "feasible": 3620,
+      "graph": "9cecdee4da5e76f52c611d4755580f404e412d707d7f58a94ad50053f5d60108",
+      "true_cut": 3545
+    },
+    "starts": [
+      [
+        -2752.241788500786,
+        2.5960964532106954,
+        "5f57f05a30b39a95e6096f69d9c5beee94cf765428423be1c7c5279746346833"
+      ],
+      [
+        -2702.47182977169,
+        2.558776931890259,
+        "80ced3d3f0434533bb43b5f0cc3f2d6958dbad068ea5a419e876c842395e02f8"
+      ],
+      [
+        -2714.03756709007,
+        2.5736552815579015,
+        "937b455f4885915759159127ecbe0a276b81dad20acd79ad67b12f5d2bd21f71"
+      ]
+    ],
+    "training": "29fe2d4703c96b24e47543899d4ba187475ebf20e0011b59081ffc309f8619cc"
+  },
+  "J-IT-A-graf-96-0-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -5098.841236342542,
+          4.719968239326121,
+          "e1074266ba66c6ca12e5ff151a35ef1c39a490d9c3a8896f6848817a0f49e1d1"
+        ],
+        [
+          -5210.967383880517,
+          4.7494692817766495,
+          "85de0afd493397244837d6798f01d2ba699dbde90acaa317ced011ca6313ed28"
+        ],
+        [
+          -5337.825481448297,
+          4.937716732064004,
+          "0f94c66e12dcf389c7d81419236e0f313979f0297ba7245387dc775e87ae56fb"
+        ]
+      ],
+      "training": "eb7e60aff57328131682d14234518f185ad1d00aa07c82d9f7491afe9dcd7837"
+    },
+    "noisy_scores": {
+      "bits": 7.13907676586758,
+      "calls": 0,
+      "fifths": 1088,
+      "gain": -0.32377952983934843,
+      "key_hash": "e1074266ba66c6ca12e5ff151a35ef1c39a490d9c3a8896f6848817a0f49e1d1",
+      "missed_fifths": 2,
+      "missing": 1,
+      "nfit": 2582,
+      "pred": "244ebd534200f265be64062d075da53133c25f3882eaec95520a2d392d81cd44",
+      "test": "7e774e88ba0e66f2ede0510fbfc31b354661bb3d941f9e78167d406a8917838c",
+      "top": 143,
+      "total": 3339,
+      "train5": 1025,
+      "types": 153
+    },
+    "proof": {
+      "cap": 3645,
+      "edges": 4874,
+      "entries": 154,
+      "feasible": 3639,
+      "graph": "42ff94d95c9eb552d9ac9c3efd62e7855eac292ce6f1f184c1d9e5606863ed42",
+      "true_cut": 3598
+    },
+    "starts": [
+      [
+        -3921.776067394501,
+        3.747816960410456,
+        "b0c3ec6104af2a2c96822912e9efa702f025be99df839ad795fcdbda46099fb8"
+      ],
+      [
+        -4556.242189767927,
+        4.254423186735908,
+        "c38c885a8d53a0a0f1176388714f435996db3bfe1e23421b63da34278cd57dc5"
+      ],
+      [
+        -2734.759553032024,
+        2.6305741411376484,
+        "235f89d5d3f8584979adadd6403215e542dc39e7d7290ec732800b70d2dcba20"
+      ]
+    ],
+    "training": "de7457f39f1b04b8fa1909eeffa783b12249f658cc7c8d68c0ed7f803e41bbc9"
+  },
+  "J-IT-A-petrarca-96-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -5136.005380172971,
+          4.748927900469018,
+          "c84baac56d0a5681ae8eb94470583dc82edafd6eb92f567a43715195eab28267"
+        ],
+        [
+          -5306.132360278079,
+          4.895590019403654,
+          "e90809704284ad8b7c87d94e9c2f3bfe78a2fc54047861bf3b6459dbc0900c96"
+        ],
+        [
+          -5248.503975889417,
+          4.884268299934359,
+          "7f000686e357cf2634e04038f4b907ca6b0e3a69a68c46cbf388cad4f2830158"
+        ]
+      ],
+      "training": "b6986c6aa8ce6f52592e70c0b2a0134ec53b603c3e2eef6544fb72429c94c027"
+    },
+    "noisy_scores": {
+      "bits": 6.850104537110929,
+      "calls": 0,
+      "fifths": 1088,
+      "gain": -0.0064285196325561955,
+      "key_hash": "c84baac56d0a5681ae8eb94470583dc82edafd6eb92f567a43715195eab28267",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 2582,
+      "pred": "8068a0dafbca4dd3548ab934cf6aee74cfcc2abb5c6b4376f606423424ba4b41",
+      "test": "7ab72dc9b89eed39611c5bda6d26b30fb38cee05d35d4a00b6f331d49b2ebe47",
+      "top": 143,
+      "total": 3339,
+      "train5": 1025,
+      "types": 153
+    },
+    "proof": {
+      "cap": 3577,
+      "edges": 4874,
+      "entries": 153,
+      "feasible": 3577,
+      "graph": "2a7d5b20a1b4b85cbd5208bd13f3cdc701bc66a3da797f5d5171cfbfa3348c54",
+      "true_cut": 3564
+    },
+    "starts": [
+      [
+        -4738.835602516782,
+        4.339822887357657,
+        "1d8645101b008083b34054d9fc6314c735c15d93e161a7bdf2fc94f6a0d64f0d"
+      ],
+      [
+        -4841.109227100445,
+        4.49617338114635,
+        "5ea5b0d660ee0d76495c212c325dc38817c80e12d65018c1df76d8cfb580cb21"
+      ],
+      [
+        -4841.079280435378,
+        4.459761726951797,
+        "43b8d35b85a640d402ccde1bec7b6362c566888dc4fe068a8e59a7d034d2d973"
+      ]
+    ],
+    "training": "130b8fc11034ec9394219c7ff574440554a64dff3b3941d1fd8638da06c42ded"
+  },
+  "J-IT-B-albertanus-96-0-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 2,
+      "starts": [
+        [
+          -40950.07359935281,
+          5.705482417949462,
+          "f748f5c919c54643c207d4e53218649c1050e0a0b61f898dbdf08c3688446e94"
+        ],
+        [
+          -41376.51133831091,
+          5.772786073135173,
+          "a1fe3b738818480fced93184efe387c65b89801089267dd0d74e363052ca82cb"
+        ],
+        [
+          -40463.40202028834,
+          5.7754391895709,
+          "dc65fc1ff13c81f59338dcad1330bfcdf09ce6deb33ad742ae6313d3626538d3"
+        ]
+      ],
+      "training": "0fef56a6d1331ce3f53451193e2e0836aec29dd22d6aeed9102ca75d71b9f866"
+    },
+    "noisy_scores": {
+      "bits": 6.491369949132415,
+      "calls": 0,
+      "fifths": 3209,
+      "gain": 0.060714009583103135,
+      "key_hash": "dc65fc1ff13c81f59338dcad1330bfcdf09ce6deb33ad742ae6313d3626538d3",
+      "missed_fifths": 3,
+      "missing": 1,
+      "nfit": 12111,
+      "pred": "8c5ea3d8293133c3be42bf4a185ab026e256915e98a83065a346092fe27aa362",
+      "test": "0f1bfd0d6844bb0ed99e0722b6cd853887938cfdc1f784de43e717338e9b4fb7",
+      "top": 1564,
+      "total": 6081,
+      "train5": 6553,
+      "types": 195
+    },
+    "proof": {
+      "cap": 11908,
+      "edges": 16054,
+      "entries": 196,
+      "feasible": 11908,
+      "graph": "2ade27a8c90d745879f252fbb5cf84e773e3930ad3f3a68f2c065cfb0e788afc",
+      "true_cut": 11894
+    },
+    "starts": [
+      [
+        -32799.05840149427,
+        4.714804857530555,
+        "5b73437b50d2f6b78de9a5ba28719a4468c09ec0fae4a0ec60ca1a328e6ffb10"
+      ],
+      [
+        -34828.96942584996,
+        4.916088215534113,
+        "49cbc78dd975569eea84e70f03e542269db5c7f5ee2eab171db49ba5d2288093"
+      ],
+      [
+        -17745.23863251458,
+        2.666926727364677,
+        "451d9877eb97cd7e0c6681851d7ca6f066b799f6d5c6585cc8fa6f9ebe60dea7"
+      ]
+    ],
+    "training": "a2f543b7bb688d9499c513bac153a25d874251115cabee7631a12295a968e270"
+  },
+  "J-IT-B-dante-96-0-profile": {
+    "chosen": 1,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -40793.72421522874,
+          5.854220064983739,
+          "4c539f27d1f10863bdaf5b108d686192cf3ab11ab82703a2cbc8be209200317d"
+        ],
+        [
+          -42461.16412666532,
+          5.904981530453804,
+          "0d411a50033744b14c2d7f68ccfcfa46a099e9d615a72429b561b25dd6b3d537"
+        ],
+        [
+          -42503.91557312988,
+          5.97918173609349,
+          "480c07037f014ae43e6ea39f264bede1575bdb82b7c2a1dfd86309eb7f6cebed"
+        ]
+      ],
+      "training": "f07003278223031b9e6106d490e28dd46f009f432b1e5741f269448e5223b8fb"
+    },
+    "noisy_scores": {
+      "bits": 6.691604264512647,
+      "calls": 0,
+      "fifths": 3209,
+      "gain": -0.0249723573027838,
+      "key_hash": "4c539f27d1f10863bdaf5b108d686192cf3ab11ab82703a2cbc8be209200317d",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 12111,
+      "pred": "a258083523a16b5f4ec91f7285beb589ae597bd4d52447633823233506f54596",
+      "test": "32ee9343f83e0efa146c859ebfb43e710a54d236e7997230d0503da78ff5673b",
+      "top": 1563,
+      "total": 6081,
+      "train5": 6553,
+      "types": 195
+    },
+    "proof": {
+      "cap": 12183,
+      "edges": 16054,
+      "entries": 195,
+      "feasible": 12160,
+      "graph": "397c2868a19b82781133b29a8a2b5956ff22047c01a543ed18c3fa3ab38dd4fd",
+      "true_cut": 11838
+    },
+    "starts": [
+      [
+        -16852.14087693726,
+        2.529549498854189,
+        "8ba6bdff21ade2818e7c213c99afdeb00efde62fb4bafec0b2936fdf829d7d95"
+      ],
+      [
+        -16847.15706366421,
+        2.526790778450891,
+        "b701f2374df8116ee708c7e58514d660932bc22d218f546c2d2675575721afee"
+      ],
+      [
+        -34109.44526549162,
+        4.606307261302601,
+        "a352c391c97dd07324fc7212a72791a0f942aa1c5dd5bca9e2dd625805193e10"
+      ]
+    ],
+    "training": "8adb174e9d669338391afac661e387e93e7535ca282bd635ba3ae19caaa673fb"
+  },
+  "J-IT-B-graf-96-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -40788.35508895254,
+          5.834782185407495,
+          "01d56f80bdf13ff9c2f5ef48d8206e60323e65380abbee5242dac85f0de794e8"
+        ],
+        [
+          -42596.31552448284,
+          5.922886236489314,
+          "d91b592acd71bc4090016f05da3de0735a8a09df3bd99356529b327ab15ca872"
+        ],
+        [
+          -42583.13542320037,
+          6.124933163742721,
+          "5609dfb7cd4aa2008b51190b66fd93a5fadff9b127921da18679611558353e57"
+        ]
+      ],
+      "training": "3e1ab193cc944c76d6c295f0e0692360c97456c4d7841d5e4e8abc2eb847813f"
+    },
+    "noisy_scores": {
+      "bits": 6.6900560611138635,
+      "calls": 0,
+      "fifths": 3209,
+      "gain": -0.039878580793158314,
+      "key_hash": "01d56f80bdf13ff9c2f5ef48d8206e60323e65380abbee5242dac85f0de794e8",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 12111,
+      "pred": "9c7969ec05aa6d7562269878091d3428341d9de2d2cb2215c14e6eadfc15170a",
+      "test": "ed7d3f10a812edf1308aa16aa536926e11df17412b4d994f6aed9b5c1a83fdc9",
+      "top": 1393,
+      "total": 6081,
+      "train5": 6553,
+      "types": 197
+    },
+    "proof": {
+      "cap": 11875,
+      "edges": 16054,
+      "entries": 197,
+      "feasible": 11851,
+      "graph": "3c23aaf7b71ba0c3ed762d3eb50387526ae439f6a3b02dfe447cf96b111e52a0",
+      "true_cut": 11839
+    },
+    "starts": [
+      [
+        -19148.12275394775,
+        2.9004695168719548,
+        "0aee914dab2dd1444d060dc1d5850b459752ee66717e9e8f9db06642911215eb"
+      ],
+      [
+        -34255.62220850177,
+        4.789745053953771,
+        "7bf3402e94cebe3b9a04002d9ebca205b5e777571c6dc94862927e6fcc2bb513"
+      ],
+      [
+        -19149.80401107672,
+        2.900687232705918,
+        "debaa62f5ff2df8e501c2a30b0e2dab96cf07256b245e1000054bffc66bad867"
+      ]
+    ],
+    "training": "0373895b43e458090d85fb034cef5de0967e4056e8e490b4659ff4ed28234a6c"
+  },
+  "J-IT-B-petrarca-96-0-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -40640.27811803874,
+          5.752839783123352,
+          "0fb124936c4d83e0dbd1cb1209ff75f5bff4b3fba9abda659598acf8090c69ba"
+        ],
+        [
+          -41811.17371520784,
+          5.987487996233397,
+          "6e10504e2a6e45c6b59459806028dae3af1771b0176e6fd51e166e76ae5f23ae"
+        ],
+        [
+          -40676.84111468799,
+          5.789823785455435,
+          "a89e0629869b4399e234d4e838764286b6c5b6a88f7a4e0359fefd5a0e703b34"
+        ]
+      ],
+      "training": "72c8d7dfe5905eb1fb7a64d9a8da08092f9b11b752e4fad542d4c09a8b8ff7ba"
+    },
+    "noisy_scores": {
+      "bits": 6.608019197395394,
+      "calls": 0,
+      "fifths": 3209,
+      "gain": -0.11275054215343783,
+      "key_hash": "0fb124936c4d83e0dbd1cb1209ff75f5bff4b3fba9abda659598acf8090c69ba",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 12111,
+      "pred": "7903e35f9994225166b35dd32fea978f31d5bff6d6e089b8d57d617d033abad7",
+      "test": "c7566dcb51ae2190e8793a72a7eeac79c11a196ed676868e0785153c4f6736d0",
+      "top": 1469,
+      "total": 6081,
+      "train5": 6553,
+      "types": 196
+    },
+    "proof": {
+      "cap": 11886,
+      "edges": 16054,
+      "entries": 196,
+      "feasible": 11886,
+      "graph": "faa29d37424f923dd84070967c0ad0578e0eb6409300f66107544b7d36445797",
+      "true_cut": 11863
+    },
+    "starts": [
+      [
+        -31594.2255700135,
+        4.667632578895662,
+        "b8731912befba550c80901fbb5ef56c728072ee704e959d3e4224b9f7f1817d4"
+      ],
+      [
+        -32819.65375930644,
+        4.669955318684246,
+        "d2ad4040d9ebd23a7419a83bb7b095f990e97a3418e8e638560c7d5d438e4a41"
+      ],
+      [
+        -19180.03389480437,
+        2.905726411037237,
+        "d841f865e2b2eb73fe63268e6c4dfeec451ba86b1eff14c07caa321e3c30f67d"
+      ]
+    ],
+    "training": "254c7ab325f92916120865f396e106c586144f6dc3b17b37b6acb4d73a85e396"
+  },
+  "J-ZL-A-albertanus-96-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -1302.747675673381,
+          3.940820565232124,
+          "04bccb58158b84d8096be4a56ef8131ab5348db95c0cab436d890e0c24d6906f"
+        ],
+        [
+          -1292.360750057411,
+          3.956732152127054,
+          "c069a7be9e787e7f29070a90f22b39c5d5ec998ed48cfbc017f013b021040435"
+        ],
+        [
+          -1302.150031971543,
+          3.9180515489002663,
+          "8d9f00c01231534d2268b99023bc0c96d58928f0fa9834eecf8e9d5592bda5e8"
+        ]
+      ],
+      "training": "478f4163a7072279d2b3aeb0026b846819b54405ed3554b9da7bcbf45ee81e75"
+    },
+    "noisy_scores": {
+      "bits": 7.377541692042695,
+      "calls": 0,
+      "fifths": 414,
+      "gain": -0.30072007668245426,
+      "key_hash": "c069a7be9e787e7f29070a90f22b39c5d5ec998ed48cfbc017f013b021040435",
+      "missed_fifths": 2,
+      "missing": 2,
+      "nfit": 991,
+      "pred": "3678f594279844b0a80da3566e2bb3b1aed874a1f293ee9a971ce33f15b1291f",
+      "test": "6115a4525acfed995ba786cb48046420eabca253916fc0ef4cb67ada94f173b6",
+      "top": 57,
+      "total": 1521,
+      "train5": 318,
+      "types": 112
+    },
+    "proof": {
+      "cap": 1522,
+      "edges": 1997,
+      "entries": 113,
+      "feasible": 1521,
+      "graph": "86fc8a50ce0d90f391dc773781a1bc4866beaeafe9279c143a9b8a1ca3c5ed79",
+      "true_cut": 1499
+    },
+    "starts": [
+      [
+        -1048.028061168994,
+        3.1623158494249726,
+        "9cc7d4532b641de0510248e71ea76b07f0fea4d27c5aa989c9c69e6ef93dbe85"
+      ],
+      [
+        -1139.298100460654,
+        3.4957526443075713,
+        "c3ecadd890ac75e9fb5b86dd6c4f66d081d79634a85955b3551a46faab467b90"
+      ],
+      [
+        -1125.390917666025,
+        3.4231375899782783,
+        "a0ab3244643aa45390b64c2c13e17b77df896ff1fef7cafde3b152162b73649a"
+      ]
+    ],
+    "training": "7c073ff95d5734da5e6000672b5c629d0037490e191a4c2a54d64d189534fd41"
+  },
+  "J-ZL-A-dante-96-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 2,
+      "starts": [
+        [
+          -1343.49133910892,
+          4.1171218062788215,
+          "70ba0cbaf05acda0e0368bd9d9c000fe6a032f6e993ef42de7fc239c5ee4fe13"
+        ],
+        [
+          -1394.410197798999,
+          4.225252547882697,
+          "1dcb412fe941c6fb972401d88853889babfc36eed03174c8ac038e469cd188f0"
+        ],
+        [
+          -1313.813219468501,
+          3.882179711520695,
+          "a470074878ef43f20f730e19870315cca8f22695fc0fac1629de987dd759d5f5"
+        ]
+      ],
+      "training": "c6639f59268c8ca5b3ae4f26820b08e6a6ba9965ead06f19ac5202d921ae8ffe"
+    },
+    "noisy_scores": {
+      "bits": 7.419818171502455,
+      "calls": 0,
+      "fifths": 414,
+      "gain": 0.09275318943647015,
+      "key_hash": "a470074878ef43f20f730e19870315cca8f22695fc0fac1629de987dd759d5f5",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 991,
+      "pred": "9185943f81db6d03eb1b70b79f1775d9b6cb428e353f1d5af2d16a46f7835770",
+      "test": "d71ac2476a515ba5030c76d25df93f0bf5882c7bc132d7eb85d80a46ff46f28d",
+      "top": 57,
+      "total": 1521,
+      "train5": 318,
+      "types": 112
+    },
+    "proof": {
+      "cap": 1502,
+      "edges": 1997,
+      "entries": 112,
+      "feasible": 1495,
+      "graph": "36666e1f4479368979fb1de2045e45a667099bea2e7fe8b4614f20a2dfec0eda",
+      "true_cut": 1473
+    },
+    "starts": [
+      [
+        -1007.621619714058,
+        3.092601809054672,
+        "b75d60c13430287efef60001db5271d5c21dc8db4fa1016bdc65158d97ee9cd8"
+      ],
+      [
+        -1175.028355840536,
+        3.526530255247259,
+        "bd9dd724832a7b710b77c8db7189eefd27f23b5aeaf9fc922577053325e6ec44"
+      ],
+      [
+        -1041.952574317999,
+        3.204768699213113,
+        "51298df32abd737d58193e8460a806b4aa1615cb36e86caaac0babab009923fe"
+      ]
+    ],
+    "training": "7acf18ddb6400b1db3e5ec1fb6610c67eb130ba799b5f032a0afb9f2f49e4ee4"
+  },
+  "J-ZL-A-graf-96-0-profile": {
+    "chosen": 1,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -1296.442147759518,
+          3.8212013050111957,
+          "f72c5b41e2edbd4cb74db10ea7ca2062492e8fb698afc2d4a8309203ef6010ca"
+        ],
+        [
+          -1287.776262081395,
+          3.937771629038,
+          "062d00e92816955cafc9aa45f5d739164b47940f689c81cf8b9887341d027486"
+        ],
+        [
+          -1360.256079507321,
+          4.1190590150060995,
+          "64ae3292f6c955895955a8f7fd3d8e17298f54bc971107eb9bc1633bf4e73585"
+        ]
+      ],
+      "training": "d279ddf41e6bf8342e903b2ea58d2626f3c9154a6c407926b4843f36491722af"
+    },
+    "noisy_scores": {
+      "bits": 8.09643516861067,
+      "calls": 0,
+      "fifths": 414,
+      "gain": -0.24548354279466356,
+      "key_hash": "062d00e92816955cafc9aa45f5d739164b47940f689c81cf8b9887341d027486",
+      "missed_fifths": 1,
+      "missing": 6,
+      "nfit": 991,
+      "pred": "812201b87e81e15dee350db3255ddddb833acdf305dd1540397558ba36aed0c4",
+      "test": "2a807287c1d69ebd98c04c46210c23c15b0776239d49ea43b60ad0c375e5ab29",
+      "top": 57,
+      "total": 1521,
+      "train5": 318,
+      "types": 112
+    },
+    "proof": {
+      "cap": 1483,
+      "edges": 1997,
+      "entries": 113,
+      "feasible": 1481,
+      "graph": "840d5b2bf25998d23426092f3d06c205b2a44844e357dcbf55d27add6ffff434",
+      "true_cut": 1450
+    },
+    "starts": [
+      [
+        -1166.727598506064,
+        3.53094080206572,
+        "ea44dce0975084299c2449e8b0cf83efe5dcc4195b18ef60bc31af3e7795d395"
+      ],
+      [
+        -1133.038758632983,
+        3.496102664221307,
+        "ddfd46b6596ba58fe0d6317c53752877c7c5a5c62facd36e5a44606d8a1ca373"
+      ],
+      [
+        -1258.040567649494,
+        3.7957510059004904,
+        "cb067ddb8594f37a9f158d2c5262905de8d856eb9ef5f700d7fc92c2fc7cdbac"
+      ]
+    ],
+    "training": "a96d6a1b54b492f30968a450303a3e851b2b3da65c2cd306eb510c536259396b"
+  },
+  "J-ZL-A-petrarca-96-0-profile": {
+    "chosen": 1,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -1310.618222583167,
+          4.008152399965321,
+          "1f605f4df9d47fde7fbd5123a3b07df0186d8d96e9c7c220c09bcf2765c3a6b7"
+        ],
+        [
+          -1329.193561890114,
+          3.987431882289628,
+          "d9c5e8c49a3f6731fd9c5fd497965e96af0302072c84b96186b633e7ef020d99"
+        ],
+        [
+          -1337.246464318271,
+          4.056654482201304,
+          "773690346bd62d4d21586950b2267ea5a9d4a7e41b8cc3f9675e60f650fd4272"
+        ]
+      ],
+      "training": "1cd5c104dd3560e1178278e25d7b996735b1232b9fe60db93509c2d8a56105a3"
+    },
+    "noisy_scores": {
+      "bits": 8.035413354923184,
+      "calls": 0,
+      "fifths": 414,
+      "gain": -0.36440020485598534,
+      "key_hash": "1f605f4df9d47fde7fbd5123a3b07df0186d8d96e9c7c220c09bcf2765c3a6b7",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 991,
+      "pred": "1266e4679987850e1a19ae495bdaf21361b7511a06e41a275ad93129fe1f5806",
+      "test": "2762c1a989a67f8b937fd334bb408bead6741a7479d8ef0727c120fe1f58ce58",
+      "top": 57,
+      "total": 1521,
+      "train5": 318,
+      "types": 112
+    },
+    "proof": {
+      "cap": 1541,
+      "edges": 1997,
+      "entries": 112,
+      "feasible": 1540,
+      "graph": "4ebaacd0cc96bc44a51f7f8b80d2035b23888215ea31e17a2a538bdcf30326bd",
+      "true_cut": 1530
+    },
+    "starts": [
+      [
+        -1109.63217332167,
+        3.393896870425816,
+        "3c8046b0f8f696e7dfafb1511649c2070ae149daff51f22028f5ce540bd2b41c"
+      ],
+      [
+        -1109.148805816756,
+        3.415343360036682,
+        "f3258d7311a782de794009ef39926b59314b35b40354512f74e0535df2b07760"
+      ],
+      [
+        -1190.059694654619,
+        3.639166547843423,
+        "4c1568ba1a3b85223249d582fc8179e2a5ba92f62eff60fc0db9357618b4c98a"
+      ]
+    ],
+    "training": "c72fe82b6698305f628f9f03585e2c092d3a9e675d956219764963ef48877fe0"
+  },
+  "J-ZL-B-albertanus-96-0-profile": {
+    "chosen": 1,
+    "decoy": {
+      "chosen": 2,
+      "starts": [
+        [
+          -13872.77828733414,
+          5.514154524828599,
+          "29b1581521a3754416dac8e5f564cb5cc4b474600bc45ac121b83f2a8957884b"
+        ],
+        [
+          -13953.88784477164,
+          5.429883865880922,
+          "a2085563f7831d66daba0c88ca4a1c758f275908ff9bea6bbf7696b2dc864c85"
+        ],
+        [
+          -13515.76802977432,
+          5.356188673074933,
+          "ae79a6e9d6da95e8e50180a826552113d099fed504d2800fd3852498f80808af"
+        ]
+      ],
+      "training": "d892cbfa264bad4dae22e07f5919760957dc1c2a728fda628fe56c49f3369875"
+    },
+    "noisy_scores": {
+      "bits": 6.837762418513516,
+      "calls": 0,
+      "fifths": 1205,
+      "gain": -0.056129045750368256,
+      "key_hash": "ae79a6e9d6da95e8e50180a826552113d099fed504d2800fd3852498f80808af",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 4721,
+      "pred": "ca3f4b68a4996b5f9cd3080daa0a978ec381f9289fc225f0c97ade23e72bf8d3",
+      "test": "447da787f42308166010eeb1dd4ada530d65935430b8ea16a5de2755c2fa300d",
+      "top": 591,
+      "total": 2459,
+      "train5": 2380,
+      "types": 138
+    },
+    "proof": {
+      "cap": 4597,
+      "edges": 6259,
+      "entries": 138,
+      "feasible": 4597,
+      "graph": "68a039717606c4c0974c49447f1ea21857d309ed4955e765b6779f18a034e8bb",
+      "true_cut": 4585
+    },
+    "starts": [
+      [
+        -11025.66071413693,
+        4.485184183627982,
+        "a63baeba0f51183d675974794559ea954340081a43aa41f74166cd349c12ed4f"
+      ],
+      [
+        -6315.875368488411,
+        2.6121066688429746,
+        "87c6d376d2b548470c5c96800582c5befacd8b7926215a85a33a1191f420df2a"
+      ],
+      [
+        -12651.68329678135,
+        4.9020677131523875,
+        "6d27b1edd4ef19d0c26a9cf9a47d0bcc972bbe9b4d194fdb62821a788a936c92"
+      ]
+    ],
+    "training": "aa9ad4920cbadea9334be15a9b6179450d55fcd0d30d2166e247b6a9414972ef"
+  },
+  "J-ZL-B-dante-96-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -13953.63476093625,
+          5.461141604355667,
+          "2d43b77c9ef4847c7846b37a089671df943dc6e9a02e51bf5576b4a2166570a9"
+        ],
+        [
+          -13701.49043714931,
+          5.4463260124435555,
+          "a4bc414ed87de96dbbdbadd2eedea7e00252c099ce2f9d9f99081a8fadbeb169"
+        ],
+        [
+          -13772.91884151277,
+          5.451452130202337,
+          "721a4c8527809e9726b26a2b884769fd5a2cdadc57eca3e2cd31b25965f68377"
+        ]
+      ],
+      "training": "9325da11705ef01a70e7fa72473e43bc0c105ef742abd0e2b1f48b8f524407d0"
+    },
+    "noisy_scores": {
+      "bits": 6.62644212913183,
+      "calls": 0,
+      "fifths": 1205,
+      "gain": 0.18069191985714372,
+      "key_hash": "a4bc414ed87de96dbbdbadd2eedea7e00252c099ce2f9d9f99081a8fadbeb169",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 4721,
+      "pred": "c8a100468e780ed959c418421541b545b0e9c072ca0311761d3d8852a30a275b",
+      "test": "c2fa9519915689eb38943a9a721c1045ba80124e98208c56519c7584f201b6b5",
+      "top": 627,
+      "total": 2459,
+      "train5": 2380,
+      "types": 137
+    },
+    "proof": {
+      "cap": 4668,
+      "edges": 6259,
+      "entries": 137,
+      "feasible": 4662,
+      "graph": "2b2334352d2dba6ae8f772bd75526f7cfab4538593c3fad8c443d2995d9477be",
+      "true_cut": 4519
+    },
+    "starts": [
+      [
+        -6182.46687658293,
+        2.5443144184349906,
+        "aee849626e7f97f1e4c3ba18c9f3a20f1ebdc66e8b85945977eeaee278ac7772"
+      ],
+      [
+        -6182.976139358626,
+        2.545027989915333,
+        "286235eaede8e70a89c2b5187c311b49f4eed1fafff7546b70ac17006ee97dc1"
+      ],
+      [
+        -8540.404718594176,
+        3.4974320760790203,
+        "68ce928c60b1f8ec6c45eb9342755d299cad86ae977e97085e0334e2a1109c52"
+      ]
+    ],
+    "training": "ec15a67e9bea7b20da8e3ce02a3db9979e4094691809321221682cb7bc46753c"
+  },
+  "J-ZL-B-graf-96-0-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -14354.45970964685,
+          5.640799082354951,
+          "1d3c3b45302ba47d1d0c4795f9f38f5112e299ecfb534995b367a592e275a48e"
+        ],
+        [
+          -14480.19906969581,
+          5.612362999923257,
+          "1a58c3fa55c586141b8eba92c17e81e8154b7b54f3b7a3749b2a7ce1a65ceb14"
+        ],
+        [
+          -14540.42778903343,
+          5.735462731135297,
+          "942ab074c066cd9bf7c2e4b1a999b67f4936ea11c779ce9618f6ad61e1431ebd"
+        ]
+      ],
+      "training": "d99b2d27de5061dada2292ce1893341e84fdfc63b22bae158fe9c16284f73fb9"
+    },
+    "noisy_scores": {
+      "bits": 7.0579695503432225,
+      "calls": 0,
+      "fifths": 1205,
+      "gain": -0.1591892147057088,
+      "key_hash": "1d3c3b45302ba47d1d0c4795f9f38f5112e299ecfb534995b367a592e275a48e",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 4721,
+      "pred": "0f6159f4f85c8cdd1ac2cf1f1262cae80cb11250b9b8d1dcb6a5d075898c7302",
+      "test": "0a315cacefb1a7802a008fd2dce4749c5545257ed0e4548570a38a71e524d819",
+      "top": 526,
+      "total": 2459,
+      "train5": 2380,
+      "types": 139
+    },
+    "proof": {
+      "cap": 4649,
+      "edges": 6259,
+      "entries": 139,
+      "feasible": 4648,
+      "graph": "be9ab870a84fea1c5a924fe94013bfc55df2ad4eae602daa32db784e7190c2c0",
+      "true_cut": 4634
+    },
+    "starts": [
+      [
+        -12106.07484605558,
+        4.577040808583699,
+        "25b0020e9963634930f372cdfd7635e5e4034a2d9774a26570b41bfa5405d9ad"
+      ],
+      [
+        -12793.38159813999,
+        4.9775582388286015,
+        "6c7c6bfad02767a023f8e2db39d7d9d3c754e651aac053a9d54c826e8ee9732c"
+      ],
+      [
+        -10905.55521148908,
+        4.439282739882159,
+        "42eb16c3831c0bbaec97c3f6b201dbfd12f5894cdb0c19e78cca9a2b80b0ce7a"
+      ]
+    ],
+    "training": "00b2faf99c2440c6b5b4bc533ca067469520bf4d35b36d03fd7bbe818a424004"
+  },
+  "J-ZL-B-petrarca-96-0-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 2,
+      "starts": [
+        [
+          -13985.18271970208,
+          5.314462753003404,
+          "a38724b156f4c1389f24adba7e8e286c2825a4fb10cc12e9538183b066b7c34a"
+        ],
+        [
+          -13668.69996626331,
+          5.369631902353237,
+          "d2a32c9df14364817718721dc95a722af5f188379237fa47e6522a985dbe0c83"
+        ],
+        [
+          -13660.49190536023,
+          5.262838864865749,
+          "84f084c3833b50b923bbaf7a09f5813888df1b9a6763cb21144da9b7b8f80a38"
+        ]
+      ],
+      "training": "00a9a4b46aa581a814db3ab71e2b0d094fb18ac777e2986698fccbbdde7beeaf"
+    },
+    "noisy_scores": {
+      "bits": 6.2963069752771235,
+      "calls": 0,
+      "fifths": 1205,
+      "gain": 0.19722852719497297,
+      "key_hash": "84f084c3833b50b923bbaf7a09f5813888df1b9a6763cb21144da9b7b8f80a38",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 4721,
+      "pred": "6db014e8991029b2c4b4a805b0b14265d732606718f4feae73fa64c272d9a0b8",
+      "test": "a55cc8cfc8bae8f7e1d76058f9cca3e5d0b21145393deba21b8f6f52c441f505",
+      "top": 632,
+      "total": 2459,
+      "train5": 2380,
+      "types": 138
+    },
+    "proof": {
+      "cap": 4699,
+      "edges": 6259,
+      "entries": 138,
+      "feasible": 4699,
+      "graph": "333c85ef67d119c9583fee2fb15279cf5ef2f94bb1055b062f7023739e99acb5",
+      "true_cut": 4684
+    },
+    "starts": [
+      [
+        -11943.7811098564,
+        4.7147100494976915,
+        "600df6363076d1bf82fe127ca623023717d18c3ef6f2cc8513d850ad85ffb2b5"
+      ],
+      [
+        -13117.51178501718,
+        5.056452151127708,
+        "1c7feff2f085fce16f88f708387339d8f910c18e2264b6e5855e314e8e118b0c"
+      ],
+      [
+        -11360.28882684841,
+        4.496285559183785,
+        "788d556e0921dbf38da623e6463cb38d45d6651cd892a3d9d7f2547171a0455e"
+      ]
+    ],
+    "training": "8564e5f3f4d4103324cfb391a4887f615d771f53010182c1956a6a4b7c6e3391"
+  },
+  "R-IT-A-albertanus-32-0-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -2674.528248991391,
+          5.2155201998206655,
+          "03321f23a04e6fcf055f25f9afb90e1ded8407ef1d2f5325578000627703515f"
+        ],
+        [
+          -2689.485359591928,
+          5.04970276277481,
+          "3dc2a30bc02b19ad64dca2d1189b03b8975cd3fbce056fe00d4e6301252e85de"
+        ],
+        [
+          -2693.743920481862,
+          5.074134275818071,
+          "735cb10d951ee9ced9685c3c9f662bc4fa9ebec8333e7f266704e6057d10aa88"
+        ]
+      ],
+      "training": "4d67f7351a2cc122eff6645f099c06062b93297fddfa6872be7620d49f18b0b8"
+    },
+    "noisy_scores": {
+      "bits": 6.383090764739363,
+      "calls": 0,
+      "fifths": 491,
+      "gain": 0.08523520755746627,
+      "key_hash": "03321f23a04e6fcf055f25f9afb90e1ded8407ef1d2f5325578000627703515f",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 667,
+      "pred": "121859175e8ed474e74b8e140e81b3b75a8c6fd382aa2340c4e455fd3a461144",
+      "test": "d39abd1ac84efb6e14b1af79c1befcf87e98f1677b76f44497c1d09fc78ee48e",
+      "top": 78,
+      "total": 847,
+      "train5": 476,
+      "types": 30
+    },
+    "proof": {
+      "cap": 1012,
+      "edges": 1339,
+      "entries": 30,
+      "feasible": 1012,
+      "graph": "e2f86a89a29459c7ca9e55040ad0101c61da8e0e417a3a3c975662a67a3e3651",
+      "true_cut": 1012
+    },
+    "starts": [
+      [
+        -2533.745080165048,
+        4.875222363091749,
+        "c88f5c4a0f836cece03b0ff3726a3dde3ca59cff6038ed5d2444bdd2e43f996c"
+      ],
+      [
+        -2450.424262138019,
+        4.848750981791266,
+        "bf46ecfe5c16e4a3ece202c51aa1a848d70b261ece5ce38dbd202e80b53fc057"
+      ],
+      [
+        -2406.949440741215,
+        4.691485731540336,
+        "bc43a2da1951e0a04e4c38d7ff4be423da12e3d0f19ff537b130975df1a504e4"
+      ]
+    ],
+    "training": "406b596aa94cafcbc9e62536bc1304774c6fd0cbedfa396617a154f25aad4f9b"
+  },
+  "R-IT-A-albertanus-32-1-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -2493.260739642799,
+          4.922880992614504,
+          "35f0dbac197a0fd0382e7465206b252e3c0e87a6fe896565b9cfebed866a3a22"
+        ],
+        [
+          -2508.844472673265,
+          4.913058693970329,
+          "269360e66441bfa4b19ae275c3a9595c959a8863e2c650ac56870a2319a94525"
+        ],
+        [
+          -2536.604508648867,
+          4.912701473210071,
+          "7e0c8f356abdb1ca3cbff97cf2054df6d8f4cd99edcebd11ff6f9d93c6ee3c35"
+        ]
+      ],
+      "training": "f4df4ee8bb01e56d530ca4f719c33b05b44bae413bfcb1e60a233abe9aaf4811"
+    },
+    "noisy_scores": {
+      "bits": 6.730723062805234,
+      "calls": 0,
+      "fifths": 474,
+      "gain": 0.01129283284586613,
+      "key_hash": "35f0dbac197a0fd0382e7465206b252e3c0e87a6fe896565b9cfebed866a3a22",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 646,
+      "pred": "7e11ce7a77e84a065b730e76e635da143231d8136c26eeec4c7a66c7195f16be",
+      "test": "d4ff3616032204cd8d3e49e14f5bd13dd4f1c11f221e8373b1e5028f1b5d30ee",
+      "top": 75,
+      "total": 820,
+      "train5": 464,
+      "types": 30
+    },
+    "proof": {
+      "cap": 982,
+      "edges": 1309,
+      "entries": 30,
+      "feasible": 982,
+      "graph": "af07cb0d297d9fdfa0449382bbb0d727bd5bcb0ab6f24b0272b047b8ac3ccaea",
+      "true_cut": 982
+    },
+    "starts": [
+      [
+        -2479.037074888982,
+        4.941098763635911,
+        "171dec4af62144f5d8c5f8f2dddcbcac083916a72e6783ec1580ce6ad02f0df9"
+      ],
+      [
+        -2501.447314628879,
+        4.928302787651011,
+        "96e8b761c40925b2d8e9607f12bead5b7637bd60cb6e9693c4d4b173a7283697"
+      ],
+      [
+        -2475.444924199454,
+        5.019843233101202,
+        "f4a62a954ee37149f6800c48d8aaf372ec8cae80da257a8c992b43a267ecf4a2"
+      ]
+    ],
+    "training": "c57a23d96275aef727d2353b154f1c5f085aa3aa94208c3e68e1f77c02a4da5d"
+  },
+  "R-IT-A-dante-32-0-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -2744.634289197772,
+          5.31291555748282,
+          "1048f5d59c0ae4208ff1b275704e87f06c120e739984686835bab7bd406165f7"
+        ],
+        [
+          -2636.953990942732,
+          5.102384606391943,
+          "1affabbe618867d7fc4ef1e25c01c4dfe2726ac900661261b6b9ec8fb76956d9"
+        ],
+        [
+          -2670.313467871485,
+          5.107066649411406,
+          "a20fff0677e2fa861333cc0c0eb088a5ec0c6c2c53806fb2366870ebe24dfee0"
+        ]
+      ],
+      "training": "bee63369c58566b5a0c30f0f859e53ffc480f2c5b320ae772c7c1d9e54ff0625"
+    },
+    "noisy_scores": {
+      "bits": 6.738312181821302,
+      "calls": 0,
+      "fifths": 491,
+      "gain": -0.22726845913500338,
+      "key_hash": "1affabbe618867d7fc4ef1e25c01c4dfe2726ac900661261b6b9ec8fb76956d9",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 667,
+      "pred": "b4d7f7acd1f03040690863cdd23b1b5270489c71f7488279b4448546db46c5b1",
+      "test": "9ab46d0b1dd9cf2f63b89b9ab424dbc00fbaab09a92cfb574c49a3ba37aec6a7",
+      "top": 85,
+      "total": 847,
+      "train5": 476,
+      "types": 30
+    },
+    "proof": {
+      "cap": 1016,
+      "edges": 1339,
+      "entries": 30,
+      "feasible": 1015,
+      "graph": "34fffc89ab815584ec42e669e6abe356fac05d7cd5e94ce55abbb3fd2a06a1ed",
+      "true_cut": 973
+    },
+    "starts": [
+      [
+        -2376.995162945475,
+        4.84123372580963,
+        "ea941aca23478a2bed57a8818f5a0e0e0d97e010fd7ed2581fd34333c0ad7393"
+      ],
+      [
+        -2385.261749330839,
+        4.842788975874978,
+        "1080aea28a666ca4a0adf3481b0d27c1be999545e8f450e294ba3112da0db8a3"
+      ],
+      [
+        -2292.823732173832,
+        4.588668264498833,
+        "6714c3007b0f357a49f591605617ace1cd77aa057964a58274619edbad40d93a"
+      ]
+    ],
+    "training": "419ce48a21c696900bd7b6989d51c3e71c9b9bd5ddfd6ee21d83c536eea6d942"
+  },
+  "R-IT-A-dante-32-1-profile": {
+    "chosen": 1,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -2534.072644473274,
+          4.912695173024609,
+          "3c2bf34735e6b2f914fffa458aa71d3daa6afcd9a45fe3df2667ec3dfca0d2ec"
+        ],
+        [
+          -2565.696240991106,
+          5.0238487170688035,
+          "f2d6f7e9c1285d8f3b4305150fc4946644bf517ace9d30a9fa532d15d2de5301"
+        ],
+        [
+          -2595.694775220335,
+          5.246927428349753,
+          "853b13afb43272b8a4e99b6192a787f2a2b15603394dd99ebfaff31e52f67d58"
+        ]
+      ],
+      "training": "f63bd3c74aab80e52274ba04afc22356b32afb88cb4b6a22748ae1e2bca53f96"
+    },
+    "noisy_scores": {
+      "bits": 6.336585134582178,
+      "calls": 0,
+      "fifths": 474,
+      "gain": 0.34509878609612343,
+      "key_hash": "3c2bf34735e6b2f914fffa458aa71d3daa6afcd9a45fe3df2667ec3dfca0d2ec",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 646,
+      "pred": "3d94a30ef71bf5832a74c6efc660b95d9c544053e411d56027f007343d94b456",
+      "test": "2c1ebc642eef3642b0058cac15d7d3cdbe325b1153216efe1da491b1dbb3ad0a",
+      "top": 84,
+      "total": 820,
+      "train5": 464,
+      "types": 30
+    },
+    "proof": {
+      "cap": 1001,
+      "edges": 1309,
+      "entries": 30,
+      "feasible": 1000,
+      "graph": "71cbddd4f25277e524b47837098d8d6659c64da724375544605b259c76ce77e0",
+      "true_cut": 956
+    },
+    "starts": [
+      [
+        -2579.480417408712,
+        5.005403694588296,
+        "3315546efc05628d75463f2e8f639a99fac9a62b798e7019f2fa3315921a3b11"
+      ],
+      [
+        -2547.33086301191,
+        4.965097956605287,
+        "f12791c509765f6fdd496a67c7554deeaf8aeae1c0352821eb5cb9197bd16dac"
+      ],
+      [
+        -2637.464076766676,
+        5.116202313510898,
+        "45a994fdcb476c3cebdf13fd85c6ad6941258d4c3578bdc5e652bd69d6850c06"
+      ]
+    ],
+    "training": "209d5cd6b44fc8f4cbd2a8009307c335a0f7cb1eeaa6061d2f2eff129208c861"
+  },
+  "R-IT-A-graf-32-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -2571.706798674207,
+          5.0980636163789566,
+          "83c8d0637e9659c8313be691ba1f0fa1d7535f2a5d90e6569aac8da554b1be78"
+        ],
+        [
+          -2477.507856398478,
+          4.989312129705233,
+          "a510ded1d1063f7c6dd39b6728f3a8404f6969495c52de28c6de26c1ec799293"
+        ],
+        [
+          -2529.512707214419,
+          5.094668372383739,
+          "a6412d9b3a6d18540754a64dd1e48640b4c3b971d09ec05f770749fbf7644f4d"
+        ]
+      ],
+      "training": "1e28755b26af0856b99064aa6118410c4ec934abf9ec6971291918d21c230460"
+    },
+    "noisy_scores": {
+      "bits": 6.4590876040787535,
+      "calls": 0,
+      "fifths": 464,
+      "gain": 0.2786922333368649,
+      "key_hash": "a510ded1d1063f7c6dd39b6728f3a8404f6969495c52de28c6de26c1ec799293",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 635,
+      "pred": "9190a923e38c2849a3a3abe4ff3bcb70c8fdb3e66081852a73ea0231250959e6",
+      "test": "c9ebd5d2cee49025718292adb9dc0d27a90fc142f46614c328b39f6f9c452c51",
+      "top": 38,
+      "total": 798,
+      "train5": 458,
+      "types": 31
+    },
+    "proof": {
+      "cap": 967,
+      "edges": 1290,
+      "entries": 31,
+      "feasible": 967,
+      "graph": "6867b902e23767904242cf4fe0f1c8b3dc2f9d66ce9d76c18a79351b5de32aca",
+      "true_cut": 942
+    },
+    "starts": [
+      [
+        -1401.89352466933,
+        2.966091600835639,
+        "52e28c48068eaffa06d3ab64b5c46be46f4f141be39c7f4d34cfab9281eeab05"
+      ],
+      [
+        -1401.89352466933,
+        2.966091600835639,
+        "52e28c48068eaffa06d3ab64b5c46be46f4f141be39c7f4d34cfab9281eeab05"
+      ],
+      [
+        -1401.89352466933,
+        2.966091600835639,
+        "52e28c48068eaffa06d3ab64b5c46be46f4f141be39c7f4d34cfab9281eeab05"
+      ]
+    ],
+    "training": "371400b51525a230eec4f000f7c850565a64594f957d926f140a732f93dc0482"
+  },
+  "R-IT-A-graf-32-1-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -2505.126907559061,
+          5.173294023703167,
+          "ee5f0d0e3bc47e49bc9a2b9f119dcf5f834bb3c4655ba9a6b0d38e507483e7b5"
+        ],
+        [
+          -2499.504943535067,
+          4.935814647758524,
+          "cc2115a1ac6edc9e2a69b55c22128a6d849d034f4dce853f15e1de2f19907e2d"
+        ],
+        [
+          -2552.426577538698,
+          5.258602663874626,
+          "580f7ac03f9884d4e3517509d750660f4190889a90c9e3e9cb1ad8eb7975173c"
+        ]
+      ],
+      "training": "b3e649e81abc111d834418d0792951b2fd7bd653f790d459feb9e068eac3a765"
+    },
+    "noisy_scores": {
+      "bits": 6.584015903751845,
+      "calls": 0,
+      "fifths": 453,
+      "gain": -0.18661665117109028,
+      "key_hash": "cc2115a1ac6edc9e2a69b55c22128a6d849d034f4dce853f15e1de2f19907e2d",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 619,
+      "pred": "89b652b77cabf6aed88a71b20593e4aa5e0d5c8b28049c864f0021b8127bde0f",
+      "test": "e9d276b04152ed263d0334640814d8f4959950adecf4dd66920d11891e64d542",
+      "top": 39,
+      "total": 781,
+      "train5": 453,
+      "types": 31
+    },
+    "proof": {
+      "cap": 951,
+      "edges": 1265,
+      "entries": 31,
+      "feasible": 951,
+      "graph": "07fc14875f983c3885a6fd732dea3677b8692759e32e525e794faffbf01f953c",
+      "true_cut": 923
+    },
+    "starts": [
+      [
+        -1364.40440540259,
+        2.9271451992089728,
+        "c825db1afe9b268f53f15e3424d7b93f520961ca228b61a911ba83cbb17bc292"
+      ],
+      [
+        -2204.18177379628,
+        4.495186351650861,
+        "78358e4e1f576ac52d3451e323cd2fff71d5f28d1d178bca99f8f401cf023ed3"
+      ],
+      [
+        -2193.342687941176,
+        4.572109765728841,
+        "4613405c7874b02926612eb981f90010d94f5fe1d85233f91e648a584f915b26"
+      ]
+    ],
+    "training": "e9af81f58176f2fa3faf3655edd250d89831dcb6a23d6dea6b884d008b2b7509"
+  },
+  "R-IT-A-petrarca-32-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -2512.562291704789,
+          4.9784399332340366,
+          "11bfb030a6955ed8eb27abce53ae8e52a9d57d5e8d4c662d3dc31697c55616b9"
+        ],
+        [
+          -2487.910314252345,
+          5.019145955384493,
+          "8bbfa75d8893fca497d4a64ace424c9addc8439c1a2d6812a7765d0e26c66b23"
+        ],
+        [
+          -2492.971734693223,
+          5.000230586859825,
+          "d6823248a667ea4569a84a103b39fe79d9d741838d91eb5754c55c883ef0e333"
+        ]
+      ],
+      "training": "da4a882da1afe4236164c6a3cb0eabd7b685958be74aba14c88407770665b06e"
+    },
+    "noisy_scores": {
+      "bits": 6.93453124685791,
+      "calls": 0,
+      "fifths": 464,
+      "gain": -0.34376858695538637,
+      "key_hash": "8bbfa75d8893fca497d4a64ace424c9addc8439c1a2d6812a7765d0e26c66b23",
+      "missed_fifths": 5,
+      "missing": 2,
+      "nfit": 635,
+      "pred": "d7d98aece39bcad8cdcd60fcd1e22a8912c33167ad5d8d66f38835b2e8c45336",
+      "test": "8a74cf29a9a1fd1bb7d8b4f90ae2df40d43c40b03c45e2ffafda405fbb904aae",
+      "top": 39,
+      "total": 798,
+      "train5": 458,
+      "types": 30
+    },
+    "proof": {
+      "cap": 948,
+      "edges": 1290,
+      "entries": 31,
+      "feasible": 948,
+      "graph": "af7598cd8711c1c7a5c217da0d269cdd0b5ec2fd26a530611175159e1bdb8942",
+      "true_cut": 945
+    },
+    "starts": [
+      [
+        -1398.939190057528,
+        2.974388289331653,
+        "cd85b251ce02cdc4a5e78b4da7dc8923119f9ee99cd1e8f430818d33f505c574"
+      ],
+      [
+        -2268.240240360684,
+        4.504431084026155,
+        "e5aad2f455de6d268225bb0bfaeaa48021de67a518c8523b5a3f621bbfac06e3"
+      ],
+      [
+        -2226.849289131022,
+        4.452663207655685,
+        "03b128c382145f2a13ea731817a7d07fdbc6c0a1d6e84d44bcbda21a78c686a7"
+      ]
+    ],
+    "training": "be69169259b6c86fc84dc79f720d7327d780f71a93fb98ad8c4d7774af81d03c"
+  },
+  "R-IT-A-petrarca-32-1-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 2,
+      "starts": [
+        [
+          -2491.581191934864,
+          4.986676197536043,
+          "aa81cb0f9c5fba275494306906184cfd57d32afaf372555b2ee79f7332a15ee3"
+        ],
+        [
+          -2578.432380579514,
+          5.107289286836093,
+          "254e2156a6c2156e46601c8070ead44c738240f09e5fcbc8f01bb36c1a93daf4"
+        ],
+        [
+          -2477.479198840147,
+          5.00310905401083,
+          "7e4700ffd06689ea33e7d3dc0be54f9574aa5a69f8e611633261d40d4ee1ecd1"
+        ]
+      ],
+      "training": "cbd4c4a85bba3076007978e2e23ded234cfb57f238f3e4e91f03f8d10d14c389"
+    },
+    "noisy_scores": {
+      "bits": 6.608476140268844,
+      "calls": 0,
+      "fifths": 453,
+      "gain": 0.00822612921800836,
+      "key_hash": "7e4700ffd06689ea33e7d3dc0be54f9574aa5a69f8e611633261d40d4ee1ecd1",
+      "missed_fifths": 5,
+      "missing": 2,
+      "nfit": 619,
+      "pred": "5211c21bd2a681c3042a76d497e80e0942506306443db64fd78b30233833b376",
+      "test": "ae0b87ca03a1c99f49f0522eb4b83619659a0a4b2c828ee7643bf6988487be1d",
+      "top": 31,
+      "total": 781,
+      "train5": 453,
+      "types": 30
+    },
+    "proof": {
+      "cap": 938,
+      "edges": 1265,
+      "entries": 31,
+      "feasible": 938,
+      "graph": "7a5fc15917b228e808f087afc90c6fb11189c79b9dc8c1047269d95bb0d696c2",
+      "true_cut": 935
+    },
+    "starts": [
+      [
+        -1347.023000430458,
+        2.8986300388846047,
+        "23da099a3343ab516aced48aed5216090d735184b98d45ca8178ccb4f00d4b9a"
+      ],
+      [
+        -2315.635934093545,
+        4.701087580446902,
+        "f37f5fcc3891c434791b6dc722d3a5f116c67b6df35fa1585ab8593325b53c18"
+      ],
+      [
+        -2188.284867719673,
+        4.455823072715442,
+        "79e7232f695452ee842bab392c0eb7a09cb77cd46e0730c7bd97fd787565dde3"
+      ]
+    ],
+    "training": "35db584ce2a6fef06e992085defacfb91ef0e79743c624b126b501ba70e9f565"
+  },
+  "R-IT-B-albertanus-32-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -19855.75604915088,
+          5.644328411566331,
+          "3efb8f08f82a5af8349f785d33d97f6c8599bc32896c9cf3baebe8ed96a5f8e4"
+        ],
+        [
+          -19729.84344367469,
+          5.59881425746906,
+          "2b7c76d0313211459120af9fc8f7921d7e740e2cbd8c79566d3f1ae64734496f"
+        ],
+        [
+          -19762.49826484662,
+          5.774626220060434,
+          "618fca736c39133775b6568c2d77658e61c5d718170fa828d129578b3957031c"
+        ]
+      ],
+      "training": "ff13a1ab86d146ced8ed9903d7820f95866f18bdc728bf17e0f89d367a8ccf4c"
+    },
+    "noisy_scores": {
+      "bits": 6.0071324398847175,
+      "calls": 0,
+      "fifths": 1493,
+      "gain": 0.05660077171101996,
+      "key_hash": "2b7c76d0313211459120af9fc8f7921d7e740e2cbd8c79566d3f1ae64734496f",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 3404,
+      "pred": "0776e76d312e5c7c1031ec30b50fb04fada1b0e34aeb05a3dacf41624e99a053",
+      "test": "939e4f7d99135fa34848ed4ded36071ceeb4f20b9f5a807cbda34361db4fc4fe",
+      "top": 420,
+      "total": 1668,
+      "train5": 3171,
+      "types": 30
+    },
+    "proof": {
+      "cap": 3641,
+      "edges": 4966,
+      "entries": 30,
+      "feasible": 3641,
+      "graph": "06188c2e09ab84c0aa2c149256110788f1ec832212b0b9961f550eddf79f7d88",
+      "true_cut": 3641
+    },
+    "starts": [
+      [
+        -18966.39153270441,
+        5.444523410058357,
+        "66b5c5605d38db3fb864cf74abafd670e820457dc09d25fcec85b0934087075a"
+      ],
+      [
+        -19088.27120764599,
+        5.3788077471320515,
+        "e928db76f59b6a0138c1dbf46c64fb468d15e40785eade1b1225e9ff3670ff48"
+      ],
+      [
+        -19262.79238421479,
+        5.4497009988521485,
+        "6d09f97c1cd95661c4a4ba28d91abe4881f6f78945740d8ecd78692d658afd10"
+      ]
+    ],
+    "training": "e74e70b6eebe0c0caae14976a6b949b251959556a0bcda85051024d485f352ca"
+  },
+  "R-IT-B-albertanus-32-1-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -19624.07312570201,
+          5.610762962787214,
+          "b42d3263decd237d1d654d2fde11c8e5a5be7277b6c7a6403425d0728fd2a499"
+        ],
+        [
+          -19513.68636680532,
+          5.705608577950376,
+          "2c82d22b6a63d9010d86da918215d12680ccef335735fb10b5019f5ea1c735e8"
+        ],
+        [
+          -19529.04232470646,
+          5.554819496123394,
+          "e83fcfb9caa2977b21408784c0b28b3eb154a73691ac0703bfedd2523352580e"
+        ]
+      ],
+      "training": "2ec31449a9c11ab664325fb83bdf132960409c27b8a25a6e63674ab8e7a13adb"
+    },
+    "noisy_scores": {
+      "bits": 6.3552802740377174,
+      "calls": 0,
+      "fifths": 1488,
+      "gain": 0.07489172906679897,
+      "key_hash": "2c82d22b6a63d9010d86da918215d12680ccef335735fb10b5019f5ea1c735e8",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 3397,
+      "pred": "34b8524579a24f4e25eeb1f552589b01dbdff6841a4187e7f89bdcb5a8a150df",
+      "test": "8c7fe4726e46aabdbcf1eb466c9610bb50a9398a79e2aca595a0222d95db8721",
+      "top": 419,
+      "total": 1662,
+      "train5": 3165,
+      "types": 30
+    },
+    "proof": {
+      "cap": 3634,
+      "edges": 4955,
+      "entries": 30,
+      "feasible": 3634,
+      "graph": "e11aafbedf9fc30378985ffd3c526a712d5eb44dff92d2ec45a05084853d8eef",
+      "true_cut": 3634
+    },
+    "starts": [
+      [
+        -18517.92519587148,
+        5.3263298051824375,
+        "c9475aa9dbfb1df1b0ae484eeae44940a8d1de808fd796b4543ea9ee5678fecd"
+      ],
+      [
+        -18934.22076414017,
+        5.505944564088577,
+        "09030197b03ae52014c0b16f7a101a7cce18b210495151f1478bf22ad81e7f6f"
+      ],
+      [
+        -18784.17841657806,
+        5.446548081260851,
+        "3939478fc80f1738149398822019941b38cdfcf5061e94b80d3e4a3d9a838ba7"
+      ]
+    ],
+    "training": "841f57b11d8ec4ef073dd9a6871bb4f6bf6d12aab50901f853167e7d7f6365af"
+  },
+  "R-IT-B-dante-32-0-profile": {
+    "chosen": 1,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -20132.37727491307,
+          5.812890775885887,
+          "5b30c3065c602de0b1cbc5bc43a91b2dbc8c401fa0c58570138545e59188a913"
+        ],
+        [
+          -20497.57608518272,
+          6.021656876691749,
+          "1232c80d461a09881bb5f19837f959c062971a907a65a68e323907bf42c55b10"
+        ],
+        [
+          -20530.50500315473,
+          6.017724800218473,
+          "ca75800d163a45a3ba611b0edf431fb5656c0a3e72f24f8723b4ca0f23e0fb92"
+        ]
+      ],
+      "training": "5545aa9cb51eed7338cb54ca999d762e907deb396a4796e6c9429bd231fb952c"
+    },
+    "noisy_scores": {
+      "bits": 6.419389078492138,
+      "calls": 0,
+      "fifths": 1493,
+      "gain": -0.10137855409403151,
+      "key_hash": "5b30c3065c602de0b1cbc5bc43a91b2dbc8c401fa0c58570138545e59188a913",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 3404,
+      "pred": "7f32334a9cbb683d21bf09cfd7d0e6b159807e346095980641177eb0f0f3ae5a",
+      "test": "a3e9f97767f2eea4d13fcebc47dd8c898b93d1cc2b481496c70fa7d2580f4b36",
+      "top": 454,
+      "total": 1668,
+      "train5": 3171,
+      "types": 31
+    },
+    "proof": {
+      "cap": 3693,
+      "edges": 4966,
+      "entries": 31,
+      "feasible": 3689,
+      "graph": "4302a03e8852d6f4bfa78ff07aa2fb9d81bda383fddebd4db031438967dfe010",
+      "true_cut": 3558
+    },
+    "starts": [
+      [
+        -17662.55325991576,
+        5.169515419257043,
+        "f0c1197dc4fc0dcbe48de53371da318e4ff559f0333750c0cb68a9f38f2ac120"
+      ],
+      [
+        -17021.15630532256,
+        4.9984693844205115,
+        "6999adea69d01b728fee740f16d890c819748b223035d3fa197afd0311628900"
+      ],
+      [
+        -18997.676186583,
+        5.483087518307491,
+        "a6ac3f76b2213e47a40e2faa7065945994faeddf0475d11d1cee96609bacc13d"
+      ]
+    ],
+    "training": "a6e615df742e24f536873d4da6cdd2545f6270b783d214619d3e6a8b9188068d"
+  },
+  "R-IT-B-dante-32-1-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 1,
+      "starts": [
+        [
+          -20136.98590706855,
+          5.846816678503513,
+          "7aef287b36985cbc289c02497d92a9a6f9ff209a774df2a5826c7eb3f41bef08"
+        ],
+        [
+          -20131.63556028897,
+          5.854527988523027,
+          "77583d7e385fdfa5f9e2eb196311039f9013340cdc2d2ede7f734ef5eca6ce13"
+        ],
+        [
+          -20309.11896575397,
+          5.994494280029577,
+          "b4de24aac831319542cc5fa59da5a6661cce7bd94ed6548f6096e3aa51f35e2c"
+        ]
+      ],
+      "training": "39a52766602c5be6e7d7062a5d7a7b3a0238e25271e7f87d24a2f1ed6d7ce47d"
+    },
+    "noisy_scores": {
+      "bits": 6.51206520330962,
+      "calls": 0,
+      "fifths": 1488,
+      "gain": -0.05579306681512719,
+      "key_hash": "77583d7e385fdfa5f9e2eb196311039f9013340cdc2d2ede7f734ef5eca6ce13",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 3397,
+      "pred": "ea74217ee8df16288e3bcfc775b26dabb71742879ea0d96c9a18ddbbfae98b34",
+      "test": "d52687fac018e3dd0e37d86e5ca6c7af3155b669858590b2e3c8801e87817e0c",
+      "top": 454,
+      "total": 1662,
+      "train5": 3165,
+      "types": 31
+    },
+    "proof": {
+      "cap": 3686,
+      "edges": 4955,
+      "entries": 31,
+      "feasible": 3681,
+      "graph": "a68d314e6d63a244c23d74c35aba0ae5765b92ac370b0e198a91551f0720318b",
+      "true_cut": 3550
+    },
+    "starts": [
+      [
+        -17684.75576956512,
+        5.131383470797087,
+        "23b5a2e37ac78b6a3cfe9985cea906c7b4ec7b2245c325fadd61792ad25cfda6"
+      ],
+      [
+        -17963.59827943701,
+        5.2403097955610045,
+        "3c7bfba0c4ef237d8d116dac9dbeddd35deecc41577a79760b8b0b0bf36dc230"
+      ],
+      [
+        -17899.88671229838,
+        5.2398457750983365,
+        "e98f58d82751b660ff6f98a899c25a24de8ea35c95387e309466201f5613f413"
+      ]
+    ],
+    "training": "5bf308dc3beadc0b64474fbc3e483fc2d055a678b25eccfef145bb4a860b7c8b"
+  },
+  "R-IT-B-graf-32-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -20181.14511688173,
+          5.877463942887381,
+          "929b6f3d3824ea950010b2d020376f4d02a4a48ca4c53e6efc45c6cab653925c"
+        ],
+        [
+          -20334.7316914884,
+          5.882923842719464,
+          "294f1624a440d5de03b7d315e34fa33d1b91ae704ebf8a0ac8ae912aef506acb"
+        ],
+        [
+          -20477.48575422858,
+          5.8647396151807865,
+          "139bebaf0dd32031a5068f283da5262cc8d01e64c2e84225ba2106d31cdcf793"
+        ]
+      ],
+      "training": "5863c6fa52efc887a39f498a4a4f061c28d8764a0de6f2a79ac7e86c95322237"
+    },
+    "noisy_scores": {
+      "bits": 6.735348251262435,
+      "calls": 0,
+      "fifths": 1525,
+      "gain": -0.07357699040319332,
+      "key_hash": "929b6f3d3824ea950010b2d020376f4d02a4a48ca4c53e6efc45c6cab653925c",
+      "missed_fifths": 15,
+      "missing": 3,
+      "nfit": 3443,
+      "pred": "d41e6378a3ad88bbdefe5a99a0dc7ae8ced267e3f359bc353af07a97428e2a1b",
+      "test": "58107356681e4cca96473496461827580e4f84ec9c2157503bebb2f7cc39c1ce",
+      "top": 205,
+      "total": 1704,
+      "train5": 3203,
+      "types": 31
+    },
+    "proof": {
+      "cap": 3732,
+      "edges": 5034,
+      "entries": 32,
+      "feasible": 3729,
+      "graph": "0cc8b69997833b2f300601ed231f546df98a78468a7fefeb3a7311d2b29c5224",
+      "true_cut": 3725
+    },
+    "starts": [
+      [
+        -8296.66554871971,
+        2.572774112049856,
+        "2a1b1001f749b90e27cf9be195173949f27173018e8b4bbbc03cbfb34268d347"
+      ],
+      [
+        -8296.66554871971,
+        2.572774112049856,
+        "2a1b1001f749b90e27cf9be195173949f27173018e8b4bbbc03cbfb34268d347"
+      ],
+      [
+        -16318.03818426617,
+        4.708983013116212,
+        "b7801e75f496a35f296299d4818db57b86ec0b6abed90e14d88f0a9772fdb74c"
+      ]
+    ],
+    "training": "85e386716f4905a029cd6556934d49dfa08a4eaea267b715b380ab59d4fe88d9"
+  },
+  "R-IT-B-graf-32-1-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 0,
+      "starts": [
+        [
+          -20247.54654540072,
+          5.882707403449805,
+          "8f6492acf12bfad85414f973bda439a13debe47727d4d221d2c24212b6b184e1"
+        ],
+        [
+          -20382.46456011367,
+          5.93207876396501,
+          "146498cb4964bf7ad5633225b11200d2f641365aa4d42a940b063cadf842f23f"
+        ],
+        [
+          -20574.10830848717,
+          5.98818070964468,
+          "7f59148cd2ba51527b68502675d06d9892a8355557c0d24751d48a01c4c7b193"
+        ]
+      ],
+      "training": "1b8e1eb1c8c8378d7fafae784938fb78553842757aad249a2ba7a2c7327430ec"
+    },
+    "noisy_scores": {
+      "bits": 6.561850557603247,
+      "calls": 0,
+      "fifths": 1514,
+      "gain": -0.13212819235089235,
+      "key_hash": "8f6492acf12bfad85414f973bda439a13debe47727d4d221d2c24212b6b184e1",
+      "missed_fifths": 11,
+      "missing": 3,
+      "nfit": 3434,
+      "pred": "eb385c6e6ab017ca1b6459760f772bff9e38a8c05738b7fe6586a3ea901738ca",
+      "test": "71f2b6f60680da2d57444492dabd817f36b0d7ce9be7038bb4372c20091e853a",
+      "top": 349,
+      "total": 1692,
+      "train5": 3195,
+      "types": 31
+    },
+    "proof": {
+      "cap": 3722,
+      "edges": 5014,
+      "entries": 32,
+      "feasible": 3719,
+      "graph": "0c719262109f145f0cbee3a91bb1fab9b89969cf864eee068d8aa790625edd84",
+      "true_cut": 3715
+    },
+    "starts": [
+      [
+        -17907.49500839299,
+        5.295392579528791,
+        "138d9d230682c370c23207f57dc2afe1e0d4c64a2b089431f7920db7d4de9222"
+      ],
+      [
+        -18305.53228642027,
+        5.455647993659103,
+        "3a2c9e39d396e780e09e5aac51ecc622b9c90c38f69c766e1ca4ed67f4a6b2c0"
+      ],
+      [
+        -18117.68384845606,
+        5.364394238845421,
+        "707bd66881d40951a8fc46b563ba4eeaa70f67f67ba35831b72b7307849c3600"
+      ]
+    ],
+    "training": "f04e7ebb3609153c5822d3869d1fd1c05a5cf3347a446753246fe28e32c7e1bd"
+  },
+  "R-IT-B-petrarca-32-0-profile": {
+    "chosen": 0,
+    "decoy": {
+      "chosen": 2,
+      "starts": [
+        [
+          -20156.15763069716,
+          5.753618463031806,
+          "7470a6e17e4c53e4e1ee69c12955927b7401027ebb1a4fe8c64a80648b82ce99"
+        ],
+        [
+          -19927.69253335868,
+          5.7122762443970565,
+          "1ae580da1c9ec6718bf9b8098c4105c3dca226f52f004a96b34c4474dc97ad57"
+        ],
+        [
+          -19815.34889739696,
+          5.724946577284838,
+          "37b79f45a38d4bdca61bb8b1a11056a39d4d1aa1b49e863c8a047b38b892fcc1"
+        ]
+      ],
+      "training": "83d7a69a434a5e7913b42e3077c11f40a314d2bd6f3ef2cbfd5c736fb16f70b4"
+    },
+    "noisy_scores": {
+      "bits": 6.448072404033947,
+      "calls": 0,
+      "fifths": 1525,
+      "gain": -0.17591943502218577,
+      "key_hash": "37b79f45a38d4bdca61bb8b1a11056a39d4d1aa1b49e863c8a047b38b892fcc1",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 3443,
+      "pred": "41fc52a4ae5eb0eb3008fd664eab8b2a5e17848346e2179f78e19bb80d7e68f1",
+      "test": "a72ecd8061b92e362af49fd8b8d31cd92edf726ad0600e819d18b0c4824abd59",
+      "top": 192,
+      "total": 1704,
+      "train5": 3203,
+      "types": 31
+    },
+    "proof": {
+      "cap": 3712,
+      "edges": 5034,
+      "entries": 31,
+      "feasible": 3712,
+      "graph": "b4b6ec0c36c831023710e61a636701dd3e7d56f830e3145a598f9f7be141d6bc",
+      "true_cut": 3704
+    },
+    "starts": [
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "61756a80479d4931d012857fc72961aeb8af8fdbb9d600de0c10b7fa5f1e2448"
+      ],
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "61756a80479d4931d012857fc72961aeb8af8fdbb9d600de0c10b7fa5f1e2448"
+      ],
+      [
+        -9536.510810331258,
+        2.9518596352234416,
+        "61756a80479d4931d012857fc72961aeb8af8fdbb9d600de0c10b7fa5f1e2448"
+      ]
+    ],
+    "training": "9404384e8158c6578d894d0a978ab0df7abad8f729aa88ac020b6fb96b9edc08"
+  },
+  "R-IT-B-petrarca-32-1-profile": {
+    "chosen": 2,
+    "decoy": {
+      "chosen": 2,
+      "starts": [
+        [
+          -20044.56974614535,
+          5.732808375147831,
+          "5d814bcb21400f3b32037834004396ca5a2f32613b2f3438c107c18b8ada7f57"
+        ],
+        [
+          -20104.9945125534,
+          5.7433603882320305,
+          "a65916a493e591d1e1a420516a350b7ab6f736f35ee25b5bc4f06b4e0e3e2711"
+        ],
+        [
+          -19741.41994686919,
+          5.637953532239676,
+          "bbcb4498cb22a162f556eae2990ff748f1ab3cde6d297d31a3309b404e2e54f7"
+        ]
+      ],
+      "training": "9fffa6ec693936db121a9780951f2f534c93ab65ec9f49788ab901ae89cca078"
+    },
+    "noisy_scores": {
+      "bits": 6.217391341565425,
+      "calls": 0,
+      "fifths": 1514,
+      "gain": -0.05062954188835089,
+      "key_hash": "bbcb4498cb22a162f556eae2990ff748f1ab3cde6d297d31a3309b404e2e54f7",
+      "missed_fifths": 0,
+      "missing": 0,
+      "nfit": 3434,
+      "pred": "c5b6b496ed6a291739deea4c7458ec1ebc31250fbdb9b932d729073ab9b8858d",
+      "test": "2d7aabf9fe24407bfe03c913580c4bf34a5e9dbdc0d1d6d99c2b124d882e3023",
+      "top": 346,
+      "total": 1692,
+      "train5": 3195,
+      "types": 31
+    },
+    "proof": {
+      "cap": 3698,
+      "edges": 5014,
+      "entries": 31,
+      "feasible": 3698,
+      "graph": "7a29e8ccb29b2ef2be9be6a721a66fb335e1656a3f7fc2c5e98fbc9313dc546f",
+      "true_cut": 3690
+    },
+    "starts": [
+      [
+        -17434.9600971234,
+        5.051207647250918,
+        "b49b6e18813447df9d558024572f405cb0ac0eb477f01dd3170d23b25249df40"
+      ],
+      [
+        -17490.04717543997,
+        5.111657165724245,
+        "f519a347261b1a5bfb111bc359aa823ecfa4d7fa89caae23b57196a92f7e8d58"
+      ],
+      [
+        -17363.24833027464,
+        5.047379959541016,
+        "40191585162d6e1ca2e8aafb7f0788e8732f40f8f22e6c92110f92024c5ed251"
+      ]
+    ],
+    "training": "68a842bb8bb3598191858cb226e218345c4fae08b30653fbe67e5605ade07a3d"
+  }
+}

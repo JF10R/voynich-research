@@ -1,0 +1,82 @@
+{
+  "control": {
+    "albertanus": {
+      "digest": "1e3d1b9cfb5efdc1c5481a3dab29550a4a97b94692f5d2441069634cbbfdc0fd",
+      "length": 113098
+    },
+    "dante": {
+      "digest": "e8d0b3f0d87931ef5f45e0e031e00981cd1d661fe61e0ebc89d7ed05abc64db0",
+      "length": 80742
+    },
+    "graf": {
+      "digest": "2d970dbeb04b73c71a5b0cce02618de0b626f3cd8a74f8c6d29aa8c757951b32",
+      "length": 386995
+    },
+    "petrarca": {
+      "digest": "b154370b55a311c0ca6e6f3cdeaf9ccd9eac730f30d84a3a6a3a5969258eb29a",
+      "length": 124275
+    }
+  },
+  "files": {
+    "corpus.py": "8fa29f2d4c022b0937a698dfa29c65c58ebbd65f37de77599d957f0e60d13988",
+    "key_search.cpp": "597b7ad1dcc8fc894e3bf42e3fe2378bff3fc8ff80bf234e57d9ab3827ced078",
+    "latin-library.zip": "bb2005dab0381196a44609e2ac70e323d9c2e89ec84614f8be7ea5323c37a32c",
+    "pg61541.txt": "4fb4fb31d6538fec1db33b1e9b3af3e2ef5d1cbc3a296d3a78402ebf26f7ff0a",
+    "pg71218.txt": "1ddfc7c4a1eca519fefa3ce3c7dfb699121dfe425ee78006e47f32ae3883db7a",
+    "sources.csv": "5d2276b066b4361170a3e54aeaa7281d8cf87855d6d53ace19371d67098fccd8",
+    "split.json": "95ca26b3da049277cfca7414cc985ad8c755b6e26a99fd1f0bf9ec4b5c9b5f12"
+  },
+  "training": {
+    "italien": {
+      "italien:3747": "c4b5efaa4406687ff6871e6729044511096aa05374e40f34e43fe810321d9835",
+      "italien:45334": "0599d75324305dcbf80ccd8d49e6612e74295b71890d4dc8258b73cd21abb46a",
+      "italien:63363": "ab4cc1d01eb4ed718acc815119d38569b24a7d92a50b363bbf1533172f55ff2a",
+      "italien:63560": "0f0bb71d2f1544c20401163fc91c0954e5a27c358e6dadb8a904133988acbceb",
+      "italien:64605": "6426ec7d691ac1154e67a7f6f9ec76a07bc7c4fb03fe2bb460441a067163d389",
+      "italien:64766": "a4214496bec065f917c4d7e4ac46c12ba6bed486352cb9b1a79690d9ced5edb6",
+      "italien:67295": "c2ac2b06c8d4d03c25b57e952be53b82027d9b328f88cc501ed9d016da14417b",
+      "italien:67296": "6a8385759256eb432230961198c01ca2f3f21675031bf443e98889222b183eca",
+      "italien:67297": "2ab4f887667a995613d6dcf847b538b154c23fb1a0c8aa8fe267ad4cb9828ec4",
+      "italien:70905": "c26e79650ccf52f44c364035da669f22c4919a803d4ccae01b6e139d7e47a97a",
+      "italien:74026": "39bd744ed42c7f060297b7c63beab0298f09ced48475fc14bed5ab2599d8d60d",
+      "italien:74597": "65d30f6199caffd21910234d38bb6fceaafd834e68ba354f2a2293a2b02ca83a",
+      "italien:dante": "006d2251c9d5167e9297863df96923c05d7809f406f9179a812b343734a86b48"
+    },
+    "latin": {
+      "latin:caes7": "af80d2d4be7757bff9687be2a35088e7c67894992288d0c7cd383cd9d560a202",
+      "latin:cato_cato.agri": "78131554f3169462348853d04c88c4fcd3d2cdcc1831d2a203171916f1b3f3a5",
+      "latin:cicero_nd1": "ce43ad1942544350d301e94b6599b29d0bc5046b6069f6f5ed7ad99e35c8ef9b",
+      "latin:cicero_off1": "aa0b5e76e430bb2e70ff915af6fdf3988292e283b00bda662732c89c352cef62",
+      "latin:cicero_tusc1": "220624f83d417ebde8751054e447f8a403bf4526f2731262fcf304dd80f64350",
+      "latin:columella_columella.rr11": "500aaf9a527ffd4c5bade508101ef29ee589236f30b77bc43e39d3f72069d21d",
+      "latin:columella_columella.rr12": "b415367cc69cbf3dda346c43169bb1886e88e0d09e0ddc904522c6955ce7233f",
+      "latin:columella_columella.rr2": "82f6a11489be368dac15517af3d2a7866ef694576a2cc3240239eaffd4982fed",
+      "latin:columella_columella.rr3": "d8d9877e0e21685f1beec9193ea83d17c1c97af52dff44be11ec0bd069e41bbe",
+      "latin:columella_columella.rr6": "7f79476056aa8c5fa621f04e19e57a3132eda9b0d66d4c61872ad8175aad09a6",
+      "latin:gellius_gellius1": "8c9d3b2ccb54a8415fdfecaaaee890401ed7268d5369533231460e99fb3b0eec",
+      "latin:isidore_1": "e3dc894541460c0473b6fdb11aae8f6c1da7072ea82697cc54f0288cf81dc2c6",
+      "latin:isidore_12": "fa8bc66f86e67fb08bafaf604e44633751fd5bfd7c946c4b4fbf06f7cdd969e9",
+      "latin:isidore_16": "22c716b7878cbfaf1d7e8d6d6ac56c9d8bbba01206a4b501ec4841dac2bec945",
+      "latin:isidore_17": "6dbbf908756908f18a8db5dcd96aab07ec6b8fbf78ca6d68049e39f38f5f6026",
+      "latin:isidore_2": "19c1fe27c8f20168669139c10976a3edc96ab9cfee76efbba2671cc25496b230",
+      "latin:isidore_7": "b0ef17201a7334079a5d0a94a7b6b69706d7e28041888fad1bc94e60648fa005",
+      "latin:isidore_9": "0142fbd4d0a0e0d37bf26a00d8c9926639ec81d3e42a04c7d80cccce2c76310d",
+      "latin:livy_liv.1": "a089dfc99b4ed8579fb2149eddc0592a8ee0c2c3f0746ed247ddf397bc5e99ec",
+      "latin:livy_liv.2": "ddbe1b45021a0f2a3ee9606b65b0b79636398ee8f3c02896d3164364b2fbcb58",
+      "latin:livy_liv.3": "808c325599bd7e13b517a57d52b6395ca50cf59c2aecd3ac514dbab7e8ac6b24",
+      "latin:livy_liv.4": "78b1fb942de172f71b428e58c576f8200108015508239156b2b3d1d3e27ed1c3",
+      "latin:livy_liv.5": "fd3b355a061d63dc538312eccbc5e52e7f1d0c87a005819dff8d34e32d03b560",
+      "latin:livy_liv.6": "6ae3285d92be34c7eaf6c9f6160eabcad55e1e02fbf2fa771be7ce7620eb0b73",
+      "latin:livy_liv.7": "ce121f2ddc213b912e14453511f30da8a82bda65bd24e91656933a3e5aec0e35",
+      "latin:pliny1": "45035fd8f6b9ac666641d8db021b7f67d2ddf9b3432b2c70a5f6bb1b353ea34f",
+      "latin:pliny2": "111ef07f2bd4bcb32ff96eff8c3993a590c0640db956cec67d25a04498aadbe1",
+      "latin:quintilian_quintilian.institutio1": "2176e6172c285fff2d0253d8ca4ef379fb2171627bcafb3dbb422c9ee05db453",
+      "latin:sall.1": "9e2a888dc87a3fd064e072c23fc5f223e7d9749b5c83135e345d10a46279624e",
+      "latin:suetonius_suet.caesar": "11264000ddd248e20329ca97f14dd0bf60d955b0c6c1dd11d35b9a89931cb005",
+      "latin:tacitus_tac.ann1": "807ac860d33ca2f9e2e85972be18f941ab1b3ce314cbd011e05acb63d887de1b",
+      "latin:varro.rr1": "e0a55d0f93a66ed384a1ba018e1feec0e221e71d6647046d619773d091c882f0",
+      "latin:varro.rr2": "ff3015412dd2e35a08ef629f7a89fc838641652d5f5bd3ad872aeb3317b50d8b",
+      "latin:varro.rr3": "f16e9b7e337b27b14e7217b3450522763f171eb34a42b6b5b40fabe59e0523a4"
+    }
+  }
+}
