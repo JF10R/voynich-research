@@ -1,0 +1,42 @@
+{
+  "certificate": {
+    "black": [
+      1
+    ],
+    "changes": 1,
+    "diagonal": [
+      1000000000000,
+      1000000199809
+    ],
+    "edges": 4,
+    "gram": [
+      [
+        1000000
+      ],
+      [
+        1000000,
+        447
+      ]
+    ],
+    "loops": 3,
+    "scale": 1000000,
+    "upper": 1,
+    "vertices": [
+      "y|l",
+      "y|q"
+    ]
+  },
+  "locus": [
+    "f75r.38"
+  ],
+  "scope": "J-joint-B_f75r.38",
+  "sequences": [
+    [
+      "y|q",
+      "y|q",
+      "y|q",
+      "y|q",
+      "y|l"
+    ]
+  ]
+}

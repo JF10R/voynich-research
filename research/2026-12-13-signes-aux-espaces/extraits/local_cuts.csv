@@ -1,0 +1,8 @@
+label,plan,mode,rule,scope,first,last,n,lines,transitions,lower,upper,mask,windows,survive,minimum,first_book,at
+J-ZL-A_f3r.1,ZL-A,J,J,longest,f3r.1,f3r.11,41,11,30,28,28,b0e315be9239affd19064e4645bf8e26b93676bf4a28bfda04601da89cb5c75b,20054290,20049214,2,original/latin:pliny1,65844
+J-ZL-B_f76v.9,ZL-B,J,J,longest,f76v.9,f76v.18,81,10,71,51,52,28daca6288ec810df40bfc2933e3170bc170cbaf4e0ab79b4f77fcdba98cf28d,20046690,13033362,19,original/latin:pliny1,65827
+J-IT-A_f58r.1,IT-A,J,J,longest,f58r.1,f58r.41,326,41,285,189,196,451f3ec76e2dbf9ab0f5204a9e631417dc09f563d2b6c6a3859b6b797a69d158,20000140,2705344,111,original/latin:pliny1,66333
+J-IT-B_f111r.1,IT-B,J,J,longest,f111r.1,f111r.50,523,50,473,307,313,32073a291aabf4bb48aaac9c9b8ac47852f36e816e7f06da7e7d9e8d57a06303,19962710,341488,201,original/latin:pliny1,66312
+J-joint-A_f99r.42,joint-A,J,J,longest,f99r.42,f99r.44,28,3,25,20,21,90dec89035950cbc95673bf1d9968ead9ccdd093b8f11d130d4e6ca4e60adef2,20056760,19460318,4,original/latin:cato_cato.agri,19049
+J-joint-B_f107v.14,joint-B,J,J,longest,f107v.14,f107v.20,59,7,52,41,42,5003331ebe1ba6be977df0ac5383f07848eed563d0def1fd45c4a10d097331c9,20050870,19340459,13,original/latin:pliny1,65835
+J-joint-B_f75r.38,joint-B,J,J,example,f75r.38,f75r.38,5,1,4,1,1,1ae3592f8248c3f879b56afe3f2ce6aad45ba898434796d35c565684397fb3e6,20061130,869039,0,ita1885/1CH,102

@@ -6,4 +6,4 @@ Le premier lancement de la sensibilité, après le cas J IT-A de Dante, a échou
 
 ## Registre des correspondances
 
-Après les 84 témoins positifs et le calcul des coupes sur sept suites locales, le premier essai sur 993 configurations de recherche exacte a échoué à la mise en tableau. Le nom de colonne `first` désignait à la fois la première ligne du manuscrit et le premier livre compatible. La seconde colonne devient `first_book`. Les comparaisons de lettres, le corpus et les critères restent inchangés. L'essai est refait entièrement dans un dossier neuf et les huit premiers fichiers sont comparés entre les deux lancements.
+Après les 84 témoins positifs et le calcul des coupes sur sept suites locales, le premier essai sur 993 configurations de recherche exacte a échoué à la mise en tableau. Le nom de colonne `first` désignait à la fois la première ligne du manuscrit et le premier livre compatible. La seconde colonne devient `first_book`. Les comparaisons de lettres, le corpus et les critères restent inchangés. L'essai a été refait entièrement dans un dossier neuf. Les neuf premiers fichiers coïncident entre les deux lancements.
