@@ -1,0 +1,70 @@
+{
+  "files": {
+    "bounds.csv": {
+      "entire_sha256": "26d0fe24cfe43762e5ab1b80479f378ce3ec2404eb1d4d5c4ad2290e4d61d70d",
+      "saved": 692,
+      "total": 3460
+    },
+    "decisions.csv": {
+      "entire_sha256": "486258f33112e16dfaa8b143feec48b8a7ebd4e8a6f8e2f49b2d28eac353567e",
+      "saved": 16,
+      "total": 32
+    },
+    "negatives.csv": {
+      "entire_sha256": "0c5a060df4d56fe986abffcda5d9fbec28881e78ceeb2021fc97ae19f4700cdd",
+      "saved": 14,
+      "total": 28
+    },
+    "positives.csv": {
+      "entire_sha256": "ea36dfad9198039f5b2ccb9ffc7e5e6fc124be5f90c611511ded35ce66373b0d",
+      "saved": 40,
+      "total": 80
+    },
+    "profiles.csv": {
+      "entire_sha256": "0eed9a5f8e9e38391b6088563529cabdfab4a8c0d4c6ed3e71b42d904d925dcd",
+      "saved": 16,
+      "total": 32
+    },
+    "results.csv": {
+      "entire_sha256": "7acfc5d1d4258a46c7d6f5a38ca2fcc1a8e9c78e1cf13bddbffa7197893d8a19",
+      "saved": 6,
+      "total": 12
+    },
+    "scrambles.csv": {
+      "entire_sha256": "29bc8f2be7c885d8e0b5b67300aaa65e511b2e9e66b6540437308d9a6a60f873",
+      "saved": 40,
+      "total": 80
+    },
+    "transfer.csv": {
+      "entire_sha256": "c74ababd99782157e5154aa992f02c604c8e1bcc465107440daa5159e53e7a24",
+      "saved": 6,
+      "total": 12
+    }
+  },
+  "models": "514fd191720454911763bd81b1ec0ef9763f302c38ebe39986ae26af1b65bf46",
+  "other": {
+    "calibration/certificates.csv": "40b2d589a49b9291cc25410e7f0508d11118cf3a08d6a212a320e0dd9a80802c",
+    "calibration/decisions.csv": "486258f33112e16dfaa8b143feec48b8a7ebd4e8a6f8e2f49b2d28eac353567e",
+    "calibration/decoys.json": "94da7c427857a2e08ac5be2342c15c2fea4209c4a35415ed9514e1ce8fa2653b",
+    "calibration/geometry.csv": "4ba417d4cf5d03edc597d0971d2f6ad75058a65c142d34ede04ab7dd283db6a5",
+    "calibration/hidden.json": "159c3fd547705f3b106eb0b41598a6be3cc5cbfe038ecc03647bb91781b1aab1",
+    "calibration/inputs.json": "49541cf312224f8ac2e58a55fa257a1e8a3cf4b67e0aca98a317f64a04122f53",
+    "calibration/materials.csv": "b2cb2cd2cdfc8e9e3243a6ad35b3c73f3a3773f412176d970a02c6e7aaef7cc5",
+    "calibration/models.json": "dac0275ba223f108fefba7f85be9df325dddd8957f88f01974b13599bc678336",
+    "calibration/negatives.csv": "0c5a060df4d56fe986abffcda5d9fbec28881e78ceeb2021fc97ae19f4700cdd",
+    "calibration/positives.csv": "ea36dfad9198039f5b2ccb9ffc7e5e6fc124be5f90c611511ded35ce66373b0d",
+    "calibration/scrambles.csv": "29bc8f2be7c885d8e0b5b67300aaa65e511b2e9e66b6540437308d9a6a60f873",
+    "calibration/tests.json": "3be4f34b153a75cccf4caa8f5808ff6b69c4569a3f69afe826021085311a6a49",
+    "panel/bounds.csv": "26d0fe24cfe43762e5ab1b80479f378ce3ec2404eb1d4d5c4ad2290e4d61d70d",
+    "panel/minima.csv": "65399d684c6d80d8cc16cf6cc6446cd1e94a3d0fe55ce773927a69f96a8bc143",
+    "panel/self_test.json": "207cc5da348bf1b07b9e94dcf2c4f968e3e1928728486ca9d5b7d40a11a9e607",
+    "profiles/checks.json": "c27084908975b10e9c99c1f0b4f04d5520c17e690ddd0569e8a6c2c69b97c1ab",
+    "profiles/geometry.csv": "4ba417d4cf5d03edc597d0971d2f6ad75058a65c142d34ede04ab7dd283db6a5",
+    "profiles/inputs.json": "49541cf312224f8ac2e58a55fa257a1e8a3cf4b67e0aca98a317f64a04122f53",
+    "profiles/materials.csv": "b2cb2cd2cdfc8e9e3243a6ad35b3c73f3a3773f412176d970a02c6e7aaef7cc5",
+    "profiles/profiles.csv": "0eed9a5f8e9e38391b6088563529cabdfab4a8c0d4c6ed3e71b42d904d925dcd",
+    "profiles/results.csv": "7acfc5d1d4258a46c7d6f5a38ca2fcc1a8e9c78e1cf13bddbffa7197893d8a19",
+    "transfer/fits.json": "06bf7323ea87afb2825cae2d736fc77f7674cc9aa8ac061bed0f0cd3b5ed488f",
+    "transfer/transfer.csv": "c74ababd99782157e5154aa992f02c604c8e1bcc465107440daa5159e53e7a24"
+  }
+}
