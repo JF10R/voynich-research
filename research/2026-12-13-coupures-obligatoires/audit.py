@@ -128,6 +128,16 @@ def obstruction(node,forms,lex,denied):
 def verify_tables():
     assert table("manuscrit/labels")==[{k:str(v) for k,v in row.items()}
                                       for tr in ("ZL","IT","both") for row in sky(tr)[1]]
+    # Reconcile the 48 previously reported single labels and the 45 loci here.
+    old=read_csv(HERE.parent/"2026-12-12-unites-de-lecture"/"images"/"inventaire"/"lines.csv")
+    simple={r["locus"]:r["word"] for r in old if r["kind"]=="Ls" and r["word"]}
+    current={r["loc"]:r["ZL"] for r in table("manuscrit/labels")
+             if r["source"]=="both" and r["reason"]=="kept"}
+    assert len(simple)==len(set(simple.values()))==48 and len(current)==45
+    assert set(simple)-set(current)=={"f67r2."+s for s in ("52","55","60","61","62")}
+    assert set(current)-set(simple)=={"f68r2.25","f68r3.18"}
+    assert all(simple[k]==current[k] for k in set(simple)&set(current))
+    assert sum(k.startswith(("f68r1.","f68r2.")) for k in simple)==39
     raw=dict(extensions())
     assert len(raw)==12
     sample=table("manuscrit/extensions")
