@@ -1,0 +1,19 @@
+{
+  "differences": [],
+  "directories": {
+    "contradictions": {
+      "n": 1,
+      "sha256": "1f48e3682833830bcf61e4a0ca58553eaae7f3574f9e9e812b71091eba739a09"
+    },
+    "controles": {
+      "n": 6,
+      "sha256": "ab39b31ed25dff3f3d9bf557f199ef70767ef1ccad027fd1a6c76a52c0071539"
+    },
+    "manuscrit": {
+      "n": 56,
+      "sha256": "ab1a43be36c61ca3ad6169387e1e28c593e95ffa92f6e9b13e4bb41b928f7195"
+    }
+  },
+  "files": 63,
+  "study": 88
+}
