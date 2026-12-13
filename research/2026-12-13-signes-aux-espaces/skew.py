@@ -99,9 +99,9 @@ def matched(parts, texts, mode, rule, seed):
                  lost=len(counts.keys()-made.keys()), correct_specification=mark(encoded)))
 
 
-def run(out, baseline):
+def run(out, baseline, **options):
     results(out)
-    data, refs, plain = save_material(out)
+    data, refs, plain = save_material(out, **options)
     assert (out/"materials.csv").read_bytes() == (baseline/"materials.csv").read_bytes()
     earlier = read_csv(baseline/"positives.csv")
     log = {}

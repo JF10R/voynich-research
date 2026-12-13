@@ -121,10 +121,10 @@ def targets(out):
     save(out/"layouts.json", templates)
 
 
-def score_transcript(out, baseline, checked, sensitivity):
+def score_transcript(out, baseline, checked, sensitivity, source=reference_texts):
     records, detail = [], {}
     with tempfile.TemporaryDirectory() as tmp:
-        models = prepare(tmp, matrix(reference_texts()))
+        models = prepare(tmp, matrix(source()))
         assert {k:v[3] for k,v in models.items()} == json.loads((baseline/"models.json").read_text())
         for tr in ("ZL", "IT"):
             raw = plans(tr)

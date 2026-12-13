@@ -112,7 +112,7 @@ def test(tmp, exe):
     return dict(cases=len(items),starts=sum(q[0] for q in items.values()))
 
 
-def run(out, target):
+def run(out, target, source=reference_texts):
     if not __debug__:
         raise RuntimeError("Assertions required")
     results(out)
@@ -122,7 +122,7 @@ def run(out, target):
         tmp=Path(work)
         exe=binary(tmp)
         save(out/"self_test.json",test(tmp,exe))
-        library=reference_texts()
+        library=source()
         ids=sorted(library)
         docs=[library[i] for i in ids]
         print("Scanning",len(forms),"layouts and",len(ids),"documents",flush=True)

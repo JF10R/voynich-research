@@ -31,11 +31,11 @@ def cert_test(seq, truth, width, mode, rule):
                 entries=len(c["vertices"]), graph=mark(c))
 
 
-def save_material(out):
+def save_material(out, source=reference_texts):
     for path in PIN:
         check_pin(path)
     data = masks()
-    refs = matrix(reference_texts())
+    refs = matrix(source())
     assert sum(map(len, refs.values())) == 47
     docs = control_texts()
     plain, materials = allocate(data, docs, {k: {b: words[0] for b, words in v.items()}
@@ -160,12 +160,12 @@ def decide(positives, negatives, unavailable):
     return result
 
 
-def run(out):
+def run(out, source=reference_texts):
     if not __debug__:
         raise RuntimeError("Assertions required")
     results(out)
     save(out/"tests.json", toy_checks())
-    data, refs, plain = save_material(out)
+    data, refs, plain = save_material(out, source)
     with tempfile.TemporaryDirectory() as tmp:
         models = prepare(tmp, refs)
         save(out/"models.json", {k: v[3] for k, v in models.items()})
