@@ -1,12 +1,12 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 13 décembre 2026.** 51 phases et 85 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 13 décembre 2026.** 51 phases et 88 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Bilan final du 13 décembre](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [34 fragments à lire sans les réponses / Blind reading sheet](research/2026-12-12-unites-de-lecture/lectures/ESSAI.md)
+**Aucun passage déchiffré.** [Bilan des quatre derniers essais](research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) · [Inscriptions et preuves en images](research/2026-12-13-coupures-obligatoires/EXEMPLES.md) · [Bilan précédent](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [34 fragments à lire sans les réponses / Blind reading sheet](research/2026-12-12-unites-de-lecture/lectures/ESSAI.md)
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les deux études des 12 et 13 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les cinq études des 12 et 13 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -17,7 +17,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 85 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 88 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 
@@ -27,6 +27,10 @@ Les espaces incertains restent des variantes. Les rapprochements entre les marge
 
 ## Résultats des 12 et 13 décembre
 
+- **Une inscription, deux découpages.** À [f68r1.13](research/2026-12-13-coupures-obligatoires/EXEMPLES.md), `octhey` apparaît à droite d’une étoile. Deux tables découpent les 43 groupes testés et donnent à cette inscription des longueurs différentes. Le [test des coupures](research/2026-12-13-coupures-obligatoires/RAPPORT.md) précise ce que les espaces imposent à une clé.
+- **Un cadran qui revient au même repère.** Sur les lignes concordantes, les signes ne peuvent produire aucun mouvement par rotations et réflexions avec départ et arrivée communs. [Preuve et limites pour les autres mécanismes](research/2026-12-13-retour-au-repere/RAPPORT.md).
+- **Une lettre entre deux groupes ou cinq choix binaires.** Le [test des jonctions et des variantes](research/2026-12-13-signes-aux-espaces/RAPPORT.md) distingue les incompatibilités exactes et les échecs du lecteur sur les messages connus.
+
 - **Une inscription et un dessin.** Sur [f68r1](research/2026-12-12-unites-de-lecture/images/ETOILES_RESULTAT.md), `otor` figure près d’une étoile et dans la première ligne. Les 48 légendes stellaires simples concordantes sont toutes différentes. Les [quatre pistes « femme », « étoile », « plante » et « racine »](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) sont illustrées avec leurs contre-exemples.
 - **Un dessin au milieu d’un mot.** Sur 229 interruptions de l’herbier, deux rapprochements satisfont le critère de répétition externe, pour 2,79 attendus avec des espaces témoins. [Voir les cinq transcriptions et les photos](research/2026-12-12-unites-de-lecture/images/TRAVERSEE_RESULTAT.md).
 - **Une limite sur les clés fixes.** En exigeant une entrée de dictionnaire pour chacune de 826 formes, une table fixe à 26 unités peut donner au maximum 113 sorties différentes dans le répertoire testé. [Portée, exceptions et reproduction](research/2026-12-12-unites-de-lecture/RAPPORT.md). Avec une seule forme source hors répertoire, une table produit déjà [128 graphies](research/2026-12-12-unites-de-lecture/echelles/METHODE.md).
@@ -34,7 +38,7 @@ Les espaces incertains restent des variantes. Les rapprochements entre les marge
 - **L’ordre des signes.** Le lecteur retrouve les 528 grilles construites sur 24 passages. Les 22 grilles dégradent la prédiction sur les lignes du manuscrit. [Protocole et limites](research/2026-12-12-unites-de-lecture/grille/RAPPORT.md).
 - **La même inscription près de deux dessins.** Les deux occurrences de `okchdy` parmi les 60 légendes des bains partagent une ouverture. Une ouverture est aussi visible dans 20 des 58 autres fenêtres. [Votes et contrôles](research/2026-12-12-unites-de-lecture/images/VOISINAGE.md).
 
-Pour contrôler les chiffres sans accès réseau, exécuter depuis la racine `python3 -B research/2026-12-12-unites-de-lecture/src/audit_report.py` et `python3 -B research/2026-12-12-initiales-masquees/src/audit.py`.
+Le [guide de reproduction des études 86 à 88](research/2026-12-13-coupures-obligatoires/REPRODUCTION.md) permet de vérifier les preuves hors ligne ou de recalculer les 520 fichiers. Pour les deux études précédentes, exécuter depuis la racine `python3 -B research/2026-12-12-unites-de-lecture/src/audit_report.py` et `python3 -B research/2026-12-12-initiales-masquees/src/audit.py`.
 
 ## Études des 8 et 9 décembre 2026
 

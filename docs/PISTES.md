@@ -2,9 +2,11 @@
 
 ## État au 13 décembre 2026
 
-Les 51 phases et 85 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 88 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
 
-**Arrêt de cette campagne.** Le [bilan final](../research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) distingue les contradictions précises, les recherches infructueuses et les tests trop peu sensibles. Les idées ci-dessous décrivent aussi des limites. Les rouvrir demanderait une preuve nouvelle, une prédiction distincte et une méthode qui retrouve les contrôles positifs.
+**Arrêt après les études 86 à 88.** Le [dernier bilan](../research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) expose quatre essais et les conditions d’une reprise. Deux tables compatibles avec les mêmes exemples donnent encore des longueurs différentes pour [une inscription de f68r1](../research/2026-12-13-coupures-obligatoires/EXEMPLES.md). Aucun mot ne reçoit de traduction vérifiée.
+
+Le [bilan précédent](../research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) distingue les contradictions précises, les recherches infructueuses et les tests trop peu sensibles. Les idées ci-dessous décrivent aussi des limites. Les rouvrir demanderait une preuve nouvelle, une prédiction distincte et une méthode qui retrouve les contrôles positifs.
 
 - **Dessins et inscriptions.** [Soixante fenêtres cotées](../research/2026-12-12-unites-de-lecture/images/VOISINAGE.md) par deux lecteurs IA avec les mots masqués. Les deux cas de `okchdy` partagent une ouverture avec vingt autres fenêtres. Aucune troisième occurrence admissible du même groupe dans cet ensemble.
 - **Espaces.** Le [test de jonction](../research/2026-12-12-unites-de-lecture/images/TRAVERSEE_RESULTAT.md) manque de sensibilité. L’[inventaire des tiges multiples](../research/2026-12-12-unites-de-lecture/images/MULTIPLES.md) distingue les séries complètes des rapprochements qui nécessitent un arrêt choisi après coup.

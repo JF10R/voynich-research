@@ -2,7 +2,9 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
-Le [bilan des deux études des 12 et 13 décembre](../research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) complète le tableau historique. Il comprend les essais de récupération sur textes connus, les résultats sur les dessins, les conditions de la borne de 113 graphies et le motif de l’arrêt.
+Les [quatre essais de la reprise du 13 décembre](../research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) testent les jonctions, les choix binaires, une arrivée commune en fin de ligne et les découpages à longueur variable. Ils précisent les limites des clés à l’aide de [preuves et d’images](../research/2026-12-13-coupures-obligatoires/EXEMPLES.md). Les trois nouvelles études portent le total à 88 et laissent inchangées les 51 phases.
+
+Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) complète le tableau historique. Il comprend les essais de récupération sur textes connus, les résultats sur les dessins, les conditions de la borne de 113 graphies et le motif de l’arrêt.
 
 | Phase | Question et travail exécuté | Résultat principal | Limite ou correction |
 |---|---|---|---|
@@ -58,7 +60,7 @@ Le [bilan des deux études des 12 et 13 décembre](../research/2026-12-12-unites
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 85 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 88 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

@@ -52,7 +52,17 @@ La migration vérifie les archives ZIP utilisées, les octets des fichiers séle
 
 La copie locale ZIP de phase 5 était illisible au moment de la consolidation. Les 285 fichiers de phase 5 présents dans l'archive valide de phase 6 ont servi de source de récupération. La provenance de chaque fichier est enregistrée, et le PDF de phase 5 a été conservé séparément. Aucun contenu absent n'a été inventé.
 
-## Études des 12 et 13 décembre 2026
+## Études 86 à 88 du 13 décembre 2026
+
+Le [guide des trois études](../research/2026-12-13-coupures-obligatoires/REPRODUCTION.md) précise les versions, les 58 fichiers externes, les contrôles sans connexion et les commandes complètes. Les [421](../research/2026-12-13-signes-aux-espaces/REPLAY.json), [36](../research/2026-12-13-retour-au-repere/REPLAY.json) et [63](../research/2026-12-13-coupures-obligatoires/REPLAY.json) fichiers de résultats ont été reproduits deux fois à l’identique. Pour contrôler les résultats archivés depuis la racine, avec Python et NumPy, sans réseau ni compilation, utiliser ces trois commandes.
+
+```sh
+python3 -B research/2026-12-13-signes-aux-espaces/audit.py
+python3 -B research/2026-12-13-retour-au-repere/audit.py
+python3 -B research/2026-12-13-coupures-obligatoires/audit.py
+```
+
+## Études 84 et 85 des 12 et 13 décembre 2026
 
 Depuis la racine, les deux contrôles rapides sont disponibles sans réseau.
 
