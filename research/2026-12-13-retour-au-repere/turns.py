@@ -142,7 +142,7 @@ def record(meta,rev,dst):
                 minors=sum(k*v for k,v in hist.items()),most=max(hist)),extras
 
 
-def run(out,toy):
+def run(out,toy,checks_dir):
     if not __debug__:
         raise RuntimeError("Assertions required")
     results(out)
@@ -151,7 +151,7 @@ def run(out,toy):
         return
     import json
     checks=calibrate()
-    assert json.loads((AREA/"temoins-sens"/"calibration.json").read_text())==json.loads(json.dumps(checks))
+    assert json.loads((checks_dir/"calibration.json").read_text())==json.loads(json.dumps(checks))
     stats=[]
     more={}
     for group in "AB":
@@ -171,4 +171,5 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("out",type=Path)
     p.add_argument("--toy",action="store_true")
+    p.add_argument("--checks-dir",type=Path,default=AREA/"temoins-sens")
     run(**vars(p.parse_args()))
