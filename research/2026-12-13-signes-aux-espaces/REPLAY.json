@@ -1,0 +1,39 @@
+{
+  "differences": [],
+  "directories": {
+    "comparaison": {
+      "n": 3,
+      "sha256": "a47f8fd306cced3a702d9211234f4d96e252a0f620bb2def06d8b67c6ad4bff6"
+    },
+    "etalonnage": {
+      "n": 12,
+      "sha256": "3bc58e2ecf139e2eb74e4467fb880652012812ffc2450f839149621bce671b2f"
+    },
+    "extraits": {
+      "n": 13,
+      "sha256": "e2764468f1a56e4139a2c44f650131f3ea173a6f00d0dfde34aa913b9c3e5b35"
+    },
+    "frequences": {
+      "n": 6,
+      "sha256": "7dda3df2d54b2df6c724c82790e14ab12846709a68243c3e22b180f275d740c3"
+    },
+    "localisation": {
+      "n": 2,
+      "sha256": "045cefcd0aba29dd7cdaf4aa5e72eeec106278ac969f4cef1d1d0efcfadfc516"
+    },
+    "manuscrit": {
+      "n": 371,
+      "sha256": "35af5f9865fd191b66aa782f11c720bbf2789c9a414eded1e95286177e6deec4"
+    },
+    "notices": {
+      "n": 12,
+      "sha256": "2172a8d5185cb290c76f0cc349c8e6622cb9aa0b8ba701ec5bf8806ddde83d39"
+    },
+    "orientations": {
+      "n": 2,
+      "sha256": "a9e00f4cfbfc07a5a7907c3e0a4f10a9010db48f221eccc16c77e532d53d53ca"
+    }
+  },
+  "files": 421,
+  "study": 86
+}
