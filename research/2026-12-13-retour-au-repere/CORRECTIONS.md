@@ -1,0 +1,3 @@
+# Points de vérification
+
+Le premier export des preuves signées triait par ordre alphabétique les noms dans l'objet JSON des chemins. Les numéros dans les fichiers CSV suivent l'ordre des lignes utilisées, apprentissage puis évaluation. L'ordre de calcul est maintenant explicite dans le tableau `order` des fichiers A et B. La liste des chemins, le contenu de chaque ligne, les déterminants et la méthode restent identiques. Aucun résultat n'a été sélectionné à cette occasion. L'ordre est vérifié sur les deux transcriptions et chaque déterminant signé peut être recalculé à partir du tableau et des lignes.

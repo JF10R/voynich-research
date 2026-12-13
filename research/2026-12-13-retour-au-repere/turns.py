@@ -107,12 +107,13 @@ def core(group):
         if not grew:
             break
     return dict(group=group,core=letters,paths={q.id:q.code for q in select},
+                order=[q.id for q in select],
                 extend=conclusion,unresolved="".join(sorted(set("".join(q.code for q in entries))-known)))
 
 
 def record(meta,rev,dst):
     letters=meta["core"]
-    words=[s[::-1] if rev else s for s in meta["paths"].values()]
+    words=[meta["paths"][loc][::-1 if rev else 1] for loc in meta["order"]]
     n=len(letters)
     k=list(range(len(words)))
     hist=Counter()

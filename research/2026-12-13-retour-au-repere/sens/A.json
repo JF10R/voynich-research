@@ -1,0 +1,148 @@
+{
+  "core": "oCyaldkrneIt",
+  "extend": [
+    {
+      "add": "S",
+      "id": "f2v.4",
+      "word": "SoColoCeorCodaIn"
+    },
+    {
+      "add": "i",
+      "id": "f2v.8",
+      "word": "CokoiSeCorCeolColdolody"
+    },
+    {
+      "add": "s",
+      "id": "f8v.11",
+      "word": "sorain"
+    },
+    {
+      "add": "K",
+      "id": "f9v.12",
+      "word": "CkaInKyCor"
+    },
+    {
+      "add": "T",
+      "id": "f16v.9",
+      "word": "dSyokaInokaInColCorTortyCody"
+    },
+    {
+      "add": "q",
+      "id": "f19v.4",
+      "word": "ytCCTyqotoldaIndaIn"
+    },
+    {
+      "add": "E",
+      "id": "f19v.5",
+      "word": "qotCyqotEydaIndotyqot"
+    },
+    {
+      "add": "p",
+      "id": "f20r.10",
+      "word": "oCoaInCorsodypCodaInCetodyCokydCytoy"
+    },
+    {
+      "add": "R",
+      "id": "f21v.2",
+      "word": "oRsoyqokCyCodyqotCyqokCyCotytColdaIn"
+    },
+    {
+      "add": "m",
+      "id": "f22v.8",
+      "word": "qotCyTyqokoldaIndam"
+    },
+    {
+      "add": "J",
+      "id": "f28v.5",
+      "word": "otolColdaInCkaInSoInqotCeyqotSeydaJn"
+    },
+    {
+      "add": "P",
+      "id": "f44v.10",
+      "word": "lSoqokCytSyPaInTalkal"
+    },
+    {
+      "add": "f",
+      "id": "f58r.26",
+      "word": "kSarSokyopCEarofadainopSeolaInopydaInpodaIr"
+    },
+    {
+      "add": "F",
+      "id": "f58v.12",
+      "word": "orRyCEkeyCealqokeyCedaldytolairopCeypoalyFy"
+    },
+    {
+      "add": "g",
+      "id": "f5v.6",
+      "word": "otolColdairodg"
+    }
+  ],
+  "group": "A",
+  "order": [
+    "f9v.10",
+    "f11r.4",
+    "f14r.3",
+    "f16v.5",
+    "f16v.12",
+    "f19r.12",
+    "f21v.8",
+    "f28v.3",
+    "f36r.9",
+    "f37v.23",
+    "f45r.6",
+    "f45r.11",
+    "f54v.16",
+    "f100v.22",
+    "f6v.20",
+    "f24v.5",
+    "f25r.6",
+    "f32r.9",
+    "f32r.17",
+    "f32r.19",
+    "f35v.3",
+    "f35v.13",
+    "f35v.15",
+    "f35v.21",
+    "f42v.15",
+    "f49r.11",
+    "f49v.14",
+    "f56r.5",
+    "f56r.13",
+    "f56r.19",
+    "f56v.15"
+  ],
+  "paths": {
+    "f100v.22": "daInCekyCory",
+    "f11r.4": "dColCykCydydaIn",
+    "f14r.3": "ydaInolCykCordaInolol",
+    "f16v.12": "daInykyotorCody",
+    "f16v.5": "ytCyCytyCorColytCydan",
+    "f19r.12": "ykCorCordaIndaInol",
+    "f21v.8": "ColkCoCaIn",
+    "f24v.5": "oeororaIntCaroro",
+    "f25r.6": "okalCotaIn",
+    "f28v.3": "CorColCyCoIn",
+    "f32r.17": "CokeoldCoty",
+    "f32r.19": "doldColdan",
+    "f32r.9": "dytCordary",
+    "f35v.13": "olCarodarCear",
+    "f35v.15": "ykolCeolokCytC",
+    "f35v.21": "doInCorCor",
+    "f35v.3": "dCorCotyCytydaIn",
+    "f36r.9": "ytodalydaInotaro",
+    "f37v.23": "ytoColdaIn",
+    "f42v.15": "CokeyColokey",
+    "f45r.11": "lokaInokColaldandaldaIn",
+    "f45r.6": "otCarokCardaInytCodytCololotardaldary",
+    "f49r.11": "CotCeoldCol",
+    "f49v.14": "CotCyCodaIndan",
+    "f54v.16": "daInCololdaIn",
+    "f56r.13": "okCyCokCeokCal",
+    "f56r.19": "otCeykeoldaIn",
+    "f56r.5": "CoCorCoCodalydaIn",
+    "f56v.15": "otColColColdaInCotaIn",
+    "f6v.20": "dCorColdarokoldaIn",
+    "f9v.10": "otykColColCykyty"
+  },
+  "unresolved": ""
+}
