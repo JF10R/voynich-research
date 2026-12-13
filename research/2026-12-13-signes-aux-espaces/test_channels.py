@@ -37,6 +37,13 @@ class Verification(unittest.TestCase):
                 self.assertEqual(vcode(bits(new), rule), (value,)*n)
                 self.assertEqual(tuple(map(len, ws)), tuple(map(len, new)))
 
+    def test_compound_edges(self):
+        ws, longer = carry_joint(("ooo", "ab", "ooo"), ("y|e", "e|q"))
+        self.assertEqual(ws[1], "eae")
+        self.assertEqual(longer, 1)
+        self.assertEqual(joint(ws), ("y|e", "e|q"))
+        self.assertTrue(verify_groups(ws))
+
     def test_capacity(self):
         for n in (22, 26, 32):
             items = [list(range(n-1)), list(range(n))]

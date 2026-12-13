@@ -97,7 +97,14 @@ def carry_joint(ws, codes):
             written.append(start)
         else:
             enlarged += int(len(w) == 1)
-            written.append(start + ("a" * max(len(w)-2, 0)) + end)
+            carrier = start + ("a" * max(len(w)-2, 0)) + end
+            # Adjacent carrier edges such as e and e can merge into a compound.
+            # Separate them with the same inert filler used inside long carriers.
+            if not verify_groups((carrier,)):
+                assert len(carrier) == 2
+                carrier = start + "a" + end
+                enlarged += int(len(w) >= 2)
+            written.append(carrier)
     assert joint(written) == tuple(codes) and verify_groups(written)
     return tuple(written), enlarged
 
