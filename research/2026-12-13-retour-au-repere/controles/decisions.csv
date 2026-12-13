@@ -1,0 +1,7 @@
+mode,prime,passed,decoys,accepted
+check,2,3,0,0
+check,3,2,0,0
+check,5,3,0,0
+stop,2,2,0,0
+stop,3,4,0,1
+stop,5,2,0,0
