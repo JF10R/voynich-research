@@ -1,0 +1,7 @@
+plan,training,test,units,absent,dimensions,p,compatible,read_attempted
+ZL-A,192,325,CEFIJKPRSTabdefgiklmnopqrstuy,jv,2:0 3:0 5:0,,,0
+ZL-B,599,323,CEFIJKPRSTadefghijklmnopqrstuxy,,2:0 3:0 5:0,,,0
+IT-A,420,629,CEFIJKPRSTacdefghiklmnopqrstyz,,2:0 3:0 5:0,,,0
+IT-B,1408,731,CEFIJKPRSTacdefghiklmnopqrstxy,,2:0 3:0 5:0,,,0
+both-A,137,210,CEFIJKPRSTadefiklmnopqrsty,g,2:0 3:0 5:0,,,0
+both-B,362,209,CEFIJKPRSTadefghiklmnopqrstxy,,2:0 3:0 5:0,,,0
