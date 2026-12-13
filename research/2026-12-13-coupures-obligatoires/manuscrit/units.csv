@@ -1,0 +1,865 @@
+plan,phase,mode,atom,n,cut,possible,as_full,in_base,usable,open_example,cut_example
+literal-ZL-A,fit,free,ch,408,0,1,ch,367,408,f1r.16#2@1,
+literal-ZL-A,fit,free,sh,162,0,1,sh,145,162,f1r.3#2@1,
+literal-ZL-A,fit,free,ckh,33,0,1,ckh,0,33,f1r.12#7@2,
+literal-ZL-A,fit,free,cth,58,0,1,cth,0,58,f1r.3#6@1,
+literal-ZL-A,fit,free,cfh,4,0,1,cfh,0,4,f1r.9#3@1,
+literal-ZL-A,fit,free,cph,15,0,1,cph,0,15,f1r.13#4@1,
+literal-ZL-A,fit,free,ee,79,72,0,e e,0,0,f7v.4#1@5,f2r.13#2@3
+literal-ZL-A,fit,free,eee,8,7,0,e e e,0,0,f7v.4#1@5,f7v.4#8@2
+literal-ZL-A,fit,free,ii,196,0,1,ii,0,196,f1r.3#1@4,
+literal-ZL-A,fit,free,iii,7,0,1,iii,0,7,f28v.1#2@4,
+literal-ZL-A,fit,free,qo,135,0,1,qo,123,135,f7v.1#4@1,
+literal-ZL-A,fit,free,or,140,135,0,o r,0,0,f8v.11#1@2,f1r.3#3@1
+literal-ZL-A,fit,prefix,ch,408,0,1,ch,383,408,f1r.16#2@1,
+literal-ZL-A,fit,prefix,sh,162,151,0,s h,0,0,f2v.8#1@7,f1r.3#2@1
+literal-ZL-A,fit,prefix,ckh,33,0,1,ckh,0,33,f1r.12#7@2,
+literal-ZL-A,fit,prefix,cth,58,0,1,cth,0,58,f1r.3#6@1,
+literal-ZL-A,fit,prefix,cfh,4,0,1,cfh,0,4,f1r.9#3@1,
+literal-ZL-A,fit,prefix,cph,15,0,1,cph,0,15,f1r.13#4@1,
+literal-ZL-A,fit,prefix,ee,79,75,0,e e,0,0,f20r.9#1@6,f2r.13#2@3
+literal-ZL-A,fit,prefix,eee,8,8,0,e e e,0,0,,f7v.4#1@5
+literal-ZL-A,fit,prefix,ii,196,0,1,ii,0,190,f1r.3#1@4,
+literal-ZL-A,fit,prefix,iii,7,0,1,iii,0,7,f28v.1#2@4,
+literal-ZL-A,fit,prefix,qo,135,0,1,qo,135,135,f7v.1#4@1,
+literal-ZL-A,fit,prefix,or,140,136,0,o r,0,0,f9v.1#1@5,f1r.3#3@1
+literal-ZL-A,fit,suffix,ch,408,0,1,ch,398,408,f1r.16#2@1,
+literal-ZL-A,fit,suffix,sh,162,0,1,sh,157,162,f1r.3#2@1,
+literal-ZL-A,fit,suffix,ckh,33,0,1,ckh,33,33,f1r.12#7@2,
+literal-ZL-A,fit,suffix,cth,58,0,1,cth,56,58,f1r.3#6@1,
+literal-ZL-A,fit,suffix,cfh,4,0,1,cfh,4,4,f1r.9#3@1,
+literal-ZL-A,fit,suffix,cph,15,0,1,cph,15,15,f1r.13#4@1,
+literal-ZL-A,fit,suffix,ee,79,77,0,e e,0,0,f7v.4#1@5,f2r.13#2@3
+literal-ZL-A,fit,suffix,eee,8,7,0,e e e,0,0,f7v.4#1@5,f7v.4#8@2
+literal-ZL-A,fit,suffix,ii,196,0,1,ii,0,196,f1r.3#1@4,
+literal-ZL-A,fit,suffix,iii,7,0,1,iii,0,7,f28v.1#2@4,
+literal-ZL-A,fit,suffix,qo,135,131,0,q o,0,0,f28v.1#2@1,f7v.1#4@1
+literal-ZL-A,fit,suffix,or,140,139,0,o r,0,0,f8v.11#1@2,f1r.3#3@1
+literal-ZL-A,test,free,ch,684,0,1,ch,0,684,f3r.1#3@1,
+literal-ZL-A,test,free,sh,228,0,1,sh,197,228,f3r.1#1@2,
+literal-ZL-A,test,free,ckh,88,0,1,ckh,0,88,f3v.1#5@1,
+literal-ZL-A,test,free,cth,118,0,1,cth,0,118,f3r.1#4@1,
+literal-ZL-A,test,free,cfh,4,0,1,cfh,0,4,f3v.7#4@1,
+literal-ZL-A,test,free,cph,15,0,1,cph,0,15,f3v.1#2@1,
+literal-ZL-A,test,free,ee,179,50,0,e e,0,0,f3r.14#3@3,f3v.3#4@2
+literal-ZL-A,test,free,eee,16,9,0,e e e,0,0,f4v.8#1@3,f3v.3#4@2
+literal-ZL-A,test,free,ii,244,0,1,ii,0,241,f3r.3#4@3,
+literal-ZL-A,test,free,iii,3,0,1,iii,0,3,f17r.11#5@3,
+literal-ZL-A,test,free,qo,201,0,1,qo,0,201,f3r.1#2@1,
+literal-ZL-A,test,free,or,265,209,0,o r,0,0,f3r.3#2@6,f3r.2#1@5
+literal-ZL-A,test,prefix,ch,684,0,1,ch,0,684,f3r.1#3@1,
+literal-ZL-A,test,prefix,sh,228,204,0,s h,0,0,f3r.1#1@2,f3r.7#4@1
+literal-ZL-A,test,prefix,ckh,88,0,1,ckh,0,88,f3v.1#5@1,
+literal-ZL-A,test,prefix,cth,118,0,1,cth,0,118,f3r.1#4@1,
+literal-ZL-A,test,prefix,cfh,4,0,1,cfh,0,4,f3v.7#4@1,
+literal-ZL-A,test,prefix,cph,15,0,1,cph,0,15,f3v.1#2@1,
+literal-ZL-A,test,prefix,ee,179,54,0,e e,0,0,f3r.14#3@3,f3v.3#4@2
+literal-ZL-A,test,prefix,eee,16,10,0,e e e,0,0,f17v.22#1@4,f3v.3#4@2
+literal-ZL-A,test,prefix,ii,244,202,0,i i,0,0,f3r.6#1@6,f3r.3#4@3
+literal-ZL-A,test,prefix,iii,3,3,0,i i i,0,0,,f17r.11#5@3
+literal-ZL-A,test,prefix,qo,201,0,1,qo,0,201,f3r.1#2@1,
+literal-ZL-A,test,prefix,or,265,213,0,o r,0,0,f3r.3#2@6,f3r.2#1@5
+literal-ZL-A,test,suffix,ch,684,0,1,ch,669,684,f3r.1#3@1,
+literal-ZL-A,test,suffix,sh,228,0,1,sh,226,228,f3r.1#1@2,
+literal-ZL-A,test,suffix,ckh,88,0,1,ckh,88,88,f3v.1#5@1,
+literal-ZL-A,test,suffix,cth,118,0,1,cth,116,118,f3r.1#4@1,
+literal-ZL-A,test,suffix,cfh,4,0,1,cfh,3,4,f3v.7#4@1,
+literal-ZL-A,test,suffix,cph,15,0,1,cph,15,15,f3v.1#2@1,
+literal-ZL-A,test,suffix,ee,179,174,0,e e,0,0,f4v.8#1@3,f3r.14#3@3
+literal-ZL-A,test,suffix,eee,16,15,0,e e e,0,0,f4v.8#1@3,f3v.3#4@2
+literal-ZL-A,test,suffix,ii,244,0,1,ii,0,241,f3r.3#4@3,
+literal-ZL-A,test,suffix,iii,3,0,1,iii,0,3,f17r.11#5@3,
+literal-ZL-A,test,suffix,qo,201,200,0,q o,0,0,f18v.3#6@1,f3r.1#2@1
+literal-ZL-A,test,suffix,or,265,265,0,o r,0,0,,f3r.2#1@5
+literal-ZL-A,all,free,ch,1092,0,1,ch,1024,1092,f1r.16#2@1,
+literal-ZL-A,all,free,sh,390,0,1,sh,372,390,f1r.3#2@1,
+literal-ZL-A,all,free,ckh,121,0,1,ckh,0,121,f1r.12#7@2,
+literal-ZL-A,all,free,cth,176,0,1,cth,0,176,f1r.3#6@1,
+literal-ZL-A,all,free,cfh,8,0,1,cfh,0,8,f1r.9#3@1,
+literal-ZL-A,all,free,cph,30,0,1,cph,0,30,f1r.13#4@1,
+literal-ZL-A,all,free,ee,258,238,0,e e,0,0,f7v.4#1@5,f2r.13#2@3
+literal-ZL-A,all,free,eee,24,21,0,e e e,0,0,f7v.4#1@5,f7v.4#8@2
+literal-ZL-A,all,free,ii,440,0,1,ii,0,430,f1r.3#1@4,
+literal-ZL-A,all,free,iii,10,0,1,iii,0,10,f28v.1#2@4,
+literal-ZL-A,all,free,qo,336,0,1,qo,324,336,f7v.1#4@1,
+literal-ZL-A,all,free,or,405,395,0,o r,0,0,f9v.1#1@5,f1r.3#3@1
+literal-ZL-A,all,prefix,ch,1092,0,1,ch,1047,1092,f1r.16#2@1,
+literal-ZL-A,all,prefix,sh,390,379,0,s h,0,0,f20v.5#6@2,f1r.3#2@1
+literal-ZL-A,all,prefix,ckh,121,0,1,ckh,0,121,f1r.12#7@2,
+literal-ZL-A,all,prefix,cth,176,0,1,cth,0,176,f1r.3#6@1,
+literal-ZL-A,all,prefix,cfh,8,0,1,cfh,0,8,f1r.9#3@1,
+literal-ZL-A,all,prefix,cph,30,0,1,cph,0,30,f1r.13#4@1,
+literal-ZL-A,all,prefix,ee,258,246,0,e e,0,0,f51r.12#2@4,f2r.13#2@3
+literal-ZL-A,all,prefix,eee,24,23,0,e e e,0,0,f102r2.10#8@3,f7v.4#1@5
+literal-ZL-A,all,prefix,ii,440,423,0,i i,0,0,f14v.1#1@7,f1r.3#1@4
+literal-ZL-A,all,prefix,iii,10,10,0,i i i,0,0,,f28v.1#2@4
+literal-ZL-A,all,prefix,qo,336,0,1,qo,336,336,f7v.1#4@1,
+literal-ZL-A,all,prefix,or,405,395,0,o r,0,0,f9v.1#1@5,f1r.3#3@1
+literal-ZL-A,all,suffix,ch,1092,0,1,ch,1077,1092,f1r.16#2@1,
+literal-ZL-A,all,suffix,sh,390,0,1,sh,386,390,f1r.3#2@1,
+literal-ZL-A,all,suffix,ckh,121,0,1,ckh,121,121,f1r.12#7@2,
+literal-ZL-A,all,suffix,cth,176,0,1,cth,174,176,f1r.3#6@1,
+literal-ZL-A,all,suffix,cfh,8,0,1,cfh,7,8,f1r.9#3@1,
+literal-ZL-A,all,suffix,cph,30,0,1,cph,30,30,f1r.13#4@1,
+literal-ZL-A,all,suffix,ee,258,251,0,e e,0,0,f7v.4#1@5,f2r.13#2@3
+literal-ZL-A,all,suffix,eee,24,22,0,e e e,0,0,f7v.4#1@5,f7v.4#8@2
+literal-ZL-A,all,suffix,ii,440,0,1,ii,0,430,f1r.3#1@4,
+literal-ZL-A,all,suffix,iii,10,0,1,iii,0,10,f28v.1#2@4,
+literal-ZL-A,all,suffix,qo,336,331,0,q o,0,0,f28v.1#2@1,f7v.1#4@1
+literal-ZL-A,all,suffix,or,405,405,0,o r,0,0,,f1r.3#3@1
+literal-ZL-A,three,free,ch,593,0,1,ch,0,593,f1r.16#2@1,
+literal-ZL-A,three,free,sh,183,0,1,sh,113,183,f1r.9#4@1,
+literal-ZL-A,three,free,ckh,62,0,1,ckh,0,62,f1r.13#2@1,
+literal-ZL-A,three,free,cth,111,0,1,cth,0,111,f1r.13#6@1,
+literal-ZL-A,three,free,cfh,0,0,1,cfh,0,0,,
+literal-ZL-A,three,free,cph,8,0,1,cph,0,8,f1r.13#4@1,
+literal-ZL-A,three,free,ee,88,0,1,ee,0,88,f2r.13#2@3,
+literal-ZL-A,three,free,eee,0,0,1,eee,0,0,,
+literal-ZL-A,three,free,ii,298,0,1,ii,0,298,f1r.9#1@3,
+literal-ZL-A,three,free,iii,3,0,1,iii,0,3,f28v.5#8@3,
+literal-ZL-A,three,free,qo,187,0,1,qo,0,187,f7v.1#4@1,
+literal-ZL-A,three,free,or,262,167,0,o r,0,0,f14r.3#3@4,f1r.3#3@1
+literal-ZL-A,three,prefix,ch,593,0,1,ch,0,593,f1r.16#2@1,
+literal-ZL-A,three,prefix,sh,183,177,0,s h,0,0,f11r.1#1@2,f1r.9#4@1
+literal-ZL-A,three,prefix,ckh,62,0,1,ckh,0,62,f1r.13#2@1,
+literal-ZL-A,three,prefix,cth,111,0,1,cth,0,111,f1r.13#6@1,
+literal-ZL-A,three,prefix,cfh,0,0,1,cfh,0,0,,
+literal-ZL-A,three,prefix,cph,8,0,1,cph,0,8,f1r.13#4@1,
+literal-ZL-A,three,prefix,ee,88,11,0,e e,0,0,f2r.13#2@3,f21r.12#3@3
+literal-ZL-A,three,prefix,eee,0,0,0,e e e,0,0,,
+literal-ZL-A,three,prefix,ii,298,0,1,ii,0,298,f1r.9#1@3,
+literal-ZL-A,three,prefix,iii,3,0,1,iii,0,3,f28v.5#8@3,
+literal-ZL-A,three,prefix,qo,187,0,1,qo,0,187,f7v.1#4@1,
+literal-ZL-A,three,prefix,or,262,167,0,o r,0,0,f14r.3#3@4,f1r.3#3@1
+literal-ZL-A,three,suffix,ch,593,0,1,ch,453,593,f1r.16#2@1,
+literal-ZL-A,three,suffix,sh,183,0,1,sh,119,183,f1r.9#4@1,
+literal-ZL-A,three,suffix,ckh,62,0,1,ckh,40,62,f1r.13#2@1,
+literal-ZL-A,three,suffix,cth,111,0,1,cth,89,111,f1r.13#6@1,
+literal-ZL-A,three,suffix,cfh,0,0,1,cfh,0,0,,
+literal-ZL-A,three,suffix,cph,8,0,1,cph,8,8,f1r.13#4@1,
+literal-ZL-A,three,suffix,ee,88,0,1,ee,0,88,f2r.13#2@3,
+literal-ZL-A,three,suffix,eee,0,0,1,eee,0,0,,
+literal-ZL-A,three,suffix,ii,298,0,1,ii,0,298,f1r.9#1@3,
+literal-ZL-A,three,suffix,iii,3,0,1,iii,0,3,f28v.5#8@3,
+literal-ZL-A,three,suffix,qo,187,184,0,q o,0,0,f19v.5#2@1,f7v.1#4@1
+literal-ZL-A,three,suffix,or,262,262,0,o r,0,0,,f1r.3#3@1
+literal-ZL-B,fit,free,ch,1556,0,1,ch,1493,1556,f26r.6#1@2,
+literal-ZL-B,fit,free,sh,647,0,1,sh,629,647,f26v.7#10@1,
+literal-ZL-B,fit,free,ckh,114,0,1,ckh,0,114,f31r.7#3@4,
+literal-ZL-B,fit,free,cth,73,0,1,cth,0,73,f31r.8#7@4,
+literal-ZL-B,fit,free,cfh,7,0,1,cfh,0,7,f84r.20#1@9,
+literal-ZL-B,fit,free,cph,14,0,1,cph,0,14,f55r.8#7@1,
+literal-ZL-B,fit,free,ee,871,858,0,e e,0,0,f55r.8#6@5,f26v.5#1@2
+literal-ZL-B,fit,free,eee,59,54,0,e e e,0,0,f55r.8#6@5,f26v.7#8@4
+literal-ZL-B,fit,free,ii,672,0,1,ii,0,672,f26v.7#7@4,
+literal-ZL-B,fit,free,iii,28,0,1,iii,0,28,f26v.7#7@4,
+literal-ZL-B,fit,free,qo,1102,0,1,qo,1093,1102,f26r.6#2@1,
+literal-ZL-B,fit,free,or,254,245,0,o r,0,0,f81r.16#6@1,f31r.5#3@5
+literal-ZL-B,fit,prefix,ch,1556,0,1,ch,1554,1556,f26r.6#1@2,
+literal-ZL-B,fit,prefix,sh,647,647,0,s h,0,0,,f26v.7#10@1
+literal-ZL-B,fit,prefix,ckh,114,0,1,ckh,0,114,f31r.7#3@4,
+literal-ZL-B,fit,prefix,cth,73,0,1,cth,0,73,f31r.8#7@4,
+literal-ZL-B,fit,prefix,cfh,7,0,1,cfh,0,7,f84r.20#1@9,
+literal-ZL-B,fit,prefix,cph,14,0,1,cph,0,14,f55r.8#7@1,
+literal-ZL-B,fit,prefix,ee,871,863,0,e e,0,0,f55r.8#6@5,f26v.5#1@2
+literal-ZL-B,fit,prefix,eee,59,56,0,e e e,0,0,f55r.8#6@5,f26v.7#8@4
+literal-ZL-B,fit,prefix,ii,672,0,1,ii,0,644,f26v.7#7@4,
+literal-ZL-B,fit,prefix,iii,28,0,1,iii,0,28,f26v.7#7@4,
+literal-ZL-B,fit,prefix,qo,1102,0,1,qo,1102,1102,f26r.6#2@1,
+literal-ZL-B,fit,prefix,or,254,248,0,o r,0,0,f84v.31#6@6,f31r.5#3@5
+literal-ZL-B,fit,suffix,ch,1556,0,1,ch,1550,1556,f26r.6#1@2,
+literal-ZL-B,fit,suffix,sh,647,0,1,sh,647,647,f26v.7#10@1,
+literal-ZL-B,fit,suffix,ckh,114,0,1,ckh,114,114,f31r.7#3@4,
+literal-ZL-B,fit,suffix,cth,73,0,1,cth,73,73,f31r.8#7@4,
+literal-ZL-B,fit,suffix,cfh,7,0,1,cfh,7,7,f84r.20#1@9,
+literal-ZL-B,fit,suffix,cph,14,0,1,cph,14,14,f55r.8#7@1,
+literal-ZL-B,fit,suffix,ee,871,866,0,e e,0,0,f86v5.37#8@3,f26v.5#1@2
+literal-ZL-B,fit,suffix,eee,59,57,0,e e e,0,0,f86v5.37#8@3,f26v.7#8@4
+literal-ZL-B,fit,suffix,ii,672,2,1,ii,32,670,f26v.7#7@4,f86v5.20#10@4
+literal-ZL-B,fit,suffix,iii,28,2,0,i i i,0,0,f26v.7#7@4,f86v5.20#10@4
+literal-ZL-B,fit,suffix,qo,1102,1098,0,q o,0,0,f78r.14#8@1,f26r.6#2@1
+literal-ZL-B,fit,suffix,or,254,252,0,o r,0,0,f86v5.37#8@1,f31r.5#3@5
+literal-ZL-B,test,free,ch,749,0,1,ch,0,749,f33r.2#1@3,
+literal-ZL-B,test,free,sh,416,0,1,sh,0,416,f43r.1#7@1,
+literal-ZL-B,test,free,ckh,78,0,1,ckh,0,78,f40v.5#4@3,
+literal-ZL-B,test,free,cth,51,0,1,cth,0,51,f43v.3#4@4,
+literal-ZL-B,test,free,cfh,3,0,1,cfh,0,3,f66r.67#2@1,
+literal-ZL-B,test,free,cph,8,0,1,cph,0,8,f43r.1#5@3,
+literal-ZL-B,test,free,ee,497,416,0,e e,0,0,f33r.7#6@3,f33r.7#9@3
+literal-ZL-B,test,free,eee,30,29,0,e e e,0,0,f83r.20#6@3,f33r.7#9@3
+literal-ZL-B,test,free,ii,334,0,1,ii,0,333,f33r.7#3@2,
+literal-ZL-B,test,free,iii,11,0,1,iii,0,11,f76v.31#2@6,
+literal-ZL-B,test,free,qo,632,0,1,qo,618,632,f33r.2#2@1,
+literal-ZL-B,test,free,or,82,69,0,o r,0,0,f57r.6#9@3,f33r.2#6@3
+literal-ZL-B,test,prefix,ch,749,0,1,ch,0,749,f33r.2#1@3,
+literal-ZL-B,test,prefix,sh,416,411,0,s h,0,0,f66r.67#1@2,f43r.1#7@1
+literal-ZL-B,test,prefix,ckh,78,0,1,ckh,0,78,f40v.5#4@3,
+literal-ZL-B,test,prefix,cth,51,0,1,cth,0,51,f43v.3#4@4,
+literal-ZL-B,test,prefix,cfh,3,0,1,cfh,0,3,f66r.67#2@1,
+literal-ZL-B,test,prefix,cph,8,0,1,cph,0,8,f43r.1#5@3,
+literal-ZL-B,test,prefix,ee,497,421,0,e e,0,0,f33r.7#6@3,f33r.7#9@3
+literal-ZL-B,test,prefix,eee,30,29,0,e e e,0,0,f83r.20#6@3,f33r.7#9@3
+literal-ZL-B,test,prefix,ii,334,0,0,i i,0,0,f33r.7#3@2,
+literal-ZL-B,test,prefix,iii,11,0,1,iii,10,11,f76v.31#2@6,
+literal-ZL-B,test,prefix,qo,632,0,1,qo,632,632,f33r.2#2@1,
+literal-ZL-B,test,prefix,or,82,69,0,o r,0,0,f57r.6#9@3,f33r.2#6@3
+literal-ZL-B,test,suffix,ch,749,0,1,ch,704,749,f33r.2#1@3,
+literal-ZL-B,test,suffix,sh,416,0,1,sh,390,416,f43r.1#7@1,
+literal-ZL-B,test,suffix,ckh,78,0,1,ckh,0,78,f40v.5#4@3,
+literal-ZL-B,test,suffix,cth,51,0,1,cth,51,51,f43v.3#4@4,
+literal-ZL-B,test,suffix,cfh,3,0,1,cfh,3,3,f66r.67#2@1,
+literal-ZL-B,test,suffix,cph,8,0,1,cph,8,8,f43r.1#5@3,
+literal-ZL-B,test,suffix,ee,497,495,0,e e,0,0,f83v.20#7@3,f33r.7#6@3
+literal-ZL-B,test,suffix,eee,30,30,0,e e e,0,0,,f33r.7#9@3
+literal-ZL-B,test,suffix,ii,334,0,1,ii,0,333,f33r.7#3@2,
+literal-ZL-B,test,suffix,iii,11,0,1,iii,0,11,f76v.31#2@6,
+literal-ZL-B,test,suffix,qo,632,626,0,q o,0,0,f103v.25#3@1,f33r.2#2@1
+literal-ZL-B,test,suffix,or,82,82,0,o r,0,0,,f33r.2#6@3
+literal-ZL-B,all,free,ch,2305,0,1,ch,2285,2305,f26r.6#1@2,
+literal-ZL-B,all,free,sh,1063,0,1,sh,1058,1063,f26v.7#10@1,
+literal-ZL-B,all,free,ckh,192,0,1,ckh,191,192,f31r.7#3@4,
+literal-ZL-B,all,free,cth,124,0,1,cth,0,124,f31r.8#7@4,
+literal-ZL-B,all,free,cfh,10,0,1,cfh,0,10,f84r.20#1@9,
+literal-ZL-B,all,free,cph,22,0,1,cph,0,22,f55r.8#7@1,
+literal-ZL-B,all,free,ee,1368,1358,0,e e,0,0,f55r.8#6@5,f26v.5#1@2
+literal-ZL-B,all,free,eee,89,86,0,e e e,0,0,f55r.8#6@5,f26v.7#8@4
+literal-ZL-B,all,free,ii,1006,0,1,ii,0,1003,f26v.7#7@4,
+literal-ZL-B,all,free,iii,39,0,1,iii,0,39,f26v.7#7@4,
+literal-ZL-B,all,free,qo,1734,0,1,qo,1718,1734,f26r.6#2@1,
+literal-ZL-B,all,free,or,336,330,0,o r,0,0,f81r.16#6@1,f31r.5#3@5
+literal-ZL-B,all,prefix,ch,2305,0,1,ch,2300,2305,f26r.6#1@2,
+literal-ZL-B,all,prefix,sh,1063,1063,0,s h,0,0,,f26v.7#10@1
+literal-ZL-B,all,prefix,ckh,192,0,1,ckh,191,192,f31r.7#3@4,
+literal-ZL-B,all,prefix,cth,124,0,1,cth,0,124,f31r.8#7@4,
+literal-ZL-B,all,prefix,cfh,10,0,1,cfh,0,10,f84r.20#1@9,
+literal-ZL-B,all,prefix,cph,22,0,1,cph,0,22,f55r.8#7@1,
+literal-ZL-B,all,prefix,ee,1368,1364,0,e e,0,0,f55r.8#6@5,f26v.5#1@2
+literal-ZL-B,all,prefix,eee,89,88,0,e e e,0,0,f55r.8#6@5,f26v.7#8@4
+literal-ZL-B,all,prefix,ii,1006,0,0,i i,0,0,f26v.7#7@4,
+literal-ZL-B,all,prefix,iii,39,0,1,iii,39,39,f26v.7#7@4,
+literal-ZL-B,all,prefix,qo,1734,0,1,qo,1734,1734,f26r.6#2@1,
+literal-ZL-B,all,prefix,or,336,333,0,o r,0,0,f113r.16#6@6,f31r.5#3@5
+literal-ZL-B,all,suffix,ch,2305,0,1,ch,2301,2305,f26r.6#1@2,
+literal-ZL-B,all,suffix,sh,1063,0,1,sh,1063,1063,f26v.7#10@1,
+literal-ZL-B,all,suffix,ckh,192,0,1,ckh,192,192,f31r.7#3@4,
+literal-ZL-B,all,suffix,cth,124,0,1,cth,124,124,f31r.8#7@4,
+literal-ZL-B,all,suffix,cfh,10,0,1,cfh,10,10,f84r.20#1@9,
+literal-ZL-B,all,suffix,cph,22,0,1,cph,22,22,f55r.8#7@1,
+literal-ZL-B,all,suffix,ee,1368,1362,0,e e,0,0,f86v5.37#8@3,f26v.5#1@2
+literal-ZL-B,all,suffix,eee,89,87,0,e e e,0,0,f86v5.37#8@3,f26v.7#8@4
+literal-ZL-B,all,suffix,ii,1006,3,1,ii,40,1003,f26v.7#7@4,f86v5.20#10@4
+literal-ZL-B,all,suffix,iii,39,3,0,i i i,0,0,f26v.7#7@4,f86v5.20#10@4
+literal-ZL-B,all,suffix,qo,1734,1728,0,q o,0,0,f78r.14#8@1,f26r.6#2@1
+literal-ZL-B,all,suffix,or,336,334,0,o r,0,0,f86v5.37#8@1,f31r.5#3@5
+literal-ZL-B,three,free,ch,1421,0,1,ch,0,1421,f26r.6#1@2,
+literal-ZL-B,three,free,sh,705,0,1,sh,0,705,f26v.7#10@1,
+literal-ZL-B,three,free,ckh,141,0,1,ckh,0,141,f31r.7#3@4,
+literal-ZL-B,three,free,cth,71,0,1,cth,0,71,f31r.8#7@4,
+literal-ZL-B,three,free,cfh,0,0,1,cfh,0,0,,
+literal-ZL-B,three,free,cph,0,0,1,cph,0,0,,
+literal-ZL-B,three,free,ee,893,0,1,ee,0,890,f26v.5#3@4,
+literal-ZL-B,three,free,eee,29,0,1,eee,0,29,f79r.38#2@4,
+literal-ZL-B,three,free,ii,740,0,1,ii,0,740,f31r.2#2@3,
+literal-ZL-B,three,free,iii,12,0,1,iii,0,12,f78v.29#8@2,
+literal-ZL-B,three,free,qo,1457,0,1,qo,1237,1457,f26r.6#2@1,
+literal-ZL-B,three,free,or,182,152,0,o r,0,0,f31r.5#3@5,f31v.11#7@1
+literal-ZL-B,three,prefix,ch,1421,0,1,ch,0,1421,f26r.6#1@2,
+literal-ZL-B,three,prefix,sh,705,680,0,s h,0,0,f79r.21#7@3,f26v.7#10@1
+literal-ZL-B,three,prefix,ckh,141,0,1,ckh,0,141,f31r.7#3@4,
+literal-ZL-B,three,prefix,cth,71,0,1,cth,0,71,f31r.8#7@4,
+literal-ZL-B,three,prefix,cfh,0,0,1,cfh,0,0,,
+literal-ZL-B,three,prefix,cph,0,0,1,cph,0,0,,
+literal-ZL-B,three,prefix,ee,893,0,1,ee,0,890,f26v.5#3@4,
+literal-ZL-B,three,prefix,eee,29,0,1,eee,0,29,f79r.38#2@4,
+literal-ZL-B,three,prefix,ii,740,0,1,ii,0,740,f31r.2#2@3,
+literal-ZL-B,three,prefix,iii,12,0,1,iii,0,12,f78v.29#8@2,
+literal-ZL-B,three,prefix,qo,1457,0,1,qo,1457,1457,f26r.6#2@1,
+literal-ZL-B,three,prefix,or,182,152,0,o r,0,0,f31r.5#3@5,f31v.11#7@1
+literal-ZL-B,three,suffix,ch,1421,0,1,ch,413,1421,f26r.6#1@2,
+literal-ZL-B,three,suffix,sh,705,0,1,sh,124,705,f26v.7#10@1,
+literal-ZL-B,three,suffix,ckh,141,0,1,ckh,110,141,f31r.7#3@4,
+literal-ZL-B,three,suffix,cth,71,0,1,cth,0,71,f31r.8#7@4,
+literal-ZL-B,three,suffix,cfh,0,0,1,cfh,0,0,,
+literal-ZL-B,three,suffix,cph,0,0,1,cph,0,0,,
+literal-ZL-B,three,suffix,ee,893,0,0,e e,0,0,f26v.5#3@4,
+literal-ZL-B,three,suffix,eee,29,0,1,eee,29,29,f79r.38#2@4,
+literal-ZL-B,three,suffix,ii,740,0,1,ii,0,740,f31r.2#2@3,
+literal-ZL-B,three,suffix,iii,12,0,1,iii,0,12,f78v.29#8@2,
+literal-ZL-B,three,suffix,qo,1457,1443,0,q o,0,0,f78r.14#8@1,f26r.6#2@1
+literal-ZL-B,three,suffix,or,182,182,0,o r,0,0,,f31r.5#3@5
+literal-IT-A,fit,free,ch,980,0,1,ch,937,980,f1r.1#1@3,
+literal-IT-A,fit,free,sh,388,0,1,sh,376,388,f1r.1#5@1,
+literal-IT-A,fit,free,ckh,93,0,1,ckh,0,92,f1r.2#2@1,
+literal-IT-A,fit,free,cth,152,0,1,cth,0,152,f1r.1#7@1,
+literal-IT-A,fit,free,cfh,9,0,1,cfh,0,9,f1r.5#6@1,
+literal-IT-A,fit,free,cph,36,0,1,cph,0,36,f1r.5#5@1,
+literal-IT-A,fit,free,ee,210,195,0,e e,0,0,f20r.9#1@6,f2r.13#2@3
+literal-IT-A,fit,free,eee,22,22,0,e e e,0,0,,f7v.4#1@5
+literal-IT-A,fit,free,ii,423,0,1,ii,0,413,f1r.1#4@4,
+literal-IT-A,fit,free,iii,11,0,1,iii,0,10,f14r.2#3@3,
+literal-IT-A,fit,free,qo,332,0,1,qo,318,332,f7v.1#4@1,
+literal-IT-A,fit,free,or,338,322,0,o r,0,0,f1r.15#3@4,f1r.1#6@3
+literal-IT-A,fit,prefix,ch,980,0,1,ch,957,980,f1r.1#1@3,
+literal-IT-A,fit,prefix,sh,388,382,0,s h,0,0,f20v.5#6@2,f1r.1#5@1
+literal-IT-A,fit,prefix,ckh,93,0,1,ckh,0,92,f1r.2#2@1,
+literal-IT-A,fit,prefix,cth,152,0,1,cth,0,152,f1r.1#7@1,
+literal-IT-A,fit,prefix,cfh,9,0,1,cfh,0,9,f1r.5#6@1,
+literal-IT-A,fit,prefix,cph,36,0,1,cph,0,36,f1r.5#5@1,
+literal-IT-A,fit,prefix,ee,210,196,0,e e,0,0,f20r.9#1@6,f2r.13#2@3
+literal-IT-A,fit,prefix,eee,22,22,0,e e e,0,0,,f7v.4#1@5
+literal-IT-A,fit,prefix,ii,423,410,0,i i,0,0,f1r.5#4@5,f1r.1#4@4
+literal-IT-A,fit,prefix,iii,11,11,0,i i i,0,0,,f14r.2#3@3
+literal-IT-A,fit,prefix,qo,332,0,1,qo,332,332,f7v.1#4@1,
+literal-IT-A,fit,prefix,or,338,324,0,o r,0,0,f1r.15#3@4,f1r.1#6@3
+literal-IT-A,fit,suffix,ch,980,0,1,ch,973,979,f1r.1#1@3,
+literal-IT-A,fit,suffix,sh,388,0,1,sh,386,388,f1r.1#5@1,
+literal-IT-A,fit,suffix,ckh,93,0,1,ckh,90,90,f1r.2#2@1,
+literal-IT-A,fit,suffix,cth,152,0,1,cth,151,151,f1r.1#7@1,
+literal-IT-A,fit,suffix,cfh,9,0,1,cfh,8,8,f1r.5#6@1,
+literal-IT-A,fit,suffix,cph,36,0,1,cph,35,35,f1r.5#5@1,
+literal-IT-A,fit,suffix,ee,210,210,0,e e,0,0,,f2r.13#2@3
+literal-IT-A,fit,suffix,eee,22,22,0,e e e,0,0,,f7v.4#1@5
+literal-IT-A,fit,suffix,ii,423,0,1,ii,0,413,f1r.1#4@4,
+literal-IT-A,fit,suffix,iii,11,0,1,iii,0,10,f14r.2#3@3,
+literal-IT-A,fit,suffix,qo,332,329,0,q o,0,0,f28v.1#2@1,f7v.1#4@1
+literal-IT-A,fit,suffix,or,338,338,0,o r,0,0,,f1r.1#6@3
+literal-IT-A,test,free,ch,1434,0,1,ch,1242,1434,f3r.1#3@1,
+literal-IT-A,test,free,sh,474,0,1,sh,443,474,f3r.1#1@2,
+literal-IT-A,test,free,ckh,146,0,1,ckh,0,146,f3v.1#5@1,
+literal-IT-A,test,free,cth,213,211,0,c th,0,0,f52v.2#3@1,f3r.1#4@1
+literal-IT-A,test,free,cfh,12,0,1,cfh,0,9,f3v.7#4@1,
+literal-IT-A,test,free,cph,36,0,1,cph,0,36,f3v.1#2@1,
+literal-IT-A,test,free,ee,380,213,0,e e,0,0,f3r.13#1@4,f3v.2#2@4
+literal-IT-A,test,free,eee,41,26,0,e e e,0,0,f5r.6#5@5,f3v.3#4@2
+literal-IT-A,test,free,ii,535,0,0,i i,0,0,f3r.3#4@3,
+literal-IT-A,test,free,iii,10,0,1,iii,0,10,f4v.9#2@1,
+literal-IT-A,test,free,qo,420,0,1,qo,409,420,f3r.1#2@1,
+literal-IT-A,test,free,or,544,538,0,o r,0,0,f17v.21#6@5,f3r.2#1@5
+literal-IT-A,test,prefix,ch,1434,1263,0,c h,0,0,f3r.12#2@4,f3r.1#3@1
+literal-IT-A,test,prefix,sh,474,448,0,s h,0,0,f3v.10#3@4,f3r.1#1@2
+literal-IT-A,test,prefix,ckh,146,146,0,c kh,0,0,,f3v.1#5@1
+literal-IT-A,test,prefix,cth,213,213,0,c t h,0,0,,f3r.1#4@1
+literal-IT-A,test,prefix,cfh,12,12,0,c f h,0,0,,f3v.7#4@1
+literal-IT-A,test,prefix,cph,36,36,0,c p h,0,0,,f3v.1#2@1
+literal-IT-A,test,prefix,ee,380,218,0,e e,0,0,f3r.13#1@4,f3v.2#2@4
+literal-IT-A,test,prefix,eee,41,26,0,e e e,0,0,f5r.6#5@5,f3v.3#4@2
+literal-IT-A,test,prefix,ii,535,530,0,i i,0,0,f6r.8#5@5,f3r.3#4@3
+literal-IT-A,test,prefix,iii,10,10,0,i i i,0,0,,f4v.9#2@1
+literal-IT-A,test,prefix,qo,420,0,1,qo,420,420,f3r.1#2@1,
+literal-IT-A,test,prefix,or,544,543,0,o r,0,0,f99r.41#10@3,f3r.2#1@5
+literal-IT-A,test,suffix,ch,1434,0,1,ch,1426,1434,f3r.1#3@1,
+literal-IT-A,test,suffix,sh,474,0,1,sh,472,474,f3r.1#1@2,
+literal-IT-A,test,suffix,ckh,146,0,1,ckh,143,143,f3v.1#5@1,
+literal-IT-A,test,suffix,cth,213,212,0,c th,0,0,f96v.11#4@3,f3r.1#4@1
+literal-IT-A,test,suffix,cfh,12,0,1,cfh,9,9,f3v.7#4@1,
+literal-IT-A,test,suffix,cph,36,0,1,cph,36,36,f3v.1#2@1,
+literal-IT-A,test,suffix,ee,380,380,0,e e,0,0,,f3r.13#1@4
+literal-IT-A,test,suffix,eee,41,41,0,e e e,0,0,,f3v.3#4@2
+literal-IT-A,test,suffix,ii,535,0,0,i i,0,0,f3r.3#4@3,
+literal-IT-A,test,suffix,iii,10,0,1,iii,10,10,f4v.9#2@1,
+literal-IT-A,test,suffix,qo,420,419,0,q o,0,0,f24r.9#3@1,f3r.1#2@1
+literal-IT-A,test,suffix,or,544,543,0,o r,0,0,f49r.20#6@1,f3r.2#1@5
+literal-IT-A,all,free,ch,2414,0,1,ch,2391,2413,f1r.1#1@3,
+literal-IT-A,all,free,sh,862,0,1,sh,854,862,f1r.1#5@1,
+literal-IT-A,all,free,ckh,239,0,1,ckh,0,233,f1r.2#2@1,
+literal-IT-A,all,free,cth,365,361,0,c th,0,0,f58r.33#1@5,f1r.1#7@1
+literal-IT-A,all,free,cfh,21,0,1,cfh,0,17,f1r.5#6@1,
+literal-IT-A,all,free,cph,72,0,1,cph,0,71,f1r.5#5@1,
+literal-IT-A,all,free,ee,590,567,0,e e,0,0,f51r.12#2@4,f2r.13#2@3
+literal-IT-A,all,free,eee,63,61,0,e e e,0,0,f52v.13#3@4,f7v.4#1@5
+literal-IT-A,all,free,ii,958,0,0,i i,0,0,f1r.1#4@4,
+literal-IT-A,all,free,iii,21,0,1,iii,0,20,f14r.2#3@3,
+literal-IT-A,all,free,qo,752,0,1,qo,745,752,f7v.1#4@1,
+literal-IT-A,all,free,or,882,872,0,o r,0,0,f29v.12#1@8,f1r.1#6@3
+literal-IT-A,all,prefix,ch,2414,2411,0,c h,0,0,f29v.12#1@6,f1r.1#1@3
+literal-IT-A,all,prefix,sh,862,862,0,s h,0,0,,f1r.1#5@1
+literal-IT-A,all,prefix,ckh,239,239,0,c k h,0,0,,f1r.2#2@1
+literal-IT-A,all,prefix,cth,365,365,0,c t h,0,0,,f1r.1#7@1
+literal-IT-A,all,prefix,cfh,21,21,0,c f h,0,0,,f1r.5#6@1
+literal-IT-A,all,prefix,cph,72,72,0,c p h,0,0,,f1r.5#5@1
+literal-IT-A,all,prefix,ee,590,584,0,e e,0,0,f100r.25#2@3,f2r.13#2@3
+literal-IT-A,all,prefix,eee,63,62,0,e e e,0,0,f102r2.10#8@3,f7v.4#1@5
+literal-IT-A,all,prefix,ii,958,957,0,i i,0,0,f89r1.17#1@4,f1r.1#4@4
+literal-IT-A,all,prefix,iii,21,21,0,i i i,0,0,,f14r.2#3@3
+literal-IT-A,all,prefix,qo,752,0,1,qo,752,752,f7v.1#4@1,
+literal-IT-A,all,prefix,or,882,880,0,o r,0,0,f29v.12#1@8,f1r.1#6@3
+literal-IT-A,all,suffix,ch,2414,0,1,ch,2405,2413,f1r.1#1@3,
+literal-IT-A,all,suffix,sh,862,0,1,sh,859,862,f1r.1#5@1,
+literal-IT-A,all,suffix,ckh,239,0,1,ckh,233,233,f1r.2#2@1,
+literal-IT-A,all,suffix,cth,365,363,0,c th,0,0,f58r.33#1@5,f1r.1#7@1
+literal-IT-A,all,suffix,cfh,21,0,1,cfh,17,17,f1r.5#6@1,
+literal-IT-A,all,suffix,cph,72,0,1,cph,71,71,f1r.5#5@1,
+literal-IT-A,all,suffix,ee,590,590,0,e e,0,0,,f2r.13#2@3
+literal-IT-A,all,suffix,eee,63,63,0,e e e,0,0,,f7v.4#1@5
+literal-IT-A,all,suffix,ii,958,1,0,i i,0,0,f1r.1#4@4,f37r.11#5@2
+literal-IT-A,all,suffix,iii,21,1,1,iii,20,20,f14r.2#3@3,f37r.11#5@2
+literal-IT-A,all,suffix,qo,752,750,0,q o,0,0,f58v.17#4@1,f7v.1#4@1
+literal-IT-A,all,suffix,or,882,881,0,o r,0,0,f49r.20#6@1,f1r.1#6@3
+literal-IT-A,three,free,ch,1492,0,1,ch,0,1492,f1r.5#3@1,
+literal-IT-A,three,free,sh,511,0,1,sh,493,511,f1r.1#5@1,
+literal-IT-A,three,free,ckh,142,0,1,ckh,0,142,f1r.13#2@1,
+literal-IT-A,three,free,cth,262,0,1,cth,0,262,f1r.2#9@1,
+literal-IT-A,three,free,cfh,3,0,1,cfh,0,3,f1r.9#3@1,
+literal-IT-A,three,free,cph,21,0,1,cph,0,21,f1r.13#4@1,
+literal-IT-A,three,free,ee,229,56,0,e e,0,0,f2r.13#2@3,f16r.6#3@2
+literal-IT-A,three,free,eee,9,4,0,e e e,0,0,f90v2.4#4@3,f16r.6#3@2
+literal-IT-A,three,free,ii,712,0,1,ii,0,712,f1r.3#4@4,
+literal-IT-A,three,free,iii,4,0,1,iii,0,4,f28v.5#8@3,
+literal-IT-A,three,free,qo,471,0,1,qo,416,471,f7v.1#4@1,
+literal-IT-A,three,free,or,620,566,0,o r,0,0,f19r.1#1@4,f1r.1#6@3
+literal-IT-A,three,prefix,ch,1492,0,1,ch,0,1492,f1r.5#3@1,
+literal-IT-A,three,prefix,sh,511,493,0,s h,0,0,f1r.16#4@2,f1r.1#5@1
+literal-IT-A,three,prefix,ckh,142,0,1,ckh,0,142,f1r.13#2@1,
+literal-IT-A,three,prefix,cth,262,0,1,cth,0,262,f1r.2#9@1,
+literal-IT-A,three,prefix,cfh,3,0,1,cfh,0,3,f1r.9#3@1,
+literal-IT-A,three,prefix,cph,21,0,1,cph,0,21,f1r.13#4@1,
+literal-IT-A,three,prefix,ee,229,56,0,e e,0,0,f2r.13#2@3,f16r.6#3@2
+literal-IT-A,three,prefix,eee,9,4,0,e e e,0,0,f90v2.4#4@3,f16r.6#3@2
+literal-IT-A,three,prefix,ii,712,0,1,ii,0,708,f1r.3#4@4,
+literal-IT-A,three,prefix,iii,4,0,1,iii,0,4,f28v.5#8@3,
+literal-IT-A,three,prefix,qo,471,0,1,qo,471,471,f7v.1#4@1,
+literal-IT-A,three,prefix,or,620,566,0,o r,0,0,f19r.1#1@4,f1r.1#6@3
+literal-IT-A,three,suffix,ch,1492,0,1,ch,1486,1492,f1r.5#3@1,
+literal-IT-A,three,suffix,sh,511,0,1,sh,511,511,f1r.1#5@1,
+literal-IT-A,three,suffix,ckh,142,0,1,ckh,142,142,f1r.13#2@1,
+literal-IT-A,three,suffix,cth,262,0,1,cth,262,262,f1r.2#9@1,
+literal-IT-A,three,suffix,cfh,3,0,1,cfh,3,3,f1r.9#3@1,
+literal-IT-A,three,suffix,cph,21,0,1,cph,21,21,f1r.13#4@1,
+literal-IT-A,three,suffix,ee,229,229,0,e e,0,0,,f2r.13#2@3
+literal-IT-A,three,suffix,eee,9,9,0,e e e,0,0,,f16r.6#3@2
+literal-IT-A,three,suffix,ii,712,0,1,ii,0,712,f1r.3#4@4,
+literal-IT-A,three,suffix,iii,4,0,1,iii,0,4,f28v.5#8@3,
+literal-IT-A,three,suffix,qo,471,471,0,q o,0,0,,f7v.1#4@1
+literal-IT-A,three,suffix,or,620,620,0,o r,0,0,,f1r.1#6@3
+literal-IT-B,fit,free,ch,3793,0,1,ch,3737,3793,f26r.6#1@2,
+literal-IT-B,fit,free,sh,1561,0,1,sh,1545,1561,f26r.10#1@1,
+literal-IT-B,fit,free,ckh,285,0,1,ckh,0,277,f26v.3#7@1,
+literal-IT-B,fit,free,cth,186,0,1,cth,0,180,f31r.8#7@4,
+literal-IT-B,fit,free,cfh,17,0,1,cfh,0,15,f31v.6#4@4,
+literal-IT-B,fit,free,cph,47,0,1,cph,0,43,f34v.9#2@1,
+literal-IT-B,fit,free,ee,2238,2207,0,e e,0,0,f31v.6#4@1,f26v.2#10@3
+literal-IT-B,fit,free,eee,177,170,0,e e e,0,0,f31v.6#4@1,f26v.4#7@1
+literal-IT-B,fit,free,ii,1743,1448,1,ii,0,157,f26v.2#1@5,f26r.10#2@2
+literal-IT-B,fit,free,iii,78,0,0,i i i,0,0,f26v.7#7@4,
+literal-IT-B,fit,free,qo,2383,0,1,qo,2373,2383,f26r.6#2@1,
+literal-IT-B,fit,free,or,771,757,0,o r,0,0,f81r.16#6@1,f26v.2#9@1
+literal-IT-B,fit,prefix,ch,3793,3786,0,c h,0,0,f78r.21#1@2,f26r.6#1@2
+literal-IT-B,fit,prefix,sh,1561,1561,0,s h,0,0,,f26r.10#1@1
+literal-IT-B,fit,prefix,ckh,285,279,0,c k h,0,0,f78r.5#1@2,f26v.3#7@1
+literal-IT-B,fit,prefix,cth,186,183,0,c t h,0,0,f80v.38#8@2,f31r.8#7@4
+literal-IT-B,fit,prefix,cfh,17,17,0,c f h,0,0,,f31v.6#4@4
+literal-IT-B,fit,prefix,cph,47,46,0,c p h,0,0,f114r.22#9@2,f34v.9#2@1
+literal-IT-B,fit,prefix,ee,2238,2224,0,e e,0,0,f78r.26#6@2,f26v.2#10@3
+literal-IT-B,fit,prefix,eee,177,172,0,e e e,0,0,f104r.27#10@4,f26v.4#7@1
+literal-IT-B,fit,prefix,ii,1743,1739,0,i i,0,0,f50v.5#5@5,f26r.10#2@2
+literal-IT-B,fit,prefix,iii,78,78,0,i i i,0,0,,f26v.7#7@4
+literal-IT-B,fit,prefix,qo,2383,0,1,qo,2383,2383,f26r.6#2@1,
+literal-IT-B,fit,prefix,or,771,769,0,o r,0,0,f104v.22#7@4,f26v.2#9@1
+literal-IT-B,fit,suffix,ch,3793,0,1,ch,3783,3793,f26r.6#1@2,
+literal-IT-B,fit,suffix,sh,1561,0,1,sh,1555,1561,f26r.10#1@1,
+literal-IT-B,fit,suffix,ckh,285,0,1,ckh,276,277,f26v.3#7@1,
+literal-IT-B,fit,suffix,cth,186,0,1,cth,179,180,f31r.8#7@4,
+literal-IT-B,fit,suffix,cfh,17,0,1,cfh,15,15,f31v.6#4@4,
+literal-IT-B,fit,suffix,cph,47,0,1,cph,43,43,f34v.9#2@1,
+literal-IT-B,fit,suffix,ee,2238,2236,0,e e,0,0,f86v6.6#6@5,f26v.2#10@3
+literal-IT-B,fit,suffix,eee,177,176,0,e e e,0,0,f86v6.6#6@5,f26v.4#7@1
+literal-IT-B,fit,suffix,ii,1743,1586,1,ii,157,157,f26v.2#1@5,f26r.10#2@2
+literal-IT-B,fit,suffix,iii,78,78,0,i i i,0,0,,f26v.7#7@4
+literal-IT-B,fit,suffix,qo,2383,2382,0,q o,0,0,f104r.37#10@1,f26r.6#2@1
+literal-IT-B,fit,suffix,or,771,770,0,o r,0,0,f86v6.6#6@1,f26v.2#9@1
+literal-IT-B,test,free,ch,1737,0,1,ch,1712,1737,f33r.1#3@5,
+literal-IT-B,test,free,sh,997,0,1,sh,986,997,f33r.1#1@2,
+literal-IT-B,test,free,ckh,187,0,1,ckh,179,187,f33r.1#6@5,
+literal-IT-B,test,free,cth,98,0,1,cth,0,98,f43v.2#2@2,
+literal-IT-B,test,free,cfh,5,0,1,cfh,0,5,f57r.1#6@4,
+literal-IT-B,test,free,cph,25,0,1,cph,0,25,f33r.1#4@1,
+literal-IT-B,test,free,ee,1180,1158,0,e e,0,0,f66r.57#1@6,f33r.3#10@5
+literal-IT-B,test,free,eee,76,73,0,e e e,0,0,f76r.17#4@2,f33r.7#9@3
+literal-IT-B,test,free,ii,757,0,1,ii,0,58,f33r.1#9@3,
+literal-IT-B,test,free,iii,37,0,1,iii,0,36,f33r.4#4@4,
+literal-IT-B,test,free,qo,1335,0,1,qo,1325,1335,f33r.1#6@1,
+literal-IT-B,test,free,or,281,278,0,o r,0,0,f66r.53#6@7,f33r.1#2@4
+literal-IT-B,test,prefix,ch,1737,0,1,ch,1730,1737,f33r.1#3@5,
+literal-IT-B,test,prefix,sh,997,997,0,s h,0,0,,f33r.1#1@2
+literal-IT-B,test,prefix,ckh,187,0,1,ckh,185,187,f33r.1#6@5,
+literal-IT-B,test,prefix,cth,98,0,1,cth,0,98,f43v.2#2@2,
+literal-IT-B,test,prefix,cfh,5,0,1,cfh,0,5,f57r.1#6@4,
+literal-IT-B,test,prefix,cph,25,0,1,cph,0,25,f33r.1#4@1,
+literal-IT-B,test,prefix,ee,1180,1162,0,e e,0,0,f66r.57#1@6,f33r.3#10@5
+literal-IT-B,test,prefix,eee,76,73,0,e e e,0,0,f76r.17#4@2,f33r.7#9@3
+literal-IT-B,test,prefix,ii,757,753,0,i i,0,0,f77r.32#7@5,f33r.1#9@3
+literal-IT-B,test,prefix,iii,37,37,0,i i i,0,0,,f33r.4#4@4
+literal-IT-B,test,prefix,qo,1335,0,1,qo,1335,1335,f33r.1#6@1,
+literal-IT-B,test,prefix,or,281,278,0,o r,0,0,f66r.53#6@7,f33r.1#2@4
+literal-IT-B,test,suffix,ch,1737,0,1,ch,1728,1736,f33r.1#3@5,
+literal-IT-B,test,suffix,sh,997,0,1,sh,991,997,f33r.1#1@2,
+literal-IT-B,test,suffix,ckh,187,0,1,ckh,180,181,f33r.1#6@5,
+literal-IT-B,test,suffix,cth,98,0,1,cth,95,95,f43v.2#2@2,
+literal-IT-B,test,suffix,cfh,5,0,1,cfh,5,5,f57r.1#6@4,
+literal-IT-B,test,suffix,cph,25,0,1,cph,21,21,f33r.1#4@1,
+literal-IT-B,test,suffix,ee,1180,1176,0,e e,0,0,f83r.10#3@3,f33r.3#10@5
+literal-IT-B,test,suffix,eee,76,76,0,e e e,0,0,,f33r.7#9@3
+literal-IT-B,test,suffix,ii,757,2,1,ii,0,57,f33r.1#9@3,f77r.33#7@2
+literal-IT-B,test,suffix,iii,37,2,1,iii,0,35,f33r.4#4@4,f77r.33#7@2
+literal-IT-B,test,suffix,qo,1335,1330,0,q o,0,0,f43r.10#6@1,f33r.1#6@1
+literal-IT-B,test,suffix,or,281,281,0,o r,0,0,,f33r.1#2@4
+literal-IT-B,all,free,ch,5530,0,1,ch,5484,5529,f26r.6#1@2,
+literal-IT-B,all,free,sh,2558,0,1,sh,2542,2558,f26r.10#1@1,
+literal-IT-B,all,free,ckh,472,0,1,ckh,450,458,f26v.3#7@1,
+literal-IT-B,all,free,cth,284,0,1,cth,0,275,f31r.8#7@4,
+literal-IT-B,all,free,cfh,22,0,1,cfh,0,20,f31v.6#4@4,
+literal-IT-B,all,free,cph,72,0,1,cph,0,64,f34v.9#2@1,
+literal-IT-B,all,free,ee,3418,3373,0,e e,0,0,f31v.6#4@1,f26v.2#10@3
+literal-IT-B,all,free,eee,253,243,0,e e e,0,0,f31v.6#4@1,f26v.4#7@1
+literal-IT-B,all,free,ii,2500,2198,1,ii,211,214,f26v.2#1@5,f26r.10#2@2
+literal-IT-B,all,free,iii,115,111,0,i i i,0,0,f76v.20#11@3,f26v.7#7@4
+literal-IT-B,all,free,qo,3718,0,1,qo,3704,3718,f26r.6#2@1,
+literal-IT-B,all,free,or,1052,1040,0,o r,0,0,f81r.16#6@1,f26v.2#9@1
+literal-IT-B,all,prefix,ch,5530,5519,0,c h,0,0,f78r.21#1@2,f26r.6#1@2
+literal-IT-B,all,prefix,sh,2558,2558,0,s h,0,0,,f26r.10#1@1
+literal-IT-B,all,prefix,ckh,472,465,0,c k h,0,0,f78r.5#1@2,f26v.3#7@1
+literal-IT-B,all,prefix,cth,284,277,0,c t h,0,0,f80v.38#8@2,f31r.8#7@4
+literal-IT-B,all,prefix,cfh,22,22,0,c f h,0,0,,f31v.6#4@4
+literal-IT-B,all,prefix,cph,72,70,0,c p h,0,0,f114r.22#9@2,f34v.9#2@1
+literal-IT-B,all,prefix,ee,3418,3388,0,e e,0,0,f78r.26#6@2,f26v.2#10@3
+literal-IT-B,all,prefix,eee,253,245,0,e e e,0,0,f104r.27#10@4,f26v.4#7@1
+literal-IT-B,all,prefix,ii,2500,2492,0,i i,0,0,f50v.5#5@5,f26r.10#2@2
+literal-IT-B,all,prefix,iii,115,115,0,i i i,0,0,,f26v.7#7@4
+literal-IT-B,all,prefix,qo,3718,0,1,qo,3718,3718,f26r.6#2@1,
+literal-IT-B,all,prefix,or,1052,1049,0,o r,0,0,f104v.22#7@4,f26v.2#9@1
+literal-IT-B,all,suffix,ch,5530,0,1,ch,5513,5529,f26r.6#1@2,
+literal-IT-B,all,suffix,sh,2558,0,1,sh,2548,2558,f26r.10#1@1,
+literal-IT-B,all,suffix,ckh,472,0,1,ckh,456,458,f26v.3#7@1,
+literal-IT-B,all,suffix,cth,284,0,1,cth,274,275,f31r.8#7@4,
+literal-IT-B,all,suffix,cfh,22,0,1,cfh,20,20,f31v.6#4@4,
+literal-IT-B,all,suffix,cph,72,0,1,cph,64,64,f34v.9#2@1,
+literal-IT-B,all,suffix,ee,3418,3413,0,e e,0,0,f86v6.6#6@5,f26v.2#10@3
+literal-IT-B,all,suffix,eee,253,252,0,e e e,0,0,f86v6.6#6@5,f26v.4#7@1
+literal-IT-B,all,suffix,ii,2500,2286,1,ii,214,214,f26v.2#1@5,f26r.10#2@2
+literal-IT-B,all,suffix,iii,115,115,0,i i i,0,0,,f26v.7#7@4
+literal-IT-B,all,suffix,qo,3718,3715,0,q o,0,0,f104r.37#10@1,f26r.6#2@1
+literal-IT-B,all,suffix,or,1052,1051,0,o r,0,0,f86v6.6#6@1,f26v.2#9@1
+literal-IT-B,three,free,ch,3824,0,1,ch,0,3824,f26r.6#1@2,
+literal-IT-B,three,free,sh,1832,0,1,sh,0,1832,f26r.10#3@1,
+literal-IT-B,three,free,ckh,356,0,1,ckh,0,356,f31r.2#7@3,
+literal-IT-B,three,free,cth,191,0,1,cth,0,191,f31r.8#7@4,
+literal-IT-B,three,free,cfh,0,0,1,cfh,0,0,,
+literal-IT-B,three,free,cph,23,0,1,cph,0,23,f34v.9#2@1,
+literal-IT-B,three,free,ee,2463,2094,0,e e,0,0,f26v.3#4@3,f26v.5#3@4
+literal-IT-B,three,free,eee,129,120,0,e e e,0,0,f104v.24#3@3,f26v.8#1@2
+literal-IT-B,three,free,ii,1990,0,1,ii,0,1990,f26r.10#2@2,
+literal-IT-B,three,free,iii,63,0,1,iii,0,63,f50r.2#9@3,
+literal-IT-B,three,free,qo,3208,0,1,qo,3197,3208,f26r.6#2@1,
+literal-IT-B,three,free,or,705,702,0,o r,0,0,f80v.34#5@4,f26v.2#9@1
+literal-IT-B,three,prefix,ch,3824,0,1,ch,0,3824,f26r.6#1@2,
+literal-IT-B,three,prefix,sh,1832,1832,0,s h,0,0,,f26r.10#3@1
+literal-IT-B,three,prefix,ckh,356,0,1,ckh,0,356,f31r.2#7@3,
+literal-IT-B,three,prefix,cth,191,0,1,cth,0,191,f31r.8#7@4,
+literal-IT-B,three,prefix,cfh,0,0,1,cfh,0,0,,
+literal-IT-B,three,prefix,cph,23,0,1,cph,0,23,f34v.9#2@1,
+literal-IT-B,three,prefix,ee,2463,2094,0,e e,0,0,f26v.3#4@3,f26v.5#3@4
+literal-IT-B,three,prefix,eee,129,120,0,e e e,0,0,f104v.24#3@3,f26v.8#1@2
+literal-IT-B,three,prefix,ii,1990,0,1,ii,0,1927,f26r.10#2@2,
+literal-IT-B,three,prefix,iii,63,0,1,iii,0,63,f50r.2#9@3,
+literal-IT-B,three,prefix,qo,3208,0,1,qo,3208,3208,f26r.6#2@1,
+literal-IT-B,three,prefix,or,705,702,0,o r,0,0,f80v.34#5@4,f26v.2#9@1
+literal-IT-B,three,suffix,ch,3824,0,1,ch,3814,3824,f26r.6#1@2,
+literal-IT-B,three,suffix,sh,1832,0,1,sh,1832,1832,f26r.10#3@1,
+literal-IT-B,three,suffix,ckh,356,0,1,ckh,351,351,f31r.2#7@3,
+literal-IT-B,three,suffix,cth,191,0,1,cth,186,186,f31r.8#7@4,
+literal-IT-B,three,suffix,cfh,0,0,1,cfh,0,0,,
+literal-IT-B,three,suffix,cph,23,0,1,cph,23,23,f34v.9#2@1,
+literal-IT-B,three,suffix,ee,2463,2463,0,e e,0,0,,f26v.3#4@3
+literal-IT-B,three,suffix,eee,129,129,0,e e e,0,0,,f26v.8#1@2
+literal-IT-B,three,suffix,ii,1990,0,1,ii,0,1990,f26r.10#2@2,
+literal-IT-B,three,suffix,iii,63,0,1,iii,0,63,f50r.2#9@3,
+literal-IT-B,three,suffix,qo,3208,3208,0,q o,0,0,,f26r.6#2@1
+literal-IT-B,three,suffix,or,705,705,0,o r,0,0,,f26v.2#9@1
+literal-both-A,fit,free,ch,295,0,1,ch,269,295,f1r.20#2@1,
+literal-both-A,fit,free,sh,91,0,1,sh,0,91,f1r.9#2@1,
+literal-both-A,fit,free,ckh,23,0,1,ckh,0,23,f1r.12#7@2,
+literal-both-A,fit,free,cth,39,0,1,cth,0,39,f2r.13#5@3,
+literal-both-A,fit,free,cfh,4,0,1,cfh,0,4,f1r.9#3@1,
+literal-both-A,fit,free,cph,6,0,1,cph,0,6,f11r.1#5@1,
+literal-both-A,fit,free,ee,47,43,0,e e,0,0,f20r.9#1@6,f2r.13#2@3
+literal-both-A,fit,free,eee,6,6,0,e e e,0,0,,f21v.2#1@2
+literal-both-A,fit,free,ii,143,0,1,ii,0,143,f1r.9#1@3,
+literal-both-A,fit,free,iii,5,0,1,iii,0,5,f28v.5#8@3,
+literal-both-A,fit,free,qo,92,0,1,qo,81,92,f7v.1#4@1,
+literal-both-A,fit,free,or,97,93,0,o r,0,0,f8v.11#1@2,f1r.20#2@3
+literal-both-A,fit,prefix,ch,295,0,1,ch,281,295,f1r.20#2@1,
+literal-both-A,fit,prefix,sh,91,85,0,s h,0,0,f2v.8#1@7,f1r.9#2@1
+literal-both-A,fit,prefix,ckh,23,0,1,ckh,0,23,f1r.12#7@2,
+literal-both-A,fit,prefix,cth,39,0,1,cth,0,39,f2r.13#5@3,
+literal-both-A,fit,prefix,cfh,4,0,1,cfh,0,4,f1r.9#3@1,
+literal-both-A,fit,prefix,cph,6,0,1,cph,0,6,f11r.1#5@1,
+literal-both-A,fit,prefix,ee,47,43,0,e e,0,0,f20r.9#1@6,f2r.13#2@3
+literal-both-A,fit,prefix,eee,6,6,0,e e e,0,0,,f21v.2#1@2
+literal-both-A,fit,prefix,ii,143,0,1,ii,0,138,f1r.9#1@3,
+literal-both-A,fit,prefix,iii,5,0,1,iii,0,5,f28v.5#8@3,
+literal-both-A,fit,prefix,qo,92,0,1,qo,92,92,f7v.1#4@1,
+literal-both-A,fit,prefix,or,97,94,0,o r,0,0,f9v.1#1@5,f1r.20#2@3
+literal-both-A,fit,suffix,ch,295,0,1,ch,285,295,f1r.20#2@1,
+literal-both-A,fit,suffix,sh,91,0,1,sh,87,91,f1r.9#2@1,
+literal-both-A,fit,suffix,ckh,23,0,1,ckh,23,23,f1r.12#7@2,
+literal-both-A,fit,suffix,cth,39,0,1,cth,39,39,f2r.13#5@3,
+literal-both-A,fit,suffix,cfh,4,0,1,cfh,4,4,f1r.9#3@1,
+literal-both-A,fit,suffix,cph,6,0,1,cph,6,6,f11r.1#5@1,
+literal-both-A,fit,suffix,ee,47,47,0,e e,0,0,,f2r.13#2@3
+literal-both-A,fit,suffix,eee,6,6,0,e e e,0,0,,f21v.2#1@2
+literal-both-A,fit,suffix,ii,143,0,1,ii,0,143,f1r.9#1@3,
+literal-both-A,fit,suffix,iii,5,0,1,iii,0,5,f28v.5#8@3,
+literal-both-A,fit,suffix,qo,92,88,0,q o,0,0,f37v.11#1@1,f7v.1#4@1
+literal-both-A,fit,suffix,or,97,96,0,o r,0,0,f8v.11#1@2,f1r.20#2@3
+literal-both-A,test,free,ch,437,0,1,ch,0,437,f3r.2#1@2,
+literal-both-A,test,free,sh,114,0,1,sh,102,114,f3r.7#4@1,
+literal-both-A,test,free,ckh,50,0,1,ckh,0,50,f3v.1#5@1,
+literal-both-A,test,free,cth,80,0,1,cth,0,80,f3r.3#5@1,
+literal-both-A,test,free,cfh,2,0,1,cfh,0,2,f3v.7#4@1,
+literal-both-A,test,free,cph,12,0,1,cph,0,12,f3v.1#2@1,
+literal-both-A,test,free,ee,94,21,0,e e,0,0,f3r.14#3@3,f3v.3#4@2
+literal-both-A,test,free,eee,10,5,0,e e e,0,0,f17v.22#1@4,f3v.3#4@2
+literal-both-A,test,free,ii,155,0,1,ii,0,155,f3r.3#4@3,
+literal-both-A,test,free,iii,2,0,1,iii,0,2,f17r.11#5@3,
+literal-both-A,test,free,qo,121,0,1,qo,0,121,f3r.2#4@1,
+literal-both-A,test,free,or,156,115,0,o r,0,0,f3r.3#2@6,f3r.2#1@5
+literal-both-A,test,prefix,ch,437,0,1,ch,0,437,f3r.2#1@2,
+literal-both-A,test,prefix,sh,114,105,0,s h,0,0,f18r.9#3@3,f3r.7#4@1
+literal-both-A,test,prefix,ckh,50,0,1,ckh,0,50,f3v.1#5@1,
+literal-both-A,test,prefix,cth,80,0,1,cth,0,80,f3r.3#5@1,
+literal-both-A,test,prefix,cfh,2,0,1,cfh,0,2,f3v.7#4@1,
+literal-both-A,test,prefix,cph,12,0,1,cph,0,12,f3v.1#2@1,
+literal-both-A,test,prefix,ee,94,21,0,e e,0,0,f3r.14#3@3,f3v.3#4@2
+literal-both-A,test,prefix,eee,10,5,0,e e e,0,0,f17v.22#1@4,f3v.3#4@2
+literal-both-A,test,prefix,ii,155,8,1,ii,0,145,f3r.3#4@3,f3v.13#2@5
+literal-both-A,test,prefix,iii,2,0,1,iii,0,2,f17r.11#5@3,
+literal-both-A,test,prefix,qo,121,0,1,qo,0,121,f3r.2#4@1,
+literal-both-A,test,prefix,or,156,117,0,o r,0,0,f3r.3#2@6,f3r.2#1@5
+literal-both-A,test,suffix,ch,437,0,1,ch,429,437,f3r.2#1@2,
+literal-both-A,test,suffix,sh,114,0,1,sh,112,114,f3r.7#4@1,
+literal-both-A,test,suffix,ckh,50,0,1,ckh,50,50,f3v.1#5@1,
+literal-both-A,test,suffix,cth,80,0,1,cth,79,80,f3r.3#5@1,
+literal-both-A,test,suffix,cfh,2,0,1,cfh,0,2,f3v.7#4@1,
+literal-both-A,test,suffix,cph,12,0,1,cph,12,12,f3v.1#2@1,
+literal-both-A,test,suffix,ee,94,94,0,e e,0,0,,f3r.14#3@3
+literal-both-A,test,suffix,eee,10,10,0,e e e,0,0,,f3v.3#4@2
+literal-both-A,test,suffix,ii,155,0,1,ii,0,153,f3r.3#4@3,
+literal-both-A,test,suffix,iii,2,0,1,iii,0,2,f17r.11#5@3,
+literal-both-A,test,suffix,qo,121,121,0,q o,0,0,,f3r.2#4@1
+literal-both-A,test,suffix,or,156,156,0,o r,0,0,,f3r.2#1@5
+literal-both-A,all,free,ch,732,0,1,ch,700,732,f1r.20#2@1,
+literal-both-A,all,free,sh,205,0,1,sh,197,205,f1r.9#2@1,
+literal-both-A,all,free,ckh,73,0,1,ckh,0,73,f1r.12#7@2,
+literal-both-A,all,free,cth,119,0,1,cth,0,119,f2r.13#5@3,
+literal-both-A,all,free,cfh,6,0,1,cfh,0,6,f1r.9#3@1,
+literal-both-A,all,free,cph,18,0,1,cph,0,18,f11r.1#5@1,
+literal-both-A,all,free,ee,141,130,0,e e,0,0,f20r.9#1@6,f2r.13#2@3
+literal-both-A,all,free,eee,16,14,0,e e e,0,0,f53r.9#3@4,f21v.2#1@2
+literal-both-A,all,free,ii,298,0,1,ii,0,291,f1r.9#1@3,
+literal-both-A,all,free,iii,7,0,1,iii,0,7,f28v.5#8@3,
+literal-both-A,all,free,qo,213,0,1,qo,206,213,f7v.1#4@1,
+literal-both-A,all,free,or,253,245,0,o r,0,0,f9v.1#1@5,f1r.20#2@3
+literal-both-A,all,prefix,ch,732,0,1,ch,712,732,f1r.20#2@1,
+literal-both-A,all,prefix,sh,205,200,0,s h,0,0,f7v.1#1@5,f1r.9#2@1
+literal-both-A,all,prefix,ckh,73,0,1,ckh,0,73,f1r.12#7@2,
+literal-both-A,all,prefix,cth,119,0,1,cth,0,119,f2r.13#5@3,
+literal-both-A,all,prefix,cfh,6,0,1,cfh,0,6,f1r.9#3@1,
+literal-both-A,all,prefix,cph,18,0,1,cph,0,18,f11r.1#5@1,
+literal-both-A,all,prefix,ee,141,130,0,e e,0,0,f20r.9#1@6,f2r.13#2@3
+literal-both-A,all,prefix,eee,16,14,0,e e e,0,0,f53r.9#3@4,f21v.2#1@2
+literal-both-A,all,prefix,ii,298,285,0,i i,0,0,f11r.1#4@7,f1r.9#1@3
+literal-both-A,all,prefix,iii,7,7,0,i i i,0,0,,f28v.5#8@3
+literal-both-A,all,prefix,qo,213,0,1,qo,213,213,f7v.1#4@1,
+literal-both-A,all,prefix,or,253,245,0,o r,0,0,f9v.1#1@5,f1r.20#2@3
+literal-both-A,all,suffix,ch,732,0,1,ch,724,732,f1r.20#2@1,
+literal-both-A,all,suffix,sh,205,0,1,sh,204,205,f1r.9#2@1,
+literal-both-A,all,suffix,ckh,73,0,1,ckh,73,73,f1r.12#7@2,
+literal-both-A,all,suffix,cth,119,0,1,cth,118,119,f2r.13#5@3,
+literal-both-A,all,suffix,cfh,6,0,1,cfh,5,6,f1r.9#3@1,
+literal-both-A,all,suffix,cph,18,0,1,cph,18,18,f11r.1#5@1,
+literal-both-A,all,suffix,ee,141,141,0,e e,0,0,,f2r.13#2@3
+literal-both-A,all,suffix,eee,16,16,0,e e e,0,0,,f21v.2#1@2
+literal-both-A,all,suffix,ii,298,0,1,ii,0,291,f1r.9#1@3,
+literal-both-A,all,suffix,iii,7,0,1,iii,0,7,f28v.5#8@3,
+literal-both-A,all,suffix,qo,213,210,0,q o,0,0,f37v.17#2@1,f7v.1#4@1
+literal-both-A,all,suffix,or,253,253,0,o r,0,0,,f1r.20#2@3
+literal-both-A,three,free,ch,365,0,1,ch,0,365,f1r.20#2@1,
+literal-both-A,three,free,sh,98,0,1,sh,66,98,f1r.9#4@1,
+literal-both-A,three,free,ckh,34,0,1,ckh,0,34,f1r.20#5@1,
+literal-both-A,three,free,cth,84,0,1,cth,0,84,f2r.13#5@3,
+literal-both-A,three,free,cfh,0,0,1,cfh,0,0,,
+literal-both-A,three,free,cph,3,0,1,cph,0,3,f37v.14#2@1,
+literal-both-A,three,free,ee,33,0,1,ee,0,33,f2r.13#2@3,
+literal-both-A,three,free,eee,0,0,1,eee,0,0,,
+literal-both-A,three,free,ii,188,0,1,ii,0,188,f1r.9#1@3,
+literal-both-A,three,free,iii,3,0,1,iii,0,3,f28v.5#8@3,
+literal-both-A,three,free,qo,110,0,1,qo,0,110,f7v.5#2@1,
+literal-both-A,three,free,or,156,91,0,o r,0,0,f14r.3#3@4,f1r.20#2@3
+literal-both-A,three,prefix,ch,365,0,1,ch,0,365,f1r.20#2@1,
+literal-both-A,three,prefix,sh,98,98,0,s h,0,0,,f1r.9#4@1
+literal-both-A,three,prefix,ckh,34,0,1,ckh,0,34,f1r.20#5@1,
+literal-both-A,three,prefix,cth,84,0,1,cth,0,84,f2r.13#5@3,
+literal-both-A,three,prefix,cfh,0,0,1,cfh,0,0,,
+literal-both-A,three,prefix,cph,3,0,1,cph,0,3,f37v.14#2@1,
+literal-both-A,three,prefix,ee,33,0,1,ee,0,33,f2r.13#2@3,
+literal-both-A,three,prefix,eee,0,0,1,eee,0,0,,
+literal-both-A,three,prefix,ii,188,0,1,ii,0,188,f1r.9#1@3,
+literal-both-A,three,prefix,iii,3,0,1,iii,0,3,f28v.5#8@3,
+literal-both-A,three,prefix,qo,110,0,1,qo,0,110,f7v.5#2@1,
+literal-both-A,three,prefix,or,156,91,0,o r,0,0,f14r.3#3@4,f1r.20#2@3
+literal-both-A,three,suffix,ch,365,0,1,ch,288,365,f1r.20#2@1,
+literal-both-A,three,suffix,sh,98,0,1,sh,66,98,f1r.9#4@1,
+literal-both-A,three,suffix,ckh,34,0,1,ckh,23,34,f1r.20#5@1,
+literal-both-A,three,suffix,cth,84,0,1,cth,68,84,f2r.13#5@3,
+literal-both-A,three,suffix,cfh,0,0,1,cfh,0,0,,
+literal-both-A,three,suffix,cph,3,0,1,cph,3,3,f37v.14#2@1,
+literal-both-A,three,suffix,ee,33,0,1,ee,0,33,f2r.13#2@3,
+literal-both-A,three,suffix,eee,0,0,1,eee,0,0,,
+literal-both-A,three,suffix,ii,188,0,1,ii,0,188,f1r.9#1@3,
+literal-both-A,three,suffix,iii,3,0,1,iii,0,3,f28v.5#8@3,
+literal-both-A,three,suffix,qo,110,101,0,q o,0,0,f58v.7#3@1,f7v.5#2@1
+literal-both-A,three,suffix,or,156,156,0,o r,0,0,,f1r.20#2@3
+literal-both-B,fit,free,ch,919,0,1,ch,876,919,f26r.6#1@2,
+literal-both-B,fit,free,sh,391,0,1,sh,372,391,f26v.7#10@1,
+literal-both-B,fit,free,ckh,75,0,1,ckh,0,75,f31r.7#3@4,
+literal-both-B,fit,free,cth,46,0,1,cth,0,46,f31r.8#7@4,
+literal-both-B,fit,free,cfh,3,0,1,cfh,0,3,f95r2.5#4@3,
+literal-both-B,fit,free,cph,10,0,1,cph,0,10,f81r.9#4@3,
+literal-both-B,fit,free,ee,518,512,0,e e,0,0,f84r.29#5@6,f26v.7#6@3
+literal-both-B,fit,free,eee,29,27,0,e e e,0,0,f104r.27#10@4,f26v.7#8@4
+literal-both-B,fit,free,ii,365,0,1,ii,0,365,f26v.7#7@4,
+literal-both-B,fit,free,iii,16,0,1,iii,0,16,f26v.7#7@4,
+literal-both-B,fit,free,qo,666,0,1,qo,657,666,f26r.6#2@1,
+literal-both-B,fit,free,or,133,129,0,o r,0,0,f105v.16#7@5,f50r.2#1@2
+literal-both-B,fit,prefix,ch,919,0,1,ch,918,919,f26r.6#1@2,
+literal-both-B,fit,prefix,sh,391,391,0,s h,0,0,,f26v.7#10@1
+literal-both-B,fit,prefix,ckh,75,0,1,ckh,0,75,f31r.7#3@4,
+literal-both-B,fit,prefix,cth,46,0,1,cth,0,46,f31r.8#7@4,
+literal-both-B,fit,prefix,cfh,3,0,1,cfh,0,3,f95r2.5#4@3,
+literal-both-B,fit,prefix,cph,10,0,1,cph,0,10,f81r.9#4@3,
+literal-both-B,fit,prefix,ee,518,512,0,e e,0,0,f84r.29#5@6,f26v.7#6@3
+literal-both-B,fit,prefix,eee,29,27,0,e e e,0,0,f104r.27#10@4,f26v.7#8@4
+literal-both-B,fit,prefix,ii,365,0,1,ii,0,361,f26v.7#7@4,
+literal-both-B,fit,prefix,iii,16,0,1,iii,0,16,f26v.7#7@4,
+literal-both-B,fit,prefix,qo,666,0,1,qo,666,666,f26r.6#2@1,
+literal-both-B,fit,prefix,or,133,129,0,o r,0,0,f105v.16#7@5,f50r.2#1@2
+literal-both-B,fit,suffix,ch,919,0,1,ch,915,919,f26r.6#1@2,
+literal-both-B,fit,suffix,sh,391,0,1,sh,390,391,f26v.7#10@1,
+literal-both-B,fit,suffix,ckh,75,0,1,ckh,75,75,f31r.7#3@4,
+literal-both-B,fit,suffix,cth,46,0,1,cth,46,46,f31r.8#7@4,
+literal-both-B,fit,suffix,cfh,3,0,1,cfh,0,3,f95r2.5#4@3,
+literal-both-B,fit,suffix,cph,10,0,1,cph,10,10,f81r.9#4@3,
+literal-both-B,fit,suffix,ee,518,518,0,e e,0,0,,f26v.7#6@3
+literal-both-B,fit,suffix,eee,29,29,0,e e e,0,0,,f26v.7#8@4
+literal-both-B,fit,suffix,ii,365,0,1,ii,0,364,f26v.7#7@4,
+literal-both-B,fit,suffix,iii,16,0,1,iii,0,16,f26v.7#7@4,
+literal-both-B,fit,suffix,qo,666,661,0,q o,0,0,f78r.14#8@1,f26r.6#2@1
+literal-both-B,fit,suffix,or,133,133,0,o r,0,0,,f50r.2#1@2
+literal-both-B,test,free,ch,480,0,1,ch,0,480,f33r.7#2@1,
+literal-both-B,test,free,sh,258,0,1,sh,0,258,f43r.9#1@2,
+literal-both-B,test,free,ckh,47,0,1,ckh,0,47,f40v.5#4@3,
+literal-both-B,test,free,cth,37,0,1,cth,0,37,f43v.3#4@4,
+literal-both-B,test,free,cfh,2,0,1,cfh,0,2,f107v.11#10@6,
+literal-both-B,test,free,cph,3,0,1,cph,0,3,f76v.10#1@1,
+literal-both-B,test,free,ee,330,242,0,e e,0,0,f33r.7#6@3,f33r.7#9@3
+literal-both-B,test,free,eee,23,20,0,e e e,0,0,f76r.17#4@2,f33r.7#9@3
+literal-both-B,test,free,ii,218,0,1,ii,0,217,f33r.7#3@2,
+literal-both-B,test,free,iii,9,0,1,iii,0,9,f76v.31#2@6,
+literal-both-B,test,free,qo,421,0,1,qo,407,421,f40v.10#3@1,
+literal-both-B,test,free,or,50,40,0,o r,0,0,f76v.10#1@5,f33r.7#4@1
+literal-both-B,test,prefix,ch,480,0,1,ch,0,480,f33r.7#2@1,
+literal-both-B,test,prefix,sh,258,257,0,s h,0,0,f77v.6#7@4,f43r.9#1@2
+literal-both-B,test,prefix,ckh,47,0,1,ckh,0,47,f40v.5#4@3,
+literal-both-B,test,prefix,cth,37,0,1,cth,0,37,f43v.3#4@4,
+literal-both-B,test,prefix,cfh,2,0,1,cfh,0,2,f107v.11#10@6,
+literal-both-B,test,prefix,cph,3,0,1,cph,0,3,f76v.10#1@1,
+literal-both-B,test,prefix,ee,330,243,0,e e,0,0,f33r.7#6@3,f33r.7#9@3
+literal-both-B,test,prefix,eee,23,20,0,e e e,0,0,f76r.17#4@2,f33r.7#9@3
+literal-both-B,test,prefix,ii,218,0,0,i i,0,0,f33r.7#3@2,
+literal-both-B,test,prefix,iii,9,0,1,iii,6,9,f76v.31#2@6,
+literal-both-B,test,prefix,qo,421,0,1,qo,421,421,f40v.10#3@1,
+literal-both-B,test,prefix,or,50,40,0,o r,0,0,f76v.10#1@5,f33r.7#4@1
+literal-both-B,test,suffix,ch,480,0,1,ch,446,480,f33r.7#2@1,
+literal-both-B,test,suffix,sh,258,0,1,sh,242,258,f43r.9#1@2,
+literal-both-B,test,suffix,ckh,47,0,1,ckh,0,47,f40v.5#4@3,
+literal-both-B,test,suffix,cth,37,0,1,cth,37,37,f43v.3#4@4,
+literal-both-B,test,suffix,cfh,2,0,1,cfh,0,2,f107v.11#10@6,
+literal-both-B,test,suffix,cph,3,0,1,cph,3,3,f76v.10#1@1,
+literal-both-B,test,suffix,ee,330,329,0,e e,0,0,f83v.20#7@3,f33r.7#6@3
+literal-both-B,test,suffix,eee,23,23,0,e e e,0,0,,f33r.7#9@3
+literal-both-B,test,suffix,ii,218,0,1,ii,0,217,f33r.7#3@2,
+literal-both-B,test,suffix,iii,9,0,1,iii,0,9,f76v.31#2@6,
+literal-both-B,test,suffix,qo,421,413,0,q o,0,0,f76v.18#2@1,f40v.10#3@1
+literal-both-B,test,suffix,or,50,50,0,o r,0,0,,f33r.7#4@1
+literal-both-B,all,free,ch,1399,0,1,ch,1380,1399,f26r.6#1@2,
+literal-both-B,all,free,sh,649,0,1,sh,641,649,f26v.7#10@1,
+literal-both-B,all,free,ckh,122,0,1,ckh,121,122,f31r.7#3@4,
+literal-both-B,all,free,cth,83,0,1,cth,0,83,f31r.8#7@4,
+literal-both-B,all,free,cfh,5,0,1,cfh,0,5,f95r2.5#4@3,
+literal-both-B,all,free,cph,13,0,1,cph,0,13,f81r.9#4@3,
+literal-both-B,all,free,ee,848,837,0,e e,0,0,f84r.29#5@6,f26v.7#6@3
+literal-both-B,all,free,eee,52,48,0,e e e,0,0,f104r.27#10@4,f26v.7#8@4
+literal-both-B,all,free,ii,583,0,1,ii,0,581,f26v.7#7@4,
+literal-both-B,all,free,iii,25,0,1,iii,0,25,f26v.7#7@4,
+literal-both-B,all,free,qo,1087,0,1,qo,1072,1087,f26r.6#2@1,
+literal-both-B,all,free,or,183,178,0,o r,0,0,f105v.16#7@5,f50r.2#1@2
+literal-both-B,all,prefix,ch,1399,0,1,ch,1393,1399,f26r.6#1@2,
+literal-both-B,all,prefix,sh,649,649,0,s h,0,0,,f26v.7#10@1
+literal-both-B,all,prefix,ckh,122,0,1,ckh,121,122,f31r.7#3@4,
+literal-both-B,all,prefix,cth,83,0,1,cth,0,83,f31r.8#7@4,
+literal-both-B,all,prefix,cfh,5,0,1,cfh,0,5,f95r2.5#4@3,
+literal-both-B,all,prefix,cph,13,0,1,cph,0,13,f81r.9#4@3,
+literal-both-B,all,prefix,ee,848,837,0,e e,0,0,f84r.29#5@6,f26v.7#6@3
+literal-both-B,all,prefix,eee,52,48,0,e e e,0,0,f104r.27#10@4,f26v.7#8@4
+literal-both-B,all,prefix,ii,583,0,0,i i,0,0,f26v.7#7@4,
+literal-both-B,all,prefix,iii,25,0,1,iii,25,25,f26v.7#7@4,
+literal-both-B,all,prefix,qo,1087,0,1,qo,1087,1087,f26r.6#2@1,
+literal-both-B,all,prefix,or,183,178,0,o r,0,0,f105v.16#7@5,f50r.2#1@2
+literal-both-B,all,suffix,ch,1399,0,1,ch,1393,1399,f26r.6#1@2,
+literal-both-B,all,suffix,sh,649,0,1,sh,648,649,f26v.7#10@1,
+literal-both-B,all,suffix,ckh,122,0,1,ckh,122,122,f31r.7#3@4,
+literal-both-B,all,suffix,cth,83,0,1,cth,83,83,f31r.8#7@4,
+literal-both-B,all,suffix,cfh,5,0,1,cfh,0,5,f95r2.5#4@3,
+literal-both-B,all,suffix,cph,13,0,1,cph,13,13,f81r.9#4@3,
+literal-both-B,all,suffix,ee,848,848,0,e e,0,0,,f26v.7#6@3
+literal-both-B,all,suffix,eee,52,52,0,e e e,0,0,,f26v.7#8@4
+literal-both-B,all,suffix,ii,583,0,1,ii,0,581,f26v.7#7@4,
+literal-both-B,all,suffix,iii,25,0,1,iii,0,25,f26v.7#7@4,
+literal-both-B,all,suffix,qo,1087,1080,0,q o,0,0,f78r.14#8@1,f26r.6#2@1
+literal-both-B,all,suffix,or,183,183,0,o r,0,0,,f50r.2#1@2
+literal-both-B,three,free,ch,810,0,1,ch,0,810,f26v.7#1@2,
+literal-both-B,three,free,sh,415,0,1,sh,0,415,f26v.7#10@1,
+literal-both-B,three,free,ckh,78,0,1,ckh,0,78,f34v.2#5@3,
+literal-both-B,three,free,cth,49,0,1,cth,0,49,f31r.8#7@4,
+literal-both-B,three,free,cfh,0,0,1,cfh,0,0,,
+literal-both-B,three,free,cph,0,0,1,cph,0,0,,
+literal-both-B,three,free,ee,526,0,1,ee,0,526,f26v.7#6@3,
+literal-both-B,three,free,eee,8,0,1,eee,0,8,f108r.38#5@2,
+literal-both-B,three,free,ii,441,0,1,ii,0,441,f31r.7#2@3,
+literal-both-B,three,free,iii,7,0,1,iii,0,7,f78v.29#8@2,
+literal-both-B,three,free,qo,910,0,1,qo,640,910,f26r.6#2@1,
+literal-both-B,three,free,or,93,71,0,o r,0,0,f78r.12#1@2,f50r.2#1@2
+literal-both-B,three,prefix,ch,810,0,1,ch,0,810,f26v.7#1@2,
+literal-both-B,three,prefix,sh,415,386,0,s h,0,0,f75r.31#1@2,f26v.7#10@1
+literal-both-B,three,prefix,ckh,78,0,1,ckh,0,78,f34v.2#5@3,
+literal-both-B,three,prefix,cth,49,0,1,cth,0,49,f31r.8#7@4,
+literal-both-B,three,prefix,cfh,0,0,1,cfh,0,0,,
+literal-both-B,three,prefix,cph,0,0,1,cph,0,0,,
+literal-both-B,three,prefix,ee,526,0,1,ee,0,526,f26v.7#6@3,
+literal-both-B,three,prefix,eee,8,0,1,eee,0,8,f108r.38#5@2,
+literal-both-B,three,prefix,ii,441,0,1,ii,0,441,f31r.7#2@3,
+literal-both-B,three,prefix,iii,7,0,1,iii,0,7,f78v.29#8@2,
+literal-both-B,three,prefix,qo,910,0,1,qo,910,910,f26r.6#2@1,
+literal-both-B,three,prefix,or,93,71,0,o r,0,0,f78r.12#1@2,f50r.2#1@2
+literal-both-B,three,suffix,ch,810,0,1,ch,191,810,f26v.7#1@2,
+literal-both-B,three,suffix,sh,415,0,1,sh,47,415,f26v.7#10@1,
+literal-both-B,three,suffix,ckh,78,0,1,ckh,0,78,f34v.2#5@3,
+literal-both-B,three,suffix,cth,49,0,1,cth,0,49,f31r.8#7@4,
+literal-both-B,three,suffix,cfh,0,0,1,cfh,0,0,,
+literal-both-B,three,suffix,cph,0,0,1,cph,0,0,,
+literal-both-B,three,suffix,ee,526,0,1,ee,0,518,f26v.7#6@3,
+literal-both-B,three,suffix,eee,8,0,1,eee,0,8,f108r.38#5@2,
+literal-both-B,three,suffix,ii,441,0,1,ii,0,441,f31r.7#2@3,
+literal-both-B,three,suffix,iii,7,0,1,iii,0,7,f78v.29#8@2,
+literal-both-B,three,suffix,qo,910,894,0,q o,0,0,f78r.14#8@1,f26r.6#2@1
+literal-both-B,three,suffix,or,93,93,0,o r,0,0,,f50r.2#1@2

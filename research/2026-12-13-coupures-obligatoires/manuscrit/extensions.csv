@@ -1,0 +1,157 @@
+plan,how,atom,n,loci,forms,status,nodes,used,spare,size,table
+stars-ZL-all,plain,,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,include,ch,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,include,sh,64,60,64,no,1,,,0,
+stars-ZL-all,include,ckh,64,60,64,yes,12,21,6655,21,a cf ch ckh cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,include,cth,64,60,64,yes,12,21,6655,21,a cf ch ck cp cth d e f g h i k l n o p r s t y
+stars-ZL-all,include,cfh,64,60,64,yes,12,21,6655,21,a cfh ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,include,cph,64,60,64,yes,12,21,6655,21,a cf ch ck cph ct d e f g h i k l n o p r s t y
+stars-ZL-all,include,ee,64,60,64,no,1,,,0,
+stars-ZL-all,include,eee,64,60,64,no,1,,,0,
+stars-ZL-all,include,ii,64,60,64,yes,13,22,7254,22,a cf ch ck cp ct d e f g h ii ir k l n o p r s t y
+stars-ZL-all,include,iii,64,60,64,yes,14,22,7953,23,a cf ch ck cp ct d e f g h iii iil iin ir k l o p r s t y
+stars-ZL-all,include,qo,64,60,64,yes,13,21,6604,22,a cf ch ck cp ct d e f g h i k l n o p qo r s t y
+stars-ZL-all,include,or,64,60,64,no,0,,,0,
+stars-ZL-all,avoid,ch,64,60,64,no,0,,,0,
+stars-ZL-all,avoid,sh,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,ckh,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,cth,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,cfh,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,cph,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,ee,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,eee,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,ii,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,iii,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,qo,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-all,avoid,or,64,60,64,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,plain,,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,include,ch,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,include,sh,60,56,60,no,1,,,0,
+stars-ZL-other,include,ckh,60,56,60,yes,12,21,6655,21,a cf ch ckh cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,include,cth,60,56,60,yes,12,21,6655,21,a cf ch ck cp cth d e f g h i k l n o p r s t y
+stars-ZL-other,include,cfh,60,56,60,yes,12,21,6655,21,a cfh ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,include,cph,60,56,60,yes,12,21,6655,21,a cf ch ck cph ct d e f g h i k l n o p r s t y
+stars-ZL-other,include,ee,60,56,60,no,1,,,0,
+stars-ZL-other,include,eee,60,56,60,no,1,,,0,
+stars-ZL-other,include,ii,60,56,60,yes,13,22,7254,22,a cf ch ck cp ct d e f g h ii ir k l n o p r s t y
+stars-ZL-other,include,iii,60,56,60,yes,14,22,7953,23,a cf ch ck cp ct d e f g h iii iil iin ir k l o p r s t y
+stars-ZL-other,include,qo,60,56,60,yes,13,21,6604,22,a cf ch ck cp ct d e f g h i k l n o p qo r s t y
+stars-ZL-other,include,or,60,56,60,no,0,,,0,
+stars-ZL-other,avoid,ch,60,56,60,no,0,,,0,
+stars-ZL-other,avoid,sh,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,ckh,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,cth,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,cfh,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,cph,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,ee,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,eee,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,ii,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,iii,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,qo,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+stars-ZL-other,avoid,or,60,56,60,yes,13,21,6630,21,a cf ch ck cp ct d e f g h i k l n o p r s t y
+prose-ZL-A,plain,,3029,517,1276,no,26,,,0,
+prose-ZL-B,plain,,8102,922,2284,yes,18,26,3250,26,a cf ch ck cp ct d e f g h i j k l m n o p q r s t u x y
+stars-IT-all,plain,,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,include,ch,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,include,sh,69,64,68,no,1,,,0,
+stars-IT-all,include,ckh,69,64,68,yes,12,21,6655,21,a ch ckh cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,include,cth,69,64,68,yes,12,21,6655,21,a ch ck cp cs cth d e f h i k l m n o p r s t y
+stars-IT-all,include,cfh,69,64,68,yes,13,21,6629,22,a cfh ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,include,cph,69,64,68,yes,12,21,6655,21,a ch ck cph cs ct d e f h i k l m n o p r s t y
+stars-IT-all,include,ee,69,64,68,yes,17,26,7150,26,a ch ck cp cs ct d ec ed ee eo et ey f h i k l m n o p r s t y
+stars-IT-all,include,eee,69,64,68,no,200,,,0,
+stars-IT-all,include,ii,69,64,68,yes,13,22,7254,22,a ch ck cp cs ct d e f h ii ir k l m n o p r s t y
+stars-IT-all,include,iii,69,64,68,yes,14,22,7953,23,a ch ck cp cs ct d e f h iii iil iin ir k l m o p r s t y
+stars-IT-all,include,qo,69,64,68,yes,13,21,6604,22,a ch ck cp cs ct d e f h i k l m n o p qo r s t y
+stars-IT-all,include,or,69,64,68,no,0,,,0,
+stars-IT-all,avoid,ch,69,64,68,no,0,,,0,
+stars-IT-all,avoid,sh,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,ckh,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,cth,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,cfh,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,cph,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,ee,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,eee,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,ii,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,iii,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,qo,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-all,avoid,or,69,64,68,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,plain,,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,include,ch,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,include,sh,65,60,64,no,1,,,0,
+stars-IT-other,include,ckh,65,60,64,yes,12,21,6655,21,a ch ckh cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,include,cth,65,60,64,yes,12,21,6655,21,a ch ck cp cs cth d e f h i k l m n o p r s t y
+stars-IT-other,include,cfh,65,60,64,yes,13,21,6629,22,a cfh ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,include,cph,65,60,64,yes,12,21,6655,21,a ch ck cph cs ct d e f h i k l m n o p r s t y
+stars-IT-other,include,ee,65,60,64,yes,17,26,7150,26,a ch ck cp cs ct d ec ed ee eo et ey f h i k l m n o p r s t y
+stars-IT-other,include,eee,65,60,64,no,200,,,0,
+stars-IT-other,include,ii,65,60,64,yes,13,22,7254,22,a ch ck cp cs ct d e f h ii ir k l m n o p r s t y
+stars-IT-other,include,iii,65,60,64,yes,14,22,7953,23,a ch ck cp cs ct d e f h iii iil iin ir k l m o p r s t y
+stars-IT-other,include,qo,65,60,64,yes,13,21,6604,22,a ch ck cp cs ct d e f h i k l m n o p qo r s t y
+stars-IT-other,include,or,65,60,64,no,0,,,0,
+stars-IT-other,avoid,ch,65,60,64,no,0,,,0,
+stars-IT-other,avoid,sh,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,ckh,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,cth,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,cfh,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,cph,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,ee,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,eee,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,ii,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,iii,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,qo,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+stars-IT-other,avoid,or,65,60,64,yes,13,21,6630,21,a ch ck cp cs ct d e f h i k l m n o p r s t y
+prose-IT-A,plain,,6970,1049,2375,no,1,,,0,
+prose-IT-B,plain,,20331,2139,4451,no,1,,,0,
+stars-both-all,plain,,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,include,ch,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,include,sh,47,45,47,no,1,,,0,
+stars-both-all,include,ckh,47,45,47,yes,10,19,7357,19,a ch ckh cp ct d e f h i k l n o p r s t y
+stars-both-all,include,cth,47,45,47,yes,10,19,7357,19,a ch ck cp cth d e f h i k l n o p r s t y
+stars-both-all,include,cfh,47,45,47,yes,11,19,7331,20,a cfh ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,include,cph,47,45,47,yes,10,19,7357,19,a ch ck cph ct d e f h i k l n o p r s t y
+stars-both-all,include,ee,47,45,47,yes,14,23,7878,23,a ch ck cp ct d ec ed ee eo ey f h i k l n o p r s t y
+stars-both-all,include,eee,47,45,47,yes,16,24,7901,25,a ch ck cp ct d ec ed eee eeo ees eo ey f h i k l n o p r s t y
+stars-both-all,include,ii,47,45,47,yes,11,20,7956,20,a ch ck cp ct d e f h ii ir k l n o p r s t y
+stars-both-all,include,iii,47,45,47,yes,12,20,8655,21,a ch ck cp ct d e f h iii iil iin ir k l o p r s t y
+stars-both-all,include,qo,47,45,47,yes,11,19,7306,20,a ch ck cp ct d e f h i k l n o p qo r s t y
+stars-both-all,include,or,47,45,47,no,0,,,0,
+stars-both-all,avoid,ch,47,45,47,no,0,,,0,
+stars-both-all,avoid,sh,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,ckh,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,cth,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,cfh,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,cph,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,ee,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,eee,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,ii,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,iii,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,qo,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-all,avoid,or,47,45,47,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,plain,,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,include,ch,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,include,sh,43,41,43,no,1,,,0,
+stars-both-other,include,ckh,43,41,43,yes,10,19,7357,19,a ch ckh cp ct d e f h i k l n o p r s t y
+stars-both-other,include,cth,43,41,43,yes,10,19,7357,19,a ch ck cp cth d e f h i k l n o p r s t y
+stars-both-other,include,cfh,43,41,43,yes,11,19,7331,20,a cfh ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,include,cph,43,41,43,yes,10,19,7357,19,a ch ck cph ct d e f h i k l n o p r s t y
+stars-both-other,include,ee,43,41,43,yes,14,23,7878,23,a ch ck cp ct d ec ed ee eo ey f h i k l n o p r s t y
+stars-both-other,include,eee,43,41,43,yes,16,24,7901,25,a ch ck cp ct d ec ed eee eeo ees eo ey f h i k l n o p r s t y
+stars-both-other,include,ii,43,41,43,yes,11,20,7956,20,a ch ck cp ct d e f h ii ir k l n o p r s t y
+stars-both-other,include,iii,43,41,43,yes,12,20,8655,21,a ch ck cp ct d e f h iii iil iin ir k l o p r s t y
+stars-both-other,include,qo,43,41,43,yes,11,19,7306,20,a ch ck cp ct d e f h i k l n o p qo r s t y
+stars-both-other,include,or,43,41,43,no,0,,,0,
+stars-both-other,avoid,ch,43,41,43,no,0,,,0,
+stars-both-other,avoid,sh,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,ckh,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,cth,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,cfh,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,cph,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,ee,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,eee,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,ii,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,iii,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,qo,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+stars-both-other,avoid,or,43,41,43,yes,11,19,7332,19,a ch ck cp ct d e f h i k l n o p r s t y
+prose-both-A,plain,,1879,347,851,yes,15,23,5278,23,a cf ch ck cp ct d e f g h i k l m n o p q r s t y
+prose-both-B,plain,,4863,571,1492,yes,16,24,4602,24,a cf ch ck cp ct d e f g h i k l m n o p q r s t x y

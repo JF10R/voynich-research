@@ -1,0 +1,1007 @@
+{
+  "hash": "0ceee48fcbaf2aa83482681b30febd19f18361912b114b9dd03cf2409fffeb65",
+  "name": "literal-both-A-fit",
+  "proofs": {
+    "free": {
+      "base": [
+        "a",
+        "d",
+        "e",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "y",
+        "ch",
+        "om",
+        "qo",
+        "dam",
+        "dan",
+        "oir",
+        "opy",
+        "she",
+        "sho",
+        "shy",
+        "aiin",
+        "cfhy",
+        "chon",
+        "ckhy",
+        "cphy",
+        "ctho",
+        "cthy",
+        "dail",
+        "daim",
+        "dain",
+        "dair",
+        "kair",
+        "okan",
+        "opal",
+        "pcho",
+        "shar",
+        "shom",
+        "ypal",
+        "ypar",
+        "ytam",
+        "cfhol",
+        "ckhey",
+        "cphod",
+        "cthal",
+        "cthom",
+        "otair",
+        "poaly",
+        "qofol",
+        "qokam",
+        "shain",
+        "choiin",
+        "ckheey",
+        "ckhody",
+        "ckholy",
+        "ctheol",
+        "daiiin",
+        "fochor",
+        "kchoan",
+        "okoiin",
+        "olcthr",
+        "opaiin",
+        "opchey",
+        "qoetam",
+        "qopchy",
+        "shcthy",
+        "shoiin",
+        "soiiin",
+        "sorain",
+        "tolair",
+        "chofaly",
+        "chofchy",
+        "ckheody",
+        "cphaiin",
+        "ctheody",
+        "ofadain",
+        "okchain",
+        "oporody",
+        "oshctho",
+        "otairin",
+        "podaiir",
+        "polyshy",
+        "qchodal",
+        "qkeeody",
+        "qockhos",
+        "qofshey",
+        "qokoiin",
+        "qotoiin",
+        "shckhol",
+        "yfodain",
+        "ckheokey",
+        "cphorods",
+        "fchodees",
+        "opcheear",
+        "qokchain",
+        "qokoiiin",
+        "sotoiiin",
+        "chokoishe",
+        "pdychoiin",
+        "psheodshy",
+        "shfydaiin",
+        "opsheolaiin"
+      ],
+      "mode": "free",
+      "rounds": 10,
+      "steps": [
+        {
+          "add": "arala",
+          "long": "darala",
+          "short": "d",
+          "x": [
+            "l"
+          ],
+          "y": [
+            "aral",
+            "al"
+          ]
+        },
+        {
+          "add": "alal",
+          "long": "salal",
+          "short": "s",
+          "x": [],
+          "y": [
+            "al",
+            "al"
+          ]
+        },
+        {
+          "add": "tch",
+          "long": "ytch",
+          "short": "y",
+          "x": [
+            "o"
+          ],
+          "y": [
+            "tcho"
+          ]
+        },
+        {
+          "add": "t",
+          "long": "qot",
+          "short": "qo",
+          "x": [
+            "y"
+          ],
+          "y": [
+            "ty"
+          ]
+        },
+        {
+          "add": "k",
+          "long": "shok",
+          "short": "sho",
+          "x": [
+            "al"
+          ],
+          "y": [
+            "kal"
+          ]
+        },
+        {
+          "add": "pcho",
+          "long": "qopchypcho",
+          "short": "qopchy",
+          "x": [
+            "r"
+          ],
+          "y": [
+            "pchor"
+          ]
+        },
+        {
+          "add": "ch",
+          "long": "tch",
+          "short": "t",
+          "x": [
+            "o"
+          ],
+          "y": [
+            "cho"
+          ]
+        },
+        {
+          "add": "ala",
+          "long": "arala",
+          "short": "ar",
+          "x": [
+            "l"
+          ],
+          "y": [
+            "alal"
+          ]
+        },
+        {
+          "add": "kshe",
+          "long": "qokshe",
+          "short": "qo",
+          "x": [
+            "y"
+          ],
+          "y": [
+            "k",
+            "shey"
+          ]
+        },
+        {
+          "add": "she",
+          "long": "kshe",
+          "short": "k",
+          "x": [
+            "y"
+          ],
+          "y": [
+            "shey"
+          ]
+        },
+        {
+          "add": "a",
+          "long": "ala",
+          "short": "al",
+          "x": [
+            "l"
+          ],
+          "y": [
+            "al"
+          ]
+        },
+        {
+          "add": "e",
+          "long": "shee",
+          "short": "she",
+          "x": [
+            "ty"
+          ],
+          "y": [
+            "ety"
+          ]
+        }
+      ]
+    },
+    "prefix": {
+      "base": [
+        "a",
+        "d",
+        "e",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "y",
+        "ch",
+        "he",
+        "ho",
+        "hy",
+        "il",
+        "im",
+        "in",
+        "ir",
+        "py",
+        "qo",
+        "fol",
+        "har",
+        "iin",
+        "pal",
+        "par",
+        "cfhy",
+        "ckhy",
+        "cphy",
+        "ctho",
+        "cthr",
+        "cthy",
+        "faly",
+        "fchy",
+        "hain",
+        "iiin",
+        "ishe",
+        "pcho",
+        "pchy",
+        "cfhol",
+        "ckhey",
+        "ckhos",
+        "cphod",
+        "cthal",
+        "fshey",
+        "hctho",
+        "hcthy",
+        "paiin",
+        "pchey",
+        "poaly",
+        "ckheey",
+        "ckhody",
+        "ckholy",
+        "ctheol",
+        "fadain",
+        "fochor",
+        "fodain",
+        "hckhol",
+        "porody",
+        "ckheody",
+        "cphaiin",
+        "ctheody",
+        "pcheear",
+        "podaiir",
+        "polyshy",
+        "qchodal",
+        "qkeeody",
+        "ckheokey",
+        "cphorods",
+        "fchodees",
+        "hfydaiin",
+        "pdychoiin",
+        "psheodshy",
+        "psheolaiin"
+      ],
+      "mode": "prefix",
+      "rounds": 10,
+      "steps": [
+        {
+          "add": "ail",
+          "long": "dail",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aim",
+          "long": "daim",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "air",
+          "long": "dair",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "arala",
+          "long": "darala",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "m",
+          "long": "om",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ir",
+          "long": "oir",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ko",
+          "long": "oko",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "py",
+          "long": "opy",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pal",
+          "long": "opal",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "lcthr",
+          "long": "olcthr",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "paiin",
+          "long": "opaiin",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pchey",
+          "long": "opchey",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fadain",
+          "long": "ofadain",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "porody",
+          "long": "oporody",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "shctho",
+          "long": "oshctho",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "tairin",
+          "long": "otairin",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pcheear",
+          "long": "opcheear",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "psheolaiin",
+          "long": "opsheolaiin",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ho",
+          "long": "sho",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hy",
+          "long": "shy",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "har",
+          "long": "shar",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hee",
+          "long": "shee",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hok",
+          "long": "shok",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hain",
+          "long": "shain",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hcthy",
+          "long": "shcthy",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oiiin",
+          "long": "soiiin",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hckhol",
+          "long": "shckhol",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hfydaiin",
+          "long": "shfydaiin",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "par",
+          "long": "ypar",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "tch",
+          "long": "ytch",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fodain",
+          "long": "yfodain",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "t",
+          "long": "qot",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fol",
+          "long": "qofol",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kshe",
+          "long": "qokshe",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pchy",
+          "long": "qopchy",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ckhos",
+          "long": "qockhos",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fshey",
+          "long": "qofshey",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pchypcho",
+          "long": "qopchypcho",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "n",
+          "long": "chon",
+          "short": "cho",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "iin",
+          "long": "choiin",
+          "short": "cho",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "faly",
+          "long": "chofaly",
+          "short": "cho",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fchy",
+          "long": "chofchy",
+          "short": "cho",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "koishe",
+          "long": "chokoishe",
+          "short": "cho",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cthr",
+          "long": "lcthr",
+          "short": "l",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "iiin",
+          "long": "oiiin",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hctho",
+          "long": "shctho",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ch",
+          "long": "tch",
+          "short": "t",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "airin",
+          "long": "tairin",
+          "short": "t",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ala",
+          "long": "arala",
+          "short": "ar",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "k",
+          "long": "hok",
+          "short": "ho",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ishe",
+          "long": "koishe",
+          "short": "ko",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pcho",
+          "long": "pchypcho",
+          "short": "pchy",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "she",
+          "long": "kshe",
+          "short": "k",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "a",
+          "long": "ala",
+          "short": "al",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "in",
+          "long": "airin",
+          "short": "air",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "il",
+          "long": "ail",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "im",
+          "long": "aim",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "he",
+          "long": "she",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "e",
+          "long": "hee",
+          "short": "he",
+          "x": [],
+          "y": []
+        }
+      ]
+    },
+    "suffix": {
+      "base": [
+        "a",
+        "d",
+        "e",
+        "f",
+        "k",
+        "l",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "y",
+        "ch",
+        "oi",
+        "om",
+        "sh",
+        "cfh",
+        "ckh",
+        "cph",
+        "cth",
+        "dai",
+        "dam",
+        "dan",
+        "kai",
+        "aiin",
+        "chon",
+        "daim",
+        "dain",
+        "okan",
+        "otai",
+        "ytam",
+        "qokam",
+        "shain",
+        "tolai",
+        "choiin",
+        "daiiin",
+        "kchoan",
+        "okoiin",
+        "podaii",
+        "qoetam",
+        "shoiin",
+        "soiiin",
+        "sorain",
+        "okchain",
+        "otairin",
+        "qotoiin",
+        "qokoiiin",
+        "sotoiiin"
+      ],
+      "mode": "suffix",
+      "rounds": 7,
+      "steps": [
+        {
+          "add": "a",
+          "long": "al",
+          "short": "l",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ka",
+          "long": "kal",
+          "short": "l",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "dai",
+          "long": "dail",
+          "short": "l",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "q",
+          "long": "qo",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ch",
+          "long": "cho",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "sh",
+          "long": "sho",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cth",
+          "long": "ctho",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oi",
+          "long": "oir",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kai",
+          "long": "kair",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "otai",
+          "long": "otair",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "tolai",
+          "long": "tolair",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "focho",
+          "long": "fochor",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "podaii",
+          "long": "podaiir",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "t",
+          "long": "ty",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "et",
+          "long": "ety",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cfh",
+          "long": "cfhy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ckh",
+          "long": "ckhy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cph",
+          "long": "cphy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pdy",
+          "long": "pdychoiin",
+          "short": "choiin",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "k",
+          "long": "ka",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "foch",
+          "long": "focho",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "e",
+          "long": "et",
+          "short": "t",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pd",
+          "long": "pdy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "p",
+          "long": "pd",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fo",
+          "long": "foch",
+          "short": "ch",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "f",
+          "long": "fo",
+          "short": "o",
+          "x": [],
+          "y": []
+        }
+      ]
+    }
+  },
+  "rank": {
+    "columns": "acdefhiklmnopqrsty",
+    "determinant": -1,
+    "words": {
+      "f100r.26#10": "al",
+      "f11r.1#3": "cfhy",
+      "f14r.6#2": "oir",
+      "f16v.5#6": "dan",
+      "f16v.9#7": "ty",
+      "f19v.6#5": "s",
+      "f20r.8#3": "r",
+      "f20v.10#7": "ety",
+      "f20v.8#7": "d",
+      "f21v.8#1": "cho",
+      "f21v.8#2": "l",
+      "f28v.4#4": "o",
+      "f2r.13#1": "sho",
+      "f44v.10#6": "kal",
+      "f45r.2#10": "om",
+      "f45r.3#1": "qo",
+      "f45r.7#3": "y",
+      "f9v.1#3": "opy"
+    }
+  }
+}

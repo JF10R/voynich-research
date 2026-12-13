@@ -1,0 +1,567 @@
+{
+  "hash": "d070829650e9e1c8a3d28da24635eda11a7f139856a9c09f68c5002fd706fb67",
+  "name": "composed-both-A-three",
+  "proofs": {
+    "free": {
+      "base": [
+        "S",
+        "o",
+        "r",
+        "s",
+        "y",
+        "Co",
+        "Cy",
+        "Ky",
+        "Ty",
+        "ar",
+        "dy",
+        "ol",
+        "om",
+        "CEy",
+        "CTy",
+        "Can",
+        "Car",
+        "Ceo",
+        "Cey",
+        "Col",
+        "KEy",
+        "Key",
+        "Kol",
+        "SEy",
+        "Seo",
+        "Sey",
+        "Tal",
+        "Tey",
+        "Tol",
+        "Tom",
+        "Tor",
+        "aIn",
+        "dal",
+        "dam",
+        "dan",
+        "dar",
+        "dol",
+        "dor",
+        "kol",
+        "kor",
+        "oty",
+        "qor",
+        "tCy",
+        "tol",
+        "tor",
+        "yky",
+        "CaIn",
+        "Cear",
+        "Ceol",
+        "CkEy",
+        "CoIn",
+        "Coky",
+        "Coty",
+        "PaIn",
+        "Seol",
+        "Teol",
+        "Tody",
+        "dCol",
+        "dCor",
+        "daIn",
+        "daJn",
+        "dain",
+        "dair",
+        "kCol",
+        "kCor",
+        "okCy",
+        "okal",
+        "okar",
+        "qoKy",
+        "qoky",
+        "qoty",
+        "tCol",
+        "tCor",
+        "ykCy",
+        "ykEy",
+        "Teody",
+        "okaIn",
+        "okeol",
+        "otCey",
+        "qoaIn",
+        "qokCo",
+        "qokCy",
+        "qokEy",
+        "qokol",
+        "qokor",
+        "qotCy",
+        "qotol",
+        "CotaIn",
+        "qodaIn",
+        "qokaIn",
+        "qokeol",
+        "qokeor",
+        "qotCey"
+      ],
+      "mode": "free",
+      "rounds": 2,
+      "steps": [
+        {
+          "add": "o",
+          "long": "So",
+          "short": "S",
+          "x": [
+            "r"
+          ],
+          "y": [
+            "or"
+          ]
+        }
+      ]
+    },
+    "prefix": {
+      "base": [
+        "S",
+        "l",
+        "m",
+        "o",
+        "r",
+        "s",
+        "y",
+        "Co",
+        "Cy",
+        "Ey",
+        "In",
+        "Ky",
+        "Ty",
+        "ar",
+        "dy",
+        "eo",
+        "ey",
+        "ky",
+        "ty",
+        "CEy",
+        "CTy",
+        "Can",
+        "Car",
+        "Ceo",
+        "Cey",
+        "KEy",
+        "Key",
+        "Kol",
+        "Tal",
+        "Tey",
+        "Tol",
+        "Tom",
+        "Tor",
+        "aIn",
+        "dal",
+        "dam",
+        "dan",
+        "dar",
+        "dol",
+        "dor",
+        "kCy",
+        "kEy",
+        "kal",
+        "kar",
+        "kol",
+        "kor",
+        "qor",
+        "tCy",
+        "tol",
+        "tor",
+        "CaIn",
+        "Cear",
+        "CkEy",
+        "PaIn",
+        "Teol",
+        "Tody",
+        "dCol",
+        "dCor",
+        "daIn",
+        "daJn",
+        "dain",
+        "dair",
+        "kCol",
+        "kCor",
+        "kaIn",
+        "keol",
+        "qoKy",
+        "qoky",
+        "qoty",
+        "tCey",
+        "tCol",
+        "tCor",
+        "taIn",
+        "Teody",
+        "qoaIn",
+        "qokCo",
+        "qokCy",
+        "qokEy",
+        "qokol",
+        "qokor",
+        "qotCy",
+        "qotol",
+        "qodaIn",
+        "qokaIn",
+        "qokeol",
+        "qokeor",
+        "qotCey"
+      ],
+      "mode": "prefix",
+      "rounds": 2,
+      "steps": [
+        {
+          "add": "o",
+          "long": "So",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Ey",
+          "long": "SEy",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "eo",
+          "long": "Seo",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ey",
+          "long": "Sey",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ky",
+          "long": "yky",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kCy",
+          "long": "ykCy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kEy",
+          "long": "ykEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "l",
+          "long": "Col",
+          "short": "Co",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "In",
+          "long": "CoIn",
+          "short": "Co",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ty",
+          "long": "Coty",
+          "short": "Co",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "taIn",
+          "long": "CotaIn",
+          "short": "Co",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "m",
+          "long": "om",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kal",
+          "long": "okal",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kar",
+          "long": "okar",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kaIn",
+          "long": "okaIn",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "keol",
+          "long": "okeol",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "tCey",
+          "long": "otCey",
+          "short": "o",
+          "x": [],
+          "y": []
+        }
+      ]
+    },
+    "suffix": {
+      "base": [
+        "C",
+        "K",
+        "P",
+        "S",
+        "T",
+        "a",
+        "d",
+        "k",
+        "o",
+        "q",
+        "r",
+        "s",
+        "t",
+        "y",
+        "CE",
+        "Ce",
+        "KE",
+        "Ke",
+        "SE",
+        "Se",
+        "Te",
+        "ol",
+        "om",
+        "Can",
+        "CkE",
+        "Tal",
+        "aIn",
+        "dai",
+        "dal",
+        "dam",
+        "dan",
+        "oke",
+        "ykE",
+        "CoIn",
+        "daJn",
+        "dain",
+        "okal",
+        "qokE"
+      ],
+      "mode": "suffix",
+      "rounds": 4,
+      "steps": [
+        {
+          "add": "a",
+          "long": "ar",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "o",
+          "long": "or",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "qo",
+          "long": "qor",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "dai",
+          "long": "dair",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "C",
+          "long": "Cy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "K",
+          "long": "Ky",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "T",
+          "long": "Ty",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "d",
+          "long": "dy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CE",
+          "long": "CEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "KE",
+          "long": "KEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "SE",
+          "long": "SEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Ce",
+          "long": "Cey",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Ke",
+          "long": "Key",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Se",
+          "long": "Sey",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Te",
+          "long": "Tey",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CkE",
+          "long": "CkEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ykE",
+          "long": "ykEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "qokE",
+          "long": "qokEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "k",
+          "long": "kol",
+          "short": "ol",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "t",
+          "long": "tol",
+          "short": "ol",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oke",
+          "long": "okeol",
+          "short": "ol",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "P",
+          "long": "PaIn",
+          "short": "aIn",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "q",
+          "long": "qo",
+          "short": "o",
+          "x": [],
+          "y": []
+        }
+      ]
+    }
+  },
+  "rank": {
+    "columns": "CEIJKPSTadeiklmnoqrsty",
+    "determinant": 1,
+    "words": {
+      "f11r.7#3": "Ty",
+      "f14v.1#7": "kol",
+      "f18v.8#2": "S",
+      "f19v.6#5": "s",
+      "f1r.20#4": "dain",
+      "f20r.8#2": "Ceo",
+      "f20r.8#3": "r",
+      "f20v.4#3": "aIn",
+      "f20v.8#4": "ar",
+      "f21v.8#1": "Co",
+      "f28v.5#8": "daJn",
+      "f29r.9#2": "qor",
+      "f37v.14#2": "PaIn",
+      "f45r.2#10": "om",
+      "f45r.7#3": "y",
+      "f58r.13#9": "ol",
+      "f5r.4#3": "Can",
+      "f7v.1#6": "dy",
+      "f7v.5#3": "CEy",
+      "f9v.10#1": "oty",
+      "f9v.10#4": "Cy",
+      "f9v.12#2": "Ky"
+    }
+  }
+}

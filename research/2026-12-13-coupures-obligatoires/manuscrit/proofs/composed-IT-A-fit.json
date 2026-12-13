@@ -1,0 +1,1959 @@
+{
+  "hash": "9f936bddf2dc432fe134ce80ecee22676cccb7339f969ef09722fd42bbe32d56",
+  "name": "composed-IT-A-fit",
+  "proofs": {
+    "free": {
+      "base": [
+        "C",
+        "S",
+        "a",
+        "d",
+        "e",
+        "g",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "y",
+        "Fy",
+        "Ky",
+        "Py",
+        "SE",
+        "Td",
+        "To",
+        "Tr",
+        "Ty",
+        "ai",
+        "qo",
+        "CEo",
+        "CEy",
+        "CRn",
+        "CRy",
+        "Chy",
+        "Fol",
+        "KEy",
+        "Kar",
+        "Key",
+        "Kod",
+        "Kol",
+        "Kor",
+        "Par",
+        "Pod",
+        "Pol",
+        "Por",
+        "TEa",
+        "TEn",
+        "TEs",
+        "TEy",
+        "Tal",
+        "Tar",
+        "Teo",
+        "Tes",
+        "Tey",
+        "aIn",
+        "cpy",
+        "dEy",
+        "dRs",
+        "fol",
+        "kEo",
+        "kEy",
+        "kRs",
+        "oIn",
+        "oRs",
+        "ofy",
+        "oir",
+        "tEy",
+        "yEs",
+        "CETy",
+        "CEal",
+        "CEky",
+        "CFal",
+        "CFhy",
+        "CKhy",
+        "CPhy",
+        "CRal",
+        "CTso",
+        "CoEs",
+        "FaIn",
+        "KeKy",
+        "Koor",
+        "PaIn",
+        "Pain",
+        "PeKy",
+        "TaIn",
+        "Tain",
+        "cKhy",
+        "ckSy",
+        "csEs",
+        "csol",
+        "dJin",
+        "dRod",
+        "daIm",
+        "daJn",
+        "doJn",
+        "dyRs",
+        "fCey",
+        "fCol",
+        "fSor",
+        "faIr",
+        "faIs",
+        "kRes",
+        "kRol",
+        "koEs",
+        "oEar",
+        "oEor",
+        "oPal",
+        "oiSy",
+        "okRy",
+        "olRy",
+        "orRy",
+        "qeos",
+        "qkEy",
+        "qpol",
+        "soJn",
+        "tEol",
+        "tEos",
+        "ySRs",
+        "yfal",
+        "ykEa",
+        "yoEs",
+        "CEkey",
+        "CofCy",
+        "Colfy",
+        "CotRn",
+        "Keody",
+        "PEaIn",
+        "Pealy",
+        "PeoTy",
+        "Peody",
+        "SRtCy",
+        "TdETy",
+        "alEdy",
+        "ckaIn",
+        "ckeor",
+        "ctody",
+        "fCeos",
+        "faCys",
+        "foCor",
+        "oEoKy",
+        "odaIr",
+        "ofCar",
+        "ofCor",
+        "okEam",
+        "okaIr",
+        "olEam",
+        "olsEg",
+        "otEdy",
+        "otEod",
+        "otEor",
+        "pCoJn",
+        "qoEar",
+        "qoKos",
+        "qoaIr",
+        "qokEd",
+        "qokIr",
+        "qooJn",
+        "qotEs",
+        "saIdy",
+        "syaIr",
+        "yfair",
+        "ykESy",
+        "ykhor",
+        "CoKhor",
+        "Cofaly",
+        "EosEos",
+        "Keodar",
+        "Keokey",
+        "Saikhy",
+        "SeoTam",
+        "SokEsy",
+        "Taildy",
+        "aiphey",
+        "dCEKos",
+        "dEoTey",
+        "dairin",
+        "daisin",
+        "dlocta",
+        "fCodEs",
+        "fCokSy",
+        "fSodCy",
+        "fSolom",
+        "ofaror",
+        "olEKey",
+        "olEsey",
+        "olfCam",
+        "opCEar",
+        "pCocty",
+        "polEol",
+        "qCodal",
+        "qkEody",
+        "qkeody",
+        "qoKeol",
+        "qoPEKy",
+        "qoRety",
+        "qofSey",
+        "qokoJn",
+        "qopaIm",
+        "qotoEy",
+        "qotoIr",
+        "qykCey",
+        "sCoThy",
+        "saICor",
+        "sotoJn",
+        "tazain",
+        "CokoiSe",
+        "PodaIls",
+        "Seoikhy",
+        "SfydaIn",
+        "dEamSol",
+        "ofadain",
+        "otEoaly",
+        "otairin",
+        "pCafdan",
+        "pofoCey",
+        "qoctaIn",
+        "qofCeol",
+        "qoforom",
+        "qotEody",
+        "tolESal",
+        "yfodain",
+        "ypCocfy",
+        "ytEodal",
+        "qekeoCor",
+        "yCockaey",
+        "fCodyCeol",
+        "ypCoPeosaIn"
+      ],
+      "mode": "free",
+      "rounds": 9,
+      "steps": [
+        {
+          "add": "ok",
+          "long": "Cok",
+          "short": "C",
+          "x": [
+            "o"
+          ],
+          "y": [
+            "oko"
+          ]
+        },
+        {
+          "add": "ofy",
+          "long": "Cofy",
+          "short": "C",
+          "x": [
+            "Cey"
+          ],
+          "y": [
+            "ofyCey"
+          ]
+        },
+        {
+          "add": "e",
+          "long": "Se",
+          "short": "S",
+          "x": [
+            "ty"
+          ],
+          "y": [
+            "ety"
+          ]
+        },
+        {
+          "add": "Teo",
+          "long": "STeo",
+          "short": "S",
+          "x": [
+            "l"
+          ],
+          "y": [
+            "Teol"
+          ]
+        },
+        {
+          "add": "a",
+          "long": "da",
+          "short": "d",
+          "x": [
+            "l"
+          ],
+          "y": [
+            "al"
+          ]
+        },
+        {
+          "add": "rg",
+          "long": "org",
+          "short": "o",
+          "x": [
+            "aIn"
+          ],
+          "y": [
+            "r",
+            "gaIn"
+          ]
+        },
+        {
+          "add": "ai",
+          "long": "sai",
+          "short": "s",
+          "x": [
+            "m"
+          ],
+          "y": [
+            "aim"
+          ]
+        },
+        {
+          "add": "kC",
+          "long": "ykC",
+          "short": "y",
+          "x": [
+            "o"
+          ],
+          "y": [
+            "kCo"
+          ]
+        },
+        {
+          "add": "CEo",
+          "long": "yCEo",
+          "short": "y",
+          "x": [
+            "r"
+          ],
+          "y": [
+            "CEor"
+          ]
+        },
+        {
+          "add": "p",
+          "long": "qop",
+          "short": "qo",
+          "x": [
+            "y"
+          ],
+          "y": [
+            "py"
+          ]
+        },
+        {
+          "add": "t",
+          "long": "qot",
+          "short": "qo",
+          "x": [
+            "y"
+          ],
+          "y": [
+            "ty"
+          ]
+        },
+        {
+          "add": "fol",
+          "long": "qofol",
+          "short": "qo",
+          "x": [
+            "d"
+          ],
+          "y": [
+            "fold"
+          ]
+        },
+        {
+          "add": "es",
+          "long": "Ces",
+          "short": "C",
+          "x": [],
+          "y": [
+            "e",
+            "s"
+          ]
+        },
+        {
+          "add": "k",
+          "long": "ok",
+          "short": "o",
+          "x": [
+            "C"
+          ],
+          "y": [
+            "kC"
+          ]
+        },
+        {
+          "add": "lTr",
+          "long": "olTr",
+          "short": "o",
+          "x": [
+            "e",
+            "s"
+          ],
+          "y": [
+            "l",
+            "Tres"
+          ]
+        },
+        {
+          "add": "g",
+          "long": "rg",
+          "short": "r",
+          "x": [
+            "aIn"
+          ],
+          "y": [
+            "gaIn"
+          ]
+        },
+        {
+          "add": "Tr",
+          "long": "lTr",
+          "short": "l",
+          "x": [
+            "es"
+          ],
+          "y": [
+            "Tres"
+          ]
+        }
+      ]
+    },
+    "prefix": {
+      "base": [
+        "C",
+        "E",
+        "S",
+        "a",
+        "d",
+        "e",
+        "g",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "y",
+        "Fy",
+        "Im",
+        "In",
+        "Ir",
+        "Jn",
+        "Ky",
+        "Py",
+        "Rn",
+        "Rs",
+        "Ry",
+        "Td",
+        "To",
+        "Tr",
+        "Ty",
+        "fy",
+        "hy",
+        "qo",
+        "Fal",
+        "Fhy",
+        "Fol",
+        "Idy",
+        "Ils",
+        "Jin",
+        "KEy",
+        "Kar",
+        "Key",
+        "Khy",
+        "Kod",
+        "Kol",
+        "Kor",
+        "Kos",
+        "Pal",
+        "Par",
+        "Phy",
+        "Pod",
+        "Pol",
+        "Por",
+        "Ral",
+        "Res",
+        "Rod",
+        "Rol",
+        "TEa",
+        "TEn",
+        "TEs",
+        "TEy",
+        "Tal",
+        "Tam",
+        "Tar",
+        "Teo",
+        "Tes",
+        "Tey",
+        "Thy",
+        "Tso",
+        "cfy",
+        "cpy",
+        "cta",
+        "cty",
+        "fCy",
+        "fal",
+        "fol",
+        "hey",
+        "hor",
+        "FaIn",
+        "ICor",
+        "KeKy",
+        "Keol",
+        "Khor",
+        "Koor",
+        "PEKy",
+        "PaIn",
+        "Pain",
+        "PeKy",
+        "Rety",
+        "RtCy",
+        "TaIn",
+        "Tain",
+        "cKhy",
+        "ckSy",
+        "csEs",
+        "csol",
+        "fCam",
+        "fCar",
+        "fCey",
+        "fCol",
+        "fCor",
+        "fSey",
+        "fSor",
+        "faIr",
+        "faIs",
+        "fair",
+        "fdan",
+        "qeos",
+        "qkEy",
+        "qpol",
+        "zain",
+        "Keody",
+        "PEaIn",
+        "Pealy",
+        "PeoTy",
+        "Peody",
+        "ckaIn",
+        "ckaey",
+        "ckeor",
+        "ctody",
+        "fCeol",
+        "fCeos",
+        "faCys",
+        "faror",
+        "foCey",
+        "foCor",
+        "forom",
+        "Keodar",
+        "Keokey",
+        "Taildy",
+        "fCodEs",
+        "fCokSy",
+        "fSodCy",
+        "fSolom",
+        "fadain",
+        "fodain",
+        "qCodal",
+        "qkEody",
+        "qkeody",
+        "qykCey",
+        "PeosaIn",
+        "qekeoCor",
+        "fCodyCeol"
+      ],
+      "mode": "prefix",
+      "rounds": 8,
+      "steps": [
+        {
+          "add": "Rn",
+          "long": "CRn",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Ry",
+          "long": "CRy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hy",
+          "long": "Chy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ok",
+          "long": "Cok",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Fal",
+          "long": "CFal",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Fhy",
+          "long": "CFhy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Khy",
+          "long": "CKhy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Phy",
+          "long": "CPhy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Ral",
+          "long": "CRal",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Tso",
+          "long": "CTso",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ofy",
+          "long": "Cofy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ofCy",
+          "long": "CofCy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oKhor",
+          "long": "CoKhor",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "E",
+          "long": "SE",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "e",
+          "long": "Se",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Teo",
+          "long": "STeo",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "RtCy",
+          "long": "SRtCy",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "eoTam",
+          "long": "SeoTam",
+          "short": "S",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "a",
+          "long": "da",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Rs",
+          "long": "dRs",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Jin",
+          "long": "dJin",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Rod",
+          "long": "dRod",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aIm",
+          "long": "daIm",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aJn",
+          "long": "daJn",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "locta",
+          "long": "dlocta",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "In",
+          "long": "oIn",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "rg",
+          "long": "org",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Pal",
+          "long": "oPal",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "lTr",
+          "long": "olTr",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fCar",
+          "long": "ofCar",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fCor",
+          "long": "ofCor",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "faror",
+          "long": "ofaror",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "lfCam",
+          "long": "olfCam",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fadain",
+          "long": "ofadain",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ai",
+          "long": "sai",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aIdy",
+          "long": "saIdy",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CoThy",
+          "long": "sCoThy",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aICor",
+          "long": "saICor",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fal",
+          "long": "yfal",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fair",
+          "long": "yfair",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "khor",
+          "long": "ykhor",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fodain",
+          "long": "yfodain",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pCocfy",
+          "long": "ypCocfy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Cockaey",
+          "long": "yCockaey",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pCoPeosaIn",
+          "long": "ypCoPeosaIn",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "p",
+          "long": "qop",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "t",
+          "long": "qot",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Kos",
+          "long": "qoKos",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aIr",
+          "long": "qoaIr",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fol",
+          "long": "qofol",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Keol",
+          "long": "qoKeol",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "PEKy",
+          "long": "qoPEKy",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Rety",
+          "long": "qoRety",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fSey",
+          "long": "qofSey",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fCeol",
+          "long": "qofCeol",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "forom",
+          "long": "qoforom",
+          "short": "qo",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aIls",
+          "long": "PodaIls",
+          "short": "Pod",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oThy",
+          "long": "CoThy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ockaey",
+          "long": "Cockaey",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "i",
+          "long": "ai",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Im",
+          "long": "aIm",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Ir",
+          "long": "aIr",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Jn",
+          "long": "aJn",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Idy",
+          "long": "aIdy",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Ils",
+          "long": "aIls",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ICor",
+          "long": "aICor",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "iphey",
+          "long": "aiphey",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oTam",
+          "long": "eoTam",
+          "short": "e",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Tr",
+          "long": "lTr",
+          "short": "l",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fCam",
+          "long": "lfCam",
+          "short": "l",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "octa",
+          "long": "locta",
+          "short": "l",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "k",
+          "long": "ok",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fy",
+          "long": "ofy",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fCy",
+          "long": "ofCy",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Khor",
+          "long": "oKhor",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Cocfy",
+          "long": "pCocfy",
+          "short": "p",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Cocty",
+          "long": "pCocty",
+          "short": "p",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Cafdan",
+          "long": "pCafdan",
+          "short": "p",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ofoCey",
+          "long": "pofoCey",
+          "short": "p",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CoPeosaIn",
+          "long": "pCoPeosaIn",
+          "short": "p",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "g",
+          "long": "rg",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "azain",
+          "long": "tazain",
+          "short": "t",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ocfy",
+          "long": "Cocfy",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "octy",
+          "long": "Cocty",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "afdan",
+          "long": "Cafdan",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oPeosaIn",
+          "long": "CoPeosaIn",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "zain",
+          "long": "azain",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "phey",
+          "long": "iphey",
+          "short": "i",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Res",
+          "long": "kRes",
+          "short": "k",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Rol",
+          "long": "kRol",
+          "short": "k",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hor",
+          "long": "khor",
+          "short": "k",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Tam",
+          "long": "oTam",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Thy",
+          "long": "oThy",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cta",
+          "long": "octa",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ckaey",
+          "long": "ockaey",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "foCey",
+          "long": "ofoCey",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "fdan",
+          "long": "afdan",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cfy",
+          "long": "ocfy",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cty",
+          "long": "octy",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "PeosaIn",
+          "long": "oPeosaIn",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "hey",
+          "long": "phey",
+          "short": "p",
+          "x": [],
+          "y": []
+        }
+      ]
+    },
+    "suffix": {
+      "base": [
+        "C",
+        "F",
+        "K",
+        "P",
+        "S",
+        "T",
+        "a",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "y",
+        "CE",
+        "CR",
+        "Ch",
+        "KE",
+        "PE",
+        "SE",
+        "SR",
+        "TE",
+        "aI",
+        "ai",
+        "dE",
+        "dR",
+        "kE",
+        "kR",
+        "oE",
+        "oI",
+        "oR",
+        "oi",
+        "tE",
+        "yE",
+        "CFh",
+        "CKh",
+        "CPh",
+        "alE",
+        "cKh",
+        "csE",
+        "dJi",
+        "daJ",
+        "doJ",
+        "dyR",
+        "olE",
+        "olR",
+        "orR",
+        "soJ",
+        "taz",
+        "ykh",
+        "CoKh",
+        "CotR",
+        "EosE",
+        "aiph",
+        "olsE",
+        "pCoJ",
+        "qokI",
+        "qooJ",
+        "Saikh",
+        "dairi",
+        "daisi",
+        "qokoJ",
+        "sCoTh",
+        "sotoJ",
+        "Seoikh",
+        "otairi"
+      ],
+      "mode": "suffix",
+      "rounds": 9,
+      "steps": [
+        {
+          "add": "T",
+          "long": "Td",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "a",
+          "long": "al",
+          "short": "l",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ai",
+          "long": "aim",
+          "short": "m",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "olEa",
+          "long": "olEam",
+          "short": "m",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "TE",
+          "long": "TEn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aI",
+          "long": "aIn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oI",
+          "long": "oIn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CR",
+          "long": "CRn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "gaI",
+          "long": "gaIn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "daJ",
+          "long": "daJn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "doJ",
+          "long": "doJn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "soJ",
+          "long": "soJn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "dJi",
+          "long": "dJin",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "PEaI",
+          "long": "PEaIn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "pCoJ",
+          "long": "pCoJn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "qooJ",
+          "long": "qooJn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CotR",
+          "long": "CotRn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "qokoJ",
+          "long": "qokoJn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "sotoJ",
+          "long": "sotoJn",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "tazai",
+          "long": "tazain",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "dairi",
+          "long": "dairin",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "daisi",
+          "long": "daisin",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "otairi",
+          "long": "otairin",
+          "short": "n",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "q",
+          "long": "qo",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kE",
+          "long": "kEo",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oi",
+          "long": "oir",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "faI",
+          "long": "faIr",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oEa",
+          "long": "oEar",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "qokI",
+          "long": "qokIr",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ykho",
+          "long": "ykhor",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CoKho",
+          "long": "CoKhor",
+          "short": "r",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "yE",
+          "long": "yEs",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "dR",
+          "long": "dRs",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "kR",
+          "long": "kRs",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oR",
+          "long": "oRs",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "csE",
+          "long": "csEs",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "dyR",
+          "long": "dyRs",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "EosEo",
+          "long": "EosEos",
+          "short": "s",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "F",
+          "long": "Fy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "K",
+          "long": "Ky",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "P",
+          "long": "Py",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "k",
+          "long": "ky",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "p",
+          "long": "py",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "t",
+          "long": "ty",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CE",
+          "long": "CEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "KE",
+          "long": "KEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "dE",
+          "long": "dEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "tE",
+          "long": "tEy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Ch",
+          "long": "Chy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cp",
+          "long": "cpy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "et",
+          "long": "ety",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "olR",
+          "long": "olRy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "orR",
+          "long": "orRy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CFh",
+          "long": "CFhy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CKh",
+          "long": "CKhy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "cKh",
+          "long": "cKhy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CPh",
+          "long": "CPhy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "SRtC",
+          "long": "SRtCy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "alEd",
+          "long": "alEdy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aiphe",
+          "long": "aiphey",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "sCoTh",
+          "long": "sCoThy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Saikh",
+          "long": "Saikhy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "Seoikh",
+          "long": "Seoikhy",
+          "short": "y",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "SRt",
+          "long": "SRtC",
+          "short": "C",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "oE",
+          "long": "oEa",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "olE",
+          "long": "olEa",
+          "short": "a",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "alE",
+          "long": "alEd",
+          "short": "d",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "ykh",
+          "long": "ykho",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "EosE",
+          "long": "EosEo",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "CoKh",
+          "long": "CoKho",
+          "short": "o",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "c",
+          "long": "cp",
+          "short": "p",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "e",
+          "long": "et",
+          "short": "t",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "f",
+          "long": "faI",
+          "short": "aI",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "g",
+          "long": "gaI",
+          "short": "aI",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "PE",
+          "long": "PEaI",
+          "short": "aI",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "taz",
+          "long": "tazai",
+          "short": "ai",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "aiph",
+          "long": "aiphe",
+          "short": "e",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "olsE",
+          "long": "olsEg",
+          "short": "g",
+          "x": [],
+          "y": []
+        },
+        {
+          "add": "SR",
+          "long": "SRt",
+          "short": "t",
+          "x": [],
+          "y": []
+        }
+      ]
+    }
+  },
+  "rank": {
+    "columns": "CEFIJKPRSTacdefghiklmnopqrstyz",
+    "determinant": 1,
+    "words": {
+      "f100r.12#6": "C",
+      "f11r.1#3": "Fy",
+      "f11r.6#10": "s",
+      "f14r.2#1": "o",
+      "f14v.6#8": "n",
+      "f16r.6#5": "aIn",
+      "f19r.5#5": "r",
+      "f19v.1#5": "py",
+      "f19v.8#3": "qo",
+      "f1r.1#8": "y",
+      "f1r.13#4": "Py",
+      "f1r.13#7": "Se",
+      "f1r.13#9": "d",
+      "f20r.5#3": "cpy",
+      "f20r.5#4": "CRn",
+      "f21v.5#4": "l",
+      "f37r.11#5": "dJin",
+      "f45r.8#9": "m",
+      "f54r.12#5": "al",
+      "f54r.5#2": "S",
+      "f54v.3#8": "aim",
+      "f58r.24#1": "tazain",
+      "f58v.35#4": "Chy",
+      "f58v.6#9": "org",
+      "f7v.2#9": "Td",
+      "f7v.3#5": "ky",
+      "f7v.3#6": "ty",
+      "f87r.3#6": "SE",
+      "f90r1.7#8": "Cofy",
+      "f9v.12#2": "Ky"
+    }
+  }
+}
