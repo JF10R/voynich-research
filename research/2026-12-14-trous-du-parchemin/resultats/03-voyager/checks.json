@@ -1,0 +1,40 @@
+{
+  "f106v": {
+    "controls": 38,
+    "high": 38,
+    "inner": 0.859527693739442,
+    "page": "f106v",
+    "passed": 1,
+    "registered": 1,
+    "ring": 0.9339935385427419
+  },
+  "f107r": {
+    "change": false,
+    "controls": 39,
+    "high": 39,
+    "inner": 0.8772822259213167,
+    "page": "f107r",
+    "passed": 1,
+    "registered": 1,
+    "ring": 0.9605780598639514
+  },
+  "f107v": {
+    "change": false,
+    "controls": 36,
+    "high": 36,
+    "inner": 0.9483695140187389,
+    "page": "f107v",
+    "passed": 1,
+    "registered": 1,
+    "ring": 0.9532962397050959
+  },
+  "f108r": {
+    "controls": 26,
+    "high": 26,
+    "inner": 0.8833655452955418,
+    "page": "f108r",
+    "passed": 1,
+    "registered": 1,
+    "ring": 0.967523187451586
+  }
+}
