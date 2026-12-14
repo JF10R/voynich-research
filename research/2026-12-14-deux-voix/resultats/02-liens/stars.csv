@@ -1,0 +1,324 @@
+page,block,rank,raw,colour,x,y,locus,text_y,nearest,gap,matches,ZL_source,ZL_hand,ZL_family,ZL_starts,ZL_words,IT_source,IT_hand,IT_family,IT_starts,IT_words
+f103r,1,1,1,R,276,271,f103r.1,243.5,f103r.1,27.5,1,6672,3,P0,1,pchedal shdy ytechypchy otey,4340,3,P0,1,pchedal shdy yteechypchy otey
+f103r,1,2,2,C,281,462,f103r.5,467.0,f103r.5,5.0,1,6678,3,P0,1,pocharal okedar shedy oteey,4344,3,P0,1,pocharal okedar shedy oteey
+f103r,1,3,3,C,302,580,f103r.8,,f103r.7,23.0,0,6683,3,P0,1,daroal okey chedy okey,4347,3,P0,1,daroal okey chedy okey
+f103r,1,4,4,R,323,662,f103r.9,655.0,f103r.9,7.0,1,6685,3,P0,0,oteeos ar cheal okeey,4348,3,P0,0,oteeos ar cheal okeey
+f103r,1,5,5,C,306,844,f103r.13,877.5,f103r.12,30.5,0,6691,3,P0,1,podar sheor qotedy okeey,4352,3,P0,1,podar sheor qotedy okeey
+f103r,1,6,6,R,323,1026,f103r.16,1032.5,f103r.16,6.5,1,6696,3,P0,1,dshol sholkar shdaiin,4355,3,P0,1,dshol sholkar sedaiin cheey
+f103r,1,7,7,C,351,1149,f103r.18,1146.0,f103r.18,3.0,1,6700,3,P0,1,polchedy qokeol okain checthy,4357,3,P0,1,polchedy qokeol okain checthy
+f103r,1,8,8,C,335,1287,f103r.21,1324.5,f103r.21,37.5,1,6705,3,P0,1,pcheam sokedy dalkar otal,4360,3,P0,1,pcheam sokedy dalkar otal
+f103r,1,9,9,R,336,1463,f103r.24,1467.5,f103r.24,4.5,1,6710,3,P0,1,tchoky okeal shedy qokal,4363,3,P0,1,tchoky okeal shedy qokal
+f103r,1,10,10,C,359,1638,f103r.27,1643.0,f103r.27,5.0,1,6715,3,P0,1,qokechy okeey qokeey lkeeody,4366,3,P0,1,qokechy okeey qokeey lkeeody
+f103r,1,11,11,C,360,1779,f103r.30,1803.0,f103r.30,24.0,1,6720,3,P0,1,pcholkchdy sheckhy qokey okaiin,4369,3,P0,1,pcholkchdy sheckhy qokey okaiin
+f103r,1,12,12,R,381,1952,f103r.33,1973.0,f103r.33,21.0,1,6725,3,P0,1,qokeey chechy qokey shckhy,4372,3,P0,1,qokeey chechy qokey shckhy
+f103r,1,13,13,C,379,2067,f103r.35,2073.0,f103r.35,6.0,1,6729,3,P0,1,,4374,3,P0,1,qokeear chain olain chey
+f103r,1,14,14,R,388,2183,f103r.37,2188.5,f103r.37,5.5,1,6733,3,P0,1,pchedy qokeey qokeodair qokshy,4376,3,P0,1,pchedy qokeey qokeodair qokshy
+f103r,1,15,15,C,368,2340,f103r.40,,f103r.39,29.0,0,6738,3,P0,1,qokeey sheeol shckhy sheol,4379,3,P0,1,qokeey sheeol shckhy sheol
+f103r,1,16,16,C,385,2450,f103r.42,2466.5,f103r.42,16.5,1,6741,3,P0,0,tshey sheol cheolshy chalal,4381,3,P0,0,tshey sheol cheolshy chalal
+f103r,1,17,17,R,393,2577,f103r.44,2585.5,f103r.44,8.5,1,6745,3,P0,0,odeeey qokeey shey sheal,4383,3,P0,0,odeeey qokeey shey sheal
+f103r,1,18,18,C,388,2817,f103r.48,2845.5,f103r.48,28.5,1,6752,3,P0,1,polarar lshedy qotolaiin qokeey,4387,3,P0,1,polarar lshedy qotolaiin qokeey
+f103r,1,19,19,C,364,3044,f103r.52,3065.5,f103r.52,21.5,1,6758,3,P0,1,pchedal oteey qol keedy,4391,3,P0,1,pchedal oteey qol keedy
+f103v,1,1,1,R,535,249,f103v.1,238.0,f103v.1,11.0,1,6769,3,P0,1,pol dar olfchey qoky,4395,3,P0,1,pol dar olfchey qoky
+f103v,1,2,2,C,538,463,f103v.5,478.0,f103v.5,15.0,1,6775,3,P0,1,pcheor olkeey cheky qokshdy,4399,3,P0,1,pcheor olkeey cheky qokshdy
+f103v,1,3,3,R,535,685,f103v.9,715.0,f103v.9,30.0,1,6781,3,P0,1,pchal shal shorchdy okeor,4403,3,P0,1,pchal shal shorchdy okeor
+f103v,1,4,4,C,551,847,f103v.12,871.0,f103v.11,21.0,0,6786,3,P0,1,sal sheal shedy okeedy,4406,3,P0,1,sal sheal shedy okeedy
+f103v,1,5,5,R,558,979,f103v.14,998.0,f103v.14,19.0,1,6790,3,P0,1,teeol sheol sho qokeedy,4408,3,P0,1,teeol sheol sho qokeedy
+f103v,1,6,6,C,551,1149,f103v.17,1172.0,f103v.17,23.0,1,6795,3,P0,1,qokeedy chedy qoteey oteedy,4411,3,P0,1,qokeedy chedy qoteey oteedy
+f103v,1,7,7,R,576,1305,f103v.20,1348.0,f103v.19,21.0,0,6800,3,P0,1,pol char otar okaiin,4414,3,P0,1,pol char otar okain
+f103v,1,8,8,C,580,1409,f103v.21,,f103v.20,61.0,0,6802,3,P0,0,tokain shal qokeed oteedy,4415,3,P0,0,tokain shal qokeed oteedy
+f103v,1,9,9,R,601,1800,f103v.27,1791.0,f103v.27,9.0,1,6810,3,P0,1,fcheody arar okeey okeey,4421,3,P0,1,pcheody arar okeeylchedy oteal
+f103v,1,10,10,C,598,1995,f103v.30,1998.0,f103v.30,3.0,1,6815,3,P0,1,pchear okain opchedy pchol,4424,3,P0,1,pchear okain opchedy pchol
+f103v,1,11,11,R,614,2160,f103v.33,2188.0,f103v.33,28.0,1,6820,3,P0,1,yshey lkeey qokain okey,4427,3,P0,1,yshey lkeey qokain okey
+f103v,1,12,12,C,620,2420,f103v.37,2441.0,f103v.37,21.0,1,6826,3,P0,1,olshey qokain ol,4431,3,P0,1,ol shey qokain ol
+f103v,1,13,13,R,628,2596,f103v.39,2600.0,f103v.39,4.0,1,6830,3,P0,1,polshor keeolshey okey lcharar,4433,3,P0,1,polshor keeolshey okey lcharar
+f103v,1,14,14,C,641,2832,f103v.43,2863.0,f103v.43,31.0,1,6836,3,P0,1,orain chckhey qokaiin shckhy,4437,3,P0,1,orain chckhey qokaiin shckhy
+f104r,2,1,1,R,273,329,f104r.2,328.5,f104r.2,0.5,1,6849,3,P0,0,o ar aiin yteeody,4443,3,P0,0,oar aiin yteeody cheodaiin
+f104r,2,2,2,C,281,515,f104r.5,521.5,f104r.5,6.5,1,6854,3,P0,1,kchdal qotaiin qoshedy ol,4446,3,P0,1,kchdal qotaiin qoshedy ol
+f104r,2,3,3,R,269,813,f104r.10,835.5,f104r.10,22.5,1,6861,3,P0,1,tol chedal,4451,3,P0,1,tol chedal cheockay otyd
+f104r,2,4,4,R,287,978,f104r.12,971.5,f104r.12,6.5,1,6865,3,P0,1,tshdol qotchedy qokoeey qoteode,4453,3,P0,1,tshdol qotchedy qokoeey qoteode
+f104r,2,5,5,C,295,1236,f104r.16,1253.0,f104r.16,17.0,1,6871,3,P0,1,,4457,3,P0,1,ocheoithey qoctheody ykeeodey qoepchy
+f104r,2,6,6,R,324,1425,f104r.19,1445.0,f104r.19,20.0,1,6876,3,P0,1,toaiin chdar otar shd,4460,3,P0,1,toaiin chdar otar shd
+f104r,2,7,7,C,315,1655,f104r.22,1672.0,f104r.22,17.0,1,6881,3,P0,1,tshedar chllo rl shed,4463,3,P0,1,tshedar chllo rl shed
+f104r,2,8,8,R,302,1951,f104r.27,1985.0,f104r.27,34.0,1,6888,3,P0,1,pchedar qokaiin qotaiin dl,4468,3,P0,1,pchedar qokaiin qotaiin dl
+f104r,2,9,9,C,307,2189,f104r.30,2167.0,f104r.30,22.0,1,6893,3,P0,1,okeeo l keeo dain,4471,3,P0,1,okeeo lkeeo dain lkeodaiin
+f104r,2,10,10,R,326,2364,f104r.34,2381.5,f104r.34,17.5,1,6899,3,P0,1,pchol ksheody qokeshedy qokal,4475,3,P0,1,pchol ksheody qokeshedy qokal
+f104r,2,11,11,C,328,2525,f104r.36,2521.0,f104r.36,4.0,1,6903,3,P0,1,psheody qotar chopar qotaly,4477,3,P0,1,psheody qotar chopar qotaly
+f104r,2,12,12,R,355,2691,f104r.39,2720.0,f104r.39,29.0,1,6908,3,P0,1,pcholor ar aiin alkchdy,4480,3,P0,1,pcholor ar aiin alkchdy
+f104r,2,13,13,C,362,2914,f104r.43,,f104r.41,74.5,0,6914,3,P0,1,tsheodl qokaiin qokchedy ykchdy,4484,3,P0,1,tsheodl qokaiin qokchedy ykchdy
+f104v,2,1,1,R,386,233,f104v.1,208.5,f104v.1,24.5,1,6925,3,P0,1,pchdoiin opcheedy orar oltcheey,4488,3,P0,1,pchdoiin opcheedy orar oltcheey
+f104v,2,2,2,C,402,513,f104v.6,537.0,f104v.6,24.0,1,6932,3,P0,1,solchd shol sheol qokchy,4493,3,P0,1,solchd shol sheol qokchy
+f104v,2,3,3,R,400,666,f104v.8,669.5,f104v.8,3.5,1,6936,3,P0,1,tchodls cheeody cheeool ls,4495,3,P0,1,tchodls cheeody cheeool ls
+f104v,2,4,4,C,403,880,f104v.11,849.0,f104v.11,31.0,1,6940,3,P0,0,ycheedy,4498,3,P0,0,ycheedy qocthey ykchedor cheeky
+f104v,2,5,5,R,413,1110,f104v.15,1131.0,f104v.15,21.0,1,6947,3,P0,1,tolkshey chocthy qokeochy qokchy,4502,3,P0,1,tolkshey chocthy qokeochy qokchy
+f104v,2,6,6,C,406,1398,f104v.19,1392.0,f104v.19,6.0,1,6953,3,P0,1,pcheor chol chpcheor cholkshedy,4506,3,P0,1,pcheor chol chpcheor cholkshedy
+f104v,2,7,7,R,438,1574,f104v.22,,f104v.20,119.5,0,6958,3,P0,1,ytchedy qokchedy qotchy qokchedy,4509,3,P0,1,ytchedy qokchedy qotchy qokchedy
+f104v,2,8,8,C,438,1871,f104v.27,1904.0,f104v.27,33.0,1,6965,3,P0,1,pchoror shor sheol sheol,4514,3,P0,1,pchoror shor sheol sheol
+f104v,2,9,9,R,446,2030,f104v.29,2032.5,f104v.29,2.5,1,6969,3,P0,1,kche shodaiin qokeey cheokcheo,4516,3,P0,1,kche shodaiin qokeey cheokcheo
+f104v,2,10,10,C,470,2189,f104v.32,2212.0,f104v.32,23.0,1,6974,3,P0,1,pchedy kchedy cheocphey or,4519,3,P0,1,pchedy kchedy cheocphy orain
+f104v,2,11,11,R,492,2390,f104v.35,2419.0,f104v.35,29.0,1,6979,3,P0,1,psheodar sheedy qotchedar oteedy,4522,3,P0,1,psheodar sheedy qotchedar oteedy
+f104v,2,12,12,C,487,2553,f104v.37,2556.0,f104v.37,3.0,1,6983,3,P0,1,posairy ytedar chedy shoefcheey,4524,3,P0,1,posairy ytedar chedy shoefcheey
+f104v,2,13,13,R,484,2769,f104v.41,2823.0,f104v.40,38.0,0,6989,3,P0,1,tchedy qotechy otcheeo l,4528,3,P0,1,tchedy qotechy otcheeo lkeeda
+f105r,3,1,1,R,365,282,f105r.1,,f105r.2,303.5,0,7001,3,P0,1,,4533,3,P0,1,paiin dar chcphy qokeey
+f105r,3,2,2,R,242,819,f105r.6,871.5,f105r.5,44.0,0,7008,3,P0,1,par arody shedeeey qopchedy,4538,3,P0,1,por arody shedeeey qopchedy
+f105r,3,3,3,C,252,1091,f105r.10,1154.5,f105r.9,9.0,0,7013,3,Pr,0,sairy ore daiindy ytam,4542,3,Pr,1,
+f105r,3,4,4,R,286,1391,f105r.14,1417.5,f105r.14,26.5,1,7020,3,P0,1,kesoar qoeeedy keeody dlls,4546,3,P0,1,kesoar qoeeedy keeody dlls
+f105r,3,5,5,C,295,1614,f105r.17,1602.0,f105r.17,12.0,1,7025,3,P0,1,lteedy okeeddl sheokedy qokedy,4549,3,P0,1,lteedy okeeddl sheoked qokedy
+f105r,3,6,6,R,267,2055,f105r.24,2106.0,f105r.23,33.5,0,7034,3,P0,1,pcheor ain ckheey okeeey,4556,3,P0,1,pcheor ain ckheey okeeey
+f105r,3,7,7,C,288,2213,f105r.26,2268.0,f105r.25,29.5,0,7038,3,P0,1,pdal sheey yqopchy airal,4558,3,P0,1,pdal sheey yqopchy airal
+f105r,3,8,8,R,300,2358,f105r.28,2411.5,f105r.27,24.5,0,7042,3,P0,1,pchsed sheefy opchey qoteedy,4560,3,P0,1,pchsed sheefy opchey qoteedy
+f105r,3,9,9,C,316,2576,f105r.31,2609.5,f105r.30,33.5,0,7047,3,P0,1,kodeey lchl shx ar,4563,3,P0,1,kodeey lchl shx ar
+f105r,3,10,10,R,313,2796,f105r.34,2804.5,f105r.34,8.5,1,7051,3,P0,0,dor ail cheky kar,4566,3,P0,0,dor ail cheky kar
+f105v,3,1,1,R,312,266,f105v.1,238.0,f105v.1,28.0,1,7064,3,P0,1,polairy oair olpcheey ykaiin,4571,3,P0,1,polairy oair olpcheey ykaiin
+f105v,3,2,2,C,342,449,f105v.4,457.0,f105v.4,8.0,1,7068,3,P0,0,olkeeol orchsey qokeedy chdor,4574,3,P0,0,olkeeol orchsey qokeedy chdor
+f105v,3,3,3,R,336,686,f105v.8,746.5,f105v.7,37.0,0,7075,3,P0,1,fodal kedar olpchesd araiin,4578,3,P0,1,fodal kedar olpchesd araiin
+f105v,3,4,4,C,321,1062,f105v.13,,f105v.12,68.5,0,7081,3,P0,0,saiin opchedy qokchdy otar,4583,3,P0,0,saiin opchedy qokchdy otar
+f105v,3,5,5,R,321,1332,f105v.18,1382.0,f105v.17,15.0,0,7089,3,P0,1,pchor chedaiin okaiin cholkal,4588,3,P0,1,pchor chedaiin okaiin cholkal
+f105v,3,6,6,C,345,1451,f105v.20,1512.0,f105v.19,21.0,0,7093,3,P0,1,porair chopchdy chedain otair,4590,3,P0,1,porair chopchdy chedain otair
+f105v,3,7,7,R,345,1695,f105v.23,1720.5,f105v.23,25.5,1,7098,3,P0,1,tcholkaiin odal kl chees,4593,3,P0,1,tcholkaiin odal kl chees
+f105v,3,8,8,C,365,1881,f105v.25,1882.0,f105v.25,1.0,1,7102,3,P0,1,kchdaldy alfo lfcheedy ofoiir,4595,3,P0,1,kchdaldy alfo lfcheedy ofaiis
+f105v,3,9,9,R,345,2094,f105v.29,2161.5,f105v.28,22.0,0,7108,3,P0,1,tdol tor oaldar aiir,4599,3,P0,1,tdol tor oaldar aiir
+f105v,3,10,10,C,341,2364,f105v.32,,f105v.31,39.5,0,7113,3,P0,1,poar keeodaiin qoair ar,4602,3,P0,1,poar keeo daiin qoair
+f106r,4,1,1,R,260,279,f106r.1,248.0,f106r.2,29.5,0,7128,3,P0,1,pshdar shoefy yteedy,4610,3,P0,1,pshdar shoefy yteedy shol
+f106r,4,2,2,C,250,456,f106r.4,439.5,f106r.4,16.5,1,7133,3,P0,1,pcheodair okchedy olkeeedy or,4613,3,P0,1,pcheo dair okchedy olkeeedy
+f106r,4,3,4,R,233,710,f106r.8,720.0,f106r.8,10.0,1,7139,3,P0,1,porarchy orar ol kaiin,4617,3,P0,1,porarchy oror olkaiin shedy
+f106r,4,4,5,C,236,863,f106r.10,854.5,f106r.10,8.5,1,7143,3,P0,1,pshoair lkeeshedy qokain cheoly,4619,3,P0,1,pshoair lkeeshedy qokain cheoly
+f106r,4,5,6,R,273,1035,f106r.13,1040.5,f106r.13,5.5,1,7148,3,P0,1,pcheol sheokaiin otey qokeeor,4622,3,P0,1,pcheol sheokaiin otey qokeeor
+f106r,4,6,7,C,276,1178,f106r.15,1177.5,f106r.15,0.5,1,7152,3,P0,1,podaroar oteeo lchor shol,4624,3,P0,1,podaroar oteeolchor shol tchedy
+f106r,4,7,8,R,287,1337,f106r.18,1365.0,f106r.18,28.0,1,7157,3,P0,1,kshed dsheol qokeedy otol,4627,3,P0,1,kshed dsheol qokeedy otol
+f106r,4,8,9,C,282,1570,f106r.22,1625.0,f106r.21,30.5,0,7163,3,P0,1,tshodair olkeees odain qokeedy,4631,3,P0,1,tshodair olkeees odain qokeedy
+f106r,4,9,10,R,298,1728,f106r.24,1758.5,f106r.24,30.5,1,7167,3,P0,1,podshedy qokchedy lkechor otchodar,4633,3,P0,1,podshedy qokchedy lkechor otchodar
+f106r,4,10,11,C,282,1917,f106r.27,1929.0,f106r.27,12.0,1,7172,3,P0,1,tcheoky lkshedy qokaiin lky,4636,3,P0,1,tcheoko lkshedy qokaiin lky
+f106r,4,11,12,R,312,2235,f106r.32,2262.0,f106r.32,27.0,1,7179,3,P0,1,poral sho keeody qokain,4640,3,P0,1,poral sho keeody qokain
+f106r,4,12,13,C,317,2413,f106r.34,,f106r.35,36.5,0,7183,3,P0,1,tcheorsho lkshey lpcheo ro,4642,3,P0,1,tcheorsho lkshey lpcheo ro
+f106r,4,13,14,R,301,2542,f106r.36,2539.5,f106r.36,2.5,1,7187,3,P0,1,psheodalo dar sheodal qotedy,4644,3,P0,1,psheodalo dar sheodal qotedy
+f106r,4,14,15,C,327,2648,f106r.38,2686.0,f106r.38,38.0,1,7191,3,P0,1,pshodaiin opchy sh o,4646,3,P0,1,pshodaiin opchy shoteeody shotchey
+f106r,4,15,16,R,294,2939,f106r.42,2927.5,f106r.42,11.5,1,7197,3,P0,1,pcheodar shol,4650,3,P0,1,pcheodar shol kain okshchedy
+f106v,4,1,1,C,426,286,f106v.1,,f106v.2,58.5,0,7211,3,P0,1,fsheda looin opaiiral oteodaiin,4657,3,P0,1,fsheda loain opaiiral oteo
+f106v,4,2,2,R,413,537,f106v.5,549.5,f106v.5,12.5,1,7217,3,P0,1,tshoar oeey qokain shypchedy,4661,3,P0,1,tshoar oeey qokain shypchedy
+f106v,4,3,3,C,421,806,f106v.9,807.5,f106v.9,1.5,1,7223,3,P0,1,tshodaiin sholkair orainkar aiin,4665,3,P0,1,tshodaiin sholkair orain kar
+f106v,4,4,4,R,436,975,f106v.11,939.5,f106v.12,28.5,0,7227,3,P0,1,tchdys arshedy oteeody kshedy,4667,3,P0,1,tchdys ar chedo oteeody
+f106v,4,5,5,C,452,1160,f106v.15,1192.5,f106v.15,32.5,1,7233,3,P0,1,,4671,3,P0,1,kcheo okar shedy qofchdy
+f106v,4,6,6,R,453,1394,f106v.18,1394.5,f106v.18,0.5,1,7238,3,P0,1,pshodalos qokshdy qokshy opchdy,4674,3,P0,1,pshodalos qokshdy qokshy opchdy
+f106v,4,7,7,C,452,1533,f106v.20,1541.5,f106v.20,8.5,1,7242,3,P0,1,polchs lkaiir shokar choefy,4676,3,P0,1,polchs lkaiir shokar choefy
+f106v,4,8,8,R,467,1885,f106v.26,1900.5,f106v.26,15.5,1,7251,3,P0,1,tar air kshdain okal,4682,3,P0,1,tar air kshdain okal
+f106v,4,9,9,C,442,2031,f106v.28,2036.5,f106v.28,5.5,1,7255,3,P0,1,psheody olkeedy qokor sheos,4684,3,P0,1,psheody olkeedy qokor sheos
+f106v,4,10,10,R,475,2276,f106v.32,2294.5,f106v.32,18.5,1,7261,3,P0,1,polos shdair sheky keedy,4688,3,P0,1,tolos shdair sheky keedy
+f106v,4,11,11,C,471,2431,f106v.34,2438.5,f106v.34,7.5,1,7265,3,P0,1,pchodaiin kcheeor al ky,4690,3,P0,1,pchodaiin kcheeor al ky
+f106v,4,12,12,R,463,2616,f106v.37,2667.5,f106v.37,51.5,1,7270,3,P0,1,pyoaly cheo aiir al,4693,3,P0,1,pyoaly cheo aiir al
+f106v,4,13,13,C,475,2780,f106v.40,2850.5,f106v.39,21.5,0,7275,3,P0,1,ko sheody qody ches,4696,3,P0,1,ko sheody qody ches
+f106v,4,14,14,R,492,2934,f106v.42,2946.5,f106v.41,8.5,0,7279,3,P0,1,py chal shedy qoteedy,4698,3,P0,1,pychal shedy qoteedy cheyky
+f107r,5,1,1,R,230,243,f107r.1,230.0,f107r.1,13.0,1,7293,3,P0,1,pchdlar sheolor ykeeol qokchy,4705,3,P0,1,pchdlar sheolor ykeeol qokchy
+f107r,5,2,2,C,230,400,f107r.4,409.0,f107r.4,9.0,1,7298,3,P0,1,teeody chedain qoteey qokar,4708,3,P0,1,teeody chedain qoteey qokar
+f107r,5,3,3,R,230,646,f107r.8,654.0,f107r.8,8.0,1,7304,3,P0,1,torshor sheeey oteeol qokeey,4712,3,P0,1,torshor sheeey oteeol qokeey
+f107r,5,4,4,C,243,907,f107r.13,935.0,f107r.13,28.0,1,7311,3,P0,1,polchls aiin sheky qokaiin,4717,3,P0,1,polchls aiin sheky qokaiin
+f107r,5,5,5,R,267,1098,f107r.16,1116.5,f107r.16,18.5,1,7315,3,P0,0,tolshoror olkeedy qotaiin otalar,4720,3,P0,1,tolshosor olkeedy qotaiin otalar
+f107r,5,6,6,C,267,1255,f107r.18,1238.0,f107r.18,17.0,1,7319,3,P0,1,poalosy shey tar,4722,3,P0,1,poalosy shey tar aiphy
+f107r,5,7,7,R,297,1391,f107r.21,1407.0,f107r.21,16.0,1,7324,3,P0,1,taror olal okain okaiin,4725,3,P0,1,taror olal okain okaiin
+f107r,5,8,8,C,296,1573,f107r.24,1590.5,f107r.24,17.5,1,7329,3,P0,1,pal alchky okil cheol,4728,3,P0,1,pal alchky okilcheol kair
+f107r,5,9,9,R,292,1806,f107r.27,1789.5,f107r.27,16.5,1,7334,3,P0,1,pydar,4731,3,P0,1,podar aiisod qokiir otiir
+f107r,5,10,10,C,288,1993,f107r.30,1982.5,f107r.30,10.5,1,7339,3,P0,1,pair,4734,3,P0,1,pair aiiikhedy shalkaiin kairy
+f107r,5,11,11,R,294,2230,f107r.34,2228.5,f107r.34,1.5,1,7345,3,P0,1,pairar al oro lkeey,4738,3,P0,1,pairar al aro lkeey
+f107r,5,12,12,C,304,2475,f107r.38,2475.0,f107r.38,0.0,1,7351,3,P0,1,poaral orar ofchey qoteedy,4742,3,P0,1,poaral orar ofchey qoteedy
+f107r,5,13,13,R,326,2730,f107r.42,2711.5,f107r.42,18.5,1,7357,3,P0,1,pcholky sokeey aiin oteey,4746,3,P0,1,pcholky sokeey aiin oteey
+f107r,5,14,14,C,346,2910,f107r.45,2891.5,f107r.45,18.5,1,7362,3,P0,1,podky chedy qockhy qokeedy,4749,3,P0,1,todky chedy qockhy qokeedy
+f107r,5,15,15,R,347,3100,f107r.48,3071.5,f107r.48,28.5,1,7367,3,P0,1,fairal chkal lky otain,4752,3,P0,1,faiiral chkal lky otain
+f107v,5,1,1,R,470,157,f107v.1,155.5,f107v.1,1.5,1,7379,3,P0,1,kaisar olkeeey otalkchy lkaiin,4757,3,P0,1,kaisar olkeeey otalkchy lkaiin
+f107v,5,2,2,C,479,396,f107v.5,411.5,f107v.5,15.5,1,7385,3,P0,1,tol sheockhedy qotol chdor,4761,3,P0,1,tol sheockhedy qotol chdor
+f107v,5,3,3,R,461,585,f107v.8,593.5,f107v.8,8.5,1,7390,3,P0,1,polcheolkain qokair okeol qokol,4764,3,P0,1,polcheolkain qokair okeol qokol
+f107v,5,4,4,C,467,767,f107v.11,753.5,f107v.11,13.5,1,7395,3,P0,1,tshedy okal shedy qokchey,4767,3,P0,1,tshedy okal shedy qokchey
+f107v,5,5,5,R,451,1035,f107v.16,1049.5,f107v.16,14.5,1,7402,3,P0,1,parair okal opchol okal,4772,3,P0,1,parair okal opchol okal
+f107v,5,6,6,C,442,1286,f107v.20,1290.5,f107v.20,4.5,1,7408,3,P0,1,palar or air kalkal,4776,3,P0,1,palar or air kalkal
+f107v,5,7,7,R,457,1482,f107v.23,1524.5,f107v.23,42.5,1,7413,3,P0,1,palchar ar akaiiky char,4779,3,P0,1,palchar ar akaiiky char
+f107v,5,8,8,C,458,1607,f107v.25,1632.5,f107v.25,25.5,1,7417,3,P0,1,kaolkar kolkar okeol qokeor,4781,3,P0,1,kaolkar kolkar okeol qokeor
+f107v,5,9,9,R,453,1829,f107v.29,1886.5,f107v.28,27.5,0,7423,3,P0,1,tolkeeedy okeol cheody qokeey,4785,3,P0,1,tolkeeedy okeol cheody qokeey
+f107v,5,10,10,C,436,2023,f107v.32,2071.0,f107v.31,22.5,0,7428,3,P0,1,,4788,3,P0,1,toy oaiin okeeody okaiin
+f107v,5,11,11,R,420,2233,f107v.35,2264.5,f107v.35,31.5,1,7433,3,P0,1,polchedy olkeey lkey chcthy,4791,3,P0,1,polchedy olkeey lkey chcthy
+f107v,5,12,12,C,440,2337,f107v.37,2400.5,f107v.36,0.5,0,7437,3,P0,1,poraiin o kal chedy,4793,3,P0,1,poraiin okal chedy qolkeey
+f107v,5,13,13,R,412,2579,f107v.41,2663.5,f107v.40,7.5,0,7443,3,P0,1,pokar ar keey okeeo,4797,3,P0,1,pokar ar keey okeeo
+f107v,5,14,14,C,430,2706,f107v.43,2783.5,f107v.42,7.5,0,7447,3,P0,1,pol keeeo,4799,3,P0,1,pol keeeo kaiis qokeey
+f107v,5,15,15,R,419,2904,f107v.45,2905.5,f107v.45,1.5,1,7450,3,P0,1,porain okain okechdy dal,4801,3,P0,1,porain okain okechdy dal
+f108r,6,1,1,C,280,263,f108r.1,248.5,f108r.1,14.5,1,7463,3,P0,1,teodeeor qopchety okeeoly okchdpchy,4807,3,P0,1,teodeear qopchety okeeoly okchdpchy
+f108r,6,2,2,C,285,450,f108r.5,482.0,f108r.4,19.0,0,7469,3,P0,1,tchokedy chey oteey okeey,4811,3,P0,1,tchokedy chey oteey okeey
+f108r,6,3,3,R,296,612,f108r.8,665.0,f108r.7,17.0,0,7474,3,P0,1,pochedy shy shokeedar al,4814,3,P0,1,pochedy shy shokeedar al
+f108r,6,4,4,C,297,787,f108r.11,827.5,f108r.10,6.0,0,7478,3,P0,0,,4817,3,P0,1,teodeey ar aiin okeey
+f108r,6,5,5,C,285,970,f108r.14,1005.0,f108r.13,26.0,0,7483,3,P0,1,polchal shol qokar shedy,4820,3,P0,1,polchal shol qokor shedy
+f108r,6,6,6,C,283,1153,f108r.17,1190.0,f108r.16,33.0,0,7488,3,P0,1,fcheokair okedaiin chedy qokeed,4823,3,P0,1,fcheokair okedaiin chedy qokeed
+f108r,6,7,7,R,282,1376,f108r.21,1385.5,f108r.21,9.5,1,7494,3,P0,1,qolshy qoeedy lkealshedy shokal,4827,3,P0,1,qolshy qoeedy lkeal shedy
+f108r,6,8,8,C,255,1551,f108r.24,1588.5,f108r.23,29.0,0,7499,3,P0,1,folaiin,4830,3,P0,1,folaiin shkhy qokal lkedy
+f108r,6,9,9,C,246,1848,f108r.29,1880.5,f108r.29,32.5,1,7506,3,P0,1,polchedy okedy qopchedy okeolkey,4835,3,P0,1,polchedy okedy qopchedy okeolkey
+f108r,6,10,10,R,256,1978,f108r.31,1999.0,f108r.31,21.0,1,7510,3,P0,1,keol sheody qokedy qokeedy,4837,3,P0,1,keol sheody qokedy qokeedy
+f108r,6,11,11,C,252,2228,f108r.35,2258.5,f108r.35,30.5,1,7516,3,P0,1,pychory opchey lkeol chdar,4841,3,P0,1,pychory opchey lkeol chdar
+f108r,6,12,12,R,259,2353,f108r.37,2379.0,f108r.37,26.0,1,7520,3,P0,1,tchedy qokey okeey lkeey,4843,3,P0,1,tchedy qokey okeey lkeey
+f108r,6,13,13,C,249,2476,f108r.39,2487.0,f108r.39,11.0,1,7524,3,P0,1,poro l tedo lchdain,4845,3,P0,1,porol tedo lchdain qokar
+f108r,6,14,14,C,267,2646,f108r.42,2660.0,f108r.42,14.0,1,7528,3,P0,0,okeey qokeey qokeedy qokeey,4848,3,P0,0,okeey qokeey qokeedy qokeey
+f108r,6,15,15,C,262,2803,f108r.45,2832.0,f108r.45,29.0,1,7533,3,P0,1,dain sheckhy okeey keey,4851,3,P0,1,dain sheckhy okeey keey
+f108r,6,16,16,R,264,2996,f108r.48,3031.5,f108r.47,29.0,0,7538,3,P0,1,pcheedy qokeo l okeol,4854,3,P0,1,pcheedy qokeol okeol keol
+f108v,6,1,1,R,484,275,f108v.1,254.5,f108v.1,20.5,1,7549,3,P0,1,pchedal qokeedar otedy qokeedy,4858,3,P0,1,pchedal qokeedar otedy qokeedy
+f108v,6,2,2,C,481,490,f108v.5,493.5,f108v.5,3.5,1,7555,3,P0,1,polaiin okedain okal otchedy,4862,3,P0,1,polaiin okedain okal otchedy
+f108v,6,3,3,R,491,634,f108v.7,624.0,f108v.7,10.0,1,7559,3,P0,1,pchedaiin okedy otedal lkedeed,4864,3,P0,1,pchedaiin okedy otedal lkedeed
+f108v,6,4,4,C,493,914,f108v.12,924.0,f108v.12,10.0,1,7566,3,P0,1,tshedky sheckhy akey sheey,4869,3,P0,1,tshedky sheckhy akey sheey
+f108v,6,5,5,R,503,1094,f108v.15,1116.0,f108v.15,22.0,1,7571,3,P0,1,pcheor okear sheey qokeey,4872,3,P0,1,pcheor okear sheey qokeey
+f108v,6,6,6,C,506,1370,f108v.20,1404.5,f108v.19,29.5,0,7578,3,P0,1,polkeedal sheo kchey lotedaiin,4877,3,P0,1,polkeedal sheo kchey lotedaiin
+f108v,6,7,7,R,531,1567,f108v.23,1560.5,f108v.23,6.5,1,7582,3,P0,0,qokeeor okeey qoeey chodaal,4880,3,P0,0,qokeeor okeey qoeey cho
+f108v,6,8,8,C,541,1724,f108v.26,1720.5,f108v.26,3.5,1,7586,3,P0,0,sair okeaiin cheol shedy,4883,3,P0,0,sair okeaiin cheol shedy
+f108v,6,9,9,C,540,1919,f108v.30,1956.5,f108v.29,2.0,0,7592,3,P0,1,polshedaiin qokeoy keol chokeol,4887,3,P0,1,pol shedaiin qokeoy keol
+f108v,6,10,10,R,508,2155,f108v.34,2198.5,f108v.33,35.0,0,7597,3,P0,0,tolshey ochey qokeey qotedy,4891,3,P0,1,tol shey ochey qokeey
+f108v,6,11,11,C,539,2280,f108v.37,2348.0,f108v.36,16.5,0,7601,3,P0,0,sain sheor sheey sheckhey,4894,3,P0,0,sain sheor sheey sheckhey
+f108v,6,12,12,R,543,2457,f108v.40,2520.5,f108v.39,13.5,0,7605,3,P0,0,daiin sheeal qokeedy qokeedy,4897,3,P0,0,daiin sheeal qokeedy qokeedy
+f108v,6,13,13,C,551,2623,f108v.43,2693.5,f108v.42,6.5,0,7609,3,P0,0,shodain cheal shedy rcheetey,4900,3,P0,0,shodain cheal shedy rcheetey
+f108v,6,14,14,R,544,2772,f108v.46,2850.0,f108v.44,26.0,0,7613,3,P0,0,saiin sheeain qkain okeey,4903,3,P0,0,saiin sheeain qkain okeey
+f108v,6,15,15,C,548,2902,f108v.48,2972.5,f108v.47,17.5,0,7616,3,P0,0,,4905,3,P0,0,dair al checthy qol
+f108v,6,16,16,R,548,3023,f108v.50,3079.5,f108v.49,8.5,0,7619,3,P0,0,dsheey oteey cheol teedar,4907,3,P0,0,dsheey oteey cheol teedar
+f111r,6,1,1,R,201,236,f111r.1,194.0,f111r.2,23.0,0,7633,3,P0,1,kcholchdar shar aiip chepchedy,4912,3,P0,1,kcholchdar shar aiip chepchedy
+f111r,6,2,2,C,224,482,f111r.6,468.0,f111r.6,14.0,1,7640,3,P0,1,dain shedy qoky chedy,4917,3,P0,1,dain shedy qoky chedy
+f111r,6,3,3,R,232,591,f111r.8,586.5,f111r.8,4.5,1,7643,3,P0,0,daiin o chedain daiin,4919,3,P0,0,daiin o chedain daiin
+f111r,6,4,4,C,242,693,f111r.10,702.0,f111r.10,9.0,1,7646,3,P0,0,ykeedaiin shekain shedy qokear,4921,3,P0,0,ykeedaiin shekain shedy qokear
+f111r,6,5,5,R,261,873,f111r.13,854.0,f111r.13,19.0,1,7650,3,P0,0,qosheo lchdy lshedy olkeeedy,4924,3,P0,0,qosheo lchdy lshedy olkeeedy
+f111r,6,6,6,C,280,1050,f111r.17,1054.0,f111r.17,4.0,1,7655,3,P0,0,otes lchey lshedy qoteedy,4928,3,P0,0,otes lchey lshedy qoteedy
+f111r,6,7,7,R,258,1191,f111r.20,1203.0,f111r.20,12.0,1,7659,3,P0,0,qokeey qokeey,4931,3,P0,0,qokeey qokeey loedy checthy
+f111r,6,8,8,C,259,1388,f111r.23,1370.0,f111r.23,18.0,1,7663,3,P0,0,dshey sheeckhy qokeshey keeshody,4934,3,P0,0,dshey sheeckhy qokeshey keeshody
+f111r,6,9,9,R,256,1546,f111r.26,1536.0,f111r.26,10.0,1,7667,3,P0,0,soaiin shecthy oteodaiin chedy,4937,3,P0,0,soaiin shecthy oteodaiin chedy
+f111r,6,10,10,C,260,1713,f111r.29,1692.0,f111r.29,21.0,1,7671,3,P0,0,salkeedy lkeedy chckhy rky,4940,3,P0,0,salkeedy lkeedy chckhy rky
+f111r,6,11,11,R,259,1857,f111r.32,1871.0,f111r.32,14.0,1,7675,3,P0,0,dsheeoteey qokeeo l keey,4943,3,P0,0,dsheeoteey qokeeo lkeey tear
+f111r,6,12,12,C,267,1970,f111r.34,1973.0,f111r.34,3.0,1,7678,3,P0,0,teo olkeeo al lkeeey,4945,3,P0,0,teo olkeeo ol lkeeey
+f111r,6,13,13,R,283,2091,f111r.36,2099.5,f111r.36,8.5,1,7682,3,P0,1,polal shedal pchedy qofchedy,4947,3,P0,1,polal shedal pchedy qofchedy
+f111r,6,14,14,C,271,2253,f111r.39,2262.0,f111r.39,9.0,1,7686,3,P0,0,saiin chckhedy okain oteain,4950,3,P0,0,saiin chckhedy okain oteoin
+f111r,6,15,15,R,285,2527,f111r.44,2549.5,f111r.44,22.5,1,7693,3,P0,1,pchedar oteeol lkeedain okeam,4955,3,P0,1,pchedar oteeol lkeedain okeam
+f111r,6,16,16,C,262,2769,f111r.48,2796.5,f111r.48,27.5,1,7699,3,P0,1,poeokeey lkeedy tedain shecthy,4959,3,P0,1,poeokeey lkeedy tedain shecthy
+f111r,6,17,17,R,265,2965,f111r.51,2983.0,f111r.51,18.0,1,7704,3,P0,1,polkeeo shey cheokeain chl,4962,3,P0,1,polkeeo shey cheokeain chl
+f111v,6,1,1,R,555,238,f111v.1,184.0,f111v.2,16.0,0,7716,3,P0,1,koshey qokal chckheal opcheodair,4967,3,P0,1,koshey qokal chckheal opcheodair
+f111v,6,2,2,C,536,369,f111v.4,356.0,f111v.4,13.0,1,7720,3,P0,0,daiin chey chokedair air,4970,3,P0,0,daiin chey chokedair air
+f111v,6,3,3,R,534,465,f111v.6,471.0,f111v.6,6.0,1,7723,3,P0,0,okeeo,4972,3,P0,0,okeeo okchor oteedy cheal
+f111v,6,4,4,C,527,587,f111v.8,583.0,f111v.8,4.0,1,7726,3,P0,0,sho otchey cheol kechy,4974,3,P0,0,sho otchey cheol kechy
+f111v,6,5,5,R,534,726,f111v.11,765.0,f111v.10,21.0,0,7730,3,P0,0,y lcheey shear aiin,4977,3,P0,0,ylcheey shear aiin sheeor
+f111v,6,6,6,C,532,861,f111v.13,867.0,f111v.13,6.0,1,7733,3,P0,0,sheaiin okaiin shckhy cheol,4979,3,P0,0,sheaiin okaiin chckhy cheol
+f111v,6,7,7,R,528,993,f111v.16,1025.0,f111v.16,32.0,1,7737,3,P0,0,qokain sheol qokain shckhey,4982,3,P0,0,qokain sheol qokain chckhey
+f111v,6,8,8,C,525,1132,f111v.18,1130.0,f111v.18,2.0,1,7740,3,P0,0,,4984,3,P0,0,tair shedy qochdaiin okain
+f111v,6,9,9,R,531,1275,f111v.21,1284.5,f111v.21,9.5,1,7744,3,P0,0,sair air ain qol,4987,3,P0,0,sair air ain qol
+f111v,6,10,10,C,550,1398,f111v.24,1433.0,f111v.23,21.0,0,7748,3,P0,0,cheodain qokar otain chedy,4990,3,P0,0,cheodain qokar otain chedy
+f111v,6,11,11,R,542,1534,f111v.26,1552.0,f111v.26,18.0,1,7752,3,P0,1,polar ar okshey qokain,4992,3,P0,1,polanar okshey qokain chey
+f111v,6,12,12,C,531,1657,f111v.29,1744.0,f111v.28,0.0,0,7757,3,P0,1,polkiin cheopaiin otain shedy,4995,3,P0,1,polkiin cheopaiin otain shedy
+f111v,6,13,13,R,541,1785,f111v.31,1852.0,f111v.30,4.0,0,7761,3,P0,1,pochey oteain chekain cheal,4997,3,P0,0,pochey oteain chekain cheal
+f111v,6,14,14,C,546,1876,f111v.32,1914.0,f111v.31,24.0,0,7763,3,P0,0,tar chey tain chkar,4998,3,P0,0,tar chey tain chkar
+f111v,6,15,15,R,539,1986,f111v.34,2044.0,f111v.33,19.0,0,7767,3,P0,1,polar okar teody qokain,5000,3,P0,1,polar okar teody qokain
+f111v,6,16,16,C,526,2173,f111v.37,2252.0,f111v.36,15.0,0,7772,3,P0,1,polchey lkarshar ykain qokain,5003,3,P0,1,polchey lkarshar okain qokain
+f111v,6,17,17,R,530,2359,f111v.40,2403.0,f111v.39,11.0,0,7776,3,P0,0,ykeeey lkain chckhy chokain,5006,3,P0,0,ykeeey lkain chckhy chokain
+f111v,6,18,18,C,525,2631,f111v.45,2709.0,f111v.43,9.0,0,7783,3,P0,1,pollaiin okain sheal pchedain,5011,3,P0,1,pol laiin okain sheal
+f111v,6,19,19,R,521,2849,f111v.48,2945.0,f111v.46,48.5,0,7788,3,P0,1,psalar cheey qekal cheykaiin,5014,3,P0,1,psalar cheey qekal cheykaiin
+f112r,5,1,1,R,188,214,f112r.1,220.0,f112r.1,6.0,1,7800,3,P0,1,folchey qokeey,5019,3,P0,1,folchey qokeey ykair xar
+f112r,5,2,2,C,191,511,f112r.5,501.0,f112r.5,10.0,1,7805,3,P0,0,otair o kody otody,5023,3,P0,0,otair okody otody otal
+f112r,5,3,3,R,212,865,f112r.11,878.0,f112r.11,13.0,1,7813,3,P0,1,tchedy qoteey qeol qokeey,5029,3,P0,1,tchedy qoteey qeol qokeey
+f112r,5,4,4,C,204,1150,f112r.15,1129.0,f112r.15,21.0,1,7819,3,P0,1,poar alchar octhy otedy,5033,3,P0,1,poar alchor octhy otedy
+f112r,5,5,5,R,207,1387,f112r.19,1393.0,f112r.19,6.0,1,7825,3,P0,1,polchdy o l otal,5037,3,P0,1,polchdy ol otaly saiin
+f112r,5,6,6,C,215,1622,f112r.23,1618.0,f112r.23,4.0,1,7831,3,P0,1,qoain qoiin olcheedy dairiy,5041,3,P0,1,qoain qoiin olcheedy dairiy
+f112r,5,7,7,R,198,1873,f112r.27,1843.0,f112r.27,30.0,1,7837,3,P0,1,pcholkeedy okchoiiin aky opchedy,5045,3,P0,1,pcholkeedy okchoiiin aky opchedy
+f112r,5,8,8,C,222,2112,f112r.31,2112.0,f112r.31,0.0,1,7843,3,P0,1,pair al keolor okaiin,5049,3,P0,1,poir al keolor okaiin
+f112r,5,9,9,R,220,2239,f112r.33,2240.0,f112r.33,1.0,1,7846,3,P0,0,sarol okcheey cphedy shckhey,5051,3,P0,0,sarol okcheey cphedy shckhhy
+f112r,5,10,10,C,229,2472,f112r.37,2503.0,f112r.37,31.0,1,7853,3,P0,1,pam okaiin olkedy okedy,5055,3,P0,1,pom okaiin olkedy okedy
+f112r,5,11,11,R,239,2640,f112r.39,2650.0,f112r.39,10.0,1,7857,3,P0,1,polkeedy qopal otedy opal,5057,3,P0,0,palkeedy qopal otedy opal
+f112r,5,12,12,C,261,2867,f112r.42,2871.0,f112r.42,4.0,1,7862,3,P0,1,pol ar shedy qokaiin,5060,3,P0,0,polar shedy qokaiin y
+f112v,5,1,1,R,811,296,f112v.1,242.0,f112v.2,12.0,0,7876,3,P0,1,keeoal chool opal otalair,5065,3,P0,1,keeoal chool opal otalair
+f112v,5,2,2,C,772,534,f112v.7,628.5,f112v.6,15.0,0,7884,3,P0,1,pcheokeey oeeeky qoteedy oees,5071,3,P0,1,pcheokeey oeeeky qoteedy oeesaiin
+f112v,5,3,3,R,718,837,f112v.11,860.0,f112v.11,23.0,1,7890,3,P0,1,tchor aiin odeedy oteeey,5075,3,P0,1,tchor aiin odeedy oteeey
+f112v,5,4,4,C,688,1073,f112v.15,1094.5,f112v.15,21.5,1,7896,3,P0,1,pchodain okeedy qokeedy olkeedy,5079,3,P0,1,pchodain okeedy qokeedy olkeedy
+f112v,5,5,5,R,633,1370,f112v.20,1416.5,f112v.19,28.0,0,7903,3,P0,1,pchoraiin ar alchedy olkeedy,5084,3,P0,1,pchoraiin ar alchedy olkeedy
+f112v,5,6,6,C,645,1578,f112v.23,1611.5,f112v.23,33.5,1,7908,3,P0,1,ycheol keeor olkeeey chedain,5087,3,P0,1,ycheol keeor olkeeey chedain
+f112v,5,7,7,R,580,1811,f112v.27,1864.5,f112v.26,19.5,0,7914,3,P0,1,pchodain aiin teeedy qoeey,5091,3,P0,1,pchodain aiin teeedy qoeey
+f112v,5,8,8,C,578,2012,f112v.30,2040.0,f112v.30,28.0,1,7919,3,P0,1,polor sheedy okeedey sal,5094,3,P0,1,polor sheedy okeedey sal
+f112v,5,9,9,R,583,2121,f112v.32,2180.0,f112v.31,5.5,0,7923,3,P0,1,tchedor shee keedy otedar,5096,3,P0,1,tchedor shee keedy otedar
+f112v,5,10,10,C,530,2402,f112v.36,,f112v.35,28.0,0,7929,3,P0,1,tchede okeey lky shedaiiin,5100,3,P0,1,tchede okeey lky shedaiiin
+f112v,5,11,11,R,529,2578,f112v.39,2649.0,f112v.38,10.5,0,7934,3,P0,1,teodarody opcheed okaiin chaiin,5103,3,P0,1,teodarody opcheed okaiin chaiin
+f112v,5,12,12,C,511,2793,f112v.42,2824.5,f112v.42,31.5,1,7939,3,P0,1,,5106,3,P0,1,poly keedain she kchdy
+f112v,5,13,13,R,505,2935,f112v.45,,f112v.44,12.5,0,7944,3,P0,1,ycheey chokeey okasal tchdy,5109,3,P0,0,ycheey chokeey okar al
+f113r,4,1,1,C,160,254,f113r.1,232.0,f113r.1,22.0,1,7955,3,P0,1,,5113,3,P0,1,pchesfchy ypcheedy fchdy chetar
+f113r,4,2,2,R,152,410,f113r.4,421.5,f113r.4,11.5,1,7960,3,P0,1,kcheeos olkeedy shoaiin cheeody,5116,3,P0,1,kcheeos olkeedy shoaiin cheeody
+f113r,4,3,3,C,147,622,f113r.8,630.5,f113r.8,8.5,1,7966,3,P0,1,pchosos cheoarkeeol qokeey lkchey,5120,3,P0,1,pchosos cheoar keeol qokeey
+f113r,4,4,4,R,140,768,f113r.10,740.5,f113r.10,27.5,1,7970,3,P0,1,pcheody qokeody cheoar chy,5122,3,P0,1,pcheody qokeody cheoar chy
+f113r,4,5,5,C,156,908,f113r.13,901.5,f113r.13,6.5,1,7975,3,P0,1,polchor cheody qotedy lkeches,5125,3,P0,1,folchor cheody qotedy lkeches
+f113r,4,6,6,R,157,1099,f113r.16,1091.5,f113r.16,7.5,1,7980,3,P0,1,pcheoor olkeedy qokeedy shdy,5128,3,P0,1,pcheoor olkeedy qokeedy shdy
+f113r,4,7,7,C,162,1305,f113r.20,1324.5,f113r.20,19.5,1,7986,3,P0,1,kshoraiin qokeeoar shoteol lklcheol,5132,3,P0,1,kshoraiin qokeeo ar shoteol
+f113r,4,8,8,R,183,1456,f113r.23,1492.5,f113r.22,18.5,0,7991,3,P0,0,ykeoeshy qokaiin chal kiin,5135,3,P0,0,ykeoeshy qokaiin chol kiin
+f113r,4,9,9,C,172,1724,f113r.27,1733.5,f113r.27,9.5,1,7998,3,P0,1,tchol chol lsheol shor,5139,3,P0,1,tchol chol lsheol shor
+f113r,4,10,10,R,178,1915,f113r.30,1910.5,f113r.30,4.5,1,8003,3,P0,1,folchear oteol lshedy lkshedy,5142,3,P0,1,folchear oteol lshedy lkshedy
+f113r,4,11,11,C,179,2154,f113r.34,2152.5,f113r.34,1.5,1,8009,3,P0,1,palshsar lshdaiin otshsaiin shocfhy,5146,3,P0,1,palshsar lshdaiin otshsaiin shocfhy
+f113r,4,12,12,R,180,2331,f113r.37,2342.5,f113r.37,11.5,1,8014,3,P0,1,tshedy qokaiin shedar sheocphy,5149,3,P0,1,tshedy qokaiin shedar sheocphy
+f113r,4,13,13,C,183,2447,f113r.39,,f113r.38,47.5,0,8018,3,P0,1,pcheockhy l kchey qofsheeey,5151,3,P0,1,pcheockhy lkchey qofsheeey lkeody
+f113r,4,14,14,R,156,2669,f113r.42,2670.5,f113r.42,1.5,1,8023,3,P0,1,pcheodaiin sholkeechy ar alkar,5154,3,P0,1,pcheodaiin sholkeechy or alkar
+f113r,4,15,15,C,194,2855,f113r.45,2862.5,f113r.45,7.5,1,8028,3,P0,1,tchodairos or chey qotaiin,5157,3,P0,1,tchodairos ar chey qotaiin
+f113r,4,16,16,R,194,3055,f113r.48,3047.5,f113r.48,7.5,1,8032,3,P0,0,tcho arorshy qokaiin shey,5160,3,P0,0,tchoarorshy qokaiin shey chckhhy
+f113v,4,1,1,R,316,292,f113v.1,268.0,f113v.1,24.0,1,8044,3,P0,1,folorarom otchey qotar air,5165,3,P0,1,folorarom otchey qotar air
+f113v,4,2,2,C,332,453,f113v.4,441.0,f113v.4,12.0,1,8049,3,P0,1,fchoctheody keeodar oteedy rchedy,5168,3,P0,1,fchoctheody keeodar oteedy rchedy
+f113v,4,3,3,R,338,596,f113v.7,595.5,f113v.7,0.5,1,8054,3,P0,1,fcheshd teody lkeeody oteedy,5171,3,P0,1,fcheshd teody lkeeody oteedy
+f113v,4,4,4,C,342,801,f113v.10,773.5,f113v.11,17.0,0,8059,3,P0,1,polaiin oteol otedyar aral,5174,3,P0,1,polaiin oteol otedy ar
+f113v,4,5,5,R,352,960,f113v.13,943.0,f113v.13,17.0,1,8064,3,P0,1,poraiin otar ar okol,5177,3,P0,1,poraiin otar ar okol
+f113v,4,6,6,C,355,1227,f113v.18,1245.5,f113v.18,18.5,1,8071,3,P0,1,pychdar chckhedy otshedy tcheepchey,5182,3,P0,1,pychdar chckhedy otshedy tcheepchey
+f113v,4,7,7,R,371,1429,f113v.21,1402.5,f113v.21,26.5,1,8076,3,P0,1,polaiin otar qotain chtol,5185,3,P0,1,polaiin otar qotain chtol
+f113v,4,8,8,C,384,1654,f113v.25,1645.5,f113v.25,8.5,1,8082,3,P0,1,tokary lkchey lkeedy otey,5189,3,P0,1,tokary lkchey lkeedy otey
+f113v,4,9,9,R,402,1812,f113v.28,1825.5,f113v.28,13.5,1,8087,3,P0,1,paiir oteey l kaiin,5192,3,P0,1,paiir oteey lkaiin oshox
+f113v,4,10,10,C,396,2128,f113v.33,2145.0,f113v.33,17.0,1,8094,3,P0,1,,5197,3,P0,1,polsaisy oteo qokeedy qokaiin
+f113v,4,11,11,R,397,2305,f113v.36,2318.5,f113v.36,13.5,1,8099,3,P0,1,ofaral olkaiin okar okeeedy,5200,3,P0,1,ofaral olkaiin okar okeeedy
+f113v,4,12,12,C,395,2428,f113v.38,2436.0,f113v.38,8.0,1,8103,3,P0,1,pcholky otar airol okeedy,5202,3,P0,1,pcholky otar airol okeedy
+f113v,4,13,13,R,405,2657,f113v.42,2668.5,f113v.42,11.5,1,8109,3,P0,1,pol keeo dy qoeees,5206,3,P0,1,pol keeo dy qoeees
+f113v,4,14,14,C,415,2878,f113v.45,2880.5,f113v.45,2.5,1,8114,3,P0,1,polaiin arol shear okeeeody,5209,3,P0,1,polaiin arol shear okeeeody
+f113v,4,15,15,R,421,3014,f113v.47,3004.5,f113v.47,9.5,1,8118,3,P0,1,polaiin ksheeol lkaiin tair,5211,3,P0,1,polaiin ksheeol lkaiin tair
+f114r,3,1,1,R,170,246,f114r.1,212.0,f114r.1,34.0,1,8129,3,P0,1,tchedol dairor pcheos ytaiin,5215,3,P0,1,tchedol doiros pcheos ytaiin
+f114r,3,2,2,C,134,474,f114r.4,438.5,f114r.5,33.0,0,8134,3,P0,1,fdeechdy opchedaiin ypchedy odaly,5218,3,P0,1,fdeechdy opchedaiin ypchedy odaly
+f114r,3,3,3,R,150,680,f114r.8,671.5,f114r.8,8.5,1,8140,3,P0,1,fchey dam okchedam qokeedaiin,5222,3,P0,0,fchey dam okchedam qokeedaiin
+f114r,3,4,4,C,155,883,f114r.11,849.0,f114r.12,27.0,0,8145,3,P0,1,,5225,3,P0,1,dalchy kolky qoedaiin dolor
+f114r,3,5,5,R,164,1111,f114r.14,1051.0,f114r.15,9.0,0,8150,3,P0,1,solpchd oiin chcthdy qodair,5228,3,P0,1,solpchd oiin chcthdy qodair
+f114r,3,6,6,C,162,1371,f114r.19,1361.0,f114r.19,10.0,1,8157,3,P0,1,pairody shedar qopchdy dchedy,5233,3,P0,1,pairody shedar qopchdy dchedy
+f114r,3,7,7,R,169,1564,f114r.22,1536.0,f114r.22,28.0,1,8162,3,P0,1,tchedair shodaiin dair kchedy,5236,3,P0,0,tchedair shodaiin dair kchedy
+f114r,3,8,8,C,158,1761,f114r.25,1745.0,f114r.25,16.0,1,8167,3,P0,0,oaiil chey qokeedy chedy,5239,3,P0,0,oaiil chey qokeedy chedy
+f114r,3,9,9,R,155,1986,f114r.28,1936.5,f114r.29,19.0,0,8172,3,P0,1,pchedairs oeail chotar qokeedair,5242,3,P0,1,pchedairs oeail chotar qokeedair
+f114r,3,10,10,C,151,2185,f114r.32,2198.5,f114r.32,13.5,1,8178,3,P0,1,tcheodaiin chaiin qokaiin otaiin,5246,3,P0,1,tcheodaiin chaiin qokaiin otaiin
+f114r,3,11,11,R,159,2334,f114r.35,2347.0,f114r.35,13.0,1,8183,3,P0,1,pcheos air oy sheo,5249,3,P0,1,pcheos air oy sheo
+f114r,3,12,12,C,144,2560,f114r.39,2603.0,f114r.38,20.0,0,8189,3,P0,1,todaiin cheoltchedaiin daiin okar,5253,3,P0,1,todaiin cheoltchedaiin daiin okar
+f114r,3,13,13,R,149,2764,f114r.42,2821.5,f114r.41,30.0,0,8194,3,P0,1,poedair qotol qodaiin otaiin,5256,3,P0,1,poedair qotol qodaiin otaiin
+f114v,3,1,1,C,434,329,f114v.1,296.5,f114v.1,32.5,1,8206,3,P0,1,pchdol dar chedain chodalr,5261,3,P0,1,pchdol dar chedain chodalr
+f114v,3,2,2,R,445,588,f114v.6,600.5,f114v.6,12.5,1,8213,3,P0,1,tedcheo cheo cthedy qotchedy,5266,3,P0,1,tedcheo cheo cthedy qotchedy
+f114v,3,3,3,C,451,747,f114v.8,720.0,f114v.8,27.0,1,8217,3,P0,1,pchedchdy qoteedy qokedain chdaiin,5268,3,P0,0,pchedchdy qoteedy qokedain chdaiin
+f114v,3,4,4,R,466,929,f114v.11,919.0,f114v.11,10.0,1,8222,3,P0,1,tchedy qotaiin chdy qotedy,5271,3,P0,1,tchedy qotaiin chdy qotedy
+f114v,3,5,5,C,457,1117,f114v.14,1124.5,f114v.14,7.5,1,8227,3,P0,1,tsheodar cheo ckhor qopchedy,5274,3,P0,1,tsheodar cheo ckhor qopchedy
+f114v,3,6,6,R,460,1378,f114v.18,1363.0,f114v.18,15.0,1,8233,3,P0,1,dorkcheky cheo aiin qotaiin,5278,3,P0,1,dorkcheky cheo aiin qotaiin
+f114v,3,7,7,C,490,1523,f114v.20,1496.0,f114v.20,27.0,1,8237,3,P0,1,tshedain qotchody qokol shedy,5280,3,P0,1,tshedain qotchody qokol shedy
+f114v,3,8,8,R,485,1691,f114v.23,1712.0,f114v.23,21.0,1,8242,3,P0,1,pshedy qopcheos okaiin qotchedy,5283,3,P0,1,pshedy qopcheos okaiin qotchedy
+f114v,3,9,9,C,459,1906,f114v.26,1931.0,f114v.26,25.0,1,8247,3,P0,1,pcheodal chopcheod qoto s,5286,3,P0,1,pcheodal cheopcheod qotos araiin
+f114v,3,10,10,R,505,2143,f114v.29,2141.0,f114v.29,2.0,1,8252,3,P0,1,pchdair sho qopchey otcheed,5289,3,P0,1,pchdair sho qopchey otcheed
+f114v,3,11,11,C,496,2396,f114v.33,2403.0,f114v.33,7.0,1,8258,3,P0,1,kaiin sheey oaiin sheol,5293,3,P0,1,kaiin sheey oaiin sheol
+f114v,3,12,12,R,502,2633,f114v.36,2625.5,f114v.36,7.5,1,8263,3,P0,1,tshey oidal op shoko,5296,3,P0,1,tshey oedal op shoko
+f115r,2,1,1,R,186,273,f115r.1,246.0,f115r.1,27.0,1,8277,2,P0,1,,5303,2,P0,1,fshdar qopchol qochedain otedy
+f115r,2,2,2,C,183,406,f115r.4,428.5,f115r.4,22.5,1,8282,2,P0,1,dchedain qokeedy olkeechdy chor,5306,2,P0,1,dchedain qokeedy olkeechdy chor
+f115r,2,3,3,R,166,646,f115r.8,679.0,f115r.8,33.0,1,8288,2,P0,1,kcheor cheol orair ot,5310,2,P0,1,kcheor cheol orair otchedar
+f115r,2,4,4,C,192,794,f115r.10,802.5,f115r.10,8.5,1,8292,2,P0,1,tchedy kechedy qokchey keedy,5312,2,P0,1,tchedy kechedy qokchey keedy
+f115r,2,5,5,R,210,980,f115r.13,986.5,f115r.13,6.5,1,8297,3,P0,1,tchedy qoolkeedy qokchedy qotchd,5315,3,P0,1,tchedy qoolkeedy qokchedy qotchd
+f115r,2,6,6,R,215,1284,f115r.19,1318.5,f115r.18,19.0,0,8305,3,P0,1,pcheodain qokchey qotchedy darailchedy,5321,3,P0,1,pcheodain qokchey qotchedy darailchedy
+f115r,2,7,7,C,180,1535,f115r.22,1532.0,f115r.22,3.0,1,8310,3,P0,1,psheody chsho tchdy dar,5324,3,P0,1,psheody chsho tchdy dar
+f115r,2,8,8,R,182,1822,f115r.26,1803.5,f115r.26,18.5,1,8316,3,P0,1,ksheoary otchey qoteeo s,5328,3,P0,1,ksheoary otchey qoteeos ar
+f115r,2,9,9,C,183,2028,f115r.29,2006.5,f115r.29,21.5,1,8321,3,P0,1,fshedy shdalky cheedar qopchedy,5331,3,P0,1,fshedy shdalky cheedar qopchedy
+f115r,2,10,10,R,154,2397,f115r.35,2429.5,f115r.35,32.5,1,8329,3,P0,1,posheos aral chaiin shkchedy,5337,3,P0,1,posheos aral chaiin shkchedy
+f115r,2,11,11,C,158,2539,f115r.37,2574.0,f115r.37,35.0,1,8333,3,P0,1,sorols cheos lkshey qokcho,5339,3,P0,1,sorols cheos lkshey qokcho
+f115r,2,12,12,R,141,2754,f115r.40,2775.5,f115r.40,21.5,1,8338,3,P0,1,paiinody lkcheo lchy qokchedy,5342,3,P0,1,paiinody lkcheo lchy qokchedy
+f115r,2,13,13,C,150,2897,f115r.42,,f115r.41,63.0,0,8342,3,P0,1,tcheodl raiin chkar qokol,5344,3,P0,1,tcheodl raiin chkar qokol
+f115v,2,1,1,R,354,290,f115v.1,268.5,f115v.1,21.5,1,8354,3,P0,1,tchedor otchedy qotees ytain,5349,3,P0,1,tchedor otchedy qotees ytain
+f115v,2,2,2,C,363,529,f115v.6,567.5,f115v.5,32.5,0,8361,3,P0,1,pchody odaiin chcphy qokchdain,5354,3,P0,1,pchody odaiin chcphy qokchdain
+f115v,2,3,3,R,393,678,f115v.8,698.5,f115v.8,20.5,1,8365,3,P0,1,tchoros sheol qotchs olchees,5356,3,P0,1,tchosos sheol qotchs olchees
+f115v,2,4,4,C,388,878,f115v.11,860.5,f115v.11,17.5,1,8370,3,P0,1,tchdor shorail chodaiin chkol,5359,3,P0,1,tchdor shor ail chodaiin
+f115v,2,5,5,R,385,1038,f115v.13,991.5,f115v.14,21.0,0,8374,3,P0,1,pchdarody pcheed rar tcheody,5361,3,P0,1,pchdarody pcheed rar tcheody
+f115v,2,6,6,C,397,1294,f115v.18,1285.5,f115v.18,8.5,1,8381,3,P0,1,pchodain chotain choky lchain,5366,3,P0,1,pchodain chotain choky lchain
+f115v,2,7,7,R,405,1487,f115v.21,1477.5,f115v.21,9.5,1,8386,3,P0,1,tshedy sheolkeedy lkeeshdy cheeo,5369,3,P0,1,tshedy sheolkeedy lkeeshdy cheeo
+f115v,2,8,8,C,437,1673,f115v.24,1683.0,f115v.24,10.0,1,8391,3,P0,1,pcheo cheeody qoteeotchy soin,5372,3,P0,1,pcheo cheeody qoteeotchy saiin
+f115v,2,9,9,R,440,1921,f115v.28,1904.5,f115v.28,16.5,1,8396,3,P0,0,y chey lcho lor,5376,3,P0,0,ychey lcho lor chedy
+f115v,2,10,10,C,446,2102,f115v.31,2131.5,f115v.31,29.5,1,8402,3,P0,1,pchdair opchedy qopor iirchal,5379,3,P0,1,pchdair opchdy qopor iirchal
+f115v,2,11,11,R,465,2309,f115v.34,2324.0,f115v.34,15.0,1,8407,3,P0,1,taiin,5382,3,P0,1,taiin sheckeey lchckhy ldar
+f115v,2,12,12,C,464,2511,f115v.37,2528.0,f115v.37,17.0,1,8412,3,P0,1,tshar shor,5385,3,P0,1,tshar shor shckhhy olkeeo
+f115v,2,13,13,R,474,2777,f115v.41,2796.5,f115v.41,19.5,1,8418,3,P0,1,dcheodl sheo kolchey fchedol,5389,3,P0,1,dcheodl sheo kolchey fchedol
+f116r,1,1,1,C,159,289,f116r.1,259.5,f116r.2,27.5,0,8431,3,P0,1,kchdpy shey qokain,5395,3,P0,1,kchdpy shey qokain otalshedy
+f116r,1,2,2,R,155,408,f116r.4,417.0,f116r.4,9.0,1,8436,3,P0,1,padar shey osheeky qol,5398,3,P0,1,padar shey osheeky qol
+f116r,1,3,3,C,137,574,f116r.7,586.5,f116r.7,12.5,1,8441,3,P0,1,pcholchdy teody otey qo,5401,3,P0,1,pchol chdy teody otey
+f116r,1,4,4,R,157,782,f116r.10,,f116r.11,64.0,0,8446,3,P0,1,,5404,3,P0,1,chdain checkhy dar shedy
+f116r,1,5,5,C,152,914,f116r.13,940.5,f116r.13,26.5,1,8450,3,P0,0,sar ain tey chetain,5407,3,P0,0,sar ain tey chetain
+f116r,1,6,6,R,172,1049,f116r.15,1042.0,f116r.15,7.0,1,8454,3,P0,1,pchoetal otedal otal oteedy,5409,3,P0,1,pchoetal otedal otal oteedy
+f116r,1,7,7,C,157,1233,f116r.18,1224.0,f116r.18,9.0,1,8459,3,P0,1,,5412,3,P0,1,pcharalor qokey rain otedy
+f116r,1,8,8,R,172,1398,f116r.21,1386.0,f116r.21,12.0,1,8463,3,P0,0,sairol sheey qokain chal,5415,3,P0,0,sairol sheey qokain chal
+f116r,1,9,9,C,182,1550,f116r.24,1551.0,f116r.24,1.0,1,8467,3,P0,0,qokedy okain chcthy oty,5418,3,P0,0,qokedy okain chcthy oty
+f116r,1,10,10,R,197,1686,f116r.27,1715.5,f116r.26,22.0,0,8471,3,P0,0,daiin chey qokey lshedy,5421,3,P0,0,daiin chey qokey lshedy
