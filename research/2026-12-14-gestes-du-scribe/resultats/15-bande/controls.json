@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "psc": {
+      "above_05": 0.086957,
+      "median_factor_error": 1.019068,
+      "median_ratio": 1.002388,
+      "n": 23,
+      "within_08": 1.0,
+      "within_10": 1.0
+    },
+    "shift": {
+      "above_05": 0.018349,
+      "median_factor_error": 1.000118,
+      "median_ratio": 1.000013,
+      "n": 109,
+      "within_08": 0.981651,
+      "within_10": 0.981651
+    },
+    "zoom10": {
+      "above_05": 0.027523,
+      "median_factor_error": 1.007549,
+      "median_ratio": 1.000717,
+      "n": 109,
+      "within_08": 0.972477,
+      "within_10": 0.981651
+    },
+    "zoom20": {
+      "above_05": 0.009174,
+      "median_factor_error": 1.010644,
+      "median_ratio": 1.001308,
+      "n": 109,
+      "within_08": 0.972477,
+      "within_10": 0.972477
+    }
+  },
+  "passed": true
+}
