@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 466" width="1050" height="466" role="img" aria-labelledby="title desc">
+<title id="title">Un croisement absent des deux calendriers</title>
+<desc id="desc">Les inscriptions 9, 10, 11, 18 alternent A, B, A, B. Les dates de juin imposées avec août et décembre donnent B, B, A, A en latin et A, A, B, B en français.</desc>
+<rect width="1050" height="466" fill="#f9f6ed"/>
+<g font-family="Helvetica, Arial, sans-serif" text-anchor="middle" fill="#153145">
+<text x="525" y="41" font-size="29" font-weight="700" fill="#153145">Quatre inscriptions, deux paires</text>
+<text x="525" y="76" font-size="19" font-weight="400" fill="#153145">A = okal     ·     B = okaly     ·     Les intervalles ont été égalisés pour montrer l’ordre.</text>
+<text x="175" y="123" font-size="23" font-weight="700" fill="#153145">Voynich</text>
+<circle cx="175" cy="260" r="107.48" fill="none" stroke="#a9a49b" stroke-width="2"/>
+<path d="M 99 184 L 251 336" stroke="#005d70" stroke-width="5"/>
+<path d="M 251 184 L 99 336" stroke="#a4401f" stroke-width="5" stroke-dasharray="11 7"/>
+<circle cx="99" cy="184" r="22" fill="#005d70"/>
+<text x="99" y="192" font-size="23" font-weight="700" fill="#ffffff">A</text>
+<text x="52" y="191" font-size="21" font-weight="400" fill="#153145">9</text>
+<circle cx="251" cy="184" r="22" fill="#a4401f"/>
+<text x="251" y="192" font-size="23" font-weight="700" fill="#ffffff">B</text>
+<text x="298" y="191" font-size="21" font-weight="400" fill="#153145">10</text>
+<circle cx="251" cy="336" r="22" fill="#005d70"/>
+<text x="251" y="344" font-size="23" font-weight="700" fill="#ffffff">A</text>
+<text x="298" y="343" font-size="21" font-weight="400" fill="#153145">11</text>
+<circle cx="99" cy="336" r="22" fill="#a4401f"/>
+<text x="99" y="344" font-size="23" font-weight="700" fill="#ffffff">B</text>
+<text x="52" y="343" font-size="21" font-weight="400" fill="#153145">18</text>
+<text x="175" y="399" font-size="18" font-weight="400" fill="#153145">Lignes de f72r2</text>
+<text x="525" y="123" font-size="23" font-weight="700" fill="#153145">Latin · 1430</text>
+<path d="M 350 105 v 299" stroke="#bdb8ad" stroke-width="1"/>
+<circle cx="525" cy="260" r="107.48" fill="none" stroke="#a9a49b" stroke-width="2"/>
+<path d="M 601 336 L 449 336" stroke="#005d70" stroke-width="5"/>
+<path d="M 449 184 L 601 184" stroke="#a4401f" stroke-width="5" stroke-dasharray="11 7"/>
+<circle cx="449" cy="184" r="22" fill="#a4401f"/>
+<text x="449" y="192" font-size="23" font-weight="700" fill="#ffffff">B</text>
+<text x="402" y="191" font-size="21" font-weight="400" fill="#153145">16</text>
+<circle cx="601" cy="184" r="22" fill="#a4401f"/>
+<text x="601" y="192" font-size="23" font-weight="700" fill="#ffffff">B</text>
+<text x="648" y="191" font-size="21" font-weight="400" fill="#153145">23</text>
+<circle cx="601" cy="336" r="22" fill="#005d70"/>
+<text x="601" y="344" font-size="23" font-weight="700" fill="#ffffff">A</text>
+<text x="648" y="343" font-size="21" font-weight="400" fill="#153145">24</text>
+<circle cx="449" cy="336" r="22" fill="#005d70"/>
+<text x="449" y="344" font-size="23" font-weight="700" fill="#ffffff">A</text>
+<text x="402" y="343" font-size="21" font-weight="400" fill="#153145">26</text>
+<text x="525" y="399" font-size="18" font-weight="400" fill="#153145">Jours de juin</text>
+<text x="875" y="123" font-size="23" font-weight="700" fill="#153145">Français · vers 1500</text>
+<path d="M 700 105 v 299" stroke="#bdb8ad" stroke-width="1"/>
+<circle cx="875" cy="260" r="107.48" fill="none" stroke="#a9a49b" stroke-width="2"/>
+<path d="M 799 184 L 951 184" stroke="#005d70" stroke-width="5"/>
+<path d="M 951 336 L 799 336" stroke="#a4401f" stroke-width="5" stroke-dasharray="11 7"/>
+<circle cx="799" cy="184" r="22" fill="#005d70"/>
+<text x="799" y="192" font-size="23" font-weight="700" fill="#ffffff">A</text>
+<text x="752" y="191" font-size="21" font-weight="400" fill="#153145">1</text>
+<circle cx="951" cy="184" r="22" fill="#005d70"/>
+<text x="951" y="192" font-size="23" font-weight="700" fill="#ffffff">A</text>
+<text x="998" y="191" font-size="21" font-weight="400" fill="#153145">15</text>
+<circle cx="951" cy="336" r="22" fill="#a4401f"/>
+<text x="951" y="344" font-size="23" font-weight="700" fill="#ffffff">B</text>
+<text x="998" y="343" font-size="21" font-weight="400" fill="#153145">22</text>
+<circle cx="799" cy="336" r="22" fill="#a4401f"/>
+<text x="799" y="344" font-size="23" font-weight="700" fill="#ffffff">B</text>
+<text x="752" y="343" font-size="21" font-weight="400" fill="#153145">30</text>
+<text x="875" y="399" font-size="18" font-weight="400" fill="#153145">Jours de juin</text>
+<text x="525" y="442" font-size="18" font-weight="400" fill="#153145">Les répétitions d’août et de décembre fixent les deux paires de dates de chaque témoin.</text>
+</g></svg>
