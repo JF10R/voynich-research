@@ -27,7 +27,7 @@ Suites directes, par ordre d'utilité :
 - Signes nuls et abréviations de deux lettres : [faits le 14 décembre](../research/2026-12-14-nuls-et-abreviations/RAPPORT.md), écartés avec des tests puissants.
 - Transposition : [faite le 15 décembre](../research/2026-12-15-transposition/RAPPORT.md). Mots à l'envers, signes déplacés et anagrammes sont écartés.
 - [Grilles par ligne de 2 à 12 colonnes](../research/2026-12-12-unites-de-lecture/grille/RAPPORT.md) testées dans les deux sens. L’ordre écrit gagne partout. Cette conclusion ne couvre pas des parcours libres entre pages ou des abréviations dépendantes du contexte.
-- Répertoire mot pour mot appliqué à un texte suivi : [écarté le 16 décembre](../research/2026-12-16-repertoire/RAPPORT.md) par la répétition immédiate des mots.
+- L’[ancien rapport de répétitions](../research/2026-12-16-repertoire/RAPPORT.md) ne suffit pas à écarter un répertoire avec plusieurs graphies par mot. Les [conditions de l’étude 104](../research/2026-12-14-codes-et-passages/RAPPORT.md) bornent les copies exactes de textes précis.
 - Listes et nombres : [testés le 18 décembre](../research/2026-12-18-listes-et-nombres/RAPPORT.md). Table en colonnes et liste à formules écartées.
 - Restent hors de portée du texte seul : des quantités ou des mots sans aucun ordre, ou un texte sans message. Un progrès demanderait un passage dont le contenu est connu par ailleurs.
 
