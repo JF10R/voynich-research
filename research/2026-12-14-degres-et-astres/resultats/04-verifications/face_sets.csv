@@ -1,0 +1,26 @@
+edition,code,loci,signs,sets,matches,atleast,options
+three,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,Gemini Gemini Leo,JMO JMO SJM,JM,0,1
+three,okal|ohae,f72r2.9 f72r2.11 f73v.27,Gemini Gemini Sagittarius,JMO JMO HLS,,1,1
+three,okeey.ary|ohC9.ay9,f72r1.16 f72r2.12,Taurus Gemini,HLS JMO,,1,2
+three,okeody|ohco89,f72v2.15 f73r.7,Virgo Scorpio,OVH MOV,OV,0,1
+three,okeos|ohcos,f73r.20 f73v.19,Scorpio Sagittarius,MOV HLS,,1,2
+three,oky|oh9,f72v3.22 f73r.26,Leo Scorpio,SJM MOV,M,0,1
+three,otaly|okae9,f70v2.15 f72v3.31 f73r.6,Pisces Leo Scorpio,SJM SJM MOV,M,0,1
+three,otal|okae,f72r2.23 f73r.28,Gemini Scorpio,JMO MOV,MO,0,1
+three,ykey|9hc9,f73v.28 f73v.31,Sagittarius Sagittarius,HLS HLS,HLS,0,1
+two,okal,f72r2.9 f72r2.11 f73v.27,Gemini Gemini Sagittarius,JMO JMO HLS,,1,1
+two,okalar,f72r2.8 f72r3.22,Gemini Cancer,JMO VHL,,1,2
+two,okaldy,f72r2.27 f72v3.18,Gemini Leo,JMO SJM,JM,0,1
+two,okaly,f72r2.10 f72r2.18 f72v3.17,Gemini Gemini Leo,JMO JMO SJM,JM,0,1
+two,okam,f72r2.25 f72v3.4,Gemini Leo,JMO SJM,JM,0,1
+two,okaram,f70v2.27 f72r2.3,Pisces Gemini,SJM JMO,JM,0,1
+two,okary,f72v3.27 f73r.23,Leo Scorpio,SJM MOV,M,0,1
+two,okeey.ary,f72r1.16 f72r2.12,Taurus Gemini,HLS JMO,,1,2
+two,okeody,f72v2.15 f73r.7 f73v.6,Virgo Scorpio Sagittarius,OVH MOV HLS,,1,2
+two,okeoly,f70v2.18 f72v1.5,Pisces Libra,SJM LSJ,JS,0,1
+two,okeos,f73r.20 f73v.19,Scorpio Sagittarius,MOV HLS,,1,2
+two,oky,f72v3.22 f73r.26 f73v.25,Leo Scorpio Sagittarius,SJM MOV HLS,,1,2
+two,otal,f72r2.23 f73r.28,Gemini Scorpio,JMO MOV,MO,0,1
+two,otaly,f70v2.15 f72v3.31 f73r.6,Pisces Leo Scorpio,SJM SJM MOV,M,0,1
+two,otaraldy,f72r1.8 f72r2.7,Taurus Gemini,HLS JMO,,1,2
+two,ykey,f73v.28 f73v.31,Sagittarius Sagittarius,HLS HLS,HLS,0,1

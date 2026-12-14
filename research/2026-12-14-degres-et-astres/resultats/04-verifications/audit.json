@@ -1,0 +1,45 @@
+{
+  "block_checks": 80,
+  "cancer_checks": 10,
+  "face_minima": {
+    "three": {
+      "deficit": {
+        "okal|ohae": 1,
+        "okeey.ary|ohC9.ay9": 1,
+        "okeos|ohcos": 1
+      },
+      "minimum": 3
+    },
+    "two": {
+      "deficit": {
+        "okal": 1,
+        "okalar": 1,
+        "okeey.ary": 1,
+        "okeody": 1,
+        "okeos": 1,
+        "oky": 1,
+        "otaraldy": 1
+      },
+      "minimum": 7
+    }
+  },
+  "full_witnesses": 5,
+  "main": [
+    "f72r2.7",
+    "f72r2.8",
+    "f72r2.9",
+    "f72r2.10",
+    "f72r2.11",
+    "f72r2.12",
+    "f72r2.13",
+    "f72r2.14",
+    "f72r2.15",
+    "f72r2.16",
+    "f72r2.17",
+    "f72r2.18",
+    "f72r2.19",
+    "f72r2.19+",
+    "f72r2.20",
+    "f72r2.21"
+  ]
+}
