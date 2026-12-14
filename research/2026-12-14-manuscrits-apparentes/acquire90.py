@@ -125,7 +125,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("folder", type=Path)
     p.add_argument("--download", action="store_true")
-    p.add_argument("--catalogue", default="external.csv", choices=["external.csv", "yale.csv", "supplement.csv"])
+    p.add_argument("--catalogue", default="external.csv", choices=["external.csv", "yale.csv", "supplement.csv", "ross.csv"])
     p.add_argument("--books", nargs="+")
     p.add_argument("--save", type=Path, help="New receipt. Does not overwrite.")
     opt = p.parse_args()

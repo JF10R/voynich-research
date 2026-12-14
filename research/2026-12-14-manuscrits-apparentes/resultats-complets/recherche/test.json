@@ -1,0 +1,54 @@
+{
+  "possible_permutations": 248832,
+  "fixed_sheets": 4,
+  "summaries": [
+    {
+      "order": "sheet",
+      "cases": 26,
+      "all_four": 0,
+      "disjoint": false,
+      "p": 1.0,
+      "at_least": 19999,
+      "replicates": 19999,
+      "shuffled_mean": 0.0,
+      "histogram": {
+        "0": 19999
+      },
+      "threshold_met": false
+    },
+    {
+      "order": "bound",
+      "cases": 44,
+      "all_four": 0,
+      "disjoint": false,
+      "p": 1.0,
+      "at_least": 19999,
+      "replicates": 19999,
+      "shuffled_mean": 0.754888,
+      "histogram": {
+        "0": 7576,
+        "1": 9895,
+        "2": 2382,
+        "3": 146
+      },
+      "threshold_met": false
+    },
+    {
+      "order": "union",
+      "cases": 64,
+      "all_four": 0,
+      "disjoint": false,
+      "p": 1.0,
+      "at_least": 19999,
+      "replicates": 19999,
+      "shuffled_mean": 0.754888,
+      "histogram": {
+        "0": 7576,
+        "1": 9895,
+        "2": 2382,
+        "3": 146
+      },
+      "threshold_met": false
+    }
+  ]
+}
