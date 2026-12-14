@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Voynich · Quatre détails à examiner</title>
+<style>
+:root{--ink:#132f30;--d:#064b47;--gold:#ac643c;--wine:#8e3427;--muted:#465d5b;--paper:#f8f5ec;--pale:#e5ece4;--line:#cacebf;--white:#fffef9;--font:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--book:Georgia,"Times New Roman",serif;font-family:var(--font);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.53;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body{margin:0}header,footer{background:var(--ink);color:var(--paper)}
+main,.shell{max-width:1240px;margin:auto;padding-inline:clamp(18px,4.4vw,62px)}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--book);font-weight:400;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,5.7vw,4.8rem);margin:.28em 0 .25em}h2{font-size:clamp(1.9rem,3.4vw,2.85rem);margin:.25em 0 .32em}h3{font-size:1.58rem;margin-bottom:9px}a{color:var(--d);text-decoration-thickness:1px;text-underline-offset:.21em}a:hover{color:var(--wine)}
+header a,footer a{color:#feebbc}header a:hover,footer a:hover{color:white}
+header{padding:26px 0 27px;border-top:5px solid #cfac68}header p{font-size:1.04rem;color:#e2e9e4;max-width:800px}nav{display:flex;flex-wrap:wrap;gap:6px 25px;margin-top:22px;font-size:.88rem}
+nav a{text-decoration:none;border-bottom:1px solid #8da8a3}
+.meta,.mini{font-size:.72rem;font-weight:660;letter-spacing:.13em;line-height:1.5;text-transform:uppercase}header .meta{color:#e2c385;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px}
+.mini{color:var(--wine)}p+p{margin-top:.8em}.head{max-width:850px;margin-bottom:22px}.sub{color:var(--muted);font-size:1.04rem}
+section{padding:clamp(32px,4vw,58px) 0;border-bottom:1px solid var(--line);scroll-margin-top:4px}
+.grid{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:clamp(25px,4vw,57px);align-items:start}
+.right{min-width:0}figure>svg,.scan,.art{display:block;width:100%;height:auto;background:#dfcdb0}
+figure>svg,.art{border:1px solid #baaf97;border-radius:5px;overflow:hidden}
+figcaption,.note,.source,.sublabel{font-size:.82rem;color:var(--muted);line-height:1.5}
+figcaption{margin-top:9px}.note{margin:12px 0 0}.source{margin-top:17px}
+.num{font-family:var(--book);font-size:2.65rem;letter-spacing:-.05em;line-height:1.15;display:block;color:var(--d);white-space:nowrap}
+.num.fail{color:var(--wine)}
+button, input{font:inherit;accent-color:var(--d)}button{color:var(--d);background:var(--white);border:1px solid #98aba4;cursor:pointer;padding:9px 12px;border-radius:5px;min-height:42px;line-height:1.2;font-weight:600;touch-action:manipulation}
+button:hover{background:#e4ece4}button[aria-pressed=true]{color:#fffef9;background:var(--d);border-color:var(--d)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #c17437;outline-offset:4px}
+input[type=range]{margin:0;height:39px;width:100%;cursor:pointer}
+output{font-weight:650}label{font-weight:600;font-size:.9rem}
+fieldset{padding:0;min-width:0;border:none;margin:0 0 16px}legend{padding:0;font-weight:600;margin-bottom:7px;font-size:.9rem}
+.buttons{display:flex;gap:8px;flex-wrap:wrap}.buttons button{font-size:.88rem;flex:1 1 auto}
+.tile{background:var(--white);border:1px solid var(--line);border-radius:7px;padding:clamp(14px,1.6vw,23px)}
+.big{display:flex;gap:16px;align-items:center;line-height:1.36;font-size:.93rem;margin:0 0 14px}
+.control{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ctrl{display:grid;grid-template-columns:auto 1fr auto;gap:12px;margin:3px 0 12px;align-items:center}
+.ctrl button{padding:3px;min-width:42px;font-size:1.15rem}
+.live{font-size:.9rem;line-height:1.45;min-height:2.9em}.bars{margin:15px 0;display:grid;gap:5px}.bar{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:center;font:.76rem var(--font)}
+.track{height:14px;border-left:1px solid #bcc8c1;border-right:1px solid #bcc8c1;background:#edece3;position:relative}
+.track b{display:block;height:100%;position:absolute;background:#267d70;border-radius:2px}.track i{display:block;position:absolute;top:-3px;height:20px;width:2px;background:#9f351d}
+.captionline{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.captionline button{font-size:.8rem;min-height:34px;padding:5px 10px}
+.btm{margin-top:24px}.pull{margin-top:22px;padding:16px 20px;background:var(--pale);border-left:3px solid #2c7566;border-radius:0 4px 4px 0;font-size:.96rem}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pics figure{min-width:0}code,.code{font-family:ui-monospace,"SFMono-Regular",Menlo,monospace;font-size:.91em;overflow-wrap:anywhere}
+.clef{display:grid;grid-template-columns:minmax(100px,35%) 1fr;gap:20px;align-items:center;margin-top:20px}
+.clef h3{font-size:1.35rem}.clef p{font-size:.9rem}.score{padding-top:10px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px;font-size:.82rem}
+.score .num{font-size:2.2rem}
+#hole figure{max-width:510px;margin:0 auto}
+#blend{margin:8px 0}.tick{display:flex;justify-content:space-between;gap:10px;font-size:.82rem}
+#hole .buttons{margin:8px 0 14px}.large{font-family:var(--book);font-size:1.28rem;line-height:1.4}.small{font-size:.91rem}
+#plant .grid{align-items:center}.ledger{display:grid;grid-template-columns:1fr 1fr;gap:12px 30px;font-size:.91rem}.ledger a{display:block;padding:.55em 0;border-bottom:1px solid var(--line);text-decoration:none}.ledger a span{color:var(--wine);font-size:.78rem;font-weight:700;margin-right:14px}.ledger a:hover{text-decoration:underline}
+summary{cursor:pointer;font-weight:600;font-size:.94rem}.fine{font-size:.86rem;color:var(--muted);margin-top:12px}
+footer{padding:30px 0 38px;font-size:.86rem}footer p{max-width:950px;color:#d6e5dd}
+[hidden]{display:none!important}
+@media(max-width:850px){
+.grid{grid-template-columns:1fr;gap:20px}figure,.right{width:100%;max-width:660px;margin:auto}
+#hole .right{max-width:510px}.head{max-width:660px;margin-inline:auto}
+.ledger{grid-template-columns:1fr}.big{margin-bottom:10px}
+}
+@media(max-width:490px){
+:root{font-size:16px}.meta,.mini{font-size:.68rem}h1{font-size:2.4rem}
+nav{gap:10px 14px}.clef{grid-template-columns:1fr}.clef figure{width:64%;margin:0 auto}.captionline{align-items:start;flex-wrap:wrap}.pull{padding:14px}
+#pin .buttons button{flex-basis:28%;font-size:.82rem}.pics{gap:8px}.buttons{gap:6px}.buttons button{padding-inline:8px}
+}
+@media print{
+header,footer{background:white;color:#132f30}header p,footer p,header a,footer a{color:var(--ink)}
+section{break-inside:avoid}button,nav,.ctrl,input{display:none}#wheel figure{max-width:470px}main,.shell{padding:0}
+}
+</style>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>{{IMAGES}}</defs></svg>
+<header><div class="shell">
+<div class="meta"><span>Beinecke MS 408 &nbsp; · &nbsp; Manuscrit Voynich</span><span>14 décembre 2026 &nbsp; / &nbsp; Études 90–101</span></div>
+<h1>Quatre détails à examiner</h1>
+<p>Une roue qu’on peut ajuster, une colonne qui pourrait lui correspondre, un trou et une tige. Ces détails permettent de tester des règles de lecture. Aucun n’a livré de traduction vérifiée.</p>
+<nav aria-label="Sommaire"><a href="#wheel">01 &nbsp; La roue</a><a href="#pin">02 &nbsp; La colonne</a><a href="#hole">03 &nbsp; Le trou</a><a href="#plant">04 &nbsp; La tige</a><a href="#results">Bilan et rapports</a></nav>
+</div></header>
+<noscript>Activez JavaScript localement pour afficher les repères et les comparaisons. Les liens du bilan restent accessibles.</noscript>
+<main>
+<section id="wheel">
+<div class="head"><div class="mini">01 &nbsp; / &nbsp; f57v &nbsp; · &nbsp; Géométrie</div>
+<h2>Où placer l’aiguille ?</h2>
+<p class="sub">Une série de 17 positions se répète quatre fois autour de la roue. En tournant une aiguille de 90° à chaque fois, peut-on viser les quatre exemplaires d’un même rang ?</p></div>
+<div class="grid">
+<figure>
+<svg id="dial" viewBox="652 383 2152 2152" width="2152" height="2152" role="img" aria-labelledby="dialTitle dialDesc">
+<title id="dialTitle">Le deuxième anneau et ses quatre secteurs homologues</title>
+<desc id="dialDesc">Photographie Yale. Quatre rayons à angle droit pivotent depuis la fleur ou depuis un point ajusté. Les arcs verts montrent les secteurs à atteindre.</desc>
+<use href="#y1006187"/><g id="overlay"></g></svg>
+<figcaption class="captionline"><span><a href="https://collections.library.yale.edu/iiif/2/1006187/full/full/0/default.jpg">Yale · f57v</a> &nbsp; Les arcs verts marquent les quatre cibles. Les pastilles numérotent les quarts.</span><button id="hide" aria-pressed="false">Masquer les repères</button></figcaption>
+</figure>
+<div class="right"><div class="tile">
+<fieldset><legend>Choisir le pivot</legend><div class="buttons"><button id="flower" aria-pressed="true">Point de la fleur</button><button id="fit" aria-pressed="false">Pivot ajusté</button></div></fieldset>
+<div class="big" aria-live="polite"><strong class="num fail" id="yes">0/17</strong><span>rangs où une même direction atteint les quatre cibles après rotation.</span></div>
+<div class="control"><label for="station">Rang dans la série</label><output for="station" id="rank">7 / 17</output></div>
+<div class="ctrl"><button id="minus" aria-label="Rang précédent">−</button><input id="station" type="range" min="1" max="17" value="7"><button id="plus" aria-label="Rang suivant">+</button></div>
+<p class="live" id="answer" aria-live="polite"></p>
+<div id="bars" class="bars" aria-hidden="true"></div>
+<p class="note">Chaque barre verte représente la plage d’angles d’un quart, ramenée au premier. Le trait rouge passe au milieu du recouvrement ou de l’écart. Il faut qu’il traverse les quatre barres. Le calcul utilise les angles précis, même si le dessin arrondit au pixel.</p>
+</div>
+<p class="note">Les bords de chaque secteur sont à mi-distance angulaire des signes voisins. Le pivot ajusté se situe 29 pixels à gauche et 93 pixels plus bas que le point de la fleur. On laisse une direction initiale libre par rang.</p>
+</div></div>
+<div class="pull"><strong>L’épreuve décisive consiste à cacher un quart.</strong> Après ajustement sur les trois autres, le calcul retrouve 7, 10, 7 puis 2 positions sur 17, soit <strong>26 sur 68</strong>. Sur 100 roues témoins avec une vraie graduation, il en retrouve au moins 67 sur 68 à chaque fois. Et 66 des 250 redistributions des blancs autour du cercle admettent aussi un pivot à 17 sur 17. Un ajustement parfait ne suffit donc pas à démontrer un instrument.</div>
+<p class="source"><a href="{{100}}RAPPORT.md">Étude 100</a> · <a href="{{100}}BORDS.md">Correction du masquage</a> · <a href="{{100}}resultats/02-yale/degrees-00/intersections.csv">Mesures des 17 rangs</a></p>
+</section>
+<section id="pin">
+<div class="head"><div class="mini">02 &nbsp; / &nbsp; f66r et f57v &nbsp; · &nbsp; Correspondances</div><h2>La colonne donne-t-elle la clé ?</h2>
+<p class="sub">Les 34 signes de la colonne font 17 paires. Deux formes rares ont suggéré de commencer à la sixième position de la roue, puis d’avancer d’un rang par paire. Les deux pages appartiennent au même bifeuillet.</p></div>
+<div class="grid">
+<div>
+<div class="pics">
+<figure><svg id="column" viewBox="100 806 348 208" width="348" height="208" role="img" aria-label="Une paire de signes dans la colonne marginale de f66r"><use href="#y1006192"/><g id="mark"></g></svg>
+<figcaption id="colcap"></figcaption></figure>
+<figure><svg viewBox="0 0 348 208" width="348" height="208" role="img" aria-label="Le signe prédit dans le premier quart de la roue, tourné pour la comparaison"><g id="rotateWheel"><use href="#y1006187"/></g><path stroke="#0b5b52" stroke-width="3" fill="none" d="M160 9L174 20L188 9M160 199L174 188L188 199"/></svg>
+<figcaption id="wcap"></figcaption></figure></div>
+<div class="clef">
+<figure><svg viewBox="36 3260 270 205" width="270" height="205" role="img" aria-label="Les trois groupes de la petite note en bas de f66r"><use href="#y1006192"/></svg><figcaption><a href="https://collections.library.yale.edu/iiif/2/1006192/36,3260,270,205/full/0/default.jpg">En bas de f66r</a></figcaption></figure>
+<div><h3>Une note qui dirait « clef » ?</h3><p>Pour le dernier groupe, deux lecteurs IA ont proposé <code>deſ</code> et <code>del</code>, dans un ordre différent. Leurs erreurs sur les témoins touchent justement la combinaison <code>cl</code>. La note reste incertaine.</p></div></div>
+</div>
+<div class="right tile">
+<div class="control"><label for="pair">Choisir une paire</label><output id="pairN" for="pair">5 / 17</output></div>
+<div class="ctrl"><button id="back" aria-label="Paire précédente">−</button><input id="pair" type="range" min="1" max="17" value="5"><button id="next" aria-label="Paire suivante">+</button></div>
+<div class="buttons"><button id="a5">Repère 5</button><button id="a12">Repère 12</button><button id="a1">Essai 1</button></div>
+<p class="btm live" aria-live="polite" id="pairtest"></p>
+<div class="score"><div><strong class="num fail">0/15</strong>avec le premier signe</div><div><strong class="num">4/15</strong>avec l’un ou l’autre signe</div></div>
+<p class="note">Les deux repères fixent la règle et sont exclus des quinze essais. <code>@169;</code> et <code>@172;</code> sont des codes de transcription. La comparaison accepte la partie gauche du signe composé au rang 10. Les deux lecteurs IA ont rapproché le premier repère de la colonne du rang 13.</p>
+</div></div>
+<p class="source"><a href="https://collections.library.yale.edu/iiif/2/1006192/full/full/0/default.jpg">Yale · f66r</a> · <a href="{{98}}RAPPORT.md">Étude 98 et hypothèse des chiffres inversés</a> · <a href="{{98}}resultats/positions.csv">Les 17 paires</a> · <a href="{{99}}RAPPORT.md">Étude 99 sur la note</a></p>
+</section>
+<section id="hole">
+<div class="head"><div class="mini">03 &nbsp; / &nbsp; f107v et f106v &nbsp; · &nbsp; Parchemin</div><h2>Deux photos, une seule trace d’encre</h2>
+<p class="sub">Au fond de l’ouverture, repère le petit rond et la boucle. Fais glisser le curseur pour retrouver les mêmes traits sur l’autre feuillet. Regarde surtout ce qui reste en place au centre.</p></div>
+<div class="grid">
+<figure>
+<svg viewBox="0 0 221 221" width="221" height="221" role="img" aria-label="Comparaison des deux fragments Yale, disque de mesure indiqué en vert">
+<use href="#y1006263" x="-574" y="-1938"/><use id="under" href="#y1006261" x="-572" y="-1929" opacity="0"/>
+<circle id="ring" cx="110.5" cy="110.5" r="32" fill="none" stroke="#075848" stroke-width=".9" stroke-dasharray="3 2"/></svg>
+<figcaption>Deux carrés de 221 pixels de côté, sans changement d’échelle. Le cercle repère la zone comparée, de rayon 32 pixels.</figcaption>
+</figure>
+<div class="right">
+<div class="tile">
+<div class="control"><label for="blend">Superposition</label><output id="percent" for="blend">0 % de f106v</output></div>
+<input type="range" min="0" max="100" value="0" id="blend">
+<div class="buttons"><button id="holeA" aria-pressed="true">f107v · le trou</button><button id="both" aria-pressed="false">50 %</button><button id="holeB" aria-pressed="false">f106v · le texte</button></div>
+<label><input type="checkbox" id="circle" checked> Montrer le disque mesuré</label>
+</div>
+<p class="btm large">La forme apparente <code>od</code> appartient très probablement à <code>psheody</code> sur f106v, ligne 28.</p>
+<p class="small">À la ligne 32 de f107v, la transcription ZL signale déjà un blanc dans <code>tay&lt;!gap&gt;.oaiin</code>. Un outil de reconnaissance risquerait de compter deux fois la même encre.</p>
+<p class="small">Le score de corrélation atteint 0,927 à cet endroit et au plus 0,696 ailleurs sur cette page hors de la fenêtre. Au recto, le score de 0,782 manque le seuil de 0,80. On s’abstient pour cette face.</p>
+<p class="source"><a href="{{94}}RAPPORT.md">Étude 94</a> · <a href="https://collections.library.yale.edu/iiif/2/1006263/574,1938,221,221/full/0/default.jpg">Yale · f107v</a> · <a href="https://collections.library.yale.edu/iiif/2/1006261/572,1929,221,221/full/0/default.jpg">Yale · f106v</a></p>
+</div></div>
+</section>
+<section id="plant">
+<div class="head"><div class="mini">04 &nbsp; / &nbsp; f53r &nbsp; · &nbsp; Texte et dessin</div><h2>La tige coupe-t-elle un mot ?</h2>
+<p class="sub">Deux lignes successives s’arrêtent sur <code>d</code> et reprennent sur <code>y</code>. Dans le texte de comparaison, cette paire apparaît 2 448 fois à l’intérieur des groupes et cinq fois de part et d’autre d’un espace.</p></div>
+<div class="grid">
+<figure><svg viewBox="778 2465 1320 468" width="1320" height="468" role="img" aria-label="Deux jonctions d et y autour de la tige de f53r, lignes 6 et 7"><use href="#y1006178"/><g id="plantLines" fill="none" stroke="#004b43" stroke-width="6" stroke-linecap="round"><path d="M1313 2721H1355M1469 2721H1511M1339 2794H1380M1467 2794H1509"/></g></svg>
+<figcaption class="captionline"><span><a href="https://collections.library.yale.edu/iiif/2/1006178/full/full/0/default.jpg">Yale · f53r</a> &nbsp; Lignes 6 et 7</span><button id="plHide" aria-pressed="false">Masquer les traits</button></figcaption>
+</figure>
+<div class="right">
+<div class="tile"><div class="mini">Transcription &nbsp; / &nbsp; la barre signale l’obstacle</div>
+<p class="large btm"><code>qokod | ykchdy<br>okod &nbsp;| ykchody</code></p></div>
+<p class="btm small">Le raccord est séduisant. Les deux groupes complets formés en retirant la tige sont absents du texte d’apprentissage. Sur 255 interruptions, 15 ressemblent à un intérieur de mot, une proportion proche des 224 cas sur 3 937 espaces ordinaires.</p>
+</div></div>
+<p class="pull">Le scribe pouvait passer autour d’un dessin, couper une expression ou jouer sur les blancs. Rien ici ne permet de traduire une forme par « plante » ou « racine ». La même prudence s’applique à « étoile » et « femme ».</p>
+<p class="source"><a href="{{92}}RAPPORT.md">Étude 92 et fichiers de James Tauber</a> · <a href="{{93}}RAPPORT.md">Étude 93 sur les reprises</a> · <a href="https://github.com/alxbouchard/voynich-research/blob/main/research/2026-12-12-unites-de-lecture/images/RAPPORT.md">Quatre mots et leurs contre-exemples</a></p>
+</section>
+<section id="results">
+<div class="mini">Décision &nbsp; / &nbsp; Études 90–101</div><h2>La limite de ce que l’on peut lire</h2>
+<p class="large" style="max-width:880px">Des règles de construction sont observables. Aucune clé n’a prédit un passage dont le sens serait vérifiable indépendamment. La tentative de déchiffrement s’arrête ici.</p>
+<div class="ledger btm">
+<a href="{{90}}RAPPORT.md"><span>90</span>Les modèles d’herbiers et leurs index</a>
+<a href="{{91}}RAPPORT.md"><span>91</span>La place laissée par le dessin</a>
+<a href="{{92}}RAPPORT.md"><span>92</span>Les mots coupés par des tiges</a>
+<a href="{{93}}RAPPORT.md"><span>93</span>Les repères du copiste</a>
+<a href="{{94}}RAPPORT.md"><span>94</span>Un trou dans le parchemin</a>
+<a href="{{95}}RAPPORT.md"><span>95</span>Les limites de deux programmes de copie</a>
+<a href="{{96}}RAPPORT.md"><span>96</span>Les suites de mots d’une section à l’autre</a>
+<a href="{{97}}RAPPORT.md"><span>97</span>Ce que mesurent les deux bits</a>
+<a href="{{98}}RAPPORT.md"><span>98</span>La roue, la colonne et les nombres</a>
+<a href="{{99}}RAPPORT.md"><span>99</span>La petite note de f66r</a>
+<a href="{{100}}RAPPORT.md"><span>100</span>Un quart de tour sur la roue</a>
+<a href="{{101}}RAPPORT.md"><span>101</span>Un alphabet différent selon l’initiale</a>
+</div>
+<p class="btm"><a href="{{101}}BILAN_FINAL.md">Lire le bilan scientifique complet</a> &nbsp; · &nbsp; <a href="{{101}}REPRODUCTION.md">Vérifier les calculs</a></p>
+</section>
+</main>
+<footer><div class="shell">
+<p><strong>Photographies</strong> &nbsp; Beinecke Rare Book and Manuscript Library, Yale University, MS 408. La planche contient les cinq fichiers JPEG originaux. Les cadrages, rotations et repères s’affichent localement. Les liens mènent aux sources en ligne.</p>
+<p><strong>Mesures</strong> &nbsp; Angles de f57v et positions de f66r d’après <a href="https://github.com/Bystroushaak/lets_crack_voynich/tree/ff89720e94f0ff67c9a0e892654843b65585467e">Bystroushaak et RemoteFox</a>. Les notations de signes sont empruntées aux transcriptions du manuscrit. Les lecteurs IA ne remplacent pas des paléographes indépendants.</p>
+</div></footer>
+<script>
+"use strict";
+const data={{MODEL}}, el=id=>document.getElementById(id);
+const rad=Math.PI/180;
+let key='flower';
+const pressed=(id,f)=>el(id).setAttribute('aria-pressed',String(f));
+const pt=(a,d,c=[1728,1459])=>[c[0]+Math.sin(a*rad)*d,c[1]-Math.cos(a*rad)*d];
+function sv(tag,attrs,parent){
+ const node=document.createElementNS("http://www.w3.org/2000/svg",tag);
+ for (const [k,v] of Object.entries(attrs))node.setAttribute(k,v);
+ parent.appendChild(node);return node;
+}
+function n(v,d){return v.toLocaleString('fr-CA',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function render(){
+ const pivot=data.pivots[key],c=pivot.center,i=Number(el('station').value)-1;
+ const row=pivot.rows[i], ok=row.hi>=row.lo, a=(row.hi+row.lo)/2;
+ el('rank').textContent=(i+1)+' / 17';el('yes').textContent=pivot.count+'/17';
+ el('yes').classList.toggle('fail',!ok);
+ pressed('flower',key==='flower');pressed('fit',key!=='flower');
+ el('answer').textContent=ok?'Rang '+(i+1)+'. La plage commune mesure '+n(row.hi-row.lo,4)+'°.':'Rang '+(i+1)+'. Les deux secteurs les plus éloignés laissent un écart de '+n(row.lo-row.hi,2)+'°.';
+ const g=el('overlay');g.replaceChildren();
+ for(let k=0;k<4;k++){
+   const arc=data.arcs[i+k*17],start=pt(arc[0],925),end=pt(arc[2],925);
+   const band='M'+start.join(' ')+' A 925 925 0 0 1 '+end.join(' ');
+   for(const [s,w]of [['#ffffed',42],['#006951',32]]){
+    sv('path',{d:band,stroke:s,'stroke-width':w,fill:'none','stroke-opacity':.91},g);
+   }
+   const target=pt(a+90*k,1040,c);
+   for(const [s,w]of [['#fff7d7',12],['#993825',6]]){
+    sv('line',{x1:c[0],y1:c[1],x2:target[0],y2:target[1],stroke:s,'stroke-width':w,'stroke-opacity':.94},g);
+   }
+   const label=pt(arc[1],806);
+   sv('circle',{cx:label[0],cy:label[1],r:43,fill:'#083c36',stroke:'#fff7d7','stroke-width':4},g);
+   sv('text',{x:label[0],y:label[1]+17,fill:'#fff','text-anchor':'middle','font-size':50,'font-weight':650},g).textContent=k+1;
+ }
+ sv('circle',{cx:c[0],cy:c[1],r:26,fill:'#993825',stroke:'#fff7d7','stroke-width':9},g);
+ const bars=el('bars');bars.replaceChildren();
+ const l=Math.min(...row.sectors.map(e=>e[0]))-.3,r=Math.max(...row.sectors.map(e=>e[2]))+.3;
+ for(const [j,p] of row.sectors.entries()){
+  const x=document.createElement("div");x.className="bar";x.textContent=String(j+1);
+  const t=document.createElement("span");t.className="track";
+  const box=document.createElement("b");box.style.left=(p[0]-l)*100/(r-l)+'%';box.style.width=(p[2]-p[0])*100/(r-l)+'%';
+  const dot=document.createElement("i");dot.style.left=(a-l)*100/(r-l)+'%';
+  t.append(box,dot);x.append(t);bars.append(x);
+ }
+}
+function pairing(){
+ const i=Number(el("pair").value)-1,p=data.pairs[i],j=Number(p.station)-1;
+ el("pairN").textContent=(i+1)+' / 17';
+ const y=Math.round((p.region[0]+p.region[1])/2),x=[275,285,289,300,308,319,306,306,309,324,333,346,351,362,357,355,348][i];
+ el('column').setAttribute('viewBox',[x-174,y-104,348,208].join(' '));
+ el('mark').replaceChildren();
+ sv('rect',{x:x-51,y:p.region[0]+8,width:102,height:p.region[1]-p.region[0]-16,rx:6,fill:'none',stroke:'#005848','stroke-width':2.5},el('mark'));
+ const a=data.arcs[j][1],center=pt(a,925);
+ el("rotateWheel").setAttribute("transform","translate(174 104) rotate("+(-a)+") translate("+(-center[0])+" "+(-center[1])+")");
+ el("colcap").textContent=p.odd_locus+' et ligne suivante · '+p.odd+' / '+p.even;
+ el("wcap").textContent='f57v · rang '+p.station+' · '+p.wheel+' (vue tournée)';
+ let text='La règle prédit le signe '+p.wheel+' au rang '+p.station+'. ';
+ if(p.pin==='1')text='Cette paire a servi à choisir le parcours. Sa ressemblance avec le rang '+p.station+' ne compte pas comme une prédiction.';
+ else text+=p.hit_either==='1'?'Seul le second signe correspond, en admettant les variantes.':'Aucun des deux signes de la paire ne correspond.';
+ el("pairtest").textContent=text;
+ for (const a of [1,5,12]) pressed("a"+a,i+1===a);
+}
+function blend(){
+ const v=Number(el("blend").value);
+ el("under").setAttribute("opacity",v/100);
+ el("percent").textContent=v+' % de f106v';
+ for(const [id,val]of [['holeA',0],['both',50],['holeB',100]])pressed(id,v===val);
+}
+function wire(id,left,right,fn){
+ const slider=el(id);slider.oninput=fn;
+ for (const [button,step] of [[left,-1],[right,1]])el(button).onclick=()=>{slider.value=1+((Number(slider.value)-1+step+17)%17);fn()};
+}
+wire('station','minus','plus',render);wire('pair','back','next',pairing);
+for(const [btn,mode] of [['flower','flower'],['fit','max_margin']])el(btn).onclick=()=>{key=mode;render()};
+for(const a of [1,5,12])el("a"+a).onclick=()=>{el("pair").value=a;pairing()};
+for(const [name,value] of [['holeA',0],['both',50],['holeB',100]])el(name).onclick=()=>{el("blend").value=value;blend()};
+el('blend').oninput=blend;
+el('circle').onchange=()=>{el('ring').style.display=el('circle').checked?'':'none'};
+for(const [button,target,what] of [['hide','overlay','repères'],['plHide','plantLines','traits']]){
+ el(button).onclick=()=>{
+   const hide=el(target).style.display!=='none';el(target).style.display=hide?'none':'';
+   el(button).textContent=(hide?'Afficher':'Masquer')+' les '+what;pressed(button,hide);
+ }
+}
+render();pairing();blend();
+</script>
+</body></html>
