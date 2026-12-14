@@ -1,0 +1,23 @@
+{
+  "eva_groups_all": {
+    "expected": true,
+    "mixed": true,
+    "null": true
+  },
+  "eva_groups_obstacles": {
+    "expected": false,
+    "mixed": true,
+    "null": true
+  },
+  "latin_all": {
+    "expected": true,
+    "mixed": true,
+    "null": true
+  },
+  "latin_obstacles": {
+    "expected": false,
+    "mixed": true,
+    "null": true
+  },
+  "score_checks": 900
+}
