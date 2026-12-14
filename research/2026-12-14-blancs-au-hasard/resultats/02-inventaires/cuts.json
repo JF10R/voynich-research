@@ -1,0 +1,18 @@
+{
+  "IT": {
+    "discard": 661,
+    "eligible": 3849,
+    "retained": 3188
+  },
+  "ZL": {
+    "discard": 1353,
+    "eligible": 3850,
+    "retained": 2497
+  },
+  "common": {
+    "agreed": 1733,
+    "ambiguous_rows": 816,
+    "disagree": 740,
+    "eligible": 2473
+  }
+}
