@@ -1,0 +1,81 @@
+{
+  "exhaustive": 40,
+  "feasible": 28,
+  "qualified": true,
+  "restrictions": 42,
+  "shortest_checks": 123840,
+  "trials": [
+    {
+      "fixed": 0,
+      "free": 0,
+      "known_optimum": 0,
+      "mode": "random",
+      "name": "latVUC_vpl",
+      "original": 1541,
+      "rate": 0.0,
+      "removed": 0,
+      "seed": 106730,
+      "sha256": "fa6c555ab3575a4001486279928df8c46e41f404fad76b305d6af581475fd684"
+    },
+    {
+      "fixed": 0,
+      "free": 0,
+      "known_optimum": 49,
+      "mode": "random",
+      "name": "latVUC_vpl",
+      "original": 1541,
+      "rate": 0.03,
+      "removed": 50,
+      "seed": 106730,
+      "sha256": "633f02aef4d64d101971591eeb59b30ddafafb2707a2bd01434ddbfcd2ea5755"
+    },
+    {
+      "fixed": 59,
+      "free": 59,
+      "known_optimum": 383,
+      "mode": "random",
+      "name": "latVUC_vpl",
+      "original": 1541,
+      "rate": 0.25,
+      "removed": 387,
+      "seed": 106730,
+      "sha256": "231ed7b3578997035a66616024756360b8a6da6804cf8a624b4be49059d81583"
+    },
+    {
+      "fixed": 0,
+      "free": 0,
+      "known_optimum": 0,
+      "mode": "cv",
+      "name": "ita1885_vpl",
+      "original": 1508,
+      "rate": 0.0,
+      "removed": 0,
+      "seed": 106733,
+      "sha256": "fee0a096e7737dd48fe4db06e381d9e41721b391355b43851df3254df48997c4"
+    },
+    {
+      "fixed": 0,
+      "free": 0,
+      "known_optimum": 33,
+      "mode": "cv",
+      "name": "ita1885_vpl",
+      "original": 1508,
+      "rate": 0.03,
+      "removed": 34,
+      "seed": 106733,
+      "sha256": "25d141aa32c50678ffc30c528f9711bb02f58f402cc4a5db5c507f303e895923"
+    },
+    {
+      "fixed": 0,
+      "free": 0,
+      "known_optimum": 381,
+      "mode": "cv",
+      "name": "ita1885_vpl",
+      "original": 1508,
+      "rate": 0.25,
+      "removed": 387,
+      "seed": 106733,
+      "sha256": "6008a8b2780936616ff0143bf40edfb8a2cd1b1c36720aabdfc2eea7d13e677b"
+    }
+  ]
+}
