@@ -1,0 +1,11 @@
+cls,doc,layout,decision,point,old,tested,traces
+A,35,1,local,f88r.27,1,185,0
+A,35,2,local,f88r.27,1,185,0
+A,38,1,local,f88r.27,0,185,0
+A,38,2,local,f88r.27,0,185,0
+A,445,1,local,f88r.27,1,185,0
+A,445,2,local,f88r.27,1,185,0
+A,2157,1,open,,1,346,523
+A,2157,2,open,,1,346,506
+B,38,1,local,f108v.52,0,479,0
+B,38,2,local,f108v.52,0,479,0
