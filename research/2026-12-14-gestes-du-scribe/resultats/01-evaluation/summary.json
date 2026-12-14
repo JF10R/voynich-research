@@ -1,0 +1,17 @@
+{
+  "alphabets": 6,
+  "at_least_two_strokes": 10206,
+  "bar_visible": 78,
+  "collision": true,
+  "equal_lift": 78,
+  "equal_order": 78,
+  "gap_visible": 78,
+  "individual_drawings": 13180,
+  "mono_correct_of_two": 78,
+  "order_positive": 78,
+  "order_positive_reversed": 78,
+  "pass_positive": true,
+  "real_bar_first": 39,
+  "real_stem_first": 39,
+  "retained": 78
+}

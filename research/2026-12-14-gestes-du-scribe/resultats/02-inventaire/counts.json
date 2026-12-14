@@ -1,0 +1,37 @@
+{
+  "IT_both": 78,
+  "main_BY_TYPE": {
+    "k": 79,
+    "t": 84
+  },
+  "main_by_hand": {
+    "1": 98,
+    "2": 12,
+    "3": 51,
+    "5": 2
+  },
+  "main_pages": 86,
+  "main_pairs": 163,
+  "main_sheets": 40,
+  "old_partition": {
+    "fit": 94,
+    "test": 69
+  },
+  "pilot_sites": 110,
+  "raw": {
+    "additional_tall_letter": 98,
+    "fit": 1417,
+    "no_identical_pointer": 475,
+    "pilot": 110,
+    "rephoto": 69,
+    "test": 959,
+    "visible_pattern_strict_field": 3128
+  },
+  "repeat_sites": {
+    "f71r": 3,
+    "f8r": 13,
+    "f93r": 25
+  },
+  "sites": 469,
+  "yale_files": 96
+}
