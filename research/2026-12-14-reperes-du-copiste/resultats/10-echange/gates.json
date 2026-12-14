@@ -1,0 +1,18 @@
+{
+  "additional0": {
+    "calibration": false,
+    "counts": true
+  },
+  "additional1": {
+    "calibration": false,
+    "counts": true
+  },
+  "end0": {
+    "calibration": true,
+    "counts": true
+  },
+  "end1": {
+    "calibration": true,
+    "counts": true
+  }
+}
