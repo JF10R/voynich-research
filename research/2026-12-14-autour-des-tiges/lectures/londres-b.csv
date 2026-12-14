@@ -1,0 +1,217 @@
+scan,y,left,right,kind,note
+11,803,aliud,quod,S,quod développé
+13,377,anacardus,quidam,S,en haut à droite · quidam développé
+13,393,pediculi,ellephantis,S,en haut à droite
+15,596,no,mine,I,centre · nomine abrégé
+15,853,ciminum,dulce,S,bas droite · ciminum développé
+15,870,me,ison,I,bas droite · meison
+16,85,greci,selinon,S,haut droite · greci développé
+16,99,alii,abeleirisi,S,haut droite · fin incertaine
+16,877,a,clorosis,S,bas centre · a. abrégé · lecture du nom incertaine
+16,893,ar,chicoras,X,bas centre · nom après libij
+16,909,effusion,a,S,bas centre · graphie du nom incertaine · a. abrégé
+20,147,nasere,asyaos,S,haut gauche · point de séparation · noms peu lisibles
+20,587,aristologia,longa,S,gauche
+20,603,cara,mud,X,gauche · caramud possible
+21,832,a,alia,X,bas droite · signe après sa incertain
+21,846,do,mami,X,bas droite · après tagetes
+21,860,romani,tamuri,S,bas droite · romani développé · nom incertain
+23,902,asquiron,siue,S,bas droite
+25,757,que,dicitur,S,bas gauche · deux abréviations développées
+25,773,uocat,herba,S,bas gauche
+25,789,segetibus,cum,S,bas gauche · cum développé
+26,114,a,morsus,S,haut gauche · a. abrégé
+26,535,aurigalia,dicitur,S,centre droite · dicitur développé
+26,550,latini,emolla,S,centre droite · point de séparation
+26,565,sap,et,S,centre droite · sap abrégé · et tironien
+26,914,aqua,tica,I,bas · feuille à gauche · aquatica
+26,913,calamin,tus,I,bas · tige à gauche · calamin abrégé
+26,913,tus,fluuiale,S,bas · tige à droite · fin de calamintus
+31,806,no,mine,I,bas gauche · nomine
+31,822,saleccula,etiam,S,bas gauche · nom incertain · etiam développé
+31,849,no,mine,I,bas droite · nomine abrégé
+37,423,quod,dicitur,S,gauche · deux abréviations développées
+37,438,arabi,ce,I,gauche · arabice
+37,453,interfector,patris,S,gauche
+37,469,a,gombare,S,gauche · a. abrégé
+37,485,arta,rom,X,gauche · fin de nom ou rom. pour romani
+37,650,alchana,siue,S,droite · nom incertain
+39,633,quod,greco,S,gauche · quod développé
+39,648,scordeon,et,S,gauche · et tironien
+44,62,dicitur,ocentris,S,haut · dicitur développé · nom incertain
+44,79,uel,amibleis,S,haut · nom incertain
+44,713,gerabora,ni,X,bas · tige · nom grec lu geraborani
+44,727,al,chea,I,bas · tige · alchea
+44,741,aut,ueripedum,X,bas · tige · aut ou au début de nom
+44,757,hec,est,S,bas · feuille à gauche · hec et est développés
+44,757,sa,uero,X,bas · tige · peut-être secunda uero abrégés
+44,754,appe,latur,I,bas · feuille à droite · appellatur abrégé
+44,773,ferrari,am,I,bas · feuille à gauche · ferrariam
+44,772,her,cula,I,bas · tige · mot sur trois segments · lecture médiane incertaine
+44,769,cula,riam,I,bas · feuille à droite · mot sur trois segments
+45,754,na,rica,X,bas · coquille · nom incertain
+55,463,quod,q,S,centre gauche · tige oblique · quod développé puis début de quidam
+55,461,q,dam,I,centre gauche · tige verticale · quidam abrégé
+55,460,dam,monachella,S,centre gauche · brindille droite · fin de quidam abrégé
+55,475,capu,tiaria,I,centre gauche · caputiaria
+66,746,quod,di,S,au milieu · quod développé · di suivi du nom arabe
+70,238,q,et,X,haut x120 · première abréviation peu lisible
+70,237,ca,ssam,X,haut x146 · tige au contact des lettres
+70,236,pa,nis,I,haut x204 · panis abrégé
+70,236,nis,porcinus,S,haut x233 · fin de panis et porcinus développés
+70,249,ape,latur,I,haut x126 · apelatur abrégé
+70,249,latur,a,S,haut x150 · fin de apelatur abrégé et a.
+70,249,bucher,ma,X,haut x203 · lecture du nom incertaine
+70,249,ma,riem,X,haut x231 · mar(i)em possible · tiges touchant les lettres
+70,249,riem,a,S,haut x278 · feuille · a. abrégé
+70,262,ar,tanita,I,haut x130 · artanita
+70,262,tanita,a,S,haut x175 · fin de artanita puis a. abrégé
+70,275,actio,a,X,haut x133 · fin de nom abrégée
+70,275,a,ci,X,haut x153 · a. et suite peu lisible
+70,275,ci,sch,X,haut x175 · lecture incertaine
+70,275,sch,los,X,haut x195 · lecture incertaine
+70,275,los,a,S,haut x218 · a. abrégé
+70,288,etipator,a,S,haut x142 · fin du nom incertaine puis a. abrégé
+70,288,a,o,S,haut x157 · a. abrégé
+70,288,o,sta,X,haut x175 · ostanes possible
+70,288,sta,nes,X,haut x192 · ostanes possible
+70,288,nes,a,S,haut x215 · fin incertaine puis a. abrégé
+70,300,pati,li,X,haut x144 · patilia possible
+70,300,li,a,X,haut x161 · patilia possible
+70,300,a,a,S,haut x175 · point puis a. abrégé
+70,300,a,orbiculares,S,haut x204 · a. abrégé
+70,313,uel,rapum,S,haut · rapum développé
+70,326,adari,am,X,haut · nom possible sur deux segments
+70,388,siue,caramui,S,milieu à droite · nom incertain
+70,710,dicitur,conios,S,bas · branche gauche · dicitur développé
+70,710,conios,a,S,bas · tige centrale · a. abrégé
+72,722,siue,assarfal,S,bas · nom incertain
+75,728,consoli,da,I,bas à droite · consolida
+75,744,multi,mi,S,bas à droite · point puis début de nom
+76,245,alcosu,lbar,X,haut gauche · transcription arabe possible en un mot
+76,260,diabora,uel,S,haut gauche · uel développé
+78,57,cri,san,I,haut · branche gauche · crisantus
+78,58,san,tus,I,haut · branche droite · crisantus
+80,631,cuscuta,est,S,bas à droite · radicelle · est développé
+86,521,q,quidam,S,centre · premier q abrégé · quidam développé
+86,537,pig,nola,I,centre · pignola · graphie finale incertaine
+86,553,anseri,nus,I,centre · anserinus
+88,701,gariofi,lata,I,bas gauche · gariofilata
+88,716,auan,tia,I,bas gauche · auantia
+88,732,sana,m,X,bas gauche · tige · sana munda ou sanamunda
+88,731,m,unda,I,bas gauche · feuille · munda
+88,727,her,ba,I,bas gauche · branche à droite · herba abrégé
+88,747,a,gario,S,bas gauche · tige et feuille · a. abrégé
+88,742,gario,fillatum,I,bas gauche · branche à droite · gariofillatum
+88,761,gario,fila,I,bas gauche · tige et feuille · gariofilatum
+88,758,fila,tum,I,bas gauche · branche à droite · tum développé
+89,577,dicitur,aspalaton,S,bas gauche · dicitur développé
+89,592,alii,mirica,S,bas gauche
+93,723,harmel,dicitur,S,droite · dicitur développé
+93,738,minatur,moli,S,droite · fin de nominatur développé
+93,753,rut,am,I,droite · tige centrale · rutam
+93,752,sil,ue,I,droite · feuille · siluestrem finit ligne suivante
+93,768,a,granum,S,droite · a. abrégé · granum développé
+95,415,herba,imperatoris,S,haut · imperatoris abrégé
+95,431,multi,renam,S,haut · multi et finale de renam développés · nom peu lisible
+98,80,aaron,dicunt,S,haut gauche · dicunt développé
+98,94,aronis,uel,S,haut gauche · finale incertaine
+98,108,pes,uituli,S,haut gauche
+98,122,que,folia,S,haut gauche · que développé
+98,135,est,dragontee,S,haut gauche · est développé
+114,841,canis,uel,S,bas gauche
+114,855,cimin,on,X,bas gauche · nom peu lisible
+114,871,a,acolumbos,S,bas gauche · a. abrégé
+114,886,alipis,gis,X,bas gauche · nom égyptien incertain
+114,900,a,fabulum,S,bas gauche · a. abrégé et finale incertaine
+114,917,macedones,ita,X,bas gauche · racine gauche · lecture incertaine
+114,917,ita,li,I,bas gauche · racine centrale · itali
+114,917,li,lingua,S,bas gauche · racine droite · fin de itali
+118,351,q,a,X,haut gauche · deux abréviations · marge rognée
+118,366,nomine,apelatur,S,haut gauche · deux abréviations développées
+118,381,dicunt,flos,S,haut gauche · début rogné · dicunt développé
+119,293,malabatrus,dicitur,S,haut gauche · finales développées
+119,307,na,udi,I,haut gauche · naudi ou nardi avant indica
+125,793,dicitur,mecon,S,bas droite · dicitur développé
+125,808,galaticum,a,S,bas droite · finale de galaticum incertaine · a. abrégé
+125,824,agreste,quidam,S,bas droite
+127,581,mercurialis,constantinus,S,centre droite · constantinus développé
+127,597,dicitur,uero,S,centre droite · deux abréviations développées
+127,613,pec,notides,X,centre droite · nom incertain
+127,629,argine,a,S,centre droite · a. abrégé · nom incertain
+127,645,asil,lior,X,centre droite · nom incertain
+127,661,aru,mo,X,centre droite · nom incertain
+127,677,ar,girum,X,centre droite · nom incertain
+127,692,marcore,la,I,centre droite · marcorela
+132,156,a,met,X,haut droite · première tige · nom incertain
+132,153,met,nar,X,haut droite · seconde tige · nom incertain
+132,171,mutria,dicit,S,haut droite · nom peu lisible
+137,683,nomine,nectris,S,bas droite · nomine développé · nom incertain
+137,699,la,trometa,I,bas droite · latrometa
+137,717,papa,uer,I,bas droite · papauer
+137,735,et,granus,S,bas droite · et tironien · finale incertaine
+138,784,mel,lantiu,I,bas droite · mellantiu avec finale abrégée
+138,799,nigrum,uocant,S,bas droite · deux abréviations développées
+144,425,alio,nomine,S,gauche · nomine développé
+144,439,cornab,ulgia,X,gauche · nom incertain
+144,454,or,uleos,X,gauche · nom incertain
+144,470,uo,cant,I,gauche · uocant
+146,295,ab,aliis,S,centre haut
+146,311,domesti,cum,I,centre haut · domesticum
+148,182,nomine,dicitur,S,haut · deux abréviations développées
+148,197,alii,gechach,S,haut · nom incertain
+151,199,et,cloffi,S,haut droite · fleur
+151,218,et,pentacamum,S,haut droite · fleur · nom incertain
+153,588,no,mine,I,gauche · nomine
+153,604,spersi,et,S,gauche · mot incertain · point avant la tige
+154,383,lan,tision,X,haut gauche · début pro ligne précédente · nom incertain
+154,400,leo,num,I,haut gauche · leonum abrégé
+160,511,quod,dicitur,S,x453 · deux abréviations développées
+160,526,scilicet,masculus,S,x453 · scilicet développé
+160,542,uocant,a,X,x429 · pointe de feuille à la limite du blanc · uocant développé
+160,542,a,prospinacia,S,x465 · a. abrégé · point isolé après la tige
+160,541,a,lin,S,x576 · a. abrégé · début de lingua
+160,559,cino,s,X,x437 · nom sur trois segments
+160,558,s,siame,X,x461 · nom sur trois segments · finale abrégée
+160,574,aspala,tum,I,x446 · aspalatum
+160,572,a,caletron,S,x580 · a. et finale abrégés
+160,591,alii,mirotopetalo,S,x453 · fin de nom abrégée
+160,590,mirotopetalo,alii,S,x544 · pointe de feuille · fin de nom abrégée
+160,610,a,megalion,S,x332 · a. abrégé
+160,609,egiptii,iterum,S,x465 · point isolé entre tige et feuille · iterum développé
+160,608,om,o,X,x543 · omoeos possible
+160,608,o,eos,X,x561 · omoeos possible
+160,626,go,nig,X,x344 · nom incertain
+160,626,nig,herenes,S,x371 · point · noms incertains
+160,626,puia,zingir,X,x465 · nom incertain
+160,625,roma,ni,I,x548 · romani
+160,646,seona,ria,I,x364 · seonaria · graphie incertaine
+160,645,se,ru,X,x424 · serutin possible
+160,645,ru,tin,X,x454 · serutin possible
+160,643,scorpu,ce,X,x543 · scorpu ou scorpii · ce ou et abrégé
+160,663,giola,et,S,x345 · fin de corngiola · et tironien
+160,662,hec,uo,S,x402 · début de uocatur
+160,662,uo,ca,I,x431 · uocatur abrégé
+160,661,ca,tur,I,x453 · uocatur abrégé
+160,659,sangui,na,I,x504 · sanguinaria abrégé
+160,659,na,ria,I,x550 · sanguinaria
+161,368,querc,crescit,S,haut · querc abrégé · crescit peut-être écrit cresit
+164,858,a,uincha,S,bas · a. abrégé · finale de uincha incertaine
+166,763,di,greco,S,bas gauche · di abrégé
+166,778,communi,nomine,S,bas gauche · deux abréviations développées
+166,794,uoca,tur,I,bas gauche · uocatur
+176,816,elifa,gus,I,bas gauche · elifagus
+176,831,alii,adifacos,S,bas gauche · nom incertain
+179,850,orchis,idem,S,bas droite
+179,865,satyrion,quod,S,bas droite · deux abréviations développées
+179,882,ginos,a,S,bas droite · nom incertain · a. abrégé
+179,911,a,ureme,S,bas droite · a. abrégé · nom incertain
+179,926,dicitur,uero,S,bas droite · deux abréviations développées
+195,761,spatul,la,I,bas gauche · spatulla
+195,778,quam,alii,S,bas gauche · quam développé
+195,796,q,dicunt,S,bas gauche · q abrégé · dicunt développé
+195,813,a,aclorion,S,bas gauche · a. abrégé · nom incertain
+195,830,romani,uocant,S,bas gauche · uocant développé
+196,378,ispe,nach,I,haut gauche · ispenach
+225,530,usnen,sap,S,gauche · point · usnen incertain · sap abrégé ou sam
+225,545,est,alchali,S,gauche · est développé · nom assombri

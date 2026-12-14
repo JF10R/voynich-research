@@ -1,0 +1,311 @@
+{
+  "eva": {
+    "control": {
+      "A": {
+        "auc": 0.9786626163402492,
+        "false_positive": 0.06566738044254104,
+        "nI": 15730,
+        "nS": 2802,
+        "sensitivity": 0.9443102352193261
+      },
+      "B": {
+        "auc": 0.9867662611565762,
+        "false_positive": 0.043401240035429584,
+        "nI": 6082,
+        "nS": 1129,
+        "sensitivity": 0.9468924695823743
+      },
+      "all": {
+        "auc": 0.9810657810201968,
+        "false_positive": 0.05943611887223774,
+        "nI": 21865,
+        "nS": 3937,
+        "sensitivity": 0.9450720329293392
+      },
+      "long": {
+        "auc": 0.9821043495164534,
+        "false_positive": 0.04997223764575236,
+        "nI": 10974,
+        "nS": 3602,
+        "sensitivity": 0.9461454346637507
+      },
+      "pass": true,
+      "unknown": {
+        "auc": 0.9717014033661714,
+        "false_positive": 0.0543164523747048,
+        "nI": 7423,
+        "nS": 3811,
+        "sensitivity": 0.9059679374915802
+      }
+    },
+    "excluded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "H1",
+      "H2",
+      "O1",
+      "Q1",
+      "Q2"
+    ],
+    "training": {
+      "pairs_inside": 42613,
+      "pairs_space": 8076,
+      "types": 2533,
+      "words": 9822
+    },
+    "used": [
+      "I1",
+      "J1",
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "N1",
+      "O2",
+      "S1",
+      "S2",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+    ]
+  },
+  "group": {
+    "bound": {
+      "pass_bound": true,
+      "q": 0.9212717235822407,
+      "results": [
+        {
+          "common_uniform": false,
+          "exclude_all": 10000,
+          "exclude_half": 10000,
+          "fraction": 0.0,
+          "mean": 0.2958279852735676,
+          "missed": 0,
+          "trials": 10000
+        },
+        {
+          "common_uniform": false,
+          "exclude_all": 10000,
+          "exclude_half": 1262,
+          "fraction": 0.25,
+          "mean": 0.5461084848193118,
+          "missed": 0,
+          "trials": 10000
+        },
+        {
+          "common_uniform": false,
+          "exclude_all": 10000,
+          "exclude_half": 0,
+          "fraction": 0.5,
+          "mean": 0.7960853386561968,
+          "missed": 0,
+          "trials": 10000
+        },
+        {
+          "common_uniform": false,
+          "exclude_all": 0,
+          "exclude_half": 0,
+          "fraction": 1.0,
+          "mean": 1.0,
+          "missed": 0,
+          "trials": 10000
+        },
+        {
+          "common_uniform": true,
+          "exclude_all": 10000,
+          "exclude_half": 10000,
+          "fraction": 0.0,
+          "mean": 0.2958279852735676,
+          "missed": 0,
+          "trials": 10000
+        },
+        {
+          "common_uniform": true,
+          "exclude_all": 10000,
+          "exclude_half": 2502,
+          "fraction": 0.25,
+          "mean": 0.5469028982548818,
+          "missed": 0,
+          "trials": 10000
+        },
+        {
+          "common_uniform": true,
+          "exclude_all": 9854,
+          "exclude_half": 4,
+          "fraction": 0.5,
+          "mean": 0.7958680201843138,
+          "missed": 4,
+          "trials": 10000
+        },
+        {
+          "common_uniform": true,
+          "exclude_all": 0,
+          "exclude_half": 0,
+          "fraction": 1.0,
+          "mean": 1.0,
+          "missed": 0,
+          "trials": 10000
+        }
+      ],
+      "rows": 253,
+      "sheets": 31
+    },
+    "control": {
+      "A": {
+        "auc": 0.9742356800264684,
+        "false_positive": 0.061027837259100645,
+        "nI": 12668,
+        "nS": 2802,
+        "sensitivity": 0.9305336280391537
+      },
+      "B": {
+        "auc": 0.9846964067337616,
+        "false_positive": 0.046058458813108945,
+        "nI": 5296,
+        "nS": 1129,
+        "sensitivity": 0.9397658610271903
+      },
+      "all": {
+        "auc": 0.9775107061460999,
+        "false_positive": 0.05689611379222759,
+        "nI": 18005,
+        "nS": 3937,
+        "sensitivity": 0.9332963065815051
+      },
+      "long": {
+        "auc": 0.9784328415610569,
+        "false_positive": 0.04913936701832315,
+        "nI": 5876,
+        "nS": 3602,
+        "sensitivity": 0.9295439074200136
+      },
+      "pass": true,
+      "unknown": {
+        "auc": 0.9656526709626482,
+        "false_positive": 0.05116767252689583,
+        "nI": 6054,
+        "nS": 3811,
+        "sensitivity": 0.8827221671622068
+      }
+    },
+    "excluded": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "H1",
+      "H2",
+      "O1",
+      "Q1",
+      "Q2"
+    ],
+    "power": {
+      "pass_power": true,
+      "sheets": 29,
+      "sign_draws": 4999,
+      "simulations": {
+        "0.0": {
+          "attempted": 0,
+          "implanted": 0,
+          "mean": 5.7097944077243436e-05,
+          "significant": 8,
+          "trials": 1000
+        },
+        "0.1": {
+          "attempted": 18928,
+          "implanted": 18928,
+          "mean": 0.07880447739484298,
+          "significant": 840,
+          "trials": 1000
+        },
+        "0.25": {
+          "attempted": 47215,
+          "implanted": 47215,
+          "mean": 0.1972893021320322,
+          "significant": 1000,
+          "trials": 1000
+        }
+      },
+      "sites": 189
+    },
+    "training": {
+      "pairs_inside": 37657,
+      "pairs_space": 8076,
+      "types": 2533,
+      "words": 9822
+    },
+    "used": [
+      "I1",
+      "J1",
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "N1",
+      "O2",
+      "S1",
+      "S2",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+    ]
+  }
+}

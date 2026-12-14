@@ -1,0 +1,245 @@
+{
+  "edge_pass": false,
+  "londres": {
+    "bootstrap": {
+      "draws": 9999,
+      "higher": 0.8175579875661708,
+      "lower": 0.5298832256169212,
+      "valid": 9999,
+      "views": 36
+    },
+    "by_scope": {
+      "a": {
+        "all": {
+          "auc": 0.6457386363636364,
+          "false_positive": 0.35833333333333334,
+          "nI": 44,
+          "nS": 120,
+          "sensitivity": 0.6590909090909091
+        },
+        "no_whole_in_training": {
+          "auc": 0.6783088235294117,
+          "false_positive": 0.35833333333333334,
+          "nI": 34,
+          "nS": 120,
+          "sensitivity": 0.7647058823529411
+        },
+        "views": 52,
+        "votes": {
+          "I": 44,
+          "S": 120,
+          "X": 52
+        }
+      },
+      "b": {
+        "all": {
+          "auc": 0.6708579881656804,
+          "false_positive": 0.39316239316239315,
+          "nI": 52,
+          "nS": 117,
+          "sensitivity": 0.6538461538461539
+        },
+        "no_whole_in_training": {
+          "auc": 0.7035647279549718,
+          "false_positive": 0.39316239316239315,
+          "nI": 41,
+          "nS": 117,
+          "sensitivity": 0.7560975609756098
+        },
+        "views": 51,
+        "votes": {
+          "I": 52,
+          "S": 117,
+          "X": 47
+        }
+      },
+      "complete": {
+        "all": {
+          "auc": 0.6760797342192691,
+          "false_positive": 0.37209302325581395,
+          "nI": 14,
+          "nS": 43,
+          "sensitivity": 0.5
+        },
+        "no_whole_in_training": {
+          "auc": 0.811046511627907,
+          "false_positive": 0.37209302325581395,
+          "nI": 8,
+          "nS": 43,
+          "sensitivity": 0.875
+        },
+        "views": 36,
+        "votes": {
+          "I": 14,
+          "S": 43
+        }
+      },
+      "edges": {
+        "all": {
+          "auc": 0.6131239935587762,
+          "false_positive": 0.42028985507246375,
+          "nI": 18,
+          "nS": 69,
+          "sensitivity": 0.5
+        },
+        "no_whole_in_training": {
+          "auc": 0.6956521739130435,
+          "false_positive": 0.42028985507246375,
+          "nI": 11,
+          "nS": 69,
+          "sensitivity": 0.7272727272727273
+        },
+        "views": 44,
+        "votes": {
+          "I": 18,
+          "S": 69
+        }
+      }
+    },
+    "edge_pass": false,
+    "matching": {
+      "X": 27,
+      "ambiguous": 162,
+      "class_only": 19,
+      "complete": 57,
+      "edges": 30,
+      "unpaired": 4
+    },
+    "paired": 133,
+    "partner_pass": false,
+    "partners": {
+      "actual": 0.5849843200713887,
+      "draws": 9999,
+      "expected": 0.5735483278650849,
+      "gain": 0.011435992206303805,
+      "n": 14,
+      "p": 0.3331,
+      "strata": 1
+    }
+  },
+  "oxford": {
+    "bootstrap": {
+      "draws": 9999,
+      "higher": 0.8886170491876487,
+      "lower": 0.7868887808955,
+      "valid": 9999,
+      "views": 99
+    },
+    "by_scope": {
+      "a": {
+        "all": {
+          "auc": 0.8150997150997151,
+          "false_positive": 0.22719141323792486,
+          "nI": 135,
+          "nS": 559,
+          "sensitivity": 0.6592592592592592
+        },
+        "no_whole_in_training": {
+          "auc": 0.8039446659417663,
+          "false_positive": 0.22759856630824374,
+          "nI": 89,
+          "nS": 558,
+          "sensitivity": 0.651685393258427
+        },
+        "views": 109,
+        "votes": {
+          "I": 135,
+          "S": 559,
+          "X": 139
+        }
+      },
+      "b": {
+        "all": {
+          "auc": 0.8267574518027582,
+          "false_positive": 0.2102728731942215,
+          "nI": 186,
+          "nS": 623,
+          "sensitivity": 0.7096774193548387
+        },
+        "no_whole_in_training": {
+          "auc": 0.8194956685822112,
+          "false_positive": 0.2102728731942215,
+          "nI": 131,
+          "nS": 623,
+          "sensitivity": 0.7022900763358778
+        },
+        "views": 108,
+        "votes": {
+          "I": 186,
+          "S": 623,
+          "X": 46
+        }
+      },
+      "complete": {
+        "all": {
+          "auc": 0.8393597898230089,
+          "false_positive": 0.24336283185840707,
+          "nI": 64,
+          "nS": 226,
+          "sensitivity": 0.75
+        },
+        "no_whole_in_training": {
+          "auc": 0.8267296862429606,
+          "false_positive": 0.24336283185840707,
+          "nI": 44,
+          "nS": 226,
+          "sensitivity": 0.7272727272727273
+        },
+        "views": 99,
+        "votes": {
+          "I": 64,
+          "S": 226
+        }
+      },
+      "edges": {
+        "all": {
+          "auc": 0.8389191453707582,
+          "false_positive": 0.2287390029325513,
+          "nI": 77,
+          "nS": 341,
+          "sensitivity": 0.7012987012987013
+        },
+        "no_whole_in_training": {
+          "auc": 0.8321864594894561,
+          "false_positive": 0.22941176470588234,
+          "nI": 53,
+          "nS": 340,
+          "sensitivity": 0.6981132075471698
+        },
+        "views": 105,
+        "votes": {
+          "I": 77,
+          "S": 341
+        }
+      }
+    },
+    "edge_pass": true,
+    "matching": {
+      "X": 74,
+      "ambiguous": 551,
+      "class_only": 60,
+      "complete": 290,
+      "disagree": 4,
+      "edges": 128,
+      "unpaired": 25
+    },
+    "paired": 556,
+    "partner_pass": true,
+    "partners": {
+      "actual": 0.6894623071294783,
+      "draws": 9999,
+      "expected": 0.5723939928015599,
+      "gain": 0.11706831432791842,
+      "n": 64,
+      "p": 0.0001,
+      "strata": 1
+    }
+  },
+  "partner_pass": false,
+  "training": {
+    "pairs_inside": 67692,
+    "pairs_space": 13890,
+    "types": 3892,
+    "words": 13967
+  }
+}

@@ -1,0 +1,856 @@
+scan,y,left,right,kind,note
+4,271,mariti,mis,I,
+4,311,et,potui,S,signe et
+4,347,potu,i,I,
+4,390,trita,et,S,"signe et, racine étroite"
+5,223,herbas,ciron,S,"fin de herbas contre la feuille, nom écrit sans h"
+5,242,no,men,I,
+5,262,solidis,et,S,signe et
+5,282,cen,tauriae,I,terminaison incertaine
+5,302,oculorum,ex,S,"abréviation de -rum, ex suivi de tenuat"
+5,320,mire,proficit,S,pro abrégé
+5,361,uino,sextarii,S,
+5,380,etiam,melle,S,"etiam abrégé, développement probable"
+6,247,et,lituminis,S,"signe et, lecture à droite incertaine"
+6,287,trite,morsui,S,terminaison à gauche incertaine
+6,324,folia,cinges,S,
+6,342,fe,bris,I,
+6,362,magna,decocta,S,
+6,381,et,axungia,S,signe et
+8,175,et,mundis,S,signe et
+8,214,mi,re,I,
+8,252,et,potui,S,signe et
+9,325,humi,dis,I,première tige
+9,325,dis,et,S,"seconde interruption, signe et"
+9,367,ibiscum,pisata,S,-um abrégé
+9,387,posita,tertia,S,tertia abrégé
+9,388,tertia,die,X,"la feuille effleure seulement la ligne, tertia abrégé"
+9,407,plures,auctores,S,
+9,450,feno,greco,S,
+9,470,omnis,discutiet,S,"omnis abrégé, terminaison de droite incertaine"
+9,492,herba,ibiscum,S,-um abrégé
+9,512,fouebis,et,S,signe et
+9,553,in,testinorum,I,-rum abrégé
+10,441,ex,uino,S,plante très pâlie
+10,462,restringet,statim,S,tige pâlie
+10,484,herbe,yppiri,S,tige pâlie
+10,505,bib,at,I,tige pâlie
+11,231,locis,cultis,S,
+11,270,radi,cibus,I,-bus abrégé
+11,291,decoctam,ad,S,-am abrégé
+11,311,sanguinem,abstinet,S,
+11,351,et,imposite,S,signe et
+11,372,in,catemas,X,lecture et autonomie du mot de droite incertaines
+12,199,cultis,et,S,signe et
+12,235,tres,tursos,S,
+12,258,aqua,dequoque,S,"-que abrégé, orthographe à droite incertaine"
+12,275,que,ante,S,
+13,326,herba,bulbu,S,
+13,326,bulbu,scilletici,S,terminaison à droite incertaine
+13,342,intrinsecus,fuerit,S,
+13,343,et,in,S,"signe et, in aqua soudé graphiquement"
+13,343,aqua,coquitur,S,-tur abrégé
+13,361,ex,imito,I,lecture probable eximito
+13,361,et,ex,S,"signe et, ex eo soudé graphiquement"
+13,361,eo,tres,S,
+13,381,mel,le,I,dans ex melle sans blanc après ex
+13,381,et,aceto,S,signe et
+13,381,et,euacuatur,X,"pointe de feuille au ras de la ligne, -tur abrégé"
+13,441,quod,est,S,quod abrégé
+13,462,ferue,factum,S,"-um abrégé, lecture à gauche incertaine"
+13,483,dolent,punguendo,S,lecture à droite incertaine
+13,544,im,posito,I,
+14,198,aut,in,S,
+14,258,pisata,cum,S,cum abrégé
+14,280,equis,ponderibus,S,equis et -bus abrégés
+14,342,tunsa,bene,S,
+14,379,cerotum,et,S,"-um abrégé, signe et"
+14,396,eam,omni,S,-am abrégé
+15,134,et,circa,S,signe et
+15,134,cam,bias,I,"nasale abrégée, lecture du mot incertaine"
+15,134,bias,in,S,début de in saxis
+15,190,herbam,gallactis,S,"-am abrégé, nom incertain"
+15,209,cum,axungia,S,cum abrégé
+15,226,et,imponis,S,signe et
+15,246,sanabitur,idem,S,idem abrégé
+15,286,herba,sanguinaria,S,
+15,305,mittas,continuo,S,
+15,322,celeritate,emittit,S,
+16,285,herbe,marrubii,S,
+16,305,grauiter,tussiunt,S,
+17,451,radix,uncias,S,
+17,474,ii,adipes,S,chiffre romain
+17,472,adipes,bulbi,S,
+17,469,bulbi,uncias,S,uncias abrégé
+17,490,imponis,miraberis,S,in initial abrégé
+17,533,equisque,ponderibus,S,équivalent de aequisque et -bus abrégés
+17,554,extra,hit,I,
+17,554,aut,si,S,
+17,550,cor,pore,I,
+17,575,calcata,sint,S,
+17,572,sint,ossa,S,
+17,595,effi,cax,I,
+18,92,locis,humidis,S,
+18,127,impo,sita,I,
+18,165,o,leo,X,"in oleo, le feuillage frôle le bas du mot"
+18,164,oleo,et,S,signe et
+18,183,capilli,nigri,S,
+18,474,immolum,album,S,"deux finales -um abrégées, nom incertain"
+18,495,dolorem,matricis,S,-em abrégé
+19,248,et,mundis,S,signe et
+19,269,cursu,id,S,signe ÷ lu id est
+19,292,se,claudunt,S,
+19,309,apiunt,facit,S,"finale gauche abrégée, lecture incertaine"
+19,329,eliotro,pie,I,
+20,164,mamo,ris,I,graphie du mot incertaine
+20,198,cum,adipe,S,cum abrégé
+20,218,summe,facit,S,
+20,237,herbe,grias,S,nom de plante incertain
+21,489,astu,largie,I,comparaison avec la ligne de 557
+21,514,potui,data,S,
+21,557,herbe,astulargie,S,
+21,577,potui,datum,S,"-um abrégé, lecture à droite incertaine"
+22,215,papaueris,siluatici,S,décalage vertical entre les deux parties
+22,231,fructu,tunsum,S,-um abrégé
+22,271,siluaticum,tritum,S,deux finales -um abrégées
+22,310,herba,papauer,S,
+22,331,in,ducis,I,
+23,322,herbam,mantes,S,"-am abrégé, nom incertain"
+23,340,data,in,S,in uino soudé graphiquement
+23,345,uino,cyatis,S,"cyatis abrégé, lecture incertaine"
+23,385,supra,tussim,S,
+23,407,herbe,mantes,S,premier jambage du nom isolé
+23,427,uino,cyatos,S,cyatos abrégé
+25,520,aquosis,et,S,signe et
+26,281,polion,sucum,S,-um abrégé
+26,298,pungues,eos,S,lecture à gauche incertaine
+26,319,patiuntur,ante,S,
+26,359,mundo,circa,S,
+27,217,uictoriole,foliorum,S,-rum abrégé
+27,231,ieiuno,bibere,S,bibere abrégé
+27,469,confirmam,in,S,"con et -am abrégés, in abrégé"
+27,490,uin,o,I,"in uino, in abrégé, pointe de feuille"
+27,490,o,mox,S,même ligne après le o isolé
+27,531,herbe,confirme,S,
+27,552,tepefactam,decoque,S,-am abrégé
+27,574,sana,bitur,I,-tur abrégé
+27,594,radicem,decoque,S,-em abrégé
+28,335,et,loca,S,signe et
+28,335,loca,aspera,S,
+28,356,tamquam,stella,S,deux nasales abrégées
+28,375,dicet,fantasma,S,
+28,395,maxi,me,I,
+28,395,me,autem,S,autem abrégé
+28,438,man,du,I,
+28,438,du,care,I,
+28,458,et,ipsam,S,"signe et, -am abrégé"
+28,477,reme,di,I,
+28,479,di,abi,I,
+28,479,abi,tur,I,-tur abrégé
+28,519,supra,diximus,S,-us abrégé
+29,114,herbam,crasped,S,"-am abrégé, fin du nom incertaine"
+29,132,am,potionem,S,"finale de redactam isolée, nasales abrégées, possible mot effacé"
+29,149,tit,te,X,"lettre sous la branche, contexte peu sûr"
+29,166,soluit,uirgultas,S,
+29,185,suspensas,sistit,S,
+29,584,insula,creta,S,in et insula soudés graphiquement
+32,213,siccata,et,S,signe et
+32,232,et,ipsa,S,signe et
+33,238,sic,cata,I,
+33,260,potui,data,S,
+33,279,legas,eam,S,-am abrégé
+34,165,nomen,auctoris,S,nomen abrégé
+34,184,siculis,montibus,S,-bus abrégé
+34,200,inseru,it,I,
+34,218,ua,cula,I,dernier mot de la séquence précédée de metrema
+34,238,que,noctu,S,
+34,255,simile,plurimum,S,-um abrégé
+34,294,iacenti,in,S,in collo soudé graphiquement
+34,315,eam,secum,S,-am et -um abrégés
+34,352,peonie,radicis,S,
+34,374,patitur,circa,S,
+34,393,aure,habuerit,S,"in aure soudé, lecture de aure incertaine"
+35,409,colu,mbis,I,
+35,428,unde,hoc,S,
+35,428,hoc,nomen,S,
+35,472,puluis,si,X,les racines atteignent à peine cette ligne
+37,397,nimfee,cum,S,cum abrégé
+37,396,cum,semi,S,cum abrégé
+37,395,semi,ne,I,
+37,433,desen,terico,I,graphie de dysenterico
+37,455,austero,data,S,
+38,142,cum,sua,S,cum abrégé
+38,139,sua,radice,S,
+38,157,secum,portauerit,S,-um abrégé
+38,177,ei,num,S,
+38,174,num,quam,I,-am abrégé
+38,171,dol,ebunt,I,
+38,213,tun,sa,I,
+38,212,sa,et,S,signe et
+38,211,et,sucus,S,signe et
+38,208,expres,sus,I,pre abrégé
+38,207,sus,et,S,signe et
+38,228,interaneorum,dolorem,S,-rum et -em abrégés
+38,224,dolorem,mire,S,-em abrégé
+38,224,mire,sanat,S,
+38,242,madio,et,S,"lecture à gauche incertaine, signe et"
+39,201,nascitur,ubique,S,deux mots abrégés
+39,201,cam,pis,I,-am abrégé
+39,233,ysatis,folium,S,-um abrégé
+39,253,mirifice,tollit,S,
+39,253,tollit,et,S,signe et
+39,273,est,ad,S,
+40,226,cum,oleo,S,cum abrégé
+40,244,item,herba,S,
+40,262,cum,uino,S,cum abrégé
+40,283,item,herba,S,
+40,302,ho,minis,I,
+40,340,et,subacta,S,signe et
+41,221,soblo,sis,I,graphie du qualificatif incertaine
+41,238,mercuri,us,I,
+42,171,non,timebis,S,
+42,187,persone,uidentur,S,per et -tur abrégés
+42,220,grana,purgabis,S,
+42,235,et,albugine,S,"signe et, lecture à gauche incertaine"
+42,393,sepibus,et,S,"-bus et et abrégés, pied de la plante supérieure"
+42,391,lo,cis,X,extrémité de la feuille et trait marginal
+42,449,herbe,celidonie,S,
+42,468,cum,uino,S,cum abrégé
+42,490,trita,inung,S,fragment suivi de ues
+42,489,inung,ues,I,trait au-dessus de la feuille
+42,511,expu,sum,X,abréviation ou coupure difficile à départager
+42,532,oculos,inungu,S,in initial abrégé
+42,531,inungu,ent,I,in initial abrégé
+42,552,celidonie,sucus,S,-us abrégé
+42,550,sucus,uel,S,-us abrégé
+42,549,uel,flos,S,
+42,592,con,tere,I,
+42,602,co,ntrita,I,lecture du groupe central incertaine
+43,251,mire,curat,S,
+43,292,strignos,simili,S,
+43,329,mire,dolores,S,
+43,351,strigni,commasticata,S,
+43,392,ob,turet,I,
+43,596,tectis,et,S,"in tectis soudé, signe et"
+43,616,et,acta,S,signe et
+45,109,filicis,radicem,X,"pointe tangente à la ligne, -em abrégé"
+45,125,cum,uino,S,
+45,126,uino,potui,S,
+45,145,herbam,filicem,S,-am et -em abrégés
+45,162,cum,a,S,cum abrégé
+45,164,a,xungia,I,une branche s’intercale au ras du mot
+45,180,facia,sum,X,lecture et segmentation incertaines
+45,215,herba,suffumigabis,S,finale abrégée
+45,234,langui,dum,I,-um abrégé
+45,253,conuale,scet,I,
+45,272,filicis,cum,S,cum abrégé
+45,292,po,tui,I,
+47,311,herbam,gladiolum,S,-am et -um abrégés
+47,331,teris,et,S,signe et
+47,355,et,potui,S,signe et
+47,374,pro,uocat,I,
+47,394,herba,gla,S,
+47,395,gla,diolum,I,-um abrégé
+47,416,more,datum,S,-um abrégé
+49,293,locis,saxosis,S,
+49,330,herba,pastinaca,S,
+49,352,mit,tis,I,
+49,374,purgabitur,facit,S,-tur abrégé
+50,148,ea,aqua,S,
+50,167,ipsam,tunsam,S,deux finales -am abrégées
+50,186,panno,et,S,signe et
+50,203,mirifice,nascitur,S,-tur abrégé
+50,495,tritum,cum,S,
+50,493,cum,passo,S,
+50,514,stomachum,purgat,S,-um abrégé
+50,555,mox,prouocat,S,
+50,575,herba,mercuriali,S,
+50,614,au,re,I,"dans in aure, in abrégé"
+51,491,ante,curiose,S,
+51,512,cum,aceto,S,cum abrégé
+51,536,capitis,deco,S,lecture du mot à gauche incertaine
+51,537,deco,cta,I,pointe de racine
+52,437,die,bus,I,-bus abrégé
+52,436,bus,uiii,S,"-bus abrégé, chiffre romain"
+52,434,uiii,pluribus,S,"-bus abrégé, chiffre romain"
+52,455,frigidario,descendat,S,
+52,496,de,ntem,I,"in initial abrégé et soudé à de, nasale finale abrégée"
+52,520,trita,cum,S,cum abrégé
+52,601,cum,aqua,S,cum abrégé
+53,350,cum,melle,S,cum abrégé
+54,271,ex,pressus,I,
+54,287,aurium,dolorem,S,-um et -em abrégés
+54,314,explanare,dicimus,S,
+54,391,herba,erusci,S,graphie du nom incertaine
+54,410,mali,granati,S,
+54,428,se,et,S,"in se soudé, signe et"
+54,450,refrigidauerit,fomentabis,S,
+54,468,miri,fice,I,
+54,505,septenas,decoques,S,
+54,528,ita,ut,S,
+54,547,folia,per,S,per abrégé
+54,581,sume,facit,X,"sans doute sum[m]e, lecture incertaine"
+54,592,aresfiante,membra,X,"membra abrégé, lecture incertaine"
+54,590,membra,et,X,lecture des petits groupes incertaine
+54,590,q,uere,X,lecture des petits groupes incertaine
+54,613,collecti,ones,I,la terminaison ones est nettement isolée
+54,610,apicula,sanat,S,lecture de la finale de gauche incertaine
+54,624,decocta,ad,X,petite écriture et extrémité de racine
+54,623,ex,uino,S,lecture à gauche incertaine
+55,422,hanc,herbam,S,-am abrégé
+55,442,uulneribus,ferri,S,-bus abrégé
+55,458,uocatur,heldon,S,nom propre incertain
+55,523,millefolii,sucum,S,-um abrégé
+55,543,sanat,item,S,
+56,169,frequentius,adorata,S,"-us abrégé, graphie de droite incertaine"
+56,205,manip,iii,S,"abréviation non résolue, chiffre romain"
+56,223,uetere,et,S,signe et
+56,240,accessi,onis,I,
+56,236,onis,patienti,S,
+56,278,coqu,at,I,
+56,275,at,in,S,in uino soudé graphiquement
+56,294,aut,butyrum,S,-um abrégé
+56,314,quantum,metum,X,abréviations et lecture à droite incertaines
+56,333,ieiunus,manducat,S,
+56,352,tertia,sit,S,tertia abrégé
+56,374,quartam,diem,S,quartam et -em abrégés
+56,418,horte,n,I,
+56,413,n,sis,I,
+56,455,cum,sulphure,S,cum abrégé
+56,496,coquitur,cum,S,-tur et cum abrégés
+56,517,ponis,et,S,signe et
+56,539,herba,ruta,S,
+56,558,lente,epiforas,X,la pointe de racine touche la ligne
+58,249,cum,uino,S,cum abrégé
+58,269,iniectus,uermes,S,in initial abrégé
+58,309,ad,hibe,I,
+59,356,decoctam,in,S,in aqua soudé graphiquement
+59,394,quam,precidas,S,-am et pre abrégés
+59,415,malebestia,cancri,S,lecture incertaine du premier mot
+59,437,eam,trifarie,S,eam abrégé
+59,455,re,uersus,I,
+59,475,op,ponis,I,
+59,496,ebu,lum,I,finale abrégée de lecture incertaine
+59,518,sem,el,I,
+59,538,eius,humor,S,"eius abrégé, lecture incertaine"
+60,91,sucum,habea,S,-um abrégé
+60,90,habea,nt,I,
+60,87,mu,lti,I,
+60,113,et,femi,S,signe et
+60,110,femi,na,I,
+60,108,na,masculus,S,lecture à droite incertaine
+60,129,atque,purpureum,S,-que et -um abrégés
+60,147,habent,cum,S,cum abrégé
+60,184,pulegium,tecum,S,deux finales -um abrégées
+60,203,effluio,toto,S,lecture à gauche incertaine
+60,256,umbilicum,infantis,S,-um abrégé
+60,296,potui,dabis,S,dabis abrégé
+60,313,herba,puleium,S,-um abrégé
+61,228,nepitam,in,S,"-am abrégé, in puluere soudé"
+61,245,aqua,calida,S,
+61,283,admi,sces,I,
+61,302,rosatum,et,S,"-um abrégé, signe et"
+61,325,equis,ponderibus,S,-bus abrégé
+61,344,cras,situdo,I,
+61,364,aut,combusturas,S,
+61,384,cica,trices,I,
+61,406,non,patitur,S,
+61,424,reuocat,herba,S,
+61,447,tana,cum,S,cum abrégé
+61,465,et,cum,S,signe et
+61,486,plage,uelut,S,"uelut abrégé, lecture incertaine"
+61,506,supra,scriptas,S,
+61,528,solum,ipsum,S,deux finales -um abrégées
+62,471,locis,cultis,S,
+62,492,canis,trita,S,
+62,514,sumta,prodesse,S,pro abrégé
+62,553,aqua,bibat,S,
+62,574,herbe,cinoglosse,S,
+63,368,locis,siccis,S,
+63,408,incen,des,I,"in initial soudé, voyelle de droite incertaine"
+63,428,peucedanum,cum,S,-um et cum abrégés
+63,449,medulla,aceto,S,
+63,469,me,deatur,I,
+63,487,glasiabis,et,S,"signe et, lecture à gauche incertaine"
+63,508,cucurbitas,supponis,S,-s abrégé
+63,508,supponis,in,S,-s abrégé
+63,508,in,uno,S,
+63,528,gela,siam,I,"-am abrégé, nom incertain"
+63,528,siam,conf,S,"-am abrégé, conf non résolu"
+63,548,drag,xu,S,"unité abrégée, chiffre romain XV"
+63,549,galbani,dragm,S,unité abrégée
+63,549,dragm,iii,X,"unité abrégée, racine au ras du chiffre"
+63,570,dra,u,X,"unité abrégée, chiffre romain V, racine au ras de la ligne"
+63,570,u,et,S,"chiffre romain V, signe et"
+63,590,spissitudinem,facias,S,-em abrégé
+63,601,percus,sus,I,"per abrégé, lecture probable"
+63,611,mirre,drag,S,unité abrégée
+63,622,liquidi,b,X,lecture minuscule non assurée
+63,634,ca,tapodia,I,lecture probable
+64,291,et,sablosis,S,signe et
+64,314,campana,apii,S,premier mot avec nasale abrégée
+64,314,apii,semen,X,"pointe de feuille au ras de la ligne, semen abrégé"
+64,333,mundi,trite,S,lecture à gauche incertaine
+64,352,efficaciter,prodesse,S,pro abrégé
+64,374,ieiunus,comedet,X,"feuille tangente à la ligne, abréviations"
+64,412,folia,cum,S,cum abrégé
+65,427,calida,data,S,
+65,451,die,perfectus,S,"per abrégé, lecture à droite incertaine"
+66,198,a,uiii,S,"abréviation non résolue, chiffre romain"
+66,218,potui,mire,S,
+66,233,cum,suco,S,cum abrégé
+66,251,uino,temperabis,S,abréviation de temperabis probable
+66,251,temperabis,mire,S,abréviation de temperabis probable
+66,266,nigra,dabis,S,dabis abrégé
+66,264,bacas,et,S,et abrégé
+66,263,tres,iii,S,chiffre romain
+66,287,uiiii,xi,S,chiffres romains
+66,286,xi,xii,S,chiffres romains
+66,282,xii,xiii,S,"chiffres romains, lecture du second incertaine"
+66,307,xx,in,S,"chiffre romain, in uino soudé"
+66,306,ui,no,I,in uino soudé
+66,305,bibi,tur,I,
+66,304,diur,nis,I,"avant diebus, lecture probable"
+66,324,max,imo,I,
+66,323,le,nosis,X,trait de liaison au-dessus de la feuille
+66,362,sucus,bibatur,S,-us et -tur abrégés
+66,384,deco,cta,I,
+66,383,cta,si,S,
+66,381,impo,nitur,I,-tur abrégé
+66,421,sucus,bene,S,-us abrégé
+66,419,infundatur,nares,S,-tur abrégé
+66,443,ole,ntes,I,
+66,443,ntes,emendat,S,tige fine
+66,463,mun,dissime,I,
+66,462,dissime,cum,S,cum abrégé
+66,461,stillat,us,I,
+66,461,us,medetur,S,
+66,501,mollissime,trita,S,
+66,500,rosa,cio,I,
+66,500,aduer,sus,I,
+66,522,dolorem,fronti,S,-em abrégé
+67,516,suci,cum,S,cum abrégé
+67,538,omnia,commixta,S,abréviations de omnia et com
+68,257,et,montuosis,S,signe et
+68,276,sucum,bibat,S,-um abrégé
+68,296,cum,esset,S,"cum et esset abrégés, développement de droite incertain"
+68,317,aqua,calida,S,in aqua abrégé
+68,337,triduum,bibat,S,"finale du mot à gauche abrégée, lecture incertaine"
+68,375,absinthium,in,S,-um et in abrégés
+68,394,inductum,panno,S,in et -um abrégés
+68,414,corpus,tenerum,S,-us et -um abrégés
+68,434,mel,le,I,
+68,456,absinth,ium,I,-um abrégé
+68,475,maru,bium,I,finale abrégée de lecture incertaine
+68,494,equis,ponderibus,S,-bus abrégé
+68,514,austero,et,S,signe et
+69,435,cyatos,iii,S,"cyatos abrégé, chiffre romain"
+69,456,mox,statuitur,S,lecture du verbe incertaine
+69,495,de,aqua,S,aqua abrégé
+69,534,coquitur,et,S,"-tur abrégé, signe et"
+69,559,sedat,podagrem,S,"lecture à droite incertaine, -em abrégé"
+77,560,secus,flumina,S,
+77,580,cristis,asperis,S,deux lectures incertaines
+77,601,trita,cum,S,cum abrégé
+77,624,mirifice,morsus,S,-us abrégé
+78,177,et,ortis,S,signe et
+78,234,et,siccam,S,"signe et, -am abrégé"
+78,290,enim,nimis,S,lecture de enim incertaine
+78,309,carnossos,humores,S,graphie du premier mot incertaine
+79,228,et,circa,S,signe et
+79,247,con,fectus,I,début en capitales puis minuscule dans la même phrase
+79,269,pedeleonis,fructices,S,lecture à droite incertaine
+79,291,co,quentur,I,
+80,281,po,nes,I,
+80,302,sed,non,S,
+80,320,sanum,exedat,S,-um abrégé
+80,338,uolueris,tunde,S,
+80,361,inpone,et,S,signe et
+80,437,cum,fimo,S,cum abrégé
+80,459,strumis,furunculis,S,
+80,479,intra,paucas,S,
+80,500,omni,tempore,S,
+81,315,locis,sablosis,S,
+81,334,artemesiam,si,S,-am abrégé
+81,355,sentiet,itineris,S,lecture à gauche incertaine
+81,375,posita,prohibet,S,pro abrégé
+81,397,auertit,oculos,S,lecture de la finale de gauche incertaine
+81,417,arte,mesia,I,
+81,438,dolorem,tollit,S,-em abrégé
+82,334,sablosis,et,S,signe et
+82,414,con,tundes,I,
+82,435,dupla,sit,S,
+82,432,sit,quam,S,-am abrégé
+82,455,que,arundulam,S,-que et -am abrégés
+82,476,folio,coliculi,S,lecture à droite incertaine
+82,496,cinus,calidum,S,"-um abrégé, lecture à gauche incertaine"
+82,518,pan,niculum,I,"sur le mot panniculum après sup, -um abrégé"
+82,558,axungia,et,S,signe et
+82,580,et,impones,S,"signe et, in abrégé"
+82,602,facit,collectionem,S,-em abrégé
+83,101,canes,uero,S,uero abrégé probable
+83,103,uero,eum,S,uero et eum abrégés
+84,620,solidi,s,I,première racine
+84,621,s,et,S,"seconde racine, signe et"
+85,524,montibus,hec,S,-bus abrégé
+85,546,molli,gustu,S,
+85,590,gentia,ne,I,première nasale abrégée
+85,610,puluerem,redactam,S,deux finales abrégées
+85,632,tribus,po,X,"-bus abrégé, pointe de racine pâle"
+85,631,po,tui,X,"trait vertical très fin, interruption incertaine"
+89,296,locis,montuosis,S,
+89,315,uel,lapidosis,S,uel abrégé
+89,561,suffu,migabis,I,
+89,606,et,draconte,S,"signe et, finale droite incertaine"
+90,190,dicitur,inuenisse,S,dicitur abrégé
+90,210,unde,nomen,S,
+90,244,uetere,sine,S,uetere abrégé
+90,624,al,buginem,I,-em abrégé
+90,641,alligatam,secum,S,finales abrégées
+90,656,eam,in,S,"eam abrégé, pointe de racine entre les mots"
+91,397,locis,cultis,S,
+91,418,camel,lee,I,graphie du nom de plante
+91,441,febricitanti,cum,S,cum abrégé
+91,441,cum,aqua,S,cum et aqua abrégés
+91,442,aqua,calida,S,aqua abrégé
+92,277,campi,tum,I,-um abrégé
+92,297,sucum,eius,S,sucum abrégé
+92,560,came,dafne,X,possible composé camedafne
+92,559,dafne,in,S,
+92,581,mollissimo,in,S,
+92,580,aqua,calida,S,
+93,334,circa,monumenta,S,
+93,356,parietibus,que,S,"-bus abrégé, graphie de parietibus incertaine"
+93,375,radices,eius,S,
+93,416,ostri,ago,I,graphie du nom de plante à vérifier
+93,438,omnibus,rebus,S,-bus abrégé des deux côtés
+93,457,sanat,hanc,S,
+93,479,euellere,mundus,S,
+93,500,leges,eam,S,eam abrégé
+94,162,et,montuosis,S,signe et
+94,180,clamo,samos,X,"nom de plante, lecture incertaine"
+94,196,alapati,egreste,S,lecture incertaine
+94,218,stip,tica,I,
+94,239,radices,tenues,S,
+94,263,ex,primuntur,I,
+94,283,constri,ngitur,I,
+94,301,opus,fuerit,S,opus abrégé
+94,318,omnis,oris,S,-m ou -n abrégé à gauche
+94,339,eius,est,S,"eius abrégé, lecture du début de droite incertaine"
+94,359,herba,britannica,S,
+94,376,lactuce,sanat,S,
+95,457,lactu,ce,I,fin de la séquence en deux colonnes plus haut
+95,457,ce,siluatice,S,
+95,480,accip,no,X,début probable de accipitrino abrégé
+95,478,quod,sint,S,"q abrégé, développement incertain"
+95,477,sint,fumo,S,
+95,476,fumo,collectas,S,
+95,497,felle,uulturis,S,
+95,518,ap,ullam,I,"dans apullam, initiale et nasale incertaines"
+95,516,ullam,uitream,S,-am abrégé des deux côtés
+95,538,suam,medicinam,S,"-am abrégé des deux côtés, lecture de suam incertaine"
+95,560,hu,mida,I,
+95,580,si,comeditur,S,-tur abrégé
+95,601,seminis,fluxum,S,-um abrégé
+96,286,uel,circa,S,uel abrégé
+96,325,ui,ridis,I,
+96,323,ridis,per,S,per abrégé probable
+96,322,se,trita,X,pointe de feuille au-dessus de la ligne
+96,341,ut,fiat,S,
+96,358,oculis,medetur,S,
+96,378,agrimonia,uiridis,S,
+98,283,oleo,amigdallino,S,lecture du mot de droite incertaine
+98,324,radi,culas,I,
+98,345,dolo,res,I,
+99,478,et,inponis,S,signe et
+99,518,oxi,la,I,nom en trois fragments
+99,518,la,patum,I,-um abrégé
+99,540,quam,axungia,S,quam abrégé
+99,560,apte,mirifice,S,
+100,438,adter,as,I,"adter abrégé probable, fin de la forme incertaine"
+100,434,et,in,S,"signe et, in abrégé"
+100,452,sem,grana,S,"sem abrégé, mot non développé"
+100,473,alligabis,et,S,signe et
+100,491,sinistrum,prope,S,-um et pro abrégés
+100,518,pa,re,I,"fin de mot abrégée, pointe de racine"
+100,515,re,fuerit,S,fin de mot abrégée
+100,553,ui,dis,X,trait passant sur une lettre
+101,517,locis,cultis,S,
+101,540,uiridem,cymastros,S,"-em abrégé, lecture à droite incertaine"
+101,560,coclearium,malaxa,S,-um abrégé
+101,579,stoma,chum,X,"racine sur le a, fin -um abrégée"
+102,497,ex,passo,S,
+103,102,herba,lilium,S,-um abrégé
+103,120,ut,super,S,super abrégé
+103,140,apponas,sanabitur,S,
+103,158,tunsa,et,S,signe et
+103,174,fuerit,sedat,S,
+103,382,lo,cis,I,
+103,382,cis,mundis,S,
+103,400,herbe,titimalli,S,"nom de plante, graphie incertaine"
+103,422,qui,tis,X,un ou plusieurs caractères masqués par la fleur
+103,422,tis,duobus,S,-bus abrégé
+103,420,duobus,ex,S,-bus abrégé
+103,442,duo,ieiuno,S,
+103,483,lacte,mixtum,S,-um abrégé
+103,503,uerru,cas,I,
+103,525,uino,mixtum,S,-um abrégé
+103,547,ce,teris,I,
+103,566,cum,resina,S,
+104,183,quod,in,S,quod abrégé
+104,202,oxigaro,edat,S,
+104,218,siluatici,si,S,
+104,217,si,sol,X,pointe au-dessous de la ligne
+104,238,capricorni,tolli,S,
+104,252,nichil,mali,S,
+105,358,sepes,aut,S,
+105,396,montanum,tere,S,-um abrégé
+105,417,bibere,sine,S,
+106,221,locis,cultis,S,
+106,215,et,sablosis,S,signe et
+106,237,quod,est,S,quod et est abrégés
+106,232,est,granum,S,est abrégé
+106,253,aqua,calida,S,
+106,292,it,aut,X,tache devant la tige
+106,309,necesse,fuerit,S,
+106,332,remedia,bitur,I,
+106,466,et,sablosis,S,signe et
+106,487,animo,deficit,S,
+106,506,ideo,lactuca,S,
+106,529,lepo,rina,I,
+106,549,infirmi,presente,S,pre abrégé
+106,588,lepori,na,I,
+107,211,decocta,et,X,pointe pâle et signe et
+107,232,dolorem,et,S,fin de mot abrégée et signe et
+107,240,sanat,hec,S,
+107,244,sicidemagria,sic,S,"nom de plante, lecture incertaine"
+107,261,mense,iulio,S,
+107,262,iulio,cum,S,cum abrégé
+107,267,herbe,maturescunt,S,
+107,279,lun,a,I,
+107,279,a,etia,X,finale de luna et début du mot suivant touchés par une feuille
+107,281,etia,a,S,etiam abrégé
+107,282,a,b,I,dans ab
+107,283,o,mnibus,I,"dans omnibus, -bus abrégé"
+107,286,mu,nd,I,première coupure dans mundus
+107,287,nd,us,I,seconde coupure dans mundus
+107,420,sicide,magrie,I,nom de plante
+107,441,unde,se,S,
+107,441,se,sub,S,
+107,441,sub,lauet,S,
+107,459,coerit,periclitabitur,S,"per abrégé, mot de gauche incertain"
+107,480,sucus,ex,S,
+107,501,aurosum,per,S,"-um abrégé, per nares écrit sans espace, lecture incertaine"
+108,488,nascitur,locis,S,
+108,484,asperis,circa,S,lecture incertaine de asperis
+108,503,fructum,tritum,S,-um abrégé des deux côtés
+108,525,mulieribus,effectum,S,-bus et -um abrégés
+109,281,mollam,nouam,S,"-am abrégé, lecture de mollam incertaine"
+109,297,cepta,ruta,S,
+109,317,triduum,facias,S,-um abrégé
+109,359,montane,folia,S,
+109,380,uitreo,mitte,S,
+109,396,ungues,sanaueris,S,finales abrégées ou indistinctes
+109,418,montanam,contunde,S,-am et con abrégés
+109,438,tribus,digitis,S,-bus abrégé
+109,456,mitte,in,S,
+109,478,cyatos,duos,S,lecture à gauche incertaine
+109,498,lecto,perfectissime,S,
+109,521,montane,sucus,S,
+110,395,penta,fillon,I,nom de plante
+110,392,fillon,cum,S,cum abrégé
+111,191,cortice,sucus,S,
+112,101,tritum,bene,S,-um abrégé
+112,95,bene,cum,S,cum abrégé
+112,123,tegantur,mire,S,-tur abrégé
+112,115,mire,facit,S,
+112,141,decoc,tum,I,-um abrégé
+112,133,tum,in,S,-um abrégé
+112,158,aqua,bibatur,S,-tur abrégé
+112,196,uiride,tritum,S,-um abrégé
+112,191,tritum,cum,S,-um et cum abrégés
+112,185,cum,uino,S,cum abrégé
+112,206,rotundulam,facias,S,-am abrégé
+112,390,crisocantos,que,S,"nom de plante, lecture incertaine"
+112,410,aurei,hec,S,
+112,406,hec,grana,S,
+112,436,uino,trita,S,
+112,432,trita,et,S,signe et
+112,431,et,egro,S,signe et
+112,426,egro,uino,S,
+112,452,biba,t,I,
+112,449,et,purinam,S,"signe et, mot de droite incertain"
+112,474,om,nem,I,-em abrégé
+112,470,nem,humorem,S,-em abrégé des deux côtés
+112,492,hec,enim,S,
+112,489,enim,herba,S,
+113,290,impo,sita,I,
+113,311,et,mittes,S,signe et
+113,330,exprimes,ius,S,
+113,351,aut,iii,S,quantité intégrée à la phrase
+113,370,restringit,sanguinem,S,-em abrégé
+113,390,multum,fuerit,S,-um abrégé
+113,409,quomodo,necesse,S,abréviation à gauche de lecture incertaine
+113,430,te,neros,I,
+113,449,et,tam,S,"signe et, -am abrégé"
+113,468,potuerit,et,S,signe et
+113,488,dirigetur,ut,S,
+114,127,paululum,aqua,S,-um abrégé
+114,160,eo,misce,S,eo abrégé probable
+114,180,aqua,et,S,aqua abrégé et signe et
+114,199,medicamenti,factum,S,-um abrégé
+114,216,flosculum,oleo,S,-um abrégé
+114,321,cultis,inter,S,inter abrégé
+114,341,origanum,in,S,-um abrégé
+114,361,ad,teras,I,lecture du verbe adteras probable
+114,379,faci,es,I,
+114,400,ca,lida,I,
+116,124,eo,dicta,S,
+116,143,lingue,bubule,S,
+116,159,folia,habet,S,
+116,176,uino,missa,S,
+116,197,etiam,cocta,S,etiam abrégé
+116,365,ame,nis,I,
+116,364,et,aquosis,S,"signe et, aquosis abrégé"
+116,362,aquosis,nec,S,aquosis abrégé
+116,384,lata,paulo,S,
+116,382,paulo,ma,S,
+116,380,ma,iora,I,
+116,398,uiridiore,subnigrum,S,"-um abrégé, lecture de la finale gauche incertaine"
+116,419,cubitorum,longum,S,finales abrégées
+116,440,in,superiori,S,in et superiori abrégés
+116,460,minuta,sub,S,
+116,458,sub,longa,X,lecture possible en un seul mot
+116,478,et,quibus,S,"signe et, quibus abrégé"
+116,476,quibus,flores,S,quibus abrégé
+116,496,si,milis,I,fin abrégée
+116,517,gustus,has,S,
+116,537,combusturas,et,S,signe et
+117,249,latini,quiminum,S,-um abrégé
+117,267,uir,tutem,I,-em abrégé
+117,284,et,ipsa,S,signe et
+117,304,tiones,et,S,"signe et, racine très pâle"
+118,87,xan,uocatur,S,
+118,83,uocatur,eo,S,
+118,80,quod,uiscum,X,"quod et -um abrégés, pointe au ras de la ligne"
+118,104,et,spinosa,S,signe et
+118,120,et,in,S,signe et
+118,136,spinosum,gerit,S,
+118,153,sem,habet,S,"sem abrégé, développement probable semen"
+118,169,odorem,sucus,S,-em abrégé
+118,194,cum,uino,S,cum abrégé
+118,190,uino,et,S,signe et
+118,206,lubri,cos,I,dans lubricos ou lumbricos
+118,227,hy,dropi,I,
+118,224,dropi,tisim,X,"hydropitisim possible, limite et présence de la racine incertaines"
+118,241,potata,difficultates,X,"racine très pâle, interruption incertaine"
+118,452,seruat,eandem,S,-em abrégé
+118,472,ter,mina,I,lecture de la finale du mot incertaine
+118,470,mina,ntem,I,"-em abrégé, graphie incertaine"
+118,490,in,ortis,S,
+118,509,saxosis,quod,S,quod abrégé
+118,530,medicinam,huius,S,-am et -us abrégés
+118,553,aqua,calida,S,
+118,573,ri,nas,I,"dans urinas, graphie initiale incertaine"
+118,593,uiscerum,atque,S,-um et -que abrégés
+118,614,sanat,eiusdem,S,eiusdem abrégé
+118,634,ser,pentum,I,-um abrégé
+119,390,asperis,siue,S,asperis abrégé
+119,414,multi,rami,S,
+119,435,par,uissimis,I,graphie du suffixe incertaine
+119,454,terminaci,e,I,
+119,471,sucus,expressus,S,pre abrégé
+119,493,diligenter,trita,S,"-ter abrégé, reprise pâle de trita à gauche"
+120,401,uocant,idem,S,idem abrégé
+120,421,ramis,per,S,per abrégé
+120,443,ne,pete,I,
+120,462,eius,potata,S,eius abrégé
+120,480,difficu,lta,I,
+120,480,lta,tes,I,
+121,136,locis,montuosis,S,
+121,153,habet,frigidam,S,habet et -am abrégés
+121,173,ig,nes,I,
+121,190,corporis,oculorum,S,-rum abrégé
+121,210,ustu,ras,I,
+121,225,cum,oleo,S,cum abrégé
+121,244,sedat,incipientem,S,-em abrégé
+121,264,potatus,contra,S,contra abrégé
+121,281,lubricis,prodest,S,prodest abrégé
+121,299,flu,xum,I,"-um abrégé, lecture de la finale à vérifier"
+124,126,uerminace,semen,S,"semen abrégé, nom de plante incertain"
+124,146,urine,et,S,signe et
+124,163,quoque,et,S,quoque abrégé et signe et
+124,179,tri,ta,I,
+124,198,dolorem,capitis,S,-em abrégé
+124,216,ipsius,prodest,S,-us et prodest abrégés
+125,402,malum,odorem,S,-um et -em abrégés
+125,422,anthimis,siue,S,graphie du nom de plante incertaine
+125,445,eius,genera,S,
+125,464,uis,uirgula,S,
+125,482,habet,ram,X,"racines entre les termes, second fragment incertain"
+126,419,pora,sassa,X,"nom incertain, lecture de gauche à revoir"
+126,441,gus,tu,I,
+126,459,quasi,quosdam,S,quasi abrégé
+126,479,ipsis,semen,S,
+126,498,nouis,uulneribus,S,
+126,521,uulnerum,curat,S,-um abrégé
+126,521,curat,eadem,S,
+127,500,nigra,et,S,signe et
+127,521,et,femina,S,signe et
+127,543,ang,u,I,trait de liaison par-dessus la première racine
+127,543,u,stiora,I,
+127,564,lonosum,habent,S,lecture de gauche incertaine
+128,575,bu,ta,I,nom de plante en trois fragments
+128,575,ta,ne,I,
+128,574,ne,quam,S,quam abrégé
+128,595,simi,lia,I,
+128,613,duobus,hec,S,-bus abrégé
+129,526,uoca,nt,I,
+130,463,uoca,nt,I,dans la proposition qui continue après le nom
+130,482,eandem,cynomiam,S,-em et -am abrégés
+130,505,uocant,folia,S,
+130,526,ramo,sum,X,"feuille au pied de la lettre, fin -um abrégée"
+130,526,sum,ipsam,S,"-um abrégé, après ramo"
+130,548,caules,e,S,
+130,568,tria,in,S,in abrégé
+130,586,cultis,uirtutem,S,-em abrégé
+132,357,genera,sunt,S,
+133,185,min,utia,I,graphie incertaine de la finale
+133,201,altitudi,nem,I,-em abrégé
+133,225,utri,que,X,"-que abrégé, pointe rouge à la ligne de base"
+133,225,simi,lis,I,
+133,225,lis,lanuginosus,S,lecture de la finale droite incertaine
+133,241,radi,ces,I,
+133,241,ces,inutiles,S,
+133,260,incensi,serpentes,S,lecture de gauche incertaine
+133,279,interficiunt,contunsi,S,lecture de gauche incertaine
+133,298,morsus,serpentum,S,-um abrégé
+133,318,cutis,me,X,pointe de feuille effleurant la ligne
+133,318,me,dentur,I,
+133,337,et,potatus,S,signe et
+133,357,mouet,partem,S,-em abrégé
+133,379,urine,mouet,S,
+133,397,sanat,eadem,S,eadem abrégé
+133,419,posita,matricem,S,-em abrégé
+133,439,iniec,tus,I,
+133,458,decocta,fuerit,S,
+134,357,nomen,accepit,S,nomen abrégé
+134,376,ciuitatum,hu,S,-um abrégé
+134,375,hu,ius,I,
+134,395,liuores,et,S,signe et
+134,395,d,uritias,I,
+134,414,potatus,icteri,S,"fin de mot abrégée, lecture de la terminaison incertaine"
+134,414,icteri,cis,I,
+134,436,bal,neo,I,de balneo écrit sans espace
+134,436,neo,calidissi,S,
+136,234,rubic,undum,I,-um abrégé
+136,253,ar,ticuli,I,
+136,268,articulos,habet,S,
+136,287,cur,ua,I,
+136,286,ua,dependit,S,
+136,307,huius,radix,S,-us abrégé
+136,326,san,guinis,I,
+136,349,coherce,idem,S,"idem abrégé, lecture de gauche incertaine"
+136,367,rete,nta,I,
+136,387,et,ipsa,S,signe et
+136,407,calid,a,X,"racine pâle entre les lettres, début de aqua possible"

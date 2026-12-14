@@ -1,0 +1,834 @@
+scan,y,left,right,kind,note
+4,272,mariti,mis,I,
+4,311,et,potui,S,Abréviation développée à gauche
+4,349,potu,i,I,Racine
+4,390,et,adposita,S,Racines fines. Abréviation développée à gauche
+5,223,herbas,ciron,S,
+5,242,no,men,I,
+5,262,solidis,et,S,Abréviation développée à droite
+5,283,cen,taurie,I,
+5,302,oculorum,ex,X,Première lettre à droite peu lisible. Abréviation développée à gauche
+5,321,mire,proficit,S,Abréviation développée à droite
+5,340,restitu,atur,X,Texte en capitales au milieu de la phrase. Racines
+5,361,inuino,sextarii,S,In uino écrit d’un tenant. Racines
+5,381,cum,melle,S,Racines. Abréviation développée à gauche
+6,250,et,fluminis,S,Abréviation développée à gauche
+6,287,trita,morsui,S,
+6,324,folia,unge,S,
+6,342,fe,bris,I,Racine
+6,363,inaqua,decocta,S,Racine
+6,382,et,axungia,S,Racines. Abréviation développée à gauche
+8,176,et,mundis,S,Abréviation développée à gauche
+8,213,mi,re,I,
+8,255,et,potui,S,Abréviation développée à gauche
+9,324,humi,dis,I,Branche de gauche
+9,324,dis,et,S,Tige. Abréviation développée à droite
+9,367,ibiscum,pisata,S,Abréviation développée à gauche
+9,387,inposita,trita,S,Tige
+9,387,trita,die,S,Feuille de droite
+9,406,plures,auctores,S,
+9,449,uino,greco,S,Racine
+9,470,omnes,discutit,S,Racine. Abréviation développée à gauche
+9,491,herba,ibiscum,S,Racine. Abréviation développée à droite
+9,513,fouebis,et,S,Racine. Abréviation développée à droite
+9,554,in,testinorum,I,Racine
+10,440,ex,uino,S,Dessin pâle
+10,461,restringet,statim,S,Dessin pâle
+10,484,herbe,yppiri,S,Dessin pâle
+10,505,bib,at,I,Dessin pâle
+11,230,locis,cultis,S,
+11,271,radi,cibus,I,Abréviation développée à droite
+11,292,decocta,ad,S,Racine. Abréviation développée à gauche
+11,311,sanguinem,abstinet,S,Racine
+11,351,et,imposita,S,Racine. Abréviation développée à gauche
+11,371,in,catemas,X,Racine. Lecture de droite incertaine
+12,201,cultis,et,S,Abréviation développée à droite
+12,236,tres,torsos,X,Mot de droite incertain. Racine
+12,257,aqua,decoque,S,Racine
+12,276,que,ante,S,Racine
+13,325,herba,bulbu,S,Tige médiane
+13,325,bulbu,scilletica,X,Tige de droite
+13,344,intumescus,fuerit,X,Lecture de gauche incertaine. Branche de gauche
+13,344,et,inaqua,S,Tige médiane. Abréviation développée à gauche
+13,344,inaqua,coquit,S,Tige de droite
+13,362,ex,uino,S,Branche de gauche
+13,362,et,exeo,S,Tige médiane. Abréviation développée à gauche
+13,362,exeo,tres,S,Tige de droite
+13,382,camel,le,X,Fin du mot incertaine. Branche de gauche
+13,382,et,aceti,S,Tige médiane. Abréviation développée à gauche
+13,382,et,euacuat,X,Branche de droite. Lecture de droite difficile. Abréviation développée à gauche
+13,440,quod,est,S,Abréviation développée à gauche
+13,462,ferue,factum,S,Racine. Abréviation développée à droite
+13,483,dolent,punguendo,S,Racine
+13,545,im,posito,I,Racine
+14,199,aut,in,S,
+14,260,pisata,cum,S,Abréviation développée à droite
+14,282,quasi,ponderibus,S,Abréviations développées des deux côtés
+14,342,tunsa,bene,S,Racine
+14,377,corpus,et,S,Racine. Abréviations développées des deux côtés
+14,397,eam,omni,S,Racine. Abréviation développée à gauche
+15,133,et,circa,S,Branche centrale. Abréviation développée à gauche
+15,133,cambias,in,X,Seconde branche. Lecture du mot de gauche incertaine
+15,191,herba,galli,X,Lecture du nom incertaine. Abréviation développée à gauche
+15,209,cum,axungia,S,Abréviation développée à gauche
+15,227,et,imponis,S,Abréviation développée à gauche
+15,247,sanabitur,idem,S,Abréviation développée à droite
+15,286,herba,sanguinaria,S,
+15,305,mittas,continuo,S,
+15,324,celeritate,emittet,S,
+16,284,herbe,marrubii,S,Racines
+16,304,grauiter,tussiunt,S,Racines
+17,452,radix,incisa,S,
+17,471,ii,adipes,S,Branche de gauche
+17,471,adipes,bulbi,S,Tige
+17,471,bulbi,uncias,S,Branche de droite. Abréviation développée à droite
+17,490,imponis,mirabitur,S,
+17,534,equis,ponderibus,S,Abréviation développée à droite
+17,554,extra,hit,I,Branche de gauche
+17,554,aut,si,S,Tige
+17,554,incor,pore,I,Branche de droite
+17,575,calida,sin,X,Branche de gauche
+17,575,sin,ossa,X,Tige
+17,596,effi,cax,I,
+18,94,locis,humidis,S,
+18,129,impo,sita,I,
+18,166,leo,et,S,Abréviation développée à droite
+18,184,capilli,nigri,S,
+18,474,inmolum,album,S,Abréviations développées des deux côtés
+18,495,dolorem,matricis,S,Abréviation développée à gauche
+19,247,et,mundis,S,Abréviation développée à gauche
+19,269,cursu,floscelli,S,Racine. Signe intercalaire
+19,292,se,claudunt,S,Racine
+19,308,apium,facit,S,Racine. Abréviation développée à gauche
+19,329,eliotro,pie,I,Racines
+20,164,mamo,ris,X,Graphie de gauche peu nette
+20,201,cum,adipe,S,Abréviation développée à gauche
+20,217,summe,facit,S,
+20,237,herbe,grias,X,Nom difficile à droite
+21,489,astu,largie,I,
+21,514,potui,data,S,
+21,556,herbe,astulargie,S,
+21,578,potui,datum,S,Racine. Abréviation développée à droite
+22,216,papaueris,siluatici,S,
+22,232,fructu,tunso,S,Abréviation développée à droite
+22,270,siluaticum,tritum,S,Abréviations développées des deux côtés
+22,308,herba,papauer,S,
+22,331,in,ducis,X,Graphie finale peu nette
+23,324,herba,maries,X,Lecture du nom incertaine. Abréviation développée à gauche
+23,341,data,inuino,S,Tige de gauche
+23,345,inuino,quod,S,Tige de droite. Abréviation développée à droite
+23,383,supra,tussim,S,
+23,406,herbe,maries,X,Nom difficile à lire
+23,427,inuino,quatuor,X,Lecture de droite incertaine. Abréviation développée à droite
+25,520,aquosis,et,S,Racine. Abréviation développée à droite
+26,281,polion,sucum,S,Abréviation développée à droite
+26,299,pingues,dos,X,Lecture difficile
+26,319,patiuntur,ante,S,
+26,360,mundo,circa,S,Racine
+27,214,uictoriole,foliorum,X,Nom peu net. Abréviation développée à droite
+27,232,ieiuno,bibe,S,
+27,470,confirmam,inpuluere,S,Abréviation développée à gauche
+27,489,iiun,o,X,Feuille à gauche
+27,489,o,mox,X,Tige
+27,533,herbe,confirme,S,
+27,552,topefactam,decoque,S,Abréviation développée à gauche
+27,574,sana,bibe,S,Racine. Abréviation développée à droite
+27,595,eiusdem,decoque,X,Racine. Mot de gauche peu net. Abréviation développée à gauche
+28,334,et,loca,S,Tige. Abréviation développée à gauche
+28,334,loca,aspera,S,Fleur de droite
+28,355,tamquam,stella,S,Abréviation développée à gauche
+28,373,dicet,fantasma,S,
+28,394,maxi,me,I,Tige
+28,394,me,autem,S,Feuille à droite. Abréviation développée à droite
+28,438,man,du,I,Tige
+28,438,du,care,I,Feuille à droite
+28,457,et,ipsam,S,Abréviations développées des deux côtés
+28,478,reme,di,X,Feuille de gauche. Suite du mot incertaine
+28,478,di,abi,X,Tige. Graphie difficile
+28,519,supra,diximus,S,Abréviation développée à droite
+29,113,herba,crispa,S,Abréviation développée à gauche
+29,132,redacta,potione,X,Graphie de gauche peu nette. Abréviation développée à gauche
+29,149,cit,te,X,Tige. Lecture douteuse à droite
+29,149,te,calida,X,Rameau droit. Lecture douteuse à gauche
+29,167,soluit,uirgula,S,
+29,184,suspensas,bibit,X,Dernière lettre du mot de gauche incertaine
+29,584,ininsula,creta,S,Racines
+32,213,siccata,et,S,Base de la tige. Abréviation développée à droite
+32,232,et,ipsa,S,Racine. Abréviation développée à gauche
+33,238,sic,cata,I,
+33,258,potui,data,S,
+33,280,leges,cum,S,Abréviation développée à droite
+34,165,nom,auctoris,X,Graphie de gauche peu nette
+34,182,siculis,montibus,S,Abréviation développée à droite
+34,201,inseru,it,I,
+34,219,ua,cula,X,Mot incertain
+34,238,que,noctu,S,
+34,254,simile,plurimum,S,Abréviation développée à droite
+34,294,iacentem,incollo,S,Abréviation développée à gauche
+34,314,ad,secum,X,Lecture de gauche incertaine. Abréviation développée à droite
+34,354,peonie,radices,S,
+34,374,patitur,circa,S,Tige
+34,374,circa,cinget,S,Feuille à droite
+34,393,eam,inaure,S,Feuille à gauche. Abréviation développée à gauche
+34,393,inaure,habeat,S,Tige
+35,408,colu,mbis,I,
+35,429,unde,hoc,S,Feuille à gauche
+35,429,hoc,nomen,S,Tige
+35,472,puluis,si,S,Racines
+37,397,nimfee,cum,S,Tige de gauche. Abréviation développée à droite
+37,397,cum,semi,S,Tige centrale. Abréviation développée à gauche
+37,397,semi,ne,I,Tige de droite
+37,416,facit,ad,X,Texte miniature au centre. Abréviation développée à gauche
+37,416,uentrem,item,X,Texte miniature au centre. Abréviations développées des deux côtés
+37,434,desen,terico,I,
+37,455,austero,data,S,
+38,139,sua,radice,S,Tige centrale
+38,142,cum,sua,S,Tige de gauche. Abréviation développée à gauche
+38,157,secum,potauerit,S,Abréviation développée à gauche
+38,172,dol,ebit,I,Feuille de droite
+38,175,num,quam,X,Fleur de droite. Abréviation développée à droite
+38,178,ca,num,X,Tige centrale. Début du mot incertain
+38,208,ssus,et,S,Feuille de droite. Abréviation développée à droite
+38,209,expre,ssus,I,Tige de droite. Abréviation développée à droite
+38,210,et,sucus,S,Tige centrale. Abréviation développée à gauche
+38,211,sa,et,S,Deuxième rameau. Abréviation développée à droite
+38,212,tun,sa,I,Première feuille
+38,225,dolore,mire,S,Tige de droite
+38,228,interiora,dolore,S,Abréviation développée à droite
+38,243,maio,et,S,Abréviation développée à droite
+39,201,nascitur,ubique,S,Première tige. Abréviations développées des deux côtés
+39,202,cam,pis,I,Deuxième tige. Abréviation développée à gauche
+39,233,yacii,folium,X,Nom de gauche peu net. Abréviation développée à droite
+39,252,mirifice,tollit,S,Première tige
+39,254,tollit,et,S,Deuxième tige. Abréviation développée à droite
+39,272,est,ad,S,
+40,226,cum,oleo,S,Abréviation développée à gauche
+40,244,item,herba,S,
+40,263,cum,uino,S,Abréviation développée à gauche
+40,282,item,herba,S,
+40,303,ho,minis,I,
+40,340,et,subacta,S,Abréviation développée à gauche
+41,221,sablo,sis,I,Racine
+41,238,mercur,ius,I,Racine
+42,171,non,timebis,S,
+42,190,pone,uident,S,Abréviation développée à droite
+42,224,grauia,purgabis,S,
+42,239,eam,albugine,S,Abréviation développée à gauche
+42,392,lo,cis,I,Feuille supérieure
+42,394,sepibus,et,S,Racines du dessin supérieur. Abréviations développées des deux côtés
+42,450,herbe,celidonie,S,
+42,469,cum,uino,S,Abréviation développée à gauche
+42,489,trita,inung,S,Tige gauche
+42,490,inung,ues,I,Feuille de droite
+42,510,expro,sum,X,Texte à gauche peu lisible
+42,530,inungu,ant,I,Feuille à droite
+42,531,oculos,inungu,S,Tige
+42,549,uel,flos,S,Fleur à droite
+42,550,celidonie,succum,S,Feuille à gauche. Abréviation développée à droite
+42,550,succum,uel,S,Tige. Abréviation développée à gauche
+42,595,con,tere,I,Racine
+42,605,co,nterat,I,Racine
+43,232,,tritam,X,Partie gauche recouverte. Abréviation développée à droite. Fragment de gauche illisible
+43,252,mire,curat,S,
+43,292,strignos,simili,S,
+43,329,mire,dolores,S,Racine
+43,350,strigni,commixticia,S,Racine
+43,392,ob,turet,I,Racine
+43,596,in,et,X,Lieu peu lisible à gauche
+43,616,et,acta,X,Lecture à droite à vérifier. Abréviation développée à gauche
+45,109,filicis,radicem,S,Abréviation développée à droite
+45,127,cum,uino,S,Tige
+45,127,uino,potui,S,Branche droite
+45,144,herbam,filicem,S,Abréviations développées des deux côtés
+45,163,cum,a,S,Tige. Abréviation développée à gauche
+45,163,a,xungia,I,Branche de droite
+45,181,defacia,sum,X,Lecture difficile
+45,215,herba,suffumigabis,S,Abréviation développée à droite
+45,232,langui,dum,I,Abréviation développée à droite
+45,253,conuale,scet,I,Suite de facilli à la ligne précédente par me en marge gauche
+45,272,filicis,cum,S,Abréviation développée à droite
+45,292,po,tui,I,
+47,313,herbam,gladioli,S,Abréviations développées des deux côtés
+47,332,tota,et,S,Abréviation développée à droite
+47,355,et,potui,S,Abréviation développée à gauche
+47,375,pro,uocat,I,Racine
+47,395,herba,gla,S,Première racine
+47,395,gla,dioli,I,Deuxième racine. Abréviation développée à droite
+47,415,mox,datum,S,Racine. Abréviation développée à droite
+49,294,locis,saxosis,S,
+49,332,herba,pastinaca,S,Racine
+49,352,mitt,is,I,Racine
+49,373,purgabit,facit,S,Racine
+50,150,exea,aqua,S,
+50,168,ipsam,tunsa,S,Abréviation développée à gauche
+50,187,inpanno,et,S,Abréviation développée à droite
+50,201,mirifice,nascitur,S,Abréviation développée à droite
+50,491,cum,passo,S,Tige
+50,492,tritum,cum,S,Feuille à gauche
+50,512,stomachum,purgat,S,Abréviation développée à gauche
+50,536,prouocantur,herba,S,
+50,557,mox,prouocat,S,Racine
+50,577,herba,mercurialis,S,Racine
+50,615,inau,re,I,Racine
+51,490,ante,curiose,S,Racine
+51,512,cum,aceto,S,Racine. Abréviation développée à gauche
+51,535,capitis,deco,S,Racine de gauche
+51,535,deco,cta,I,Racine de droite
+52,434,uii,pluribus,S,Branche de droite. Abréviation développée à droite
+52,436,bus,uii,S,Tige. Chiffres romains. Abréviation développée à gauche
+52,437,die,bus,I,Branche de gauche. Abréviation développée à droite
+52,455,infrigidando,descendat,S,
+52,495,inten,tissime,X,Racine. Lecture incertaine
+52,520,trita,cum,S,Racine. Abréviation développée à droite
+52,602,cum,aqua,S,Racine. Abréviation développée à gauche
+53,349,cum,melle,S,Racine. Abréviation développée à gauche
+54,275,ex,pressus,X,Lecture probable
+54,294,aurium,dolorem,S,Abréviations développées des deux côtés
+54,314,explanare,dicimus,S,Abréviation développée à droite
+54,391,herba,cruse,X,Nom peu lisible
+54,410,mala,grana,S,
+54,431,inse,et,X,Lecture de gauche incertaine. Abréviation développée à droite
+54,450,refrigerauerit,fomentabis,S,
+54,468,mir,ifice,I,
+54,507,spinas,decoquis,S,
+54,530,tea,ut,X,Racine
+54,548,folia,post,S,Racine. Abréviation développée à droite
+54,560,tollit,ad,X,Racine. Texte très petit
+54,570,tantum,,X,Racine. Texte très petit. Abréviation développée à gauche. Fragment de droite illisible
+54,581,sumis,facit,X,Racine. Texte très petit
+54,591,restant,inhibet,X,Racine. Texte très petit
+54,601,ieiuna,uulnera,X,Racine. Texte très petit
+54,610,colles,omnis,X,Racine. Texte très petit
+54,622,aduersus,,X,Racine. Texte très petit. Abréviation développée à gauche. Fragment de droite illisible
+55,421,nunc,herba,S,Abréviation développée à gauche
+55,444,inulneribus,ferri,S,Abréviation développée à gauche
+55,460,uocatur,helison,S,
+55,522,millefolii,sucum,S,Racine. Abréviation développée à droite
+56,168,frequenti,adorata,S,
+56,205,manipulum,iii,S,Chiffres romains. Abréviation développée à gauche
+56,223,uino,et,S,Abréviation développée à droite
+56,241,iacienti,omnis,X,Abréviation développée à droite
+56,277,at,inuino,S,Tige
+56,281,coqu,at,I,Branche à gauche
+56,294,aut,butyri,S,
+56,314,quantum,minimum,X,Abréviations développées des deux côtés
+56,336,ieiunus,manducet,S,
+56,354,trita,sic,S,
+56,374,postquam,die,S,Abréviation développée à gauche
+56,418,en,sis,I,Tige
+56,419,hort,en,I,Branche à gauche
+56,455,cum,sulphure,S,Abréviation développée à gauche
+56,497,coctam,cum,S,Racine. Abréviations développées des deux côtés
+56,517,ponis,et,S,Racine. Abréviation développée à droite
+56,537,herba,ruta,S,Racine
+58,250,cum,uino,S,Abréviation développée à gauche
+58,269,iniectus,uermes,S,
+58,309,ad,hibe,I,
+59,351,decoctam,inaqua,S,
+59,395,quam,percutias,S,Racine. Abréviations développées des deux côtés
+59,417,malebestia,canat,X,Racine. Abréviation développée à gauche
+59,437,tra,tersante,X,Racine. Lecture incertaine
+59,455,re,uersus,I,Racine
+59,475,op,ponis,I,Racine
+59,496,ebu,lum,I,Racine. Abréviation développée à droite
+59,519,sem,el,I,Racine
+59,540,eius,humor,S,Racine. Abréviation développée à gauche
+60,87,mi,les,X,Rameau droit. Mot peu net
+60,92,habea,nt,I,Tige
+60,95,sucum,habea,S,Branche de gauche. Abréviation développée à gauche
+60,108,na,masculus,S,Branche de droite. Abréviation développée à droite
+60,112,femi,na,I,Tige
+60,115,et,femi,S,Branche de gauche. Abréviation développée à gauche
+60,127,atque,purpuram,S,Abréviations développées des deux côtés
+60,147,habent,cum,S,Abréviation développée à droite
+60,184,pulegii,totam,S,Abréviation développée à droite
+60,202,effluo,reto,X,Lecture incertaine
+60,257,umbilicum,infantis,S,Abréviation développée à gauche
+60,294,potui,dabis,S,Racine. Abréviation développée à droite
+60,315,herba,pulegii,S,Racine de droite
+61,228,neptam,inpuluere,S,Abréviations développées des deux côtés
+61,246,inaqua,calida,S,
+61,282,admi,sces,I,
+61,302,rosatum,et,S,Abréviations développées des deux côtés
+61,325,equis,ponderibus,S,Abréviation développée à droite
+61,341,liscas,frigido,X,Feuillage dense
+61,366,aut,combustura,S,
+61,386,cica,trices,I,
+61,406,non,patiatur,S,
+61,448,tana,cum,S,Abréviation développée à droite
+61,465,et,cum,S,Abréviations développées des deux côtés
+61,487,plage,uelut,S,Racine. Abréviation développée à droite
+61,506,supra,scriptis,S,Racine
+61,527,solum,ipsum,S,Racine. Abréviations développées des deux côtés
+62,472,locis,cultis,S,
+62,493,canis,trita,S,
+62,513,sumta,prodesse,S,Abréviation développée à droite
+62,551,aqua,bibat,S,Racines
+62,573,herbe,cinoglosse,S,Racines
+63,368,locis,siccis,S,
+63,408,incen,des,I,Racines. Abréviation développée à droite
+63,429,peucedanum,cum,S,Racines. Abréviations développées des deux côtés
+63,449,medulla,aceto,S,Racines
+63,469,me,detur,I,Racines
+63,489,gladiabis,et,X,Racines. Graphie de gauche incertaine. Abréviations développées des deux côtés
+63,508,cucurbitas,super,S,Racine à gauche. Abréviation développée à droite
+63,508,ponis,in,S,Racine médiane
+63,508,in,uno,S,Racine de droite
+63,529,gla,sia,X,Racine à gauche
+63,529,sia,conf,X,Racines centrales. Changement de proposition. Abréviation développée à droite
+63,548,dragmas,xx,S,Racine à gauche. Abréviation développée à gauche
+63,549,galbani,dragmas,S,Racine centrale. Abréviation développée à droite
+63,549,dragmas,iii,S,Racine à droite. Abréviation développée à gauche
+63,570,u,et,S,Racine de droite. Abréviation développée à droite
+63,590,suffigendum,facias,X,Racine de droite. Lecture à vérifier. Abréviation développée à gauche
+63,603,,uel,X,Racine. Texte très petit. Fragment de gauche illisible
+63,613,mire,dragmas,X,Racine. Texte très petit. Abréviation développée à droite
+63,625,mellitum,,X,Racine. Texte très petit. Fragment de droite illisible
+63,637,facta,capitis,X,Racine. Texte très petit
+64,292,et,sablosis,S,Abréviation développée à gauche
+64,315,campana,apii,S,
+64,332,minu,trite,X,Abréviation probable
+64,353,efficaciter,prodesse,S,Abréviation développée à droite
+64,412,folia,cum,S,Abréviation développée à droite
+65,428,calida,data,S,
+65,451,coxie,profectus,S,Abréviation développée à droite
+66,199,a,uiii,S,Chiffre
+66,217,potui,mire,S,
+66,232,cum,succo,S,Abréviation développée à gauche
+66,251,adies,et,X,Tige à droite. Abréviations développées des deux côtés
+66,252,uino,tepido,S,Feuille à gauche
+66,262,nigra,dabis,X,Feuille à gauche. Abréviation développée à droite
+66,263,tres,iii,S,Feuille à droite
+66,286,uiii,xi,S,Première feuille
+66,286,xi,xui,S,Deuxième feuille
+66,286,xui,xuiii,S,Tige
+66,304,xx,inui,X,Première feuille
+66,304,nobili,tar,X,Deuxième feuille
+66,304,diur,nis,X,Tige
+66,304,die,ficu,X,Feuille de droite. Abréviation développée à droite
+66,325,max,imo,I,Tige
+66,325,le,nosti,X,Feuille de droite
+66,363,an,bibitur,X,Feuille. Abréviations développées des deux côtés
+66,383,limpho,nie,X,Tige à droite
+66,384,cta,limpho,S,Tige
+66,385,deco,cta,I,Rameau
+66,421,infundatur,nares,S,Tige de droite
+66,422,sucus,bene,S,Tige. Abréviation développée à gauche
+66,443,ius,emendat,S,Feuille
+66,445,ole,ius,X,Tige
+66,461,us,medetur,S,Tige à droite
+66,462,mun,dissime,X,Tige à gauche
+66,462,dissime,cum,S,Feuille. Abréviation développée à droite
+66,462,stillat,us,I,Feuille de droite
+66,499,adiuet,siue,X,Tige de droite
+66,501,etrosa,rio,X,Feuille
+66,502,mollissime,trita,S,Tige
+66,522,dolore,fronti,S,Racine. Abréviation développée à gauche
+67,516,suci,cum,S,Abréviation développée à droite
+67,539,omnia,commixta,S,Racines. Abréviation développée à droite
+68,258,et,montuosis,S,Abréviation développée à gauche
+68,275,sucum,bibat,S,Abréviation développée à gauche
+68,296,cum,ete,X,Abréviation développée à gauche
+68,316,inaqua,calida,S,Abréviation développée à gauche
+68,337,perbiduum,bibat,S,Abréviation développée à gauche
+68,376,absinthium,inaqua,S,Abréviations développées des deux côtés
+68,395,inductum,panno,S,Abréviation développée à gauche
+68,416,super,totum,S,Abréviations développées des deux côtés
+68,436,mel,le,I,
+68,475,maru,bium,I,Abréviation développée à droite
+68,494,equis,ponderibus,S,Abréviation développée à droite
+68,515,austero,et,S,Abréviation développée à droite
+69,434,quatuor,iii,S,Chiffre. Abréviation développée à gauche
+69,456,mox,statim,S,
+69,495,de,aqua,S,Racines. Abréviation développée à droite
+69,535,coquitur,et,S,Racines. Abréviations développées des deux côtés
+69,558,sedeat,progenie,X,Racines. Lecture à droite peu nette. Abréviations développées des deux côtés
+77,561,secus,flumina,S,
+77,581,quibus,sappo,X,Lecture de droite incertaine. Abréviations développées des deux côtés
+77,604,trita,cum,S,Abréviation développée à droite
+77,623,mirifice,morsui,S,Abréviation développée à droite
+78,234,et,sicca,S,Abréviations développées des deux côtés
+78,290,em,nimis,X,Racine. Lettres masquées
+78,310,carnosos,humores,S,Racines
+79,227,et,circa,S,Abréviation développée à gauche
+79,269,pedeleconis,fructus,S,Racine. Abréviation développée à droite
+79,290,co,quitur,I,Racine
+80,282,po,nes,I,
+80,302,sed,non,S,
+80,321,sani,et,X,Lettres cachées par fleur gauche. Abréviations développées des deux côtés
+80,339,uolueris,tunde,S,
+80,360,impones,et,S,Abréviation développée à droite
+80,437,cum,fimo,S,Abréviation développée à gauche
+80,461,strumis,furunculus,S,
+80,479,inter,paucas,S,
+80,499,omni,tempore,S,
+81,316,locis,sablosis,S,
+81,335,artemisiam,si,S,Abréviation développée à gauche
+81,357,nonsentiet,itineris,S,
+81,376,posita,prohibet,S,Abréviation développée à droite
+81,396,auertit,oculos,S,
+81,418,arte,misia,I,
+81,438,dolorem,tollit,S,Abréviation développée à gauche
+82,334,sablosis,et,S,Abréviation développée à droite
+82,413,con,tundes,I,
+82,436,dupla,sit,S,
+82,454,quod,arrundina,S,Abréviations développées des deux côtés
+82,476,fabolo,colicali,X,
+82,496,eius,calidum,S,Abréviation développée à droite
+82,518,suppan,nicula,I,Abréviation développée à droite
+82,558,axungia,et,S,Racine. Abréviation développée à droite
+82,580,et,imponis,S,Racine. Abréviation développée à gauche
+82,601,facit,collectionem,S,Racine. Abréviation développée à droite
+83,101,canes,u,X,Sommet de la plante
+83,102,u,cum,X,Feuille de droite. Abréviation développée à droite
+84,620,folio,sis,X,Racine à peine visible
+84,620,sis,et,S,Racine. Abréviation développée à droite
+85,524,montibus,hec,S,Changement de phrase. Abréviation développée à gauche
+85,546,molli,gatio,X,Lecture incertaine
+85,591,gncia,ne,X,Racine. Graphie du nom incertaine
+85,610,inpuluere,redactam,S,Racine. Abréviation développée à droite
+85,633,tribus,potui,S,Racine fine. Abréviation développée à gauche
+89,296,locis,montuosis,S,
+89,315,et,lapidosis,S,Abréviation développée à gauche
+89,561,suffu,migabis,I,Racine
+89,605,et,draconte,S,Racine. Abréviation développée à gauche
+90,190,dicitur,inuenisse,S,Abréviation développée à gauche
+90,209,unde,nomen,S,
+90,244,uetere,sine,S,Racine. Abréviation développée à gauche
+90,625,al,bugine,I,Racine. Abréviation développée à droite
+90,640,alligata,sicut,S,Racine. Abréviations développées des deux côtés
+91,397,locis,cultis,S,Racine
+91,419,camel,lee,I,Racine. Abréviation développée à droite
+91,440,febricitanti,cum,S,Première racine. Abréviation développée à droite
+91,440,cum,aqua,S,Deuxième racine. Abréviations développées des deux côtés
+91,440,aqua,calida,S,Troisième racine. Abréviation développée à gauche
+92,280,campi,tium,I,Racine. Abréviation développée à droite
+92,298,sucum,eius,S,Racine. Abréviation développée à gauche
+92,559,dafne,inpuluere,S,Tige
+92,560,came,dafne,I,Feuille à gauche
+92,580,mollissimo,inaqua,S,Feuille à gauche
+92,580,inaqua,calida,S,Base
+93,334,circa,monumenta,S,
+93,357,inparietibus,que,S,Abréviation développée à gauche
+93,417,ostri,ago,I,
+93,438,omnibus,rebus,S,Abréviations développées des deux côtés
+93,459,sanat,hanc,S,Changement de phrase
+93,479,euellere,mundus,S,
+93,498,leges,eam,S,Abréviation développée à droite
+94,163,et,montuosis,S,Abréviation développée à gauche
+94,181,clamo,sam,I,Nom de plante
+94,201,alapati,egredie,X,Lecture incertaine
+94,218,stip,tica,I,
+94,238,radices,tenues,S,
+94,262,que,primuntur,S,
+94,280,constri,ngitur,X,Lecture douteuse
+94,300,eius,fuerit,S,Racine. Abréviation développée à gauche
+94,320,omnes,oris,S,Racine. Abréviation développée à gauche
+94,340,usa,esupata,X,Racine. Lecture incertaine. Abréviation développée à droite
+94,358,herba,britannica,S,Racine
+94,378,lactuce,sanat,S,Racine
+95,413,cultis,la,X,Prose et noms superposés
+95,436,sablosis,xima,X,Prose et noms superposés
+95,457,ce,siluatice,S,Gauche accroché à lactu
+95,457,lactu,ce,I,Premier rameau
+95,476,fumo,collectum,S,Feuille de droite. Abréviation développée à droite
+95,477,sine,fumo,S,Tige
+95,478,quod,sine,X,Deuxième feuille. Abréviation développée à gauche
+95,479,accip,no,X,Première feuille
+95,499,felle,uulnus,S,Abréviation développée à droite
+95,518,ulla,uirida,X,Abréviation développée à droite
+95,519,rap,ulla,X,Feuille à gauche
+95,538,summa,mediana,S,Abréviation développée à droite
+95,559,hu,mida,I,
+95,580,si,comedit,S,Abréviation développée à droite
+95,602,feminis,fluxum,S,Racines. Abréviation développée à droite
+96,285,incampis,circa,S,Abréviation développée à gauche
+96,318,post,trita,X,Feuille droite. Abréviation développée à gauche
+96,323,ridi,post,X,Tige. Abréviation incertaine. Abréviation développée à droite
+96,326,ui,ridi,I,Feuille gauche
+96,341,ut,facillime,S,
+96,363,inoculos,medetur,S,Racine
+96,382,agrimonia,uiridis,S,Racine
+98,282,oleo,amigdalino,S,
+98,324,radi,culas,I,
+98,345,dolo,res,I,Racine
+99,478,et,imponis,S,Abréviation développée à gauche
+99,518,oxi,la,I,Feuille de gauche
+99,519,la,patium,I,Base de la tige. Abréviation développée à droite
+99,540,quam,axungia,S,Racines. Abréviation développée à gauche
+99,560,capiti,mirifice,S,Racines
+100,436,et,icapite,S,Tige. Abréviation développée à gauche
+100,438,adtrita,ad,S,Feuille de gauche. Abréviation développée à gauche
+100,453,coriandri,semen,X,Racine. Lecture à droite incertaine. Abréviation développée à droite
+100,472,alligabis,et,S,Racine. Abréviation développée à droite
+100,493,instru,ppe,X,Racine. Tache sombre. Abréviation développée à gauche
+100,516,res,fuerit,S,Racine centrale. Abréviation développée à gauche
+100,517,pa,res,I,Racine à gauche. Abréviation développée à droite
+101,517,locis,cultis,S,Bout de branche. Abréviation développée à gauche
+101,540,uiride,cymetros,X,Racine. Mot de droite peu net. Abréviation développée à gauche
+101,560,coclearum,malaxa,S,Racine. Abréviation développée à gauche
+102,497,ex,passo,S,Racine
+103,103,herba,lilii,S,
+103,121,ut,super,S,Abréviation développée à droite
+103,139,apponas,sanabitur,S,
+103,158,tunsa,et,S,Abréviation développée à droite
+103,175,fuerit,sedat,S,
+103,381,lo,cis,I,Fleur à gauche
+103,382,cis,mundis,S,Tige centrale
+103,400,herbe,timali,S,
+103,421,quin,tis,I,Branche de gauche
+103,421,tis,duobus,S,Tige centrale. Abréviation développée à droite
+103,421,duobus,et,S,Branche de droite. Abréviations développées des deux côtés
+103,443,duo,ieiuno,S,
+103,482,lacte,mixtam,S,Abréviation développée à droite
+103,502,inueteru,cas,X,Lecture de gauche douteuse
+103,526,iunio,mixtum,S,Abréviation développée à droite
+103,546,ce,teris,I,
+103,565,cum,resina,S,Racine
+104,181,quod,icapite,S,Abréviation développée à gauche
+104,203,oxizero,eat,S,
+104,219,siluatici,si,S,
+104,237,capricorni,tolli,S,
+104,253,nichil,mali,S,
+105,357,sepes,aut,S,
+105,395,montanum,tere,S,Racine. Abréviation développée à gauche
+105,418,bibat,sine,S,Racine
+106,214,et,sablosis,S,Feuille à droite. Abréviation développée à gauche
+106,221,locis,cultis,S,Tige
+106,233,est,granum,S,Feuille à droite. Abréviation développée à gauche
+106,240,quod,est,S,Tige. Abréviations développées des deux côtés
+106,255,inaqua,calida,S,
+106,292,ipsius,aut,X,Lecture de droite peu nette. Abréviation développée à gauche
+106,310,sinecesse,fuerit,S,
+106,330,remedia,bitur,I,
+106,464,et,sablosis,S,Abréviation développée à gauche
+106,486,animo,defecit,S,
+106,504,ideo,lactuca,S,
+106,528,lepo,rina,I,
+106,548,infirmi,precincte,X,Graphie de droite incertaine. Abréviation développée à droite
+106,589,lepori,na,I,
+107,228,dolori,et,S,Bout de feuille. Abréviations développées des deux côtés
+107,248,siademagria,sic,S,Branche droite
+107,250,legi,optime,S,Bout de feuille à droite. Abréviation développée à gauche
+107,260,mense,iulio,S,Feuille de gauche
+107,262,iulio,cum,S,Tige de gauche. Abréviation développée à droite
+107,267,herbe,maturitati,X,Lecture à droite douteuse
+107,280,luna,tua,S,Feuille de gauche
+107,281,tua,ab,S,Tige de gauche
+107,282,bo,minibus,X,Feuille à gauche. Abréviation développée à droite
+107,284,mu,nd,X,Tige droite
+107,287,nd,assis,X,Feuille à droite
+107,421,siade,magrie,I,
+107,440,inde,se,S,Branche à gauche
+107,440,sub,lauet,S,Branche à droite
+107,441,se,sub,S,Tige
+107,459,sedere,periclitabitur,X,Racine
+107,480,sucus,expressus,S,Racine. Abréviation développée à droite
+107,499,auroli,purgat,S,Racine. Abréviation développée à gauche
+108,484,aspris,circa,S,Tige
+108,486,nascitur,locis,S,Feuille à gauche
+108,504,fructum,tritum,S,Racine. Abréviations développées des deux côtés
+108,525,mulieris,effectum,S,Racine. Abréviation développée à droite
+109,281,inolla,nouam,S,
+109,300,excepta,ruta,S,
+109,321,prandium,facies,S,Abréviations développées des deux côtés
+109,359,montane,folia,S,
+109,379,uitreo,mitte,S,
+109,396,ungues,sanaueris,S,Abréviation développée à gauche
+109,421,montanam,tunde,S,Abréviations développées des deux côtés
+109,439,tribus,digitis,S,Abréviations développées des deux côtés
+109,454,mitte,incalice,S,Abréviation développée à droite
+109,476,quatuor,duos,S,Abréviation développée à gauche
+109,497,inlecto,perfectissime,S,Racine
+109,520,montane,sucum,S,Racines. Abréviation développée à droite
+110,392,fillon,cum,S,Racine. Abréviation développée à droite
+110,395,penta,fillon,I,Feuille à gauche
+111,190,terete,suci,S,Sommet de la tige
+112,95,bene,cum,S,Feuille de droite. Abréviation développée à droite
+112,104,tritum,bene,S,Tige centrale. Abréviation développée à gauche
+112,115,mire,facit,S,Tige
+112,124,ioculi,mire,X,Branche de gauche. Lecture de gauche à revoir
+112,136,cum,inaqua,S,Tige. Abréviation développée à gauche
+112,145,decoctam,cum,S,Branche de gauche. Abréviations développées des deux côtés
+112,158,aqua,bibat,S,Abréviation développée à droite
+112,187,cum,uino,S,Branche à droite. Abréviation développée à gauche
+112,193,tritum,cum,S,Tige. Abréviations développées des deux côtés
+112,197,uiride,tritum,S,Feuille à gauche. Abréviation développée à droite
+112,204,rotundulam,facies,S,Abréviation développée à gauche
+112,390,crisocantos,que,S,
+112,406,hec,grana,S,Feuille à droite
+112,411,aura,hec,S,Tige
+112,425,exeo,uino,S,Feuille de droite
+112,428,et,exeo,S,Feuille centrale. Abréviation développée à gauche
+112,432,trita,et,S,Tige. Abréviation développée à droite
+112,435,inuino,trita,S,Feuille à gauche
+112,449,et,purnam,X,Tige. Abréviations développées des deux côtés
+112,454,biba,t,I,Feuille de gauche
+112,470,ne,humorem,X,Abréviations développées des deux côtés
+112,475,omnis,ne,X,Entre les feuilles. Abréviation développée à gauche
+112,489,enim,herba,S,Tige
+112,494,hec,enim,S,Feuille à gauche
+113,293,impo,sita,I,
+113,311,colliges,mittes,S,Abréviation développée à gauche
+113,330,exprime,uel,S,
+113,352,aut,iii,S,Chiffres
+113,370,restringit,sanguinem,S,Abréviation développée à droite
+113,390,mulcum,fuerit,X,Abréviation développée à gauche
+113,410,quantum,necesse,S,Abréviation développée à gauche
+113,429,cre,tinos,X,Lecture incertaine du mot
+113,447,et,etiam,S,Abréviations développées des deux côtés
+113,466,potaret,et,S,Tige. Abréviation développée à droite
+113,468,et,sanguis,S,Feuille de droite. Abréviations développées des deux côtés
+113,487,dirigatur,ut,S,
+114,126,palulum,aqua,S,Abréviation développée à gauche
+114,161,com,misce,I,Abréviation développée à gauche
+114,180,aqua,et,S,Abréviations développées des deux côtés
+114,199,medicamen,factum,S,Abréviation développée à droite
+114,215,flosculum,oleo,S,Abréviation développée à gauche
+114,321,cultis,et,S,Abréviation développée à droite
+114,338,origanum,inpuluere,S,Abréviation développée à gauche
+114,361,ad,teras,S,
+114,379,faci,es,I,
+114,399,ca,lida,I,
+116,123,exeo,dicta,S,
+116,141,lingue,bubule,S,
+116,151,folia,habet,S,
+116,176,iunio,missa,S,Racine. Abréviation développée à gauche
+116,195,etiam,cocta,S,Racine. Abréviation développée à gauche
+116,360,aquis,nec,S,Branche de droite
+116,362,et,aquis,S,Tige. Abréviation développée à gauche
+116,366,are,nis,X,Rameau gauche. Début du mot peu lisible
+116,380,ma,iora,I,Branche de droite
+116,381,paulo,ma,S,Tige
+116,385,habet,paulo,S,Branche de gauche
+116,400,urticae,subnigris,S,
+116,417,cubitorum,longum,S,Abréviations développées des deux côtés
+116,438,digiti,superiore,X,Abréviations développées des deux côtés
+116,457,minuta,sub,S,Branche à gauche
+116,459,sub,longa,I,Tige
+116,477,et,quibus,S,Racine. Abréviations développées des deux côtés
+116,497,si,mulse,X,Racine. Abréviation développée à droite
+116,517,gutte,has,S,Racine
+116,536,combusturas,et,S,Racine. Abréviation développée à droite
+117,250,latini,quiminu,S,Abréviation développée à droite
+117,266,uir,tutem,I,Abréviation développée à droite
+117,284,et,ipsa,S,Abréviation développée à gauche
+117,304,tormiones,et,S,Abréviation développée à droite
+118,84,uocatur,to,X,Tige. Ordre incertain
+118,90,xan,uocatur,X,Branche de gauche. Ordre incertain
+118,105,et,spinosa,S,Abréviation développée à gauche
+118,122,et,inmedio,S,Abréviation développée à gauche
+118,138,spinosum,gerit,S,
+118,151,uectuosum,habet,S,Abréviation développée à gauche
+118,172,odorem,suci,S,Abréviation développée à gauche
+118,190,uino,et,S,Tige. Abréviation développée à droite
+118,192,cum,uino,S,Branche à gauche. Abréviation développée à gauche
+118,206,lubri,cos,I,
+118,224,dropi,cism,X,Rameau à droite. Lecture incertaine
+118,226,hy,dropi,X,Rameau à gauche
+118,242,potata,difficultatem,S,Bord inférieur de la plante. Abréviation développée à droite
+118,453,seruate,eandem,S,Abréviation développée à droite
+118,469,mina,neticam,X,Tige. Lecture difficile. Abréviation développée à droite
+118,471,ter,mina,X,Rameau à gauche
+118,490,in,ortis,S,
+118,509,saxosis,quod,S,Abréviation développée à droite
+118,529,admedicinam,huius,S,Abréviations développées des deux côtés
+118,552,aqua,calida,S,
+118,574,ri,nas,X,Graphie de la partie gauche peu nette
+118,592,uiscerum,atque,S,Abréviations développées des deux côtés
+118,615,sanat,eiusdem,S,Racine. Abréviation développée à droite
+118,634,ser,pentum,I,Racine. Abréviation développée à droite
+119,391,aspris,siue,S,
+119,414,multi,rami,S,
+119,435,par,uissimis,I,
+119,453,terminaci,e,X,
+119,471,sucum,ex,S,Racines. Abréviation développée à gauche
+119,491,trita,trita,X,Reprise pâle à gauche sous la racine
+120,401,uocant,idem,S,Abréviation développée à droite
+120,420,ramis,per,S,Racine. Abréviation développée à droite
+120,442,ne,pte,I,Racine
+120,461,eius,potata,S,Racine. Abréviation développée à gauche
+120,480,difficu,ltatem,I,Racine fine. Abréviation développée à droite
+121,137,inlocis,montuosis,S,
+121,157,hec,frigida,S,Abréviations développées des deux côtés
+121,174,ig,nem,I,Abréviation développée à droite
+121,193,corporis,oculorum,S,Abréviation développée à droite
+121,211,potius,tas,X,Lecture incertaine. Abréviation développée à gauche
+121,228,cum,oleo,S,Abréviation développée à gauche
+121,243,sedat,incipientem,S,Abréviation développée à droite
+121,263,potatum,contra,S,Racine. Abréviations développées des deux côtés
+121,281,lumbris,prodest,S,Racine. Abréviations développées des deux côtés
+121,300,flu,xum,I,Racine. Abréviation développée à droite
+124,126,uermine,semen,S,Abréviations développées des deux côtés
+124,146,urine,et,S,Abréviation développée à droite
+124,163,quoque,et,S,Abréviations développées des deux côtés
+124,179,tri,ta,I,
+124,198,dolorem,capitis,S,Abréviation développée à gauche
+124,216,ipsius,prodest,S,Abréviations développées des deux côtés
+125,402,malum,odorem,S,Abréviations développées des deux côtés
+125,423,anthemis,siue,S,
+125,445,eius,grnea,X,Tige. Nom difficile
+125,464,uis,uirgula,S,Racine
+125,482,habet,tum,S,Racine
+126,419,pora,sassa,X,Graphie incertaine
+126,440,gus,tu,I,
+126,458,quasi,quosdam,S,Abréviation développée à gauche
+126,479,spissi,semen,S,
+126,498,nouis,uulneribus,S,Abréviation développée à droite
+126,519,curat,eadem,S,Tige
+126,521,uulnerum,curat,S,Feuille à gauche. Abréviation développée à gauche
+127,498,nigra,et,S,Feuille. Abréviation développée à droite
+127,521,et,femina,S,Racine. Abréviation développée à gauche
+127,541,angu,stiora,I,Racine
+128,574,ne,quam,S,Feuille à droite. Abréviation développée à droite
+128,575,bri,ta,I,Feuille de gauche
+128,575,ta,ne,I,Tige centrale
+128,595,simi,lia,I,
+128,613,duobus,hec,S,Racine. Abréviation développée à gauche
+129,525,uoca,nt,I,Racine
+130,463,uoca,nt,I,
+130,484,eandem,cynomia,S,Abréviations développées des deux côtés
+130,507,uocant,folia,S,
+130,525,sum,ipsam,S,Tige. Abréviation développée à gauche
+130,526,ramo,sum,I,Rameau à gauche. Abréviation développée à droite
+130,546,caulis,emedio,S,
+130,566,tria,in,S,Racine
+130,586,cultos,uirtute,S,Racine
+131,431,dicunt,uuis,X,Dénomination en prose continue. Feuille
+132,359,genera,sunt,S,Racine
+133,184,min,utia,I,Abréviation possible à gauche
+133,202,altitudi,ne,I,Lecture de gauche indicative. Abréviation développée à droite
+133,223,simi,lis,I,Fleur rouge à gauche
+133,225,lis,lanuginosi,S,Tige centrale
+133,240,radi,ces,I,Fleur rouge à gauche
+133,241,ces,inutiles,S,Tige
+133,259,incensis,serpentes,S,
+133,279,testiculis,coriandri,S,
+133,297,morsus,serpentium,S,Abréviation développée à droite
+133,318,me,detur,I,
+133,339,et,potata,S,Abréviation développée à gauche
+133,359,mouet,partum,S,Abréviation développée à droite
+133,378,urine,mouet,S,
+133,397,sanat,eadem,S,Changement de phrase. Abréviation développée à droite
+133,418,posita,matricem,S,Racine. Abréviation développée à droite
+133,440,iniec,tus,I,Racine
+133,460,decocta,fuerint,S,Racine
+134,357,nomen,accepit,S,Abréviation développée à gauche
+134,376,hu,ius,I,Tige de droite
+134,377,ciuitatum,hu,S,Tige de gauche. Abréviation développée à gauche
+134,394,d,uritias,I,Tige de droite
+134,395,liuores,et,S,Tige de gauche. Abréviation développée à droite
+134,413,icteri,cis,I,Tige de droite
+134,415,potatus,icteri,S,Tige de gauche. Abréviation développée à gauche
+134,437,neo,calidissi,S,Tige de droite
+134,438,bal,neo,I,Tige de gauche. De et bal accolés
+136,233,rubic,undum,I,Abréviation développée à droite
+136,253,ar,ticuli,I,Abréviation développée à droite
+136,269,articulos,habet,S,
+136,286,ua,dependet,S,Tige
+136,288,cur,ua,I,Feuille à gauche
+136,309,huius,radix,S,Abréviation développée à gauche
+136,328,san,guinis,I,
+136,350,cohibeat,idem,S,Abréviation développée à droite
+136,366,rete,nta,X,Base. Lecture incertaine. Abréviation développée à droite
+136,386,et,ipsa,S,Racines. Abréviation développée à gauche
