@@ -1,0 +1,22 @@
+{
+  "IT": {
+    "A_B_P0": 3849,
+    "all_P0": 3884,
+    "segments": 4647,
+    "simple": 3188,
+    "words": 33086
+  },
+  "ZL": {
+    "A_B_P0": 3850,
+    "all_P0": 3885,
+    "segments": 6126,
+    "simple": 1427,
+    "words": 28177
+  },
+  "same": {
+    "lines": 917,
+    "pages": 165,
+    "sheets": 48,
+    "words": 6740
+  }
+}

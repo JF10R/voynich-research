@@ -1,0 +1,31 @@
+{
+  "CD2a-n.txt": {
+    "bytes": "132833",
+    "path": "CD2a-n.txt",
+    "range": "",
+    "sha256": "edc18e6de699c50d575925d4f469685ccbbe22c9755b9b8a3b002f83253cbde5",
+    "url": "https://www.voynich.nu/data/CD2a-n.txt"
+  },
+  "FG2a-n.txt": {
+    "bytes": "264787",
+    "path": "FG2a-n.txt",
+    "range": "",
+    "sha256": "a1460a05ff610a406e62b4095a8f8e88c04653c1ef4aa5ad6428ddb1ac01fe06",
+    "url": "https://www.voynich.nu/data/FG2a-n.txt"
+  },
+  "GC2a-n.txt": {
+    "bytes": "314916",
+    "path": "GC2a-n.txt",
+    "range": "",
+    "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+    "url": "https://www.voynich.nu/data/GC2a-n.txt"
+  },
+  "ligne32.jpg": {
+    "sha256": "9ed0f2b621e4b0c840a158ff264adc54e18931d635431775b2f53c86aae2e1d4",
+    "url": "https://collections.library.yale.edu/iiif/2/1006211/820,2390,1520,240/full/0/default.jpg"
+  },
+  "ligne41.jpg": {
+    "sha256": "0885dca9bed7811284bb5f9ccd5738a4e8f7b75e001eae18305b89105d20fb4a",
+    "url": "https://collections.library.yale.edu/iiif/2/1006211/920,2935,1175,240/full/0/default.jpg"
+  }
+}
