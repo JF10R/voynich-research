@@ -150,23 +150,23 @@
       },
       "b": {
         "all": {
-          "auc": 0.8267574518027582,
-          "false_positive": 0.2102728731942215,
+          "auc": 0.826811069754618,
+          "false_positive": 0.21153846153846154,
           "nI": 186,
-          "nS": 623,
+          "nS": 624,
           "sensitivity": 0.7096774193548387
         },
         "no_whole_in_training": {
-          "auc": 0.8194956685822112,
-          "false_positive": 0.2102728731942215,
+          "auc": 0.8198216382853787,
+          "false_positive": 0.21153846153846154,
           "nI": 131,
-          "nS": 623,
+          "nS": 624,
           "sensitivity": 0.7022900763358778
         },
         "views": 108,
         "votes": {
           "I": 186,
-          "S": 623,
+          "S": 624,
           "X": 46
         }
       },
@@ -215,15 +215,15 @@
     },
     "edge_pass": true,
     "matching": {
-      "X": 74,
-      "ambiguous": 551,
+      "X": 73,
+      "ambiguous": 554,
       "class_only": 60,
       "complete": 290,
       "disagree": 4,
       "edges": 128,
       "unpaired": 25
     },
-    "paired": 556,
+    "paired": 555,
     "partner_pass": true,
     "partners": {
       "actual": 0.6894623071294783,

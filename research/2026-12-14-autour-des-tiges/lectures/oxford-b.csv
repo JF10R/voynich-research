@@ -293,7 +293,7 @@ scan,y,left,right,kind,note
 54,592,aresfiante,membra,X,"membra abrégé, lecture incertaine"
 54,590,membra,et,X,lecture des petits groupes incertaine
 54,590,q,uere,X,lecture des petits groupes incertaine
-54,613,collecti,ones,I,la terminaison ones est nettement isolée
+54,613,collecti,ones,I,lecture probable de collectiones
 54,610,apicula,sanat,S,lecture de la finale de gauche incertaine
 54,624,decocta,ad,X,petite écriture et extrémité de racine
 54,623,ex,uino,S,lecture à gauche incertaine
@@ -567,7 +567,7 @@ scan,y,left,right,kind,note
 99,518,la,patum,I,-um abrégé
 99,540,quam,axungia,S,quam abrégé
 99,560,apte,mirifice,S,
-100,438,adter,as,I,"adter abrégé probable, fin de la forme incertaine"
+100,438,adter,as,X,"lecture probable adteras, abréviation incertaine"
 100,434,et,in,S,"signe et, in abrégé"
 100,452,sem,grana,S,"sem abrégé, mot non développé"
 100,473,alligabis,et,S,signe et
@@ -776,7 +776,7 @@ scan,y,left,right,kind,note
 121,244,sedat,incipientem,S,-em abrégé
 121,264,potatus,contra,S,contra abrégé
 121,281,lubricis,prodest,S,prodest abrégé
-121,299,flu,xum,I,"-um abrégé, lecture de la finale à vérifier"
+121,299,flu,xum,I,"finale abrégée dans fluxum, lecture incertaine"
 124,126,uerminace,semen,S,"semen abrégé, nom de plante incertain"
 124,146,urine,et,S,signe et
 124,163,quoque,et,S,quoque abrégé et signe et
@@ -787,7 +787,8 @@ scan,y,left,right,kind,note
 125,422,anthimis,siue,S,graphie du nom de plante incertaine
 125,445,eius,genera,S,
 125,464,uis,uirgula,S,
-125,482,habet,ram,X,"racines entre les termes, second fragment incertain"
+125,482,habet,ram,S,début de ramos avant la dernière racine
+125,482,ram,os,I,dernière racine à mi-hauteur
 126,419,pora,sassa,X,"nom incertain, lecture de gauche à revoir"
 126,441,gus,tu,I,
 126,459,quasi,quosdam,S,quasi abrégé
