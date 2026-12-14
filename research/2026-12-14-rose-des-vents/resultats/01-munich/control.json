@@ -1,0 +1,92 @@
+{
+  "Latin_d": {
+    "direct": {
+      "complete": 0,
+      "hits": 0,
+      "orders_0_to_4": [
+        384,
+        0,
+        0,
+        0,
+        0
+      ],
+      "three": 0,
+      "unique": 0
+    },
+    "either": {
+      "complete": 0,
+      "hits": 0,
+      "orders_0_to_4": [
+        384,
+        0,
+        0,
+        0,
+        0
+      ],
+      "three": 0,
+      "unique": 0
+    }
+  },
+  "artificial": {
+    "bare": 100,
+    "decoy": 0,
+    "suffix": 100
+  },
+  "b": {
+    "direct": {
+      "complete": 0,
+      "hits": 0,
+      "orders_0_to_4": [
+        384,
+        0,
+        0,
+        0,
+        0
+      ],
+      "three": 1,
+      "unique": 1
+    },
+    "either": {
+      "complete": 0,
+      "hits": 0,
+      "orders_0_to_4": [
+        384,
+        0,
+        0,
+        0,
+        0
+      ],
+      "three": 1,
+      "unique": 1
+    }
+  },
+  "d": {
+    "direct": {
+      "complete": 1,
+      "hits": 4,
+      "orders_0_to_4": [
+        376,
+        0,
+        0,
+        0,
+        8
+      ],
+      "three": 4,
+      "unique": 4
+    },
+    "either": {
+      "complete": 1,
+      "hits": 4,
+      "orders_0_to_4": [
+        368,
+        0,
+        0,
+        0,
+        16
+      ],
+      "three": 4,
+      "unique": 4
+    }
+  },
+  "qualified": true
+}
