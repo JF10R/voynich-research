@@ -1,0 +1,14 @@
+{
+  "pair": {
+    "too_few": 4,
+    "total": 326
+  },
+  "pilot": {
+    "too_few": 0,
+    "total": 110
+  },
+  "rephoto": {
+    "too_few": 1,
+    "total": 41
+  }
+}
