@@ -2,7 +2,9 @@
 
 ## État au 14 décembre 2026
 
-Les 51 phases et 115 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 118 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 118.** [Deux mots de la ligne hébraïque](../research/2026-12-14-cle-hebraique/RAPPORT.md) suffisent à tester l’équivalence littérale. Il faudrait retrouver l’entrée exacte de 2016 pour attribuer l’écart, puis prédire un passage sans choisir ses anagrammes. La correction d’une lettre n’apporte pas cette preuve.
 
 **Après l’étude 115.** [Les essais astronomiques](../research/2026-12-14-herbier-en-vers/BILAN.md) montrent pourquoi il faut fixer ce que le scribe compterait avant de choisir les correspondances. [La copie de 1478](../research/2026-12-14-herbier-en-vers/RELECTURE.md) permet de rejeter une lecture séduisante en contrôlant même les mots que le score laisse de côté. Une piste qui conserve seulement les longueurs ou choisit plusieurs conventions après coup ne fournit pas de lecture.
 

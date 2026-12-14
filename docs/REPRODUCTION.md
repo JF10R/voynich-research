@@ -114,3 +114,7 @@ Ces trois commandes ne téléchargent pas les sources. Elles ne refont ni les ex
 ## Études 113 à 115 du 14 décembre 2026
 
 Depuis la racine, `python3 -B research/2026-12-14-herbier-en-vers/verify115.py` vérifie hors ligne les [46 résultats](../research/2026-12-14-herbier-en-vers/RESULTATS.csv). Le recalcul se fait successivement selon les méthodes sur [les phases lunaires](../research/2026-12-14-cinq-figures/METHODS.md), [les éclipses](../research/2026-12-14-eclipse-et-legende/METHODS.md) et [la copie en vers](../research/2026-12-14-herbier-en-vers/METHODS.md). Les références externes vérifiées par empreinte sont précisées dans chaque dossier. Les relevés visuels sont les entrées des calculs. Leur vérification exige de rouvrir les images.
+
+## Études 116 à 118 du 14 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-14-cle-hebraique/verify118.py` compare les [50 sorties](../research/2026-12-14-cle-hebraique/RESULTATS.csv) à leurs empreintes. [Instructions séparées de reproduction](../research/2026-12-14-cle-hebraique/BILAN.md#vérification). Les lectures de photos, les signatures de reconnaissance et le relevé de la ligne imprimée exigent une vérification visuelle distincte.

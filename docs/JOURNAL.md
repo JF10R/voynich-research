@@ -83,3 +83,7 @@ Conserver les hypothèses abandonnées, expliquer chaque changement de protocole
 - [Cinq personnages](../research/2026-12-14-cinq-figures/RAPPORT.md). La recherche sur 200 ans confirme le couple remarquable de 1408, puis échoue sur les autres rangs. L’effet du choix de deux figures parmi cinq est mesuré séparément.
 - [Éclipses](../research/2026-12-14-eclipse-et-legende/RAPPORT.md). Une inscription absente au 19e personnage distingue deux lectures du rang 24. La recherche de `ta` a été décidée après observation de trois exemples. Deux contre-exemples et trois abstentions suivent.
 - [Vers du Macer](../research/2026-12-14-herbier-en-vers/RAPPORT.md). Le vers 133 du MS.458 suit le 134 au feuillet suivant. Un renvoi a été ajouté au rapport qui ne portait que sur deux vues. Une lecture erronée de `uel` en `gradu` donne trois prévisions fausses au même endroit grâce à deux décalages de groupe qui se compensent. Le dénombrement complémentaire de tous les blancs est postérieur au premier résultat. Il ne sauve aucun des trois débuts de f81r.
+
+## 14 décembre 2026 UTC · Études 116 à 118
+
+[Deux dessins, les bords des lignes et le début du texte](../research/2026-12-14-cle-hebraique/BILAN.md). Contrôles sur le Walters W.73, la préface d’Aldhelm et les strophes du Vatican repérées via MiDRASH. Le transfert à Maïmonide échoue au seuil de précision, d’où l’abstention sur les mots de f1r. Le contrôle orthographique a été défini après la comparaison lexicale. Les 50 résultats ont été reproduits à l’identique sur des extractions séparées.
