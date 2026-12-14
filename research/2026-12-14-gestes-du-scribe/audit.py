@@ -6,7 +6,7 @@ import sys
 import numpy as np
 from data89 import HOME, create, dump, read, table
 from frame import OUT
-from evaluate import inference
+from evaluate89 import inference
 
 
 def main(out):
