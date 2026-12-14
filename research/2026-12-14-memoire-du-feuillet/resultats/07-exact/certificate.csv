@@ -1,0 +1,207 @@
+number,id,group,page,word,previous,following,ZL,IT,branch,alternatives,supply,donors
+1,f111r.1.w3,B,f111r,aiip,shar,chepchedy,7633,4912,aiip=aiip daiip=daiip,1,aiip,aiip
+2,f3v.7.w4,A,f3v,cfham,chor,s,168,96,cfham=cfham cfhams=cfham dcfham=dcfh dcfhams=dcfh,1,cfham,cfham
+3,f87v.13.w3,A,f87v,cfhs,qoar,ykaiin,5681,3686,cfhs=cfhs dcfhs=dcfh,1,cfhs,cfhs
+4,f95r2.1.w6,B,f95r2,chckhyfchy,qodaiin,daraiin,6134,3988,chckhyfchy=chckhyf dchckhyfchy=dchckhyf,1,chckhyfchy,chckhyfchy
+5,f33v.7.w9,B,f33v,chdyshdy,orain,porar,1396,848,chdyshdy=chdysh dchdyshdy=dchdysh,1,chdyshdy,chdyshdy
+6,f100v.21.w8,A,f100v,cheeeal,okar,cheokeol,6443,4194,cheeeal=cheeea dcheeeal=dcheeea,1,cheeeal,cheeeal
+7,f83r.20.w6,B,f83r,cheeety,sol,qokedy,4945,3290,cheeety=cheeet dcheeety=dcheeet,1,cheeety,cheeety
+8,f55r.12.w7,B,f55r,chelal,okaiin,qokaiin,2407,1501,chelal=chel dchelal=dchel,1,chelal,chelal
+9,f27r.1.w4,A,f27r,chforaiin,shoteo,shy,1124,681,chforaiin=chfo dchforaiin=dchf,1,chforaiin,chforaiin
+10,f35r.15.w3,A,f35r,chiin,s,daiin,1473,896,chiin=chi dchiin=dchii,1,chiin,chiin
+11,f83r.16.w4,B,f83r,chldaiin,cheedar,chedy,4940,3286,chldaiin=chld dchldaiin=dchl,1,chldaiin,chldaiin
+12,f96r.7.w5,A,f96r,ckhocthy,chkey,or,6197,4026,ckhocthy=ckhocth ckhocthyor=ckhocth dckhocthy=dckhocth dckhocthyor=dckhocth,1,ckhocthy,ckhocthy
+13,f36v.5.w2,A,f36v,ckhoiin,tchor,daiin,1535,934,ckhoiin=ckhoi dckhoiin=dckhoi,1,ckhoiin,ckhoiin
+14,f53r.9.w3,A,f53r,ctheees,chol,os,2322,1444,ctheees=ctheee dctheees=dcthee,1,ctheees,ctheees
+15,f79v.21.w8,B,f79v,cther,dain,aror,4565,2993,cther=cther dcther=dcther,1,cther,cther
+16,f112r.23.w4,B,f112r,dairiy,olcheedy,teedy,7831,5041,dairiy=dairiy ddairiy=ddairiy,1,dairiy,dairiy
+17,f105r.25.w4,B,f105r,decthdy,chedy,daiiils,7035,4557,ddecthdy=dde decthdy=dec,1,decthdy,decthdy
+18,f8r.7.w2,A,f8r,kchoan,choto,choor,365,213,dkchoan=dkchoan kchoan=kchoan,1,kchoan,kchoan
+19,f105v.19.w3,B,f105v,otleey,aiin,lkaiir,7090,4589,dotleey=dotle otleey=otle qotleey=qotle,1,otleey,otleey
+20,f113r.30.w7,B,f113r,qchar,otar,tar,8003,5142,dqchar=dq qchar=qcha,1,qchar,qchar
+21,f107r.2.w12,B,f107r,qeeey,chey,lor,7294,4706,dqeeey=dq qeeey=qeeey,1,qeeey,qeeey
+22,f102r2.10.w8,A,f102r2,qkeeey,doaiin,cthey,6558,4262,dqkeeey=dq qkeeey=qkeee,1,qkeeey,qkeeey
+23,f80r.15.w7,B,f80r,qokechckhy,chey,otar,4614,3030,dqokechckhy=dq okechckhy=okechckh qokechckhy=qokechckh,1,qokechckhy,qokechckhy
+24,f80v.33.w2,B,f80v,qoker,qokeedy,olkain,4704,3102,dqoker=dq oker=oker qoker=qoker,1,qoker,qoker
+25,f82v.35.w3,B,f82v,qsain,chey,qokeey,4901,3256,dqsain=dq qsain=qsa,1,qsain,qsain
+26,f84r.29.w5,B,f84r,qsolkeedy,olchedy,rar,5073,3391,dqsolkeedy=dq qsolkeedy=qso,1,qsolkeedy,qsolkeedy
+27,f111r.10.w6,B,f111r,reeey,ochey,qokeey,7646,4921,dreeey=dre reeey=re,1,reeey,reeey
+28,f113r.19.w3,B,f113r,rlaiin,cheeo,chckhey,7983,5131,drlaiin=drl rlaiin=rla,1,rlaiin,rlaiin
+29,f105v.19.w10,B,f105v,rokaix,kchey,am,7090,4589,drokaix=drokaix drokaixam=drokaix rokaix=rokaix rokaixam=rokaix,1,rokaix,rokaix
+30,f1r.12.w7,A,f1r,sckhey,shodain,daiin,37,17,dsckhey=dsck sckhey=sck,1,sckhey,sckhey
+31,f3v.3.w4,A,f3v,seees,shol,chom,163,92,dseees=dsee seees=seees,1,seees,seees
+32,f103v.33.w8,B,f103v,shdpchy,otey,opchey,6820,4427,dshdpchy=dshdp shdpchy=shdp,1,shdpchy,shdpchy
+33,f66v.5.w2,B,f66v,shedefam,shdy,qokedy,2802,1758,dshedefam=dshedef shedefam=shedef,1,shedefam,shedefam
+34,f113r.30.w5,B,f113r,sheeeky,lkshedy,otar,8003,5142,dsheeeky=dsheee sheeeky=sheeek,1,sheeeky,sheeeky
+35,f99r.50.w7,A,f99r,sheseky,sar,or,6298,4097,dsheseky=dshesek dshesekyor=dshesek sheseky=shesek shesekyor=shesek,1,sheseky,sheseky
+36,f23v.6.w3,A,f23v,shkshy,shor,okol,989,598,dshkshy=dshk shkshy=shks,1,shkshy,shkshy
+37,f1v.4.w5,A,f1v,sochey,dam,chokody,69,38,dsochey=dso sochey=soch,1,sochey,sochey
+38,f80v.33.w7,B,f80v,tchcthy,qokeey,lom,4704,3102,dtchcthy=dtchcth tchcthy=tchcth,1,tchcthy,tchcthy
+39,f41v.2.w4,B,f41v,cfhekchdy,ofchdy,ypchedy,1759,1074,cfhekchdy=cfhek dcfhekchdy=dcfh,2,cfhekchdy,aikheky cfhekchdy
+40,f115r.13.w8,B,f115r,airorlchy,lar,cpholrory,8297,5315,airorlchy=airorlc dairorlchy=dairorlc,2,orlchey,airorlchy orlchey
+41,f100v.21.w6,A,f100v,araroy,ly,okar,6443,4194,araroy=araroy dararoy=dararoy,2,araroy,airoy araroy
+42,f107r.33.w9,B,f107r,lcheel,chky,lkar,7342,4737,dlcheel=dlcheel lcheel=lcheel,2,lcheel,cheel lcheel
+43,f114v.1.w7,B,f114v,qocphdy,dchedy,otdady,8206,5261,dqocphdy=dq ocphdy=ocphd qocphdy=qocphd,2,qocphdy,chephdy qocphdy
+44,f115v.30.w3,B,f115v,chlor,ol,lkchedy,8399,5378,chlor=chlo dchlor=dchl,2,chlor,chlol chlor
+45,f115r.19.w4,B,f115r,darailchedy,qotchedy,polchedy,8305,5321,darailchedy=darailc ddarailchedy=ddarailc,2,okilcheol,darailchedy okilcheol
+46,f30r.5.w4,A,f30r,dkeeor,deeey,cheoldain,1239,751,ddkeeor=ddk dkeeor=dkee,2,dkeey,dkeeor dkeey
+47,f104v.15.w7,B,f104v,dlchd,qotcheo,chedy,6947,4502,ddlchd=ddlch dlchd=dlch,2,dlchy,dlchd dlchy
+48,f103r.19.w11,B,f103r,lkldy,okaral,lr,6701,4358,dlkldy=dlkld lkldy=lkld,2,lkldy,lkldain lkldy
+49,f112r.27.w2,B,f112r,okchoiiin,pcholkeedy,aky,7837,5045,dokchoiiin=dokchoiii okchoiiin=okchoiii qokchoiiin=qokchoiii,2,pchoiiin,okchoiiin pchoiiin
+50,f76v.13.w9,B,f76v,oleeedy,qotedy,qoteedy,4217,2720,doleeedy=doleeed oleeedy=oleeed qoleeedy=qoleeed,2,oleeedy,oleeed oleeedy
+51,f81v.16.w6,B,f81v,rshdy,chy,lshedy,4782,3162,drshdy=drs rshdy=rshd,2,rshdy,opdarshdy rshdy
+52,f8v.9.w2,A,f8v,orchl,shol,chokchy,400,237,dorchl=dorchl orchl=orchl qorchl=qorchl,2,rchl,orchl rchl
+53,f76v.14.w9,B,f76v,qoeekeedy,shcthedy,deedy,4218,2721,dqoeekeedy=dq oeekeedy=oeek qoeekeedy=qoeek,2,qoeekeedy,qoeekain qoeekeedy
+54,f66r.70.w6,B,f66r,shekeefy,shedy,chdy,2773,1740,dshekeefy=dshekeef shekeefy=shekeef,2,shekeefy,qokeefcy shekeefy
+55,f107v.17.w7,B,f107v,qoklaiin,okal,cheol,7403,4773,dqoklaiin=dq oklaiin=okla qoklaiin=qokla,2,qoklain,qoklaiin qoklain
+56,f41v.2.w7,B,f41v,shdchdy,chepchefy,qotal,1759,1074,dshdchdy=dshdch shdchdy=shdch,2,shdchy,shdchdy shdchy
+57,f111r.23.w2,B,f111r,sheeckhy,dshey,qokeshey,7663,4934,dsheeckhy=dsheeckh sheeckhy=sheeckh,2,sheeckhy,sheeckhey sheeckhy
+58,f4r.10.w3,A,f4r,shyshol,shor,cphaiin,195,114,dshyshol=dshys shyshol=shys,2,shyshol,shysho shyshol
+59,f58v.9.w6,A,f58v,qokaiinos,qokaiin,orcheey,2609,1630,dqokaiinos=dq okaiinos=okaiinos qokaiinos=qokaiinos,3,qokaiinos,aiinos otainos qokaiinos
+60,f102r1.5.w6,A,f102r1,oraroekeol,orain,chol,6526,4241,doraroekeol=doraroe oraroekeol=oraroe qoraroekeol=qoraroe,3,roees,aiiroekey oraroekeol roees
+61,f14v.9.w2,A,f14v,ctholdg,dykchy,dchckhy,600,351,ctholdg=ctholdg dctholdg=dctholdg,3,sheoldg,ctholdg okaldg sheoldg
+62,f107r.42.w6,B,f107r,paichy,ykchey,okeey,7357,4746,dpaichy=dpa paichy=paichy,3,paichy,daichy opaichy paichy
+63,f82v.37.w8,B,f82v,dalchckhy,chckhy,olkain,4903,3258,dalchckhy=dalchckh ddalchckhy=ddalchckh,3,olchckhy,dalchckhy lchckhy olchckhy
+64,f83v.12.w4,B,f83v,lldar,qoeeo,cheey,5007,3338,dlldar=dlld lldar=lld,3,olldy,lldar lldy olldy
+65,f112r.23.w9,B,f112r,octhdy,oteor,otychey,7831,5041,docthdy=docthd octhdy=octhd qocthdy=qocthd,3,qocthdy,octhd octhdy qocthdy
+66,f21r.11.w6,A,f21r,otyky,chcthy,shey,891,538,dotyky=dotyk otyky=otyk qotyky=qotyk,3,otyky,otykeey otykol otyky
+67,f51r.9.w4,A,f51r,qchodal,daim,dal,2240,1390,dqchodal=dq qchodal=qcho,3,qchor,qcho qchodal qchor
+68,f111r.10.w8,B,f111r,olaiiin,qokeey,chedy,7646,4921,dolaiiin=dolaiii olaiiin=olaiii qolaiiin=qolaiii,4,olaiiin,alaiiin chlaiiin laiiin olaiiin
+69,f78r.14.w7,B,f78r,qokededy,kedy,qokan,4395,2860,dqokededy=dq okededy=okeded qokededy=qokeded,4,qokededy,chdedy ded dedy qokededy
+70,f18v.4.w2,A,f18v,qokay,qotchy,qokchy,780,465,dqokay=dq okay=okay qokay=qokay,4,qokay,cheockay okay olkaycthy qokay
+71,f114v.24.w5,B,f114v,sheoeed,qokod,qodeedy,8243,5284,dsheoeed=dsheoee sheoeed=sheoee,4,sheoees,cheoeees cheoees sheoeed sheoees
+72,f114v.2.w3,B,f114v,choddy,qoteody,otol,8207,5262,choddy=chodd dchoddy=dchodd,4,koddy,choddal choddy cthodd koddy
+73,f4v.1.w5,A,f4v,dolds,chopchy,dlod,208,119,ddolds=ddolds dolds=dolds,4,toldshy,choldshy dolds poldshedy toldshy
+74,f37v.3.w3,A,f37v,chon,shy,daiin,1577,959,chon=chon dchon=dchon,4,ykchon,chon qokchon tochon ykchon
+75,f19v.5.w4,A,f19v,doty,daiin,qot,819,491,ddoty=ddot doty=dot,4,doty,doteey doteoda dotody doty
+76,f111v.50.w10,B,f111v,loeees,ol,otain,7790,5016,dloeees=dloeee loeees=loeee,4,xaloeees,loeees oloeeedy oloeeey xaloeees
+77,f112v.4.w3,B,f112v,oeeeody,qo,oteey,7879,5068,doeeeody=doeeeo oeeeody=oeeeo qoeeeody=qoeeeo,4,qoeeeo,oeeeodr oeeeody oeeeos qoeeeo
+78,f17r.8.w3,A,f17r,schar,dychear,ykchy,708,417,dschar=dscha schar=scha,4,scharchy,schaiin schain schar scharchy
+79,f114r.14.w10,B,f114r,opdaildo,opdairody,ary,8150,5228,dopdaildo=dop opdaildo=opdaild qopdaildo=qopdaild,5,opdaildo,aildy cthaildy daildain okaildy opdaildo
+80,f49v.44.w4,A,f49v,chariin,dls,daiin,2178,1349,chariin=charii dchariin=dcharii,5,otariin,ariin chariin dariin odariin otariin
+81,f114v.1.w4,B,f114v,chodalr,chedain,fcheey,8206,5261,chodalr=chodalr dchodalr=dchodalr,5,otalr,chalr chealror chodalr dalr otalr
+82,f25v.4.w5,A,f25v,ckhear,daiin,ckhol,1075,655,ckhear=ckhea dckhear=dckhea,5,shoheaiin,chckheal ckheal ckhear qckhear shoheaiin
+83,f79r.9.w3,B,f79r,psheedy,shedy,qokar,4491,2936,dpsheedy=dps psheedy=pshee,5,psheey,chlchpsheey chpsheedy psheedy psheessheeor psheey
+84,f30r.5.w2,A,f30r,qokochy,choko,deeey,1239,751,dqokochy=dq okochy=okoch qokochy=qokoch,5,qokochy,kocheor kochky kochor okochey qokochy
+85,f106v.10.w6,B,f106v,ychdy,ytain,oltydy,7224,4666,dychdy=dychd ychdy=ychd,5,ychdykchdy,pychdar qokychdy ychdain ychdy ychdykchdy
+86,f77r.39.w5,B,f77r,qykaiin,lsheey,sheedy,4299,2788,dqykaiin=dq qykaiin=qyk,5,qykeod,qykaiin qykchey qykeeody qykeeol qykeod
+87,f113r.30.w9,B,f113r,shkchedy,tar,qokchd,8003,5142,dshkchedy=dshk shkchedy=shkc,5,sshkchdy,shkchedy shkchey shkchor shkchy sshkchdy
+88,f108r.12.w5,B,f108r,ocheey,aloiin,qokaiin,7479,4818,docheey=dochee ocheey=ochee qocheey=qochee,6,qocheey,arorochees ocheedy ocheeky ocheey qocheeol qocheey
+89,f105r.25.w2,B,f105r,cheodkedy,deeedy,chedy,7035,4557,cheodkedy=cheodk dcheodkedy=dcheodk,6,todky,cheodkedy keodky podkor podky teodkaiin todky
+90,f24v.7.w2,A,f24v,daid,ycheol,dar,1039,633,daid=daid ddaid=ddaid,6,taidy,chkaidararal chykaidy daid daidy odaidy taidy
+91,f17r.8.w2,A,f17r,dychear,dchchy,schar,708,417,ddychear=ddych dychear=dych,6,pdychoiin,dychear dychedy dychokchy dychy fchodycheol pdychoiin
+92,f114v.9.w8,B,f114v,skaiin,qockhed,sheedy,8218,5269,dskaiin=dsk skaiin=ska,6,skar,ska skaiin skaiiodar skain skal skar
+93,f113r.32.w3,B,f113r,chcthal,shkaiin,okshedy,8005,5144,chcthal=chctha dchcthal=dchctha,8,ithar,aithar chcthaiin chcthain chcthal chctham chcthar ithaiin ithar
+94,f58r.18.w3,A,f58r,cholraly,shol,cholaiin,2563,1597,cholraly=cholra dcholraly=dcholra,8,opolraiin,cholraly lraiin lrain lraly lram lray olraiin opolraiin
+95,f87v.9.w2,A,f87v,qoscheody,techol,otol,5676,3682,dqoscheody=dq oscheody=osc qoscheody=qosc,8,qoschodam,choschy okeoschso oscheor oscho oschotshl oschy qoscheody qoschodam
+96,f111r.44.w9,B,f111r,lteeal,keey,cheal,7693,4955,dlteeal=dlt lteeal=lteea,8,yteeay,lteeal oteeaiin oteeal oteeam teeal teear teeas yteeay
+97,f108v.43.w4,B,f108v,rcheetey,shedy,qokeey,7609,4900,drcheetey=drc rcheetey=rcheet,9,rcheetey,cheet cheeta cheetam cheetar cheeteey cheety olcheety pcheety rcheetey
+98,f80v.14.w4,B,f80v,qokas,shedy,otal,4681,3083,dqokas=dq okas=okas qokas=qokas,9,sheekas,chkas kas kasol okas okasal okasor otakas qokas sheekas
+99,f30r.9.w2,A,f30r,qochar,dchey,chol,1244,755,dqochar=dq ochar=ocha qochar=qocha,9,qochar,chochar kchochaiin ochaiin ochaly ochar pochaiin pocharal qochaiin qochar
+100,f96r.1.w4,A,f96r,olsheeosol,ckheos,cpheol,6191,4020,dolsheeosol=dolsheeoso olsheeosol=olsheeoso qolsheeosol=qolsheeoso,9,tolshosor,chosory olsheeosol oso osocthor osoj osos pchosos tchosos tolshosor
+101,f99r.50.w4,A,f99r,okesy,qokeey,qokeeo,6298,4097,dokesy=dokesy okesy=okesy qokesy=qokesy,10,yshesy,chesy lkesy okchesy okesy olchesy pshesy qopchesy schesy ypchesy yshesy
+102,f86v5.36.w6,B,f86v5,otoloty,olkey,oltal,5576,3615,dotoloty=dotolot otoloty=otolot qotoloty=qotolot,10,roloty,kolotam lotal lotar lotedaiin lotor lotos loty olotchedy otoloty roloty
+103,f82r.7.w2,B,f82r,sotaiin,dshedy,qokar,4811,3182,dsotaiin=dso sotaiin=sot,10,soty,sotaiin sotchaiin sotchdaiin sotchdy sotchy soteol sotey sotodan sotoiiin soty
+104,f86v6.41.w3,B,f86v6,oltchey,octhy,qotal,5524,3574,doltchey=doltc oltchey=oltc qoltchey=qoltc,11,oltchy,cheoltchedaiin ltchdy ltchedy ltcheody ltchey ltchs oltchdy oltchedy oltcheey oltchey oltchy
+105,f48v.8.w10,B,f48v,tokar,kaly,otam,2086,1279,dtokar=dtok tokar=tok,11,toky,otokal otokcho otokeedy qotokody qotoky shotokody tokain tokar tokary tokol toky
+106,f111v.44.w3,B,f111v,cheeal,teeodain,olaiin,7780,5010,cheeal=cheea dcheeal=dcheea,12,ytcheear,cheea cheeaiin cheeal cheear chkcheean olcheear opcheear qotcheea qotcheeaiin ycheealkaiin ycheear ytcheear
+107,f82v.25.w7,B,f82v,sheytchdy,tchdarol,qokal,4889,3246,dsheytchdy=dsheyt sheytchdy=sheyt,12,teyteg,cheytain cheytal cheyty chotcheytchol dcheytain dsheyteey okeyty qoteytyqoky sheytchdy sheyteedy teodyteytar teyteg
+108,f103r.21.w2,B,f103r,sokedy,pcheam,dalkar,6705,4360,dsokedy=dso sokedy=sok,12,sokol,sokaiin sokal sokar sokcheey sokchol sokchor sokchy sokedy sokeedy sokeey sokod sokol
+109,f108v.6.w3,B,f108v,lokeey,chey,lchedy,7556,4863,dlokeey=dlok lokeey=lok,13,ykalokain,aloky daloky lokaiin lokain lokam lokar lokedy lokeedy lokeey olokar oloky tolokeedy ykalokain
+110,f58r.30.w3,A,f58r,alom,ar,qokalor,2578,1609,alom=alom dalom=dalom,13,shalom,alom dalom fsholom lolom lom olom otalom otcheolom otolom qokalom qotalom ralom shalom
+111,f115r.4.w3,B,f115r,olkeechdy,qokeedy,chor,8282,5306,dolkeechdy=dolkeec olkeechdy=olkeec qolkeechdy=qolkeec,14,ykeechy,keechdy keechey keechy lkeechey okeechy olkeechdy olkeechey olkeechy otolkeechdy qokeechey qokeechom qokeechy sholkeechy ykeechy
+112,f58r.26.w5,A,f58r,opsheolaiin,ofadain,opydaiin,2574,1605,dopsheolaiin=dop opsheolaiin=ops qopsheolaiin=qops,14,qopshedy,opshdy opsheas opshed opshedal opshedy opsheolaiin opshes opshey opsho opshody opshol opsholal qopshdy qopshedy
+113,f81v.12.w7,B,f81v,chetedy,ytedy,lkedey,4778,3158,chetedy=chete dchetedy=dchete,17,shetey,chetedar chetedy cheteey cheteg chetey etedy eteeda eteedy eteeos eteeys eteor oeted qetedy qeteiiin qoete qoeteey shetey
+114,f112r.36.w4,B,f112r,olchain,checkhy,okeey,7850,5054,dolchain=dolcha olchain=olcha qolchain=qolcha,24,rchealcham,alchar cheolchal cholchaiin cholcham dalchal lchaiin lchain lchal lcham lchar lcharar olcha olchad olchain olchaj olchal olcham olchar otalchal palchar polchal qokalchal qokalchar rchealcham
+115,f107v.17.w3,B,f107v,ykeear,or,chckhy,7403,4773,dykeear=dykeea ykeear=ykeea,28,ykeear,alkeear chekeeal cheokeeas keeaiin keeal keear lkeeal okeea okeeaiin okeeal okeeam okeear okeearam olkeeal olkeealkchedy olkeear qokeeaiin qokeeal qokeeam qokeear qokeeas shkeea ykeea ykeealar ykeealkey ykeealor ykeeam ykeear
+116,f37r.6.w4,A,f37r,qotomody,qokchy,dchol,1560,950,dqotomody=dq otomody=otomod qotomody=qotomod,2,qotomody,amod qotomody
+117,f113r.16.w6,B,f113r,chcfhor,qofchedy,chedy,7980,5128,chcfhor=chcfho dchcfhor=dchcf,2,chcfhor,chcfhol chcfhor
+118,f78r.42.w2,B,f78r,chfaiin,dain,opaly,4424,2888,chfaiin=chfa dchfaiin=dchf,2,chfady,chfady chfaiin
+119,f104r.22.w2,B,f104r,chllo,tshedar,rl,6881,4463,chllo=chll dchllo=dchl,2,chllo,chll chllo
+120,f42r.3.w2,A,f42r,chtshar,toshy,chotar,1778,1084,chtshar=chts dchtshar=dcht,2,chtshar,chtshar chtshy
+121,f108r.8.w10,B,f108r,qaiin,okeey,okeedy,7474,4814,dqaiin=dq qaiin=qaii,2,qaiin,oqaiin qaiin
+122,f11r.1.w4,A,f11r,shfydaiin,cfhy,cphy,498,292,dshfydaiin=dshf shfydaiin=shf,2,shfydaiin,shfy shfydaiin
+123,f113r.34.w4,B,f113r,shocfhy,otshsaiin,qopchear,8009,5146,dshocfhy=dshocfh shocfhy=shocfh,2,shocfhy,shocfhey shocfhy
+124,f85r1.3.w4,B,f85r1,ykdair,opcheey,chy,5171,3465,dykdair=dykd ykdair=ykd,2,ykdair,ykdair ykdy
+125,f41v.2.w2,B,f41v,qofcheepy,pcheody,ofchdy,1759,1074,dqofcheepy=dq ofcheepy=ofcheep qofcheepy=qofcheep,3,qofcheepy,cheepaiin qofcheepy tcheepchey
+126,f113r.32.w7,B,f113r,cphoal,okaiin,otain,8005,5144,cphoal=cphoa dcphoal=dcp,3,cphoal,cphoaiin cphoal cphoar
+127,f113v.24.w3,B,f113v,loar,lcheey,cheos,8079,5188,dloar=dloa loar=loa,9,soraloaly,aloal loaiin loain loar loary oloaiin otoloaiin saraloaly soraloaly
+128,f105v.8.w3,B,f105v,olpchesd,kedar,araiin,7075,4578,dolpchesd=dolpchesd olpchesd=olpchesd qolpchesd=qolpchesd,3,olpchesd,kesd olpchesd qokesdy
+129,f115r.13.w5,B,f115r,lpchedy,qotchd,qotcho,8297,5315,dlpchedy=dlp lpchedy=lp,12,lpchey,lpaiin lpaim lpair lpar lpchdain lpchdy lpchedy lpcheedy lpchees lpcheo lpchey lpychol
+130,f105v.1.w8,B,f105v,ypcheddy,dairody,sairy,7064,4571,dypcheddy=dypchedd ypcheddy=ypchedd,3,opcheddl,opcheddl qopcheddy ypcheddy
+131,f17v.7.w3,A,f17v,poiis,chkeey,cheor,730,429,dpoiis=dpo poiis=poiis,3,poiis,otoiis poiis soiis
+132,f14v.1.w3,A,f14v,otyshy,yfodain,dy,592,343,dotyshy=dotys dotyshydy=dotys otyshy=otys otyshydy=otys qotyshy=qotys qotyshydy=qotys,3,otyshy,otyshy qotyshey shctysh
+133,f104r.27.w10,B,f104r,qekeeey,ar,qoparaiin,6888,4468,dqekeeey=dq qekeeey=qekeee,3,qekeeey,qekeeey qokaekeeey qokoekeeey
+134,f104v.15.w3,B,f104v,qokeochy,chocthy,qokchy,6947,4502,dqokeochy=dq okeochy=okeoch qokeochy=qokeoch,7,qekeochor,okcheochy otcheochy oteochey qekeochor qokeochy ycheochy yteochy
+135,f76v.10.w8,B,f76v,shecphy,lsheetal,daiin,4214,2717,dshecphy=dshecp shecphy=shecp,3,shecphy,shecphhdy shecphhedy shecphy
+136,f112v.27.w3,B,f112v,teeedy,aiin,qoeey,7914,5091,dteeedy=dtee teeedy=teee,3,teeedy,teeedy teeeo teeeol
+137,f114v.35.w3,B,f114v,yteeey,kair,qokaiin,8260,5295,dyteeey=dyteee yteeey=yteee,5,yteeedy,yteeed yteeedy yteeeody yteeeor yteeey
+138,f106r.18.w7,B,f106r,sheopchy,lkeedar,qopchy,7157,4627,dsheopchy=dsheop sheopchy=sheop,12,cheopolteeedy,araryteop cheop cheopaiin cheopcheod cheopolteeedy cheopor cheopy lkeopol oraryteop sheopam sheopchey sheopchy
+139,f113r.37.w4,B,f113r,sheocphy,shedar,okchdy,8014,5149,dsheocphy=dsheocp sheocphy=sheocp,4,cheocphey,cheocphey cheocphy pcheocphy sheocphy
+140,f77r.38.w5,B,f77r,chcphey,qokaiin,qol,4298,2787,chcphey=chcphe dchcphey=dchcph,7,opheody,aiphey chcphedy chcpheor chcphey lchcphedy opheey opheody
+141,f76v.31.w3,B,f76v,shets,shekaiiin,aiiin,4237,2738,dshets=dshets shets=shets,4,shetshdy,etsees shets shetshdy shetsho
+142,f21v.3.w2,A,f21v,keeees,qotol,chotchy,902,543,dkeeees=dkeee keeees=keeee,4,keeees,keeees lkeeeey okeeeey orokeeeey
+143,f105v.4.w2,B,f105v,orchsey,olkeeol,qokeedy,7068,4574,dorchsey=dorchs orchsey=orchs qorchsey=qorchs,4,rchsy,orchsey rchs rchseesy rchsy
+144,f49v.28.w5,A,f49v,dchsy,opcheodal,chotchy,2161,1333,dchsy=dchs ddchsy=ddc,5,okeedchsy,dchschy dchsed dchsy okeedchsy shetcheodchs
+145,f93v.1.w3,A,f93v,qoshocphy,qoteeo,opchody,6060,3942,dqoshocphy=dq oshocphy=oshocp qoshocphy=qoshocp,4,shocphor,qoshocphy shocphedy shocphhy shocphor
+146,f107r.36.w4,B,f107r,rkeey,kcheo,chaiin,7347,4740,drkeey=drk rkeey=rk,4,rkeey,rkar rkchdy rkeey rky
+147,f113v.31.w3,B,f113v,teeoar,cheol,shek,8090,5195,dteeoar=dtee teeoar=teeoa,29,sheoal,cheoaiin cheoain cheoal cheoar cheoarkeeol dcheoaiin dcheoain kcheoakar keeoal keoar ksheoary lkeeoar oeoar okeoaiin okeoam oteeoaly psheoas qokeeoar qopcheoain qoteoar seoar sheeoaiin sheoal teeoar teoar tsheoarom ycheoar ysheeoaiin ysheoar
+148,f107v.20.w6,B,f107v,chpal,okaiin,cheody,7408,4776,chpal=chpa dchpal=dchp,5,chpadar,chpadar chpady chpaiikey chpaiin chpal
+149,f29v.5.w5,A,f29v,chshy,shoty,shy,1217,738,chshy=chsh dchshy=dchsh,5,chshy,chshd chsho chshol chshoty chshy
+150,f114v.28.w2,B,f114v,shdo,tchedy,qotched,8249,5288,dshdo=dshdo shdo=shdo,5,kshdor,kshdor shdo shdol shdor tshdol
+151,f77v.8.w7,B,f77v,taiiin,rsheedy,sheol,4331,2808,dtaiiin=dtaiii taiiin=taiii,5,ytaiiil,oqotaiiin otaiiin qotaiiin taiiin ytaiiil
+152,f105r.25.w5,B,f105r,daiiils,decthdy,airols,7035,4557,daiiils=daiiils ddaiiils=ddaiiils,2,cphodaiils,cphodaiils daiiils
+153,f82r.23.w2,B,f82r,qcthey,cheey,qokeey,4830,3198,dqcthey=dq qcthey=qct,5,qcthey,qcthdys qctheed qcthey qcthhy qcthy
+154,f20r.10.w5,A,f20r,chetody,pchodaiin,choky,849,511,chetody=cheto dchetody=dcheto,4,etodaithey,chetody etodaiin etodaithey etolctheol
+155,f76v.18.w7,B,f76v,chedchey,chol,daiin,4223,2725,chedchey=chedch dchedchey=dchedch,7,shecthedchy,chedchey chedchy dorchedchey pchedchdy shecthedchy shedchy tedcheo
+156,f80r.16.w9,B,f80r,saltar,qokeedy,chkain,4615,3031,dsaltar=dsalt saltar=salt,6,saltar,altedy chaltar daltedy dalteoshy saltar saltedy
+157,f105v.26.w2,B,f105v,sheeodees,lkl,otaiin,7103,4596,dsheeodees=dsheeodees sheeodees=sheeodees,6,podeesho,dchodees fchodees podeesho sheeodees tshodeesy ydees
+158,f106r.10.w2,B,f106r,lkeeshedy,pshoair,qokain,7143,4619,dlkeeshedy=dlkeesh lkeeshedy=lkeesh,11,keeshody,keesho keeshody keeshy lkeeshdy lkeeshedy okeeshey okeeshy olkeeshy qokeeshy ykeeshedy ykeeshy
+159,f85r1.4.w7,B,f85r1,doltshdy,qokeedy,otar,5172,3466,ddoltshdy=ddolts doltshdy=dolts,6,oltshsey,doltshdy ltsholy oltshedy oltshey oltsho oltshsey
+160,f14v.1.w2,A,f14v,yfodain,pdychoiin,otyshy,592,343,dyfodain=dyfod yfodain=yfod,6,qofod,fodaiin fodal fodan qofod yfodain yfody
+161,f112r.11.w3,B,f112r,qeol,qoteey,qokeey,7813,5029,dqeol=dq qeol=qeo,6,qeoodaiin,qeokeey qeokehy qeokeody qeol qeoodaiin qeos
+162,f114v.1.w8,B,f114v,otdady,qocphdy,qotedar,8206,5261,dotdady=dotd otdady=otd qotdady=qotd,7,qotdain,cheotdaiin otdady otdal otdy qotdain qotdcty qotddyar
+163,f9v.1.w6,A,f9v,qopchypcho,daiin,qofol,440,258,dqopchypcho=dq opchypcho=opchyp qopchypcho=qopchyp,7,ytechypchy,chypaldy chypcham chypchey chypchy qopchypcho ytechypchy yteechypchy
+164,f107v.45.w3,B,f107v,okechdy,okain,dal,7450,4801,dokechdy=dokechd okechdy=okechd qokechdy=qokechd,8,otechdy,chechdaiin kechdy lchechdy lkechdy okechdy otechd otechdy qokechdy
+165,f108v.17.w8,B,f108v,qokeshdy,qopchdy,kedar,7573,4874,dqokeshdy=dq okeshdy=okeshd qokeshdy=qokeshd,7,qolkeshdy,fcheshd keshdy lkeshdy okeshdy qokeshdy qolkeshdy ykcheshd
+166,f84v.33.w7,B,f84v,okeshy,okey,olchy,5137,3443,dokeshy=dokeshy okeshy=okeshy qokeshy=qokeshy,9,ykeshy,cheshy okeshy oteshy peshy qokeshy sheshy shokeshy ykeoeshy ykeshy
+167,f103r.43.w9,B,f103r,okeshedy,sheedy,shokey,6743,4382,dokeshedy=dokeshe okeshedy=okeshe qokeshedy=qokeshe,12,ykeshey,deshedy keshed keshey okeshedy okeshey olkeshey qokeshe qokeshedy qokeshey sheshe ykesheo ykeshey
+168,f21v.1.w3,A,f21v,qofshey,chofchy,shckhol,900,541,dqofshey=dq ofshey=ofsh qofshey=qofsh,7,shofshedy,ofshdy ofshod qofshdy qofsheeey qofshey qofshy shofshedy
+169,f95r2.1.w4,B,f95r2,dalfchy,chdy,qodaiin,6134,3988,dalfchy=dalf ddalfchy=ddalf,3,dalfchy,alfo alfshed dalfchy
+170,f107r.1.w6,B,f107r,okeesodar,otor,tarair,7293,4705,dokeesodar=dokeeso okeesodar=okeeso qokeesodar=qokeeso,8,teesody,aseso eesolchey kesoar oeesody oeesordy okeesodar oreso teesody
+171,f79v.8.w4,B,f79v,tedyol,okedy,sheedy,4551,2980,dtedyol=dtedyo tedyol=tedyo,8,tedyol,chedyo chedyor dyoty dyotyds olchedyo otedyo shodyol tedyol
+172,f102r2.8.w5,A,f102r2,opolkod,shey,odain,6556,4260,dopolkod=dop opolkod=opolko qopolkod=qopolko,16,yolkol,alkol cholkor lko lkodol lkody lkol lkor olkoiin olkol olkolshedy olkor olkory opolkod sholkol tolkol yolkol
+173,f85r1.8.w4,B,f85r1,opchsd,qotchdy,qokchdy,5177,3470,dopchsd=dop opchsd=opchsd qopchsd=qopchsd,8,qopchsd,chsd chsdy opchsd orkchsd otchsdy qokchsdy qopchsd qotchsdy
+174,f103r.30.w6,B,f103r,chpchy,shedy,opchedy,6720,4369,chpchy=chpc dchpchy=dchp,12,chpchshdy,chpchar chpchedy chpcheey chpcheod chpcheor chpcheos chpchey chpchol chpchs chpchshdy chpchy lchpchdy
+175,f113v.38.w9,B,f113v,otorsheey,teear,qoteal,8103,5202,dotorsheey=dotorshee otorsheey=otorshee qotorsheey=qotorshee,9,farsheey,arorsheey arsheey farsheey orsheedy orsheeen orsheey otorsheey rsheedar rsheedy
+176,f49v.40.w6,A,f49v,kshardy,chaiin,chokchy,2174,1345,dkshardy=dkshard kshardy=kshard,18,fardam,dard dardam dardardy dardy dardyr fardam kard kardy kshardy okardy olardy olkardam otardam otardy pardy qokardy qotardam qotardy
+177,f112v.34.w7,B,f112v,checkhol,chkaiin,chdam,7925,5098,checkhol=checkho dcheckhol=dcheckho,9,ykhor,checkho checkhol chekhol qkhody qkhol qkholdy ykhody ykhol ykhor
+178,f80r.25.w10,B,f80r,eeesal,orol,olo,4624,3040,deeesal=deeesa eeesal=eeesa,9,ykeesan,cphesaiin eeesaiin eeesal leeesain oeesaiin oesal oteesal tesaiin ykeesan
+179,f115r.28.w6,B,f115r,llsan,cheody,arorochees,8318,5330,dllsan=dll llsan=lls,2,llsan,dlls llsan
+180,f104v.8.w3,B,f104v,cheeool,cheeody,ls,6936,4495,cheeool=cheeool dcheeool=dcheeool,13,ycheool,cheeool chool choolkeey okool oolals oolsal qool qooldy qoolkaiin qoolkal qoolkeedy qoolkeey ycheool
+181,f115v.44.w7,B,f115v,rchos,ral,oty,8421,5392,drchos=drc rchos=rcho,17,chorcholsal,chorcholsal chorchor darchor dorchory kchorchor orcho orchochor orchor otarcho otarchol parchor rcho rchody rchol rchos tarchor ydarchom
+182,f24r.8.w4,A,f24r,qoear,om,daiin,1010,613,dqoear=dq oear=oea qoear=qoea,9,toealchs,doeoear doeoeas koeam oeail oeain qoeair qoear toealchs ykoear
+183,f102r1.5.w8,A,f102r1,ekey,chol,qokol,6526,4241,dekey=dek ekey=ek,9,ekshy,ekaiin ekar ekchey ekchody ekedy ekeey ekey ekokeey ekshy
+184,f113r.37.w9,B,f113r,lfchedy,opchedy,otal,8014,5149,dlfchedy=dlf lfchedy=lf,9,lfchdy,lfar lfchal lfchdy lfcheal lfchedy lfcheedy lfcheol lfchy lfol
+185,f112r.27.w5,B,f112r,kolfchdy,opchedy,opchedy,7837,5045,dkolfchdy=dkolf kolfchdy=kolf,21,tolfchd,alolfchy cholfchy cholfor cholfy dolfchedy kolfchdy olfaiin olfar olfcham olfchedy olfchey olfchor olfy otolfcho qotolfchedy sholfaiin sholfchdy sholfchor sholfordaiin sholfosdaiin tolfchd
+186,f43v.7.w3,B,f43v,oykeedy,ykeody,chedy,1865,1144,doykeedy=doy oykeedy=oyk qoykeedy=qoyk,10,qoykeeey,oykchor oykeedy oykeeey oykeey oykshy qoykam qoykeeey qoykeey qoyky shoykcho
+187,f111r.14.w4,B,f111r,ykeeeos,lchey,aiin,7651,4925,dykeeeos=dykeeeo dykeeeosaiin=dykeeeo ykeeeos=ykeeeo ykeeeosaiin=ykeeeo,14,ykeeeos,keeeo keeeody keeeol lkeeeody okeeeo okeeeody okeeeol okeeeosaiin qokeeeor qokeeeos sykeeeochy ykeeeo ykeeeody ykeeeos
+188,f106v.6.w8,B,f106v,talshdy,chody,qokain,7218,4662,dtalshdy=dtalshd talshdy=talshd,16,talshdy,alshdr dalshdy kolshd lshd lshdaiin lshdar lshdy lshdyqo okalshdy olshdy otalshdy pdalshdy polshdal polshdy qolshdy talshdy
+189,f111r.1.w5,B,f111r,chetalshy,chepchedy,sheek,7633,4912,chetalshy=cheta dchetalshy=dcheta,23,chetalshy,cheta chetaiin chetain chetalshy chetam chetan chetar chetas etaiin etar kchetam oetalchg pchoetal qetaiin qetain qetair qetal qetam qoetal qoetam qoetar shetam shetar
+190,f81v.15.w5,B,f81v,salshcthdy,sheey,qofchedy,4781,3161,dsalshcthdy=dsalshcth salshcthdy=salshcth,2,salshcthdy,lshcthy salshcthdy
+191,f113r.34.w3,B,f113r,otshsaiin,lshdaiin,shocfhy,8009,5146,dotshsaiin=dotshsa otshsaiin=otshsa qotshsaiin=qotshsa,3,otshsaiin,otshsaiin palshsar poalshsal
+192,f21r.5.w3,A,f21r,chosy,daiin,qokoiin,884,532,chosy=chosy dchosy=dchosy,8,poalosy,chcthosy chosy cthosy osy oteeosy otosy poalosy rosy
+193,f104v.19.w4,B,f104v,cholkshedy,chpcheor,qotol,6953,4506,cholkshedy=cholks dcholkshedy=dcholks,16,lksheey,cholkshedy dalkshdy lkshedy lksheey lkshey lksho okcholksh olkshdy olkshed olkshedy olkshey otalkshedy otolkshy qolkshey sholkshy tolkshey
+194,f106r.24.w3,B,f106r,lkechor,qokchedy,otchodar,7167,4633,dlkechor=dlkecho lkechor=lkecho,17,qotechoep,chechol checholtar esechor kechodshey kechody lkechor oechockhy okechod okechoked okechol porechol qokecho qotechoep shechol techol ykecho ykechod
+195,f103r.30.w8,B,f103r,oteeykshy,opchedy,chdaly,6720,4369,doteeykshy=doteeyk oteeykshy=oteeyk qoteeykshy=qoteeyk,21,cheykechey,cheeykam cheykaiin cheykain cheykechey cheykedy cheykeeed cheykeeoy cheykey cheyky eeykeody oteeykshy pcheykeeor qoekeeykeody sheeyko sheyk sheykaiiin sheykain sheykal sheyky ykeeykam ykeeyky
+196,f108v.24.w2,B,f108v,chekeek,daiin,checkhy,7583,4881,chekeek=chekeek dchekeek=dchekeek,2,skeekyd,chekeek skeekyd
+197,f112v.11.w3,B,f112v,odeedy,aiin,oteeey,7890,5075,dodeedy=dodeed odeedy=odeed qodeedy=qodeed,10,lkedeed,deedar deedy eeedeed keedeedy kydeedy lkedeed odeedaiin odeedy qodeedy rodeedy
+198,f105v.3.w2,B,f105v,qoedaiin,dshedy,ytoiin,7066,4573,dqoedaiin=dq oedaiin=oed qoedaiin=qoed,10,qoedeey,loedy oedaiin oedain oedair oedal oedy poedair qoedaiin qoedeey qoedy
+199,f114v.6.w8,B,f114v,qepoepy,shedy,chedar,8213,5266,dqepoepy=dq qepoepy=qepo,5,qepoepy,chepol chepos oshepols psheoepoain qepoepy
+200,f78r.32.w2,B,f78r,ckhdy,qokedy,qokain,4414,2878,ckhdy=ckhd dckhdy=dckhd,4,qofoikhdy,aikhdy ckhddl ckhdy qofoikhdy
+201,f18v.9.w5,A,f18v,doky,ytol,dy,785,470,ddoky=ddok ddokydy=ddok doky=dok dokydy=dok,4,tdokchcfhy,dokal dokedy doky tdokchcfhy
+202,f83v.20.w6,B,f83v,sheckhal,tedy,sheeckhy,5015,3346,dsheckhal=dsheckha sheckhal=sheckha,4,okaiikhal,khar okaiikhal okhar sheckhal
+203,f114r.18.w4,B,f114r,cheodeeey,y,qoeeody,8154,5232,cheodeeey=cheodeeey dcheodeeey=dcheodeeey,5,deeey,cheodeeey deeey odeeey shedeeey todeeey
+204,f7r.8.w2,A,f7r,deeeese,okchey,choty,327,193,ddeeeese=dde deeeese=deeee,3,odeeeeodl,deeeese odeeeeodl odeeeey
+205,f33v.7.w2,B,f33v,shefchdy,tshdy,shckhdy,1396,848,dshefchdy=dshef shefchdy=shef,6,shefchdy,dorshefy shef shefchdy shefeeedy shefhedy shefshoro
+206,f41v.2.w6,B,f41v,chepchefy,ypchedy,shdchdy,1759,1074,chepchefy=chepchef dchepchefy=dchepchef,17,chepchefy,chef chefaiin chefain chefal chefalas chefalchhs chefar chefchdy chefchedy chefchey chefchol chefchy chefol chefoly chepchefy dchefoey olchef

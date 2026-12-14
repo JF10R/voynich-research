@@ -1,0 +1,15 @@
+{
+  "added": 206,
+  "affected_pages": 90,
+  "base": 1308,
+  "covered_by_direct": 107,
+  "lower_sites": 206,
+  "minimal": 282,
+  "pool": 6725,
+  "printed_targets": 103,
+  "single_clause_count": 38,
+  "sites": 353,
+  "total": 1514,
+  "types": 336,
+  "unique_clauses": 777
+}
