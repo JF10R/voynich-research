@@ -134,7 +134,7 @@ def trial(e,mats,lang,other,j,sizes,kind,rng):
     a=mats[lang][2*j*n:2*j*n+n]
     b=mats[other][2*j*n+n:2*(j+1)*n]
     assert len(a)==len(b)==n
-    names=sorted(set(mats[lang])|set(mats[other]))
+    names=sorted(set(a)|set(b))
     rng.shuffle(names)
     left,right,key=anonymous(a,b,names,kind,rng)
     m=sum(sizes[0])
@@ -164,7 +164,7 @@ def control(dest,binary):
     out=results(dest)
     sizes=[[q["n"] for q in p]for p in pairs()]
     total=sum(map(sum,sizes))
-    assert list(map(sum,sizes))==[553,803] and list(map(len,sizes))==[27,44]
+    assert list(map(sum,sizes))==[553,796] and list(map(len,sizes))==[27,43]
     mats=materials()
     save(out/"streams.json",{k:dict(length=len(t),sha256=sha256(t.encode()).hexdigest()) for k,t in mats.items()})
     rng=random.Random(101126)
