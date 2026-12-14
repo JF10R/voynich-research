@@ -1,0 +1,53 @@
+model,reading,layout,code,locations,minimum
+Egypt,three,sliding,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,1
+Egypt,three,marked,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,1
+Egypt,two,sliding,okaly,f72r2.10 f72r2.18 f72v3.17,1
+Egypt,two,marked,okaly,f72r2.10 f72r2.18 f72v3.17,1
+Egypt,ZL,sliding,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,1
+Egypt,ZL,marked,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,1
+Egypt,IT,sliding,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+Egypt,IT,marked,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+Egypt,GC,sliding,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+Egypt,GC,marked,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+Ptolemy,three,sliding,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,1
+Ptolemy,three,marked,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,1
+Ptolemy,two,sliding,okaly,f72r2.10 f72r2.18 f72v3.17,1
+Ptolemy,two,marked,okaly,f72r2.10 f72r2.18 f72v3.17,1
+Ptolemy,ZL,sliding,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,1
+Ptolemy,ZL,marked,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,1
+Ptolemy,IT,sliding,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+Ptolemy,IT,marked,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+Ptolemy,GC,sliding,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+Ptolemy,GC,marked,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+LibraM,three,sliding,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,1
+LibraM,three,marked,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,1
+LibraM,two,sliding,okaly,f72r2.10 f72r2.18 f72v3.17,1
+LibraM,two,marked,okaly,f72r2.10 f72r2.18 f72v3.17,1
+LibraM,ZL,sliding,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,1
+LibraM,ZL,marked,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,1
+LibraM,IT,sliding,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+LibraM,IT,marked,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+LibraM,GC,sliding,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+LibraM,GC,marked,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+faces,three,free,okal|ohae,f72r2.9 f72r2.11 f73v.27,1
+faces,three,sliding,okal|ohae,f72r2.9 f72r2.11 f73v.27,1
+faces,three,marked,okal|ohae,f72r2.9 f72r2.11 f73v.27,1
+faces,two,free,okal,f72r2.9 f72r2.11 f73v.27,1
+faces,two,sliding,okal,f72r2.9 f72r2.11 f73v.27,1
+faces,two,marked,okal,f72r2.9 f72r2.11 f73v.27,1
+faces,ZL,free,oeedy,f72v3.25 f72v2.23,1
+faces,ZL,sliding,oeedy,f72v3.25 f72v2.23,1
+faces,ZL,marked,oeedy,f72v3.25 f72v2.23,1
+faces,IT,free,okal,f72r2.9 f72r2.11 f73v.27,1
+faces,IT,sliding,okal,f72r2.9 f72r2.11 f73v.27,1
+faces,IT,marked,okal,f72r2.9 f72r2.11 f73v.27,1
+faces,GC,free,9hC79,f72v1.21 f73r.9,1
+faces,GC,sliding,9hC79,f72v1.21 f73r.9,1
+faces,GC,marked,9hC79,f72v1.21 f73r.9,1
+one,three,marked,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,1
+one,two,marked,okaly,f72r2.10 f72r2.18 f72v3.17,1
+one,ZL,sliding,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,1
+one,ZL,marked,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,1
+one,IT,sliding,oteody,f73v.2 f73v.3,1
+one,IT,marked,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1
+one,GC,marked,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,1

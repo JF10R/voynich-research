@@ -1,0 +1,381 @@
+model,reading,layout,code,locations,possible,unique
+Egypt,three,free,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,S,example only
+Egypt,three,free,okal|ohae,f72r2.9 f72r2.11 f73v.27,S,example only
+Egypt,three,free,okeey.ary|ohC9.ay9,f72r1.16 f72r2.12,S,example only
+Egypt,three,free,okeody|ohco89,f72v2.15 f73r.7,S,example only
+Egypt,three,free,okeos|ohcos,f73r.20 f73v.19,S,example only
+Egypt,three,free,oky|oh9,f72v3.22 f73r.26,S,example only
+Egypt,three,free,otaly|okae9,f70v2.15 f72v3.31 f73r.6,S,example only
+Egypt,three,free,otal|okae,f72r2.23 f73r.28,S,example only
+Egypt,three,free,ykey|9hc9,f73v.28 f73v.31,S,example only
+Egypt,two,free,okal,f72r2.9 f72r2.11 f73v.27,S,example only
+Egypt,two,free,okalar,f72r2.8 f72r3.22,J,example only
+Egypt,two,free,okaldy,f72r2.27 f72v3.18,J,example only
+Egypt,two,free,okaly,f72r2.10 f72r2.18 f72v3.17,S,example only
+Egypt,two,free,okam,f72r2.25 f72v3.4,J,example only
+Egypt,two,free,okaram,f70v2.27 f72r2.3,J,example only
+Egypt,two,free,okary,f72v3.27 f73r.23,S,example only
+Egypt,two,free,okeey.ary,f72r1.16 f72r2.12,S,example only
+Egypt,two,free,okeody,f72v2.15 f73r.7 f73v.6,S,example only
+Egypt,two,free,okeoly,f70v2.18 f72v1.5,S,example only
+Egypt,two,free,okeos,f73r.20 f73v.19,S,example only
+Egypt,two,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+Egypt,two,free,otal,f72r2.23 f73r.28,J,example only
+Egypt,two,free,otaly,f70v2.15 f72v3.31 f73r.6,S,example only
+Egypt,two,free,otaraldy,f72r1.8 f72r2.7,S,example only
+Egypt,two,free,ykey,f73v.28 f73v.31,J,example only
+Egypt,ZL,free,oeedy,f72v3.25 f72v2.23,J,example only
+Egypt,ZL,free,oeeodaiin,f72r3.10 f72v2.3,S,example only
+Egypt,ZL,free,okal,f72r2.9 f72r2.11 f72v1.16 f73v.27,S,example only
+Egypt,ZL,free,okalar,f72r2.8 f72r3.22,J,example only
+Egypt,ZL,free,okaldy,f72r2.27 f72v3.18,J,example only
+Egypt,ZL,free,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,S,example only
+Egypt,ZL,free,okam,f72r2.25 f72v3.4,J,example only
+Egypt,ZL,free,okaram,f70v2.27 f72r2.3,J,example only
+Egypt,ZL,free,okary,f72v3.27 f73r.23,S,example only
+Egypt,ZL,free,okeey,f72v1.25 f73r.10,S,example only
+Egypt,ZL,free,okeey.ary,f72r1.16 f72r2.12,S,example only
+Egypt,ZL,free,okeody,f72v2.15 f73r.7 f73v.6,S,example only
+Egypt,ZL,free,okeoly,f70v2.18 f72v1.5,J,example only
+Egypt,ZL,free,okeos,f73r.20 f73v.19,J,example only
+Egypt,ZL,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+Egypt,ZL,free,okydy,f70v2.19 f72v1.24,J,example only
+Egypt,ZL,free,otal,f72r2.23 f73r.28,J,example only
+Egypt,ZL,free,otalaiin,f70v1.14 f71v.15,S,example only
+Egypt,ZL,free,otaldar,f70v2.11 f71r.17,S,example only
+Egypt,ZL,free,otaly,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,S,example only
+Egypt,ZL,free,otaraldy,f72r1.8 f72r2.7,S,example only
+Egypt,ZL,free,otedy,f73r.3 f73v.23,J,example only
+Egypt,ZL,free,oteody,f73v.2 f73v.13,S,example only
+Egypt,ZL,free,ykey,f73v.28 f73v.31,J,example only
+Egypt,IT,free,okal,f72r2.9 f72r2.11 f73v.27,S,example only
+Egypt,IT,free,okalar,f72r2.8 f72r3.22,J,example only
+Egypt,IT,free,okaldy,f72r2.27 f72v3.18,J,example only
+Egypt,IT,free,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,S,example only
+Egypt,IT,free,okam,f72r2.25 f72v3.4,J,example only
+Egypt,IT,free,okaram,f70v2.27 f72r2.3,J,example only
+Egypt,IT,free,okary,f72v3.27 f73r.23,J,example only
+Egypt,IT,free,okedy,f72v1.28 f73r.3,J,example only
+Egypt,IT,free,okeey.ary,f72r1.16 f72r2.12,S,example only
+Egypt,IT,free,okeody,f72v2.15 f73r.7 f73v.6 f73v.13,S,example only
+Egypt,IT,free,okeoly,f70v2.18 f72v1.5,J,example only
+Egypt,IT,free,okeos,f73r.20 f73r.32 f73v.19,S,example only
+Egypt,IT,free,okoly,f70v1.13 f72v3.9,S,example only
+Egypt,IT,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+Egypt,IT,free,otal,f72r2.23 f73r.28,J,example only
+Egypt,IT,free,otal.dar,f70v2.11 f71r.17,J,example only
+Egypt,IT,free,otaly,f70v2.15 f72v3.31 f73r.6,S,example only
+Egypt,IT,free,otaraldy,f72r1.8 f72r2.7,S,example only
+Egypt,IT,free,oteody,f73v.2 f73v.3,J,example only
+Egypt,IT,free,otoly,f72v3.10 f73r.1,S,example only
+Egypt,IT,free,ykey,f73v.28 f73v.31,J,example only
+Egypt,GC,free,9hC79,f72v1.21 f73r.9,J,example only
+Egypt,GC,free,9hc9,f73v.28 f73v.31,J,example only
+Egypt,GC,free,oh9,f72v3.22 f73r.26,S,example only
+Egypt,GC,free,ohC9.ay9,f72r1.16 f72r2.12,S,example only
+Egypt,GC,free,ohae,f72r2.9 f72r2.11 f73v.1 f73v.27,S,example only
+Egypt,GC,free,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,S,example only
+Egypt,GC,free,ohc79,f72v1.28 f73r.3,J,example only
+Egypt,GC,free,ohcc9,f72v1.25 f73r.10,J,example only
+Egypt,GC,free,ohco89,f72v2.15 f73r.7,J,example only
+Egypt,GC,free,ohcos,f73r.20 f73r.32 f73v.19,S,example only
+Egypt,GC,free,ok9,f70v2.5 f73v.25,J,example only
+Egypt,GC,free,okae,f72r2.23 f73r.28,S,example only
+Egypt,GC,free,okae9,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,S,example only
+Egypt,GC,free,okaeam,f70v1.14 f71v.15,S,example only
+Egypt,GC,free,okco79,f73v.2 f73v.13,S,example only
+Ptolemy,three,free,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,S,example only
+Ptolemy,three,free,okal|ohae,f72r2.9 f72r2.11 f73v.27,S,example only
+Ptolemy,three,free,okeey.ary|ohC9.ay9,f72r1.16 f72r2.12,J,example only
+Ptolemy,three,free,okeody|ohco89,f72v2.15 f73r.7,S,example only
+Ptolemy,three,free,okeos|ohcos,f73r.20 f73v.19,J,example only
+Ptolemy,three,free,oky|oh9,f72v3.22 f73r.26,S,example only
+Ptolemy,three,free,otaly|okae9,f70v2.15 f72v3.31 f73r.6,S,example only
+Ptolemy,three,free,otal|okae,f72r2.23 f73r.28,J,example only
+Ptolemy,three,free,ykey|9hc9,f73v.28 f73v.31,S,example only
+Ptolemy,two,free,okal,f72r2.9 f72r2.11 f73v.27,S,example only
+Ptolemy,two,free,okalar,f72r2.8 f72r3.22,J,example only
+Ptolemy,two,free,okaldy,f72r2.27 f72v3.18,M,example only
+Ptolemy,two,free,okaly,f72r2.10 f72r2.18 f72v3.17,S,example only
+Ptolemy,two,free,okam,f72r2.25 f72v3.4,J,example only
+Ptolemy,two,free,okaram,f70v2.27 f72r2.3,J,example only
+Ptolemy,two,free,okary,f72v3.27 f73r.23,J,example only
+Ptolemy,two,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+Ptolemy,two,free,okeody,f72v2.15 f73r.7 f73v.6,S,example only
+Ptolemy,two,free,okeoly,f70v2.18 f72v1.5,S,example only
+Ptolemy,two,free,okeos,f73r.20 f73v.19,J,example only
+Ptolemy,two,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+Ptolemy,two,free,otal,f72r2.23 f73r.28,J,example only
+Ptolemy,two,free,otaly,f70v2.15 f72v3.31 f73r.6,S,example only
+Ptolemy,two,free,otaraldy,f72r1.8 f72r2.7,J,example only
+Ptolemy,two,free,ykey,f73v.28 f73v.31,S,example only
+Ptolemy,ZL,free,oeedy,f72v3.25 f72v2.23,S,example only
+Ptolemy,ZL,free,oeeodaiin,f72r3.10 f72v2.3,S,example only
+Ptolemy,ZL,free,okal,f72r2.9 f72r2.11 f72v1.16 f73v.27,S,example only
+Ptolemy,ZL,free,okalar,f72r2.8 f72r3.22,J,example only
+Ptolemy,ZL,free,okaldy,f72r2.27 f72v3.18,M,example only
+Ptolemy,ZL,free,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,S,example only
+Ptolemy,ZL,free,okam,f72r2.25 f72v3.4,J,example only
+Ptolemy,ZL,free,okaram,f70v2.27 f72r2.3,J,example only
+Ptolemy,ZL,free,okary,f72v3.27 f73r.23,J,example only
+Ptolemy,ZL,free,okeey,f72v1.25 f73r.10,S,example only
+Ptolemy,ZL,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+Ptolemy,ZL,free,okeody,f72v2.15 f73r.7 f73v.6,J,example only
+Ptolemy,ZL,free,okeoly,f70v2.18 f72v1.5,S,example only
+Ptolemy,ZL,free,okeos,f73r.20 f73v.19,J,example only
+Ptolemy,ZL,free,oky,f72v3.22 f73r.26 f73v.25,J,example only
+Ptolemy,ZL,free,okydy,f70v2.19 f72v1.24,S,example only
+Ptolemy,ZL,free,otal,f72r2.23 f73r.28,J,example only
+Ptolemy,ZL,free,otalaiin,f70v1.14 f71v.15,S,example only
+Ptolemy,ZL,free,otaldar,f70v2.11 f71r.17,S,example only
+Ptolemy,ZL,free,otaly,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,S,example only
+Ptolemy,ZL,free,otaraldy,f72r1.8 f72r2.7,J,example only
+Ptolemy,ZL,free,otedy,f73r.3 f73v.23,J,example only
+Ptolemy,ZL,free,oteody,f73v.2 f73v.13,S,example only
+Ptolemy,ZL,free,ykey,f73v.28 f73v.31,S,example only
+Ptolemy,IT,free,okal,f72r2.9 f72r2.11 f73v.27,S,example only
+Ptolemy,IT,free,okalar,f72r2.8 f72r3.22,J,example only
+Ptolemy,IT,free,okaldy,f72r2.27 f72v3.18,M,example only
+Ptolemy,IT,free,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,S,example only
+Ptolemy,IT,free,okam,f72r2.25 f72v3.4,J,example only
+Ptolemy,IT,free,okaram,f70v2.27 f72r2.3,J,example only
+Ptolemy,IT,free,okary,f72v3.27 f73r.23,J,example only
+Ptolemy,IT,free,okedy,f72v1.28 f73r.3,S,example only
+Ptolemy,IT,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+Ptolemy,IT,free,okeody,f72v2.15 f73r.7 f73v.6 f73v.13,S,example only
+Ptolemy,IT,free,okeoly,f70v2.18 f72v1.5,S,example only
+Ptolemy,IT,free,okeos,f73r.20 f73r.32 f73v.19,J,example only
+Ptolemy,IT,free,okoly,f70v1.13 f72v3.9,S,example only
+Ptolemy,IT,free,oky,f72v3.22 f73r.26 f73v.25,J,example only
+Ptolemy,IT,free,otal,f72r2.23 f73r.28,J,example only
+Ptolemy,IT,free,otal.dar,f70v2.11 f71r.17,S,example only
+Ptolemy,IT,free,otaly,f70v2.15 f72v3.31 f73r.6,S,example only
+Ptolemy,IT,free,otaraldy,f72r1.8 f72r2.7,J,example only
+Ptolemy,IT,free,oteody,f73v.2 f73v.3,S,example only
+Ptolemy,IT,free,otoly,f72v3.10 f73r.1,J,example only
+Ptolemy,IT,free,ykey,f73v.28 f73v.31,J,example only
+Ptolemy,GC,free,9hC79,f72v1.21 f73r.9,S,example only
+Ptolemy,GC,free,9hc9,f73v.28 f73v.31,J,example only
+Ptolemy,GC,free,oh9,f72v3.22 f73r.26,J,example only
+Ptolemy,GC,free,ohC9.ay9,f72r1.16 f72r2.12,J,example only
+Ptolemy,GC,free,ohae,f72r2.9 f72r2.11 f73v.1 f73v.27,S,example only
+Ptolemy,GC,free,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,S,example only
+Ptolemy,GC,free,ohc79,f72v1.28 f73r.3,S,example only
+Ptolemy,GC,free,ohcc9,f72v1.25 f73r.10,S,example only
+Ptolemy,GC,free,ohco89,f72v2.15 f73r.7,J,example only
+Ptolemy,GC,free,ohcos,f73r.20 f73r.32 f73v.19,J,example only
+Ptolemy,GC,free,ok9,f70v2.5 f73v.25,S,example only
+Ptolemy,GC,free,okae,f72r2.23 f73r.28,J,example only
+Ptolemy,GC,free,okae9,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,J,example only
+Ptolemy,GC,free,okaeam,f70v1.14 f71v.15,S,example only
+Ptolemy,GC,free,okco79,f73v.2 f73v.13,S,example only
+LibraM,three,free,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,S,example only
+LibraM,three,free,okal|ohae,f72r2.9 f72r2.11 f73v.27,S,example only
+LibraM,three,free,okeey.ary|ohC9.ay9,f72r1.16 f72r2.12,J,example only
+LibraM,three,free,okeody|ohco89,f72v2.15 f73r.7,S,example only
+LibraM,three,free,okeos|ohcos,f73r.20 f73v.19,J,example only
+LibraM,three,free,oky|oh9,f72v3.22 f73r.26,S,example only
+LibraM,three,free,otaly|okae9,f70v2.15 f72v3.31 f73r.6,S,example only
+LibraM,three,free,otal|okae,f72r2.23 f73r.28,J,example only
+LibraM,three,free,ykey|9hc9,f73v.28 f73v.31,S,example only
+LibraM,two,free,okal,f72r2.9 f72r2.11 f73v.27,S,example only
+LibraM,two,free,okalar,f72r2.8 f72r3.22,J,example only
+LibraM,two,free,okaldy,f72r2.27 f72v3.18,M,example only
+LibraM,two,free,okaly,f72r2.10 f72r2.18 f72v3.17,S,example only
+LibraM,two,free,okam,f72r2.25 f72v3.4,J,example only
+LibraM,two,free,okaram,f70v2.27 f72r2.3,J,example only
+LibraM,two,free,okary,f72v3.27 f73r.23,J,example only
+LibraM,two,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+LibraM,two,free,okeody,f72v2.15 f73r.7 f73v.6,S,example only
+LibraM,two,free,okeoly,f70v2.18 f72v1.5,S,example only
+LibraM,two,free,okeos,f73r.20 f73v.19,J,example only
+LibraM,two,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+LibraM,two,free,otal,f72r2.23 f73r.28,J,example only
+LibraM,two,free,otaly,f70v2.15 f72v3.31 f73r.6,S,example only
+LibraM,two,free,otaraldy,f72r1.8 f72r2.7,J,example only
+LibraM,two,free,ykey,f73v.28 f73v.31,S,example only
+LibraM,ZL,free,oeedy,f72v3.25 f72v2.23,S,example only
+LibraM,ZL,free,oeeodaiin,f72r3.10 f72v2.3,S,example only
+LibraM,ZL,free,okal,f72r2.9 f72r2.11 f72v1.16 f73v.27,S,example only
+LibraM,ZL,free,okalar,f72r2.8 f72r3.22,J,example only
+LibraM,ZL,free,okaldy,f72r2.27 f72v3.18,M,example only
+LibraM,ZL,free,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,S,example only
+LibraM,ZL,free,okam,f72r2.25 f72v3.4,J,example only
+LibraM,ZL,free,okaram,f70v2.27 f72r2.3,J,example only
+LibraM,ZL,free,okary,f72v3.27 f73r.23,J,example only
+LibraM,ZL,free,okeey,f72v1.25 f73r.10,J,example only
+LibraM,ZL,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+LibraM,ZL,free,okeody,f72v2.15 f73r.7 f73v.6,J,example only
+LibraM,ZL,free,okeoly,f70v2.18 f72v1.5,S,example only
+LibraM,ZL,free,okeos,f73r.20 f73v.19,J,example only
+LibraM,ZL,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+LibraM,ZL,free,okydy,f70v2.19 f72v1.24,S,example only
+LibraM,ZL,free,otal,f72r2.23 f73r.28,J,example only
+LibraM,ZL,free,otalaiin,f70v1.14 f71v.15,S,example only
+LibraM,ZL,free,otaldar,f70v2.11 f71r.17,S,example only
+LibraM,ZL,free,otaly,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,S,example only
+LibraM,ZL,free,otaraldy,f72r1.8 f72r2.7,J,example only
+LibraM,ZL,free,otedy,f73r.3 f73v.23,J,example only
+LibraM,ZL,free,oteody,f73v.2 f73v.13,S,example only
+LibraM,ZL,free,ykey,f73v.28 f73v.31,S,example only
+LibraM,IT,free,okal,f72r2.9 f72r2.11 f73v.27,S,example only
+LibraM,IT,free,okalar,f72r2.8 f72r3.22,J,example only
+LibraM,IT,free,okaldy,f72r2.27 f72v3.18,M,example only
+LibraM,IT,free,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,S,example only
+LibraM,IT,free,okam,f72r2.25 f72v3.4,J,example only
+LibraM,IT,free,okaram,f70v2.27 f72r2.3,J,example only
+LibraM,IT,free,okary,f72v3.27 f73r.23,J,example only
+LibraM,IT,free,okedy,f72v1.28 f73r.3,J,example only
+LibraM,IT,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+LibraM,IT,free,okeody,f72v2.15 f73r.7 f73v.6 f73v.13,S,example only
+LibraM,IT,free,okeoly,f70v2.18 f72v1.5,S,example only
+LibraM,IT,free,okeos,f73r.20 f73r.32 f73v.19,J,example only
+LibraM,IT,free,okoly,f70v1.13 f72v3.9,S,example only
+LibraM,IT,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+LibraM,IT,free,otal,f72r2.23 f73r.28,J,example only
+LibraM,IT,free,otal.dar,f70v2.11 f71r.17,S,example only
+LibraM,IT,free,otaly,f70v2.15 f72v3.31 f73r.6,S,example only
+LibraM,IT,free,otaraldy,f72r1.8 f72r2.7,J,example only
+LibraM,IT,free,oteody,f73v.2 f73v.3,S,example only
+LibraM,IT,free,otoly,f72v3.10 f73r.1,J,example only
+LibraM,IT,free,ykey,f73v.28 f73v.31,J,example only
+LibraM,GC,free,9hC79,f72v1.21 f73r.9,J,example only
+LibraM,GC,free,9hc9,f73v.28 f73v.31,J,example only
+LibraM,GC,free,oh9,f72v3.22 f73r.26,S,example only
+LibraM,GC,free,ohC9.ay9,f72r1.16 f72r2.12,J,example only
+LibraM,GC,free,ohae,f72r2.9 f72r2.11 f73v.1 f73v.27,S,example only
+LibraM,GC,free,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,S,example only
+LibraM,GC,free,ohc79,f72v1.28 f73r.3,J,example only
+LibraM,GC,free,ohcc9,f72v1.25 f73r.10,J,example only
+LibraM,GC,free,ohco89,f72v2.15 f73r.7,J,example only
+LibraM,GC,free,ohcos,f73r.20 f73r.32 f73v.19,J,example only
+LibraM,GC,free,ok9,f70v2.5 f73v.25,S,example only
+LibraM,GC,free,okae,f72r2.23 f73r.28,J,example only
+LibraM,GC,free,okae9,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,S,example only
+LibraM,GC,free,okaeam,f70v1.14 f71v.15,S,example only
+LibraM,GC,free,okco79,f73v.2 f73v.13,S,example only
+one,three,free,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,S,example only
+one,three,free,okal|ohae,f72r2.9 f72r2.11 f73v.27,S,example only
+one,three,free,okeey.ary|ohC9.ay9,f72r1.16 f72r2.12,J,example only
+one,three,free,okeody|ohco89,f72v2.15 f73r.7,S,example only
+one,three,free,okeos|ohcos,f73r.20 f73v.19,S,example only
+one,three,free,oky|oh9,f72v3.22 f73r.26,S,example only
+one,three,free,otaly|okae9,f70v2.15 f72v3.31 f73r.6,S,example only
+one,three,free,otal|okae,f72r2.23 f73r.28,J,example only
+one,three,free,ykey|9hc9,f73v.28 f73v.31,S,example only
+one,three,sliding,okaly|ohae9,f72r2.10 f72r2.18 f72v3.17,HJLMOSV,False
+one,three,sliding,okal|ohae,f72r2.9 f72r2.11 f73v.27,HJLMOSV,False
+one,three,sliding,okeey.ary|ohC9.ay9,f72r1.16 f72r2.12,HJLMOSV,False
+one,three,sliding,okeody|ohco89,f72v2.15 f73r.7,HJLMOSV,False
+one,three,sliding,okeos|ohcos,f73r.20 f73v.19,HJLMOSV,False
+one,three,sliding,oky|oh9,f72v3.22 f73r.26,HJLMOSV,False
+one,three,sliding,otaly|okae9,f70v2.15 f72v3.31 f73r.6,HJLMOSV,False
+one,three,sliding,otal|okae,f72r2.23 f73r.28,HJLMOSV,False
+one,three,sliding,ykey|9hc9,f73v.28 f73v.31,HJLMOSV,False
+one,two,free,okal,f72r2.9 f72r2.11 f73v.27,S,example only
+one,two,free,okalar,f72r2.8 f72r3.22,J,example only
+one,two,free,okaldy,f72r2.27 f72v3.18,M,example only
+one,two,free,okaly,f72r2.10 f72r2.18 f72v3.17,S,example only
+one,two,free,okam,f72r2.25 f72v3.4,M,example only
+one,two,free,okaram,f70v2.27 f72r2.3,J,example only
+one,two,free,okary,f72v3.27 f73r.23,S,example only
+one,two,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+one,two,free,okeody,f72v2.15 f73r.7 f73v.6,S,example only
+one,two,free,okeoly,f70v2.18 f72v1.5,S,example only
+one,two,free,okeos,f73r.20 f73v.19,J,example only
+one,two,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+one,two,free,otal,f72r2.23 f73r.28,M,example only
+one,two,free,otaly,f70v2.15 f72v3.31 f73r.6,S,example only
+one,two,free,otaraldy,f72r1.8 f72r2.7,J,example only
+one,two,free,ykey,f73v.28 f73v.31,J,example only
+one,two,sliding,okal,f72r2.9 f72r2.11 f73v.27,HJLMOSV,False
+one,two,sliding,okalar,f72r2.8 f72r3.22,HJLMOSV,False
+one,two,sliding,okaldy,f72r2.27 f72v3.18,HJLMOSV,False
+one,two,sliding,okaly,f72r2.10 f72r2.18 f72v3.17,HJLMOSV,False
+one,two,sliding,okam,f72r2.25 f72v3.4,HJLMOSV,False
+one,two,sliding,okaram,f70v2.27 f72r2.3,HJLMOSV,False
+one,two,sliding,okary,f72v3.27 f73r.23,HJLMOSV,False
+one,two,sliding,okeey.ary,f72r1.16 f72r2.12,HJLMOSV,False
+one,two,sliding,okeody,f72v2.15 f73r.7 f73v.6,HJLMOSV,False
+one,two,sliding,okeoly,f70v2.18 f72v1.5,HJLMOSV,False
+one,two,sliding,okeos,f73r.20 f73v.19,HJLMOSV,False
+one,two,sliding,oky,f72v3.22 f73r.26 f73v.25,HJLMOSV,False
+one,two,sliding,otal,f72r2.23 f73r.28,HJLMOSV,False
+one,two,sliding,otaly,f70v2.15 f72v3.31 f73r.6,HJLMOSV,False
+one,two,sliding,otaraldy,f72r1.8 f72r2.7,HJLMOSV,False
+one,two,sliding,ykey,f73v.28 f73v.31,HJLMOSV,False
+one,ZL,free,oeedy,f72v3.25 f72v2.23,J,example only
+one,ZL,free,oeeodaiin,f72r3.10 f72v2.3,S,example only
+one,ZL,free,okal,f72r2.9 f72r2.11 f72v1.16 f73v.27,S,example only
+one,ZL,free,okalar,f72r2.8 f72r3.22,J,example only
+one,ZL,free,okaldy,f72r2.27 f72v3.18,M,example only
+one,ZL,free,okaly,f72r2.10 f72r2.18 f72v3.9 f72v3.17,S,example only
+one,ZL,free,okam,f72r2.25 f72v3.4,M,example only
+one,ZL,free,okaram,f70v2.27 f72r2.3,J,example only
+one,ZL,free,okary,f72v3.27 f73r.23,J,example only
+one,ZL,free,okeey,f72v1.25 f73r.10,J,example only
+one,ZL,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+one,ZL,free,okeody,f72v2.15 f73r.7 f73v.6,S,example only
+one,ZL,free,okeoly,f70v2.18 f72v1.5,S,example only
+one,ZL,free,okeos,f73r.20 f73v.19,J,example only
+one,ZL,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+one,ZL,free,okydy,f70v2.19 f72v1.24,S,example only
+one,ZL,free,otal,f72r2.23 f73r.28,M,example only
+one,ZL,free,otalaiin,f70v1.14 f71v.15,S,example only
+one,ZL,free,otaldar,f70v2.11 f71r.17,S,example only
+one,ZL,free,otaly,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,S,example only
+one,ZL,free,otaraldy,f72r1.8 f72r2.7,J,example only
+one,ZL,free,otedy,f73r.3 f73v.23,J,example only
+one,ZL,free,oteody,f73v.2 f73v.13,J,example only
+one,ZL,free,ykey,f73v.28 f73v.31,M,example only
+one,IT,free,okal,f72r2.9 f72r2.11 f73v.27,S,example only
+one,IT,free,okalar,f72r2.8 f72r3.22,J,example only
+one,IT,free,okaldy,f72r2.27 f72v3.18,M,example only
+one,IT,free,okaly,f70v2.8 f72r2.10 f72r2.18 f72v3.17,S,example only
+one,IT,free,okam,f72r2.25 f72v3.4,M,example only
+one,IT,free,okaram,f70v2.27 f72r2.3,J,example only
+one,IT,free,okary,f72v3.27 f73r.23,J,example only
+one,IT,free,okedy,f72v1.28 f73r.3,S,example only
+one,IT,free,okeey.ary,f72r1.16 f72r2.12,J,example only
+one,IT,free,okeody,f72v2.15 f73r.7 f73v.6 f73v.13,S,example only
+one,IT,free,okeoly,f70v2.18 f72v1.5,S,example only
+one,IT,free,okeos,f73r.20 f73r.32 f73v.19,J,example only
+one,IT,free,okoly,f70v1.13 f72v3.9,S,example only
+one,IT,free,oky,f72v3.22 f73r.26 f73v.25,S,example only
+one,IT,free,otal,f72r2.23 f73r.28,M,example only
+one,IT,free,otal.dar,f70v2.11 f71r.17,S,example only
+one,IT,free,otaly,f70v2.15 f72v3.31 f73r.6,S,example only
+one,IT,free,otaraldy,f72r1.8 f72r2.7,J,example only
+one,IT,free,oteody,f73v.2 f73v.3,J,example only
+one,IT,free,otoly,f72v3.10 f73r.1,J,example only
+one,IT,free,ykey,f73v.28 f73v.31,J,example only
+one,GC,free,9hC79,f72v1.21 f73r.9,J,example only
+one,GC,free,9hc9,f73v.28 f73v.31,J,example only
+one,GC,free,oh9,f72v3.22 f73r.26,J,example only
+one,GC,free,ohC9.ay9,f72r1.16 f72r2.12,J,example only
+one,GC,free,ohae,f72r2.9 f72r2.11 f73v.1 f73v.27,S,example only
+one,GC,free,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,S,example only
+one,GC,free,ohc79,f72v1.28 f73r.3,M,example only
+one,GC,free,ohcc9,f72v1.25 f73r.10,M,example only
+one,GC,free,ohco89,f72v2.15 f73r.7,J,example only
+one,GC,free,ohcos,f73r.20 f73r.32 f73v.19,S,example only
+one,GC,free,ok9,f70v2.5 f73v.25,S,example only
+one,GC,free,okae,f72r2.23 f73r.28,J,example only
+one,GC,free,okae9,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,S,example only
+one,GC,free,okaeam,f70v1.14 f71v.15,S,example only
+one,GC,free,okco79,f73v.2 f73v.13,J,example only
+one,GC,sliding,9hC79,f72v1.21 f73r.9,HJLMOSV,False
+one,GC,sliding,9hc9,f73v.28 f73v.31,HJLMOSV,False
+one,GC,sliding,oh9,f72v3.22 f73r.26,HJLMOSV,False
+one,GC,sliding,ohC9.ay9,f72r1.16 f72r2.12,HJLMOSV,False
+one,GC,sliding,ohae,f72r2.9 f72r2.11 f73v.1 f73v.27,HJLMOSV,False
+one,GC,sliding,ohae9,f70v2.8 f72r2.10 f72r2.18 f72v3.17,HJLMOSV,False
+one,GC,sliding,ohc79,f72v1.28 f73r.3,HJLMOSV,False
+one,GC,sliding,ohcc9,f72v1.25 f73r.10,HJLMOSV,False
+one,GC,sliding,ohco89,f72v2.15 f73r.7,HJLMOSV,False
+one,GC,sliding,ohcos,f73r.20 f73r.32 f73v.19,HJLMOSV,False
+one,GC,sliding,ok9,f70v2.5 f73v.25,HJLMOSV,False
+one,GC,sliding,okae,f72r2.23 f73r.28,HJLMOSV,False
+one,GC,sliding,okae9,f70v2.15 f70v1.6 f72v3.31 f73r.1 f73r.6,HJLMOSV,False
+one,GC,sliding,okaeam,f70v1.14 f71v.15,HJLMOSV,False
+one,GC,sliding,okco79,f73v.2 f73v.13,HJLMOSV,False
