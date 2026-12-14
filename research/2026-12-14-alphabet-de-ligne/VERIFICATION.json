@@ -1,0 +1,26 @@
+{
+  "primary": [
+    {
+      "block": "fit",
+      "pairs": 27,
+      "assignments": 757,
+      "identity": 5128,
+      "upper": 4467
+    },
+    {
+      "block": "test",
+      "pairs": 43,
+      "assignments": 813,
+      "identity": 12224,
+      "upper": 10761
+    },
+    {
+      "block": "all",
+      "pairs": 70,
+      "assignments": 871,
+      "identity": 32537,
+      "upper": 26669
+    }
+  ],
+  "trials": 368
+}
