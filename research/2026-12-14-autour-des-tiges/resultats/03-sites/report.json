@@ -1,0 +1,44 @@
+{
+  "bound": {
+    "conditional_cap": 0.3834994384417713,
+    "empirical_min_cell": 0.8555599525128611,
+    "excluded": [
+      "f65v.1#3",
+      "f65v.4#3"
+    ],
+    "excluded_fractions": [
+      0.5,
+      1.0
+    ],
+    "hits": 15,
+    "mean_hit": 0.08076923076923077,
+    "mean_sensitivity": 0.9212717235822406,
+    "n": 253,
+    "rate_site": 0.05928853754940711,
+    "sheets": 31
+  },
+  "eva": {
+    "partners": {
+      "actual": 0.08828854986505491,
+      "draws": 49999,
+      "expected": 0.09127642757096643,
+      "gain": -0.0029878777059115175,
+      "n": 217,
+      "p": 0.71462,
+      "strata": 27
+    },
+    "single_lines": 221
+  },
+  "group": {
+    "partners": {
+      "actual": 0.0929265532159994,
+      "draws": 49999,
+      "expected": 0.09746284099964762,
+      "gain": -0.004536287783648238,
+      "n": 217,
+      "p": 0.78634,
+      "strata": 27
+    },
+    "single_lines": 221
+  }
+}
