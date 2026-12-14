@@ -27,7 +27,7 @@ def row(r):
     raw=re.sub(r'<%>|<\$>|<@\w=[\w@]+>','',r.raw).strip()
     # Protect punctuation inside free comments. None of these are
     # word boundaries. Keep a flag on the affected graphy.
-    raw=re.sub(r'<![^>]*>',lambda m:m[0] if m[0] in ('<!gap>','<!tear>') else '<!note>',raw)
+    raw=re.sub(r'<![^>]*>',lambda m:'<!gap>' if re.search(r'\b(gap|tear|erased)\b',m[0]) else '<!note>',raw)
     parts=re.split(r'<[-~]>',raw)
     high=visible=gaps=lim=0
     group=[]
