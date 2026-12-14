@@ -1,0 +1,25 @@
+{
+  "by_class": {
+    "A": {
+      "admissible": 4051,
+      "core_admissible": 1531,
+      "core_identical": 16,
+      "core_upper": 1877,
+      "identical": 51,
+      "n_it": 11038,
+      "n_zl": 11235,
+      "upper": 11394
+    },
+    "B": {
+      "admissible": 9930,
+      "core_admissible": 4292,
+      "core_identical": 41,
+      "core_upper": 4863,
+      "identical": 107,
+      "n_it": 22119,
+      "n_zl": 22430,
+      "upper": 22686
+    }
+  },
+  "checks": 1000
+}

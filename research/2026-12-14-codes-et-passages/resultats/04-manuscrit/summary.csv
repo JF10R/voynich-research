@@ -1,0 +1,9 @@
+edition,policy,direction,windows,prefixes,distinct,room,starts,low_information,no_match,ambiguous,few,wrong,conflict,success
+IT,join,direct,1046,678,678,577,90,368,641,14,8,15,0,0
+IT,join,reverse,1046,710,710,584,96,336,680,17,4,9,0,0
+IT,split,direct,1046,678,678,577,90,368,641,14,8,15,0,0
+IT,split,reverse,1046,710,710,584,96,336,680,17,4,9,0,0
+ZL,join,direct,946,549,549,440,58,397,524,13,5,7,0,0
+ZL,join,reverse,946,560,560,448,80,386,532,16,4,8,0,0
+ZL,split,direct,1082,726,726,612,93,356,696,13,6,11,0,0
+ZL,split,reverse,1082,732,732,617,110,350,697,16,6,13,0,0
