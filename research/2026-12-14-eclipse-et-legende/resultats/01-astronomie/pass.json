@@ -1,0 +1,14 @@
+{
+  "accurate": 14,
+  "both": 83,
+  "computed": 83,
+  "jpl_changed": 0,
+  "max_error": 0.00145285,
+  "n_jpl": 19,
+  "nasa": 451,
+  "source": 83,
+  "tested": 14,
+  "total": [
+    "1415-06-07"
+  ]
+}
