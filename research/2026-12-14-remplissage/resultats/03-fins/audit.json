@@ -1,0 +1,23 @@
+{
+  "IT": {
+    "decision": {
+      "alignment": 5,
+      "kept": 494,
+      "paragraph": 3,
+      "short_previous": 51,
+      "short_terminal": 134
+    },
+    "entries": 3849,
+    "paragraph_ends": 687
+  },
+  "ZL": {
+    "decision": {
+      "alignment": 5,
+      "kept": 363,
+      "short_previous": 100,
+      "short_terminal": 185
+    },
+    "entries": 3850,
+    "paragraph_ends": 653
+  }
+}
