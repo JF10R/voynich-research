@@ -1,0 +1,14 @@
+{
+  "exclusions": {
+    "keep": 168,
+    "later": 36,
+    "missing": 97,
+    "paragraph": 27,
+    "vertical": 17,
+    "weak": 4
+  },
+  "min_gap": 60,
+  "pages": 64,
+  "scans": 64,
+  "sheets": 31
+}
