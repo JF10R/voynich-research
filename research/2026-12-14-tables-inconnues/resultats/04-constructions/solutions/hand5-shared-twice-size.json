@@ -1,0 +1,46 @@
+{
+  "absent": [],
+  "goal": "size",
+  "observed": {
+    "P": 8,
+    "S": 8,
+    "U": 8,
+    "achieved": 8,
+    "ambiguous": 2,
+    "tokens_lost": 0,
+    "types_lost": 0
+  },
+  "sample": "hand5-shared-twice",
+  "table": {
+    "P": [
+      "ch",
+      "k",
+      "ok",
+      "otch",
+      "qok",
+      "qoke",
+      "sh",
+      "shee"
+    ],
+    "S": [
+      "am",
+      "cthy",
+      "dy",
+      "edy",
+      "eody",
+      "ody",
+      "ol",
+      "y"
+    ],
+    "U": [
+      "aiin",
+      "ar",
+      "chety",
+      "daiin",
+      "dal",
+      "lchey",
+      "qokal",
+      "sheol"
+    ]
+  }
+}

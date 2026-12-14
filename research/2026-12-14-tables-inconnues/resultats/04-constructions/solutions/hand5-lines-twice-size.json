@@ -1,0 +1,37 @@
+{
+  "absent": [],
+  "goal": "size",
+  "observed": {
+    "P": 5,
+    "S": 5,
+    "U": 5,
+    "achieved": 5,
+    "ambiguous": 1,
+    "tokens_lost": 0,
+    "types_lost": 0
+  },
+  "sample": "hand5-lines-twice",
+  "table": {
+    "P": [
+      "ch",
+      "k",
+      "qok",
+      "qoke",
+      "sh"
+    ],
+    "S": [
+      "dy",
+      "eody",
+      "ody",
+      "ol",
+      "y"
+    ],
+    "U": [
+      "daiin",
+      "dal",
+      "lchey",
+      "shcthy",
+      "sheol"
+    ]
+  }
+}
