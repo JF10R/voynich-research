@@ -1,0 +1,17 @@
+{
+  "continuous": {
+    "no": 184,
+    "unresolved": 0,
+    "yes": 66
+  },
+  "paired": {
+    "no": 157,
+    "unresolved": 0,
+    "yes": 93
+  },
+  "separate": {
+    "no": 188,
+    "unresolved": 0,
+    "yes": 62
+  }
+}
