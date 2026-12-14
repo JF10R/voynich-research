@@ -1,0 +1,16 @@
+[
+  {
+    "books": 3,
+    "memory": 1,
+    "passed": true,
+    "reject_echo": 1000,
+    "reject_null": 3
+  },
+  {
+    "books": 3,
+    "memory": 2,
+    "passed": true,
+    "reject_echo": 1000,
+    "reject_null": 3
+  }
+]
