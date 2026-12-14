@@ -5,7 +5,7 @@ from collections import Counter
 import argparse
 import os
 import time
-import hashlib
+
 
 import numpy as np
 from PIL import Image
@@ -16,7 +16,8 @@ BOOKS = ("m652", "jac", "nap", "ox", "bl", "vat", "apul", "basel")
 # Keep all drawing pixels in cutouts, crop narrow calibration strips on page scans.
 CHOP = {"ox": (.043, .045, .960, .953), "yale": (.060, .048, .950, .950),
         "bl": (.066, .043, .919, .953), "basel": (.053, .100, .967, .919),
-        "vat": (.085, .092, .903, .939), "apul": (.045, .040, .945, .968)}
+        "vat": (.085, .092, .903, .939), "apul": (.045, .040, .945, .968),
+        "fi": (.055, .045, .955, .955)}
 
 
 def pixels(path, book):
@@ -54,11 +55,13 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("weights", type=Path)
     p.add_argument("cache", type=Path)
-    p.add_argument("stage", choices=("external", "search", "held", "partial"))
+    p.add_argument("stage", choices=("external", "search", "held", "partial", "florence"))
     p.add_argument("--books", nargs="+", choices=BOOKS)
     args = p.parse_args()
     if args.stage == "external":
         rows = [r for r in sources() if r["book"] in (args.books or BOOKS) and r["status"] == "available"]
+    elif args.stage == "florence":
+        rows = [r for r in sources("supplement.csv") if r["book"] == "fi" and 10 <= int(r["order"]) <= 105]
     else:
         rows = [r for r in sources("yale.csv") if r["status"] == args.stage]
     args.cache.mkdir(exist_ok=True, parents=True)

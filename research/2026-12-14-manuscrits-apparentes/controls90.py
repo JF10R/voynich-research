@@ -7,6 +7,20 @@ import csv
 from match90 import PLANTS, read, galleries, predict, documented, keys, Gallery, series
 
 
+def apply_readings(rows, book):
+    assert book in ("fi", "ox")
+    readings = []
+    for key in ("a", "b"):
+        dest = Path(__file__).resolve().parent / "lectures" / (book + "-" + key + ".csv")
+        with dest.open(encoding="utf8", newline="") as f:
+            readings.append({int(r["index"]): r["numero"] for r in csv.DictReader(f)})
+    for r in rows:
+        a, b = [table.get(int(r["catalogue"]), "") for table in readings]
+        r["match"] = a if a == b and a.isdigit() else ""
+    nums = [r["match"] for r in rows if r["match"]]
+    assert len(nums) == len(set(nums))
+
+
 def save(path, rows):
     with path.open("x", encoding="utf8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
@@ -16,11 +30,21 @@ def save(path, rows):
 
 def grade(query, witnesses, distractors, cache, method, null_draws=999):
     qrows, qvecs = read(query, cache)
+    if query == "fi":
+        apply_readings(qrows, query)
     tables = {}
     for b in witnesses:
         r, _ = read(b, cache)
+        if query == "fi":
+            apply_readings(r, b)
         tables[b] = Gallery(r, series(r), None)
     cases = documented(qrows, tables)
+    if query == "fi":
+        # Remove known references before forming the first disjoint quartet.
+        for r in qrows:
+            if r["match"] and (int(r["match"]) <= 4 or 70 <= int(r["match"]) <= 74):
+                r["match"] = ""
+        cases = documented(qrows, tables)
     assert cases
     a = np.array([j for i, _ in cases for j in [i, i+2]])
     g = galleries(qvecs[a], witnesses + distractors, cache, method)
@@ -65,7 +89,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("cache", type=Path)
     p.add_argument("path", type=Path)
-    p.add_argument("mode", choices=("pilot","reserved"))
+    p.add_argument("mode", choices=("pilot","reserved","transfer"))
     p.add_argument("--method", choices=("cls","patch","grid","object","mix"))
     args = p.parse_args()
     args.path.mkdir(parents=True, exist_ok=True)
@@ -76,7 +100,7 @@ if __name__ == "__main__":
     else:
         if not args.method:
             p.error("Specify the method frozen after development.")
-        query, witnesses = "nap", ("m652","jac")
+        query, witnesses = ("nap", ("m652","jac")) if args.mode == "reserved" else ("fi", ("ox",))
         distractions = tuple(b for b in PLANTS if b not in witnesses + (query,))
         methods = (args.method,)
     for method in methods:

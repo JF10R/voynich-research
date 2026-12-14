@@ -1,7 +1,7 @@
 """Search without ever consulting the hidden image of a query during retrieval."""
 from dataclasses import dataclass
 from pathlib import Path
-from itertools import groupby
+
 from collections import defaultdict
 import numpy as np
 from acquire90 import sources
@@ -11,7 +11,7 @@ PLANTS = ("jac", "m652", "nap") + SCANS
 
 
 def read(book, cache, include=None):
-    pool = sources("yale.csv") if book == "yale" else sources()
+    pool = sources({"yale": "yale.csv", "fi": "supplement.csv"}.get(book, "external.csv"))
     chosen = [r for r in pool if r["book"] == book and
               (r["status"] == "available" if include is None else r["status"] in include)]
     kept, desc = [], []
