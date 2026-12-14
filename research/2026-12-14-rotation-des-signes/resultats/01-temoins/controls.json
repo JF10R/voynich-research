@@ -1,0 +1,140 @@
+{
+  "letter": {
+    "accepted": true,
+    "block": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 0,
+      "fit": 0,
+      "invariants_checked": 360,
+      "planted": 0,
+      "pred": 0,
+      "trials": 40,
+      "wrong": 0
+    },
+    "cycle": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 400,
+      "fit": 400,
+      "invariants_checked": 360,
+      "planted": 400,
+      "pred": 400,
+      "trials": 40,
+      "wrong": 0
+    },
+    "free": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 0,
+      "fit": 0,
+      "invariants_checked": 0,
+      "planted": 0,
+      "pred": 0,
+      "trials": 40,
+      "wrong": 0
+    },
+    "no_message": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 400,
+      "fit": 400,
+      "invariants_checked": 360,
+      "planted": 400,
+      "pred": 400,
+      "trials": 40,
+      "wrong": 0
+    },
+    "reset": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 0,
+      "fit": 0,
+      "invariants_checked": 360,
+      "planted": 0,
+      "pred": 0,
+      "trials": 40,
+      "wrong": 0
+    },
+    "shuffle": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 0,
+      "fit": 0,
+      "invariants_checked": 0,
+      "planted": 0,
+      "pred": 0,
+      "trials": 40,
+      "wrong": 0
+    }
+  },
+  "word": {
+    "accepted": false,
+    "block": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 0,
+      "fit": 0,
+      "invariants_checked": 360,
+      "planted": 0,
+      "pred": 0,
+      "trials": 40,
+      "wrong": 0
+    },
+    "cycle": {
+      "alarms": 0,
+      "complete": 0,
+      "correct": 94,
+      "fit": 123,
+      "invariants_checked": 360,
+      "planted": 400,
+      "pred": 94,
+      "trials": 40,
+      "wrong": 0
+    },
+    "free": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 0,
+      "fit": 0,
+      "invariants_checked": 0,
+      "planted": 0,
+      "pred": 0,
+      "trials": 40,
+      "wrong": 0
+    },
+    "no_message": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 400,
+      "fit": 400,
+      "invariants_checked": 360,
+      "planted": 400,
+      "pred": 400,
+      "trials": 40,
+      "wrong": 0
+    },
+    "reset": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 0,
+      "fit": 0,
+      "invariants_checked": 360,
+      "planted": 0,
+      "pred": 0,
+      "trials": 40,
+      "wrong": 0
+    },
+    "shuffle": {
+      "alarms": 0,
+      "complete": 40,
+      "correct": 0,
+      "fit": 0,
+      "invariants_checked": 0,
+      "planted": 0,
+      "pred": 0,
+      "trials": 40,
+      "wrong": 0
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "cards": [
+    {
+      "continued": 11,
+      "enumerated": 253,
+      "fit": 25,
+      "same_at_every_hit": 8,
+      "same_full_key_mode": 8,
+      "shared_reading": 8,
+      "size": 2
+    },
+    {
+      "continued": 4,
+      "enumerated": 1771,
+      "fit": 8,
+      "same_at_every_hit": 4,
+      "same_full_key_mode": 4,
+      "shared_reading": 4,
+      "size": 3
+    },
+    {
+      "continued": 1,
+      "enumerated": 8855,
+      "fit": 1,
+      "same_at_every_hit": 1,
+      "same_full_key_mode": 1,
+      "shared_reading": 1,
+      "size": 4
+    }
+  ],
+  "examples": [
+    {
+      "first_mismatch_col": 14,
+      "first_mismatch_line": 18,
+      "firsts": 7,
+      "fit": 16,
+      "last": 13,
+      "next": 15,
+      "ordered_variants": [
+        "9",
+        "P",
+        "U",
+        "k"
+      ],
+      "permutations": 40320,
+      "permuted_orders_matching": 16,
+      "reset_matches": 2,
+      "same_reading": true
+    }
+  ],
+  "symbols_admitted": 23
+}
