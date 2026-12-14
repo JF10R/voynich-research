@@ -1,0 +1,13 @@
+group,reading,mode,n,impossible,types,sheets,repeats,usual
+A,ZL,pass_main,8087,917,878,28,39,902
+A,ZL,pass_free,8087,911,872,28,39,896
+A,IT,pass_main,7974,952,899,28,49,951
+A,IT,pass_free,7974,945,892,28,49,944
+A,strict,both,1631,161,161,27,0,161
+A,strict,all,1631,142,142,27,0,142
+B,ZL,pass_main,18099,2612,2062,20,362,2465
+B,ZL,pass_free,18099,2588,2045,20,357,2441
+B,IT,pass_main,17881,2753,2153,20,384,2592
+B,IT,pass_free,17881,2723,2138,20,376,2563
+B,strict,both,3699,442,415,20,23,424
+B,strict,all,3699,316,302,20,13,315
