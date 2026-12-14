@@ -1,0 +1,20 @@
+{
+  "config_sha": "6087cf0e6d199e0e5ab4d0689871f7ab8cd8b5ac5c35acba381af9e74da49b83",
+  "controls": {
+    "controls": true,
+    "detect": false,
+    "support": true
+  },
+  "group": "A",
+  "samples": [
+    {
+      "seed": 950000,
+      "sha256": "8f979d3a1ed8407dd6c77d84145a4f4a4a6b320b722b955b38146b35f4193e68"
+    },
+    {
+      "seed": 950399,
+      "sha256": "2b3b74f98f9f028293145fd30d0691a4f4baab7d6139c2d7672592f894023560"
+    }
+  ],
+  "variant": "6_A"
+}
