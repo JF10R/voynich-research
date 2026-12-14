@@ -1,0 +1,29 @@
+{
+  "J": {
+    "agreement": 0.836735,
+    "matches": 41.0,
+    "n": 49
+  },
+  "K": {
+    "agreement": 0.795918,
+    "matches": 39.0,
+    "n": 49
+  },
+  "L": {
+    "agreement": 0.820755,
+    "matches": 43.5,
+    "n": 53
+  },
+  "correct": 200,
+  "empty": 200,
+  "n": 200,
+  "pass_synthetic": true,
+  "passed": true,
+  "total": 60,
+  "unanimous": 40,
+  "visual": {
+    "agreement": 0.846939,
+    "matches": 41.5,
+    "n": 49
+  }
+}
