@@ -1,0 +1,7 @@
+# Décision avant calcul sur le manuscrit
+
+[Les trois seuils ont échoué](resultats/01-calibration/gates.json). Le [détail](resultats/01-calibration/control.csv) montre pourquoi. Chacune des deux méthodes, même la libre, satisfait le critère de récupération et d'amélioration sur 24 passages latins et 27 italiens sur 40. Il en fallait 32 dans chaque langue. Dans le cas des deux langues différentes, les gains atteignent 40 sur 40 et pourtant le seuil de récupération ne passe sur aucun des quarante cas. Un gain de score ne justifie donc pas une lecture. **Aucune permutation apprise ne sera demandée au lecteur sur le Voynich.**
+
+Le majorant entier des réglages sans point fixe est battu sur 6 et 11 des 40 témoins à alphabet commun, loin de 32. On donnera seulement les inégalités arithmétiques prévues, sans classifier les alphabets du Voynich. Les signes disponibles pour un constat mathématique sont les signes effectivement observés dans le lot mesuré. Deux signes absents peuvent toujours être ajoutés à l'union. Même si le disque est plus grand, les paires de signes qui contribuent au score forment une injection partielle sans point fixe. On peut la compléter avec ces deux signes. L'ordre d'un disque historique ne se déduit pas de cette relaxation.
+
+On conservera le certificat des affectations pour le test principal, avec un vérificateur distinct. Si la borne ne tranche pas, l'indécision reste au bilan. Ne pas déplacer le seuil, changer les marques ou réunir les mains pour réparer un échec.

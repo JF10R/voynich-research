@@ -1,0 +1,14 @@
+{
+  "Italian": {
+    "length": 1657420,
+    "sha256": "694cb8291ad52cbab4b995a4447c8b283dae9b5088f4e836cfb505ea2bbcead3"
+  },
+  "Latin": {
+    "length": 1645804,
+    "sha256": "26f0492ee53b02747a9ec47b38d51cd3e91ebb61d8633d2981403df929b459db"
+  },
+  "Timm": {
+    "length": 43482,
+    "sha256": "b94edc57c44500da8f75b01eaa38258d7185b506bce9076377f3f83eb16a4fe0"
+  }
+}
