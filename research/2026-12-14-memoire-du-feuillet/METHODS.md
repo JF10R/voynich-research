@@ -1,0 +1,7 @@
+# 95 · Necessary prefix constraints and a minimum repair certificate
+
+The [on-page contrast](memory95.py) failed the mechanism-specific power gate. [Reachability](possible95.py) is a separate one-sided test. It inverts the position rules, accepts more segmentations and possible continuations than the frozen generator, and was checked on 30 new draws of each generator. [Historical data](historical95.py) retain identifiable interior positions. [Verification](verification95.py) reconstructs the permissive comparison with all tied stock entries, both readings, both classes, later page context and identical raw lines.
+
+For the [cost study](budget95.py) a form can provide a prefix outright or make the required transition available. A site needs every missing resource on at least one possible branch. Generate the corresponding constraints, remove redundant supersets and [construct both witnesses](exact95.py). A disjoint packing of necessary donor sets gives the lower bound and a feasible choice for all prefix constraints the upper bound. The supplied solution may directly memorize answers. No whole-output sufficiency is assumed. [Check](certificate95.py) and independently run `python3 -B verifier206.py ../..` from this directory with assertions on. This second checker rebuilds the candidate universe and all per-branch requirements from public input in the repository before checking the two witnesses.
+
+See the [offline reproduction guide](../2026-12-14-alphabet-de-ligne/REPRODUCTION.md) for input layout, versions and commands.
