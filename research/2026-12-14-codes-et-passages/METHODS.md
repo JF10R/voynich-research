@@ -35,4 +35,23 @@ python3 frequency.py "$W"
 python3 check_certificates.py "$W"
 python3 short.py "$W"
 python3 difficulty.py "$W"
+python3 motifs.py
+python3 line_check.py "$W"
+python3 consistency.py
+python3 consistency.py "$W"
+python3 capacity.py
+python3 capacity.py "$W"
+python3 compact.py
+python3 compact.py "$W"
+python3 shortproof.py "$W"
+python3 readback.py "$W"
 ```
+
+## Post hoc line certificates
+
+The [addendum](PARATEXTE.md) relaxes the length cap and drops any ordering between lines. Every complete retained line must occupy consecutive word positions. Two such positions can never use a single occurrence in the reference. Keys are constant within each class, arbitrarily many spellings per word are allowed. The raw observations are the 917 line pairs used by study 102. An agreement is useful evidence of the transcription, not an independent error-free facsimile.
+
+* [Step 9](LIGNES.md). For each spelling and each subset of its positions within a line, add one demand on the tuple of offsets from its leftmost selected position. Count all matches, including overlaps in the reference. Each offset tuple has to reach the minimum for the same candidate word. Separately, group lines by length and their required equalities, allowing additional equalities in the reference. In `demands.csv` and `shapes.csv` offsets are zero-based. The field `motifs` lists the offset vectors followed by their multiplicities. Its last constraint fails on all candidates passing its predecessors. Short synthetic checks cover 32,130 shape and 16,320 distance counts. Two thousand new injections retain the correct word in every case (152,980 demands). A constructed conflict passes the separate equality patterns but fails their simultaneous word requirement.
+* [Step 10](ACCORD.md). For the 10 remaining layouts across both classes, enforce each word's requirements on the same candidate start. For long documents, skip lines with no internal repeats and few other constraints. Intersect consistent shared-word assignments between pairs of lines with at most 5,000 candidate starts. All skips are conservative. On 1,000 new injections the real starts remain, two manufactured conflicts fail. The unresolved layouts of document 2157 are examined again using the strings in [Step 11](CAPACITE.md). Multiple spellings forced into the same set of words require as many distinct occurrences as their summed demand. A set of lines forced into an interval must fit within that interval. Both checks preserve 3,664 lines in 300 new samples and reject both constructed conflicts.
+* [Step 12](VERSION_COURTE.md). Count the frequency and number of adjacent doubles for each type. For any two minima, all spellings attaining both are mapped to words attaining both. Sum the required counts in each coordinate and check against the respective totals for these words. This uses the same non-overlap requirement on starts. Checks cover 19,680 short homophone assignments and 2,000 new injections. This simplified test alone does not eliminate all layouts.
+* Step 13 was devised after reviewing the failures. All combined conditions have already been checked above. Use only four pivots across both classes, plus the frequency and double ledgers of all the exact lines. The separate [checker](readback.py) reads the raw records again at the published line numbers and reconstructs literal words directly from the pinned letters and lengths without their numeric IDs. It verifies all 401 starts and all 7,950 layout decisions. To check the final obstruction alone, rebuild the binary streams with `prepare.py` and run `readback.py` against the published files. See [the short explanation](PARATEXTE.md). These are necessary conditions, with no claim of independent prediction or statistical significance.
