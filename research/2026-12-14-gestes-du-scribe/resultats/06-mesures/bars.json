@@ -1,0 +1,22 @@
+{
+  "0": {
+    "available": 149,
+    "correct": 130,
+    "total": 163
+  },
+  "1": {
+    "available": 153,
+    "correct": 145,
+    "total": 163
+  },
+  "gate": true,
+  "states": {
+    "baseline": 2,
+    "full": 279,
+    "neighbours": 4,
+    "span": 23,
+    "span_rejected": 3,
+    "stems": 1,
+    "top": 14
+  }
+}
