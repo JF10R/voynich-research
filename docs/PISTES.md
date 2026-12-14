@@ -2,9 +2,11 @@
 
 ## État au 14 décembre 2026
 
-Les 51 phases et 101 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 108 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
 
-**Décision après l’[étude 101](../research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md).** Arrêt du déchiffrement avec les données disponibles. Il faudrait une information qui départage les lectures encore compatibles. Un modèle illustré identifié sur preuves extérieures pourrait prédire de nouveaux détails. Une glose datable et alignée, ou un lecteur qui récupère des clés cachées et s’abstient sur des témoins adverses, pourraient aussi justifier une reprise. Vérifier ensuite une prédiction indépendante, avant tout ajustement aux réponses. Les anciennes réserves ont déjà été examinées. Les pistes ci-dessous gardent une valeur documentaire.
+**Reprise après l’étude 101.** Des témoins historiques ont permis de tester des prédictions supplémentaires sur les dessins et les doubles chiffrés. Les [études 102 à 108](../research/2026-12-14-blancs-au-hasard/BILAN.md) bornent également des familles de tables et les copies littérales d’une source unique. L’objectif d’une lecture indépendante reste ouvert.
+
+**Décision antérieure après l’[étude 101](../research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md).** Arrêt du déchiffrement avec les données disponibles. Il faudrait une information qui départage les lectures encore compatibles. Un modèle illustré identifié sur preuves extérieures pourrait prédire de nouveaux détails. Une glose datable et alignée, ou un lecteur qui récupère des clés cachées et s’abstient sur des témoins adverses, pourraient aussi justifier une reprise. Vérifier ensuite une prédiction indépendante, avant tout ajustement aux réponses. Les anciennes réserves ont déjà été examinées. Les pistes ci-dessous gardent une valeur documentaire.
 
 **Arrêt précédent après l’[étude 89](../research/2026-12-14-gestes-du-scribe/RAPPORT.md).** La disposition des traits dépend du type de potence dans les ensembles testés. Aucune des tables concurrentes n’impose une trajectoire propre. Il faudrait une correspondance indépendante et attestée, une observation matérielle prédite différemment par les deux lectures, ou un lecteur qui réussisse à l’aveugle sur de véritables abréviations. Les [contrôles déjà tentés](../research/2026-12-14-gestes-du-scribe/LECTEUR.md) n’autorisent pas l’application au manuscrit. Un changement de seuil après coup ne justifierait pas une reprise.
 

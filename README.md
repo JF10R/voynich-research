@@ -1,14 +1,16 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 14 décembre 2026.** 51 phases et 101 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 14 décembre 2026.** 51 phases et 108 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Bilan final et décision d’arrêt](research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md) · [Quatre détails sur les photos de Yale](research/2026-12-14-alphabet-de-ligne/PLANCHE.md) · [Reproduire les douze dernières études](research/2026-12-14-alphabet-de-ligne/REPRODUCTION.md)
+**Aucun passage déchiffré.** [Sept essais sur les signes, les dessins et les lectures possibles](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Vérifier les 509 fichiers](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md) · [Résultats sur les 2 691 documents](research/2026-12-14-codes-et-passages/PARATEXTE.md)
+
+[Bilan de l’arrêt après l’étude 101](research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md) · [Quatre détails sur les photos de Yale](research/2026-12-14-alphabet-de-ligne/PLANCHE.md) · [Reproduire les études 90 à 101](research/2026-12-14-alphabet-de-ligne/REPRODUCTION.md)
 
 [Les gestes du scribe](research/2026-12-14-gestes-du-scribe/RAPPORT.md) · [Vingt emplacements en images](research/2026-12-14-gestes-du-scribe/EXEMPLES.md) · [Bilan des études 86 à 88](research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) · [Inscriptions et preuves en images](research/2026-12-13-coupures-obligatoires/EXEMPLES.md) · [Bilan précédent](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [34 fragments à lire sans les réponses / Blind reading sheet](research/2026-12-12-unites-de-lecture/lectures/ESSAI.md)
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les dix-huit études du 12 au 14 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les vingt-cinq études du 12 au 14 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -19,7 +21,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 101 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 108 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 
@@ -28,6 +30,10 @@ Les transcriptions possèdent une organisation graphique prédictible. Des solve
 Les espaces incertains restent des variantes. Les rapprochements entre les marges et le texte principal restent des hypothèses. Le traitement de 22 captures multispectrales de f116v n'a pas levé de façon sûre l'ambiguïté initiale `oror/aror sheey`.
 
 ## Résultats du 14 décembre
+
+**Combien d’entrées faut-il pour écrire 917 lignes ?** Pour un groupe formé d’une entrée ou d’un début suivi d’une fin, le minimum est [600 entrées au total](research/2026-12-14-tables-inconnues/RAPPORT.md). Avec 138 par rôle, rétablir 266 blancs suffit et moins de 265 est impossible. Les entrées restent sans traduction. Le [contrôle de la perte des blancs](research/2026-12-14-blancs-au-hasard/RAPPORT.md) fait apparaître un risque de sélection des lignes lisibles.
+
+**Que peut-on apprendre d’un dessin ?** Les répétitions sur le [cercle des Gémeaux](research/2026-12-14-calendrier-syllabique/RAPPORT.md) permettent de tester deux calendriers syllabiques sans lire les mots. Les [noms des vents](research/2026-12-14-rose-des-vents/RAPPORT.md) montrent comment un seul changement d’orthographe peut empêcher une prédiction exacte sur un vrai diagramme médiéval.
 
 **La roue de f57v permet un ajustement parfait. Que prédit-elle ?** Son deuxième anneau répète quatre fois une série de 17 positions. Au point dessiné dans la fleur, une aiguille ne retrouve aucun des 17 rangs par quarts de tour exacts. En choisissant un pivot à environ 97 pixels de là et une direction initiale par rang, les 17 coïncident. Si l’on cache chaque quart à son tour, la règle corrigée ne retrouve que **26 positions sur 68**. [La roue](research/2026-12-14-quart-de-tour/RAPPORT.md) · [La colonne de f66r](research/2026-12-14-roue-et-colonne/RAPPORT.md) · [La note en marge](research/2026-12-14-petite-note-f66r/RAPPORT.md)
 

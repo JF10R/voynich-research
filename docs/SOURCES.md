@@ -63,6 +63,14 @@ Les contrôles emploient des trajectoires d’Omniglot, les clichés de Yale et 
 - [Bystroushaak et RemoteFox](https://github.com/Bystroushaak/lets_crack_voynich/tree/ff89720e94f0ff67c9a0e892654843b65585467e) pour les pistes des études 98–101 et les relevés de [f57v](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/data/f57v_prstence.tsv) et [f66r](https://github.com/Bystroushaak/lets_crack_voynich/blob/ff89720e94f0ff67c9a0e892654843b65585467e/data/f66r_sloupce.tsv). [James Tauber](https://voynich.jtauber.com/posts/bpe-structural-probe/) pour les regroupements fréquents et les [tables contrôlées](../research/2026-12-14-autour-des-tiges/TAUBER.json). L’emploi des relevés ne constitue pas une réplication générale de ces travaux.
 - Les [témoins de lecture de la note](../research/2026-12-14-petite-note-f66r/METHODS.md) détaillent les éditions et contributions de CREMMA Medieval et CREMMA Medii Aevi. Les textes comparés comprennent aussi les [deux rédactions du Viandier](../research/2026-12-14-mots-entre-deux-livres/PROTOCOLE.md), les [données manuscrites CFRAMUZ](../research/2026-12-14-place-du-mot/METHODS.md) et les [trois textes de contrôle pour l’entropie](../research/2026-12-14-deux-bits/resultats/01-bits/sources.json).
 
+## Études 102 à 108 du 14 décembre 2026
+
+- [Témoin Z408](../research/2026-12-14-rotation-des-signes/resultats/01-temoins/sources.json) et [trois transcriptions et détails de f76v](../research/2026-12-14-rotation-des-signes/resultats/03-f76v/sources.json).
+- [Reproductions des témoins de Munich et de f68v2](../research/2026-12-14-rose-des-vents/resultats/02-yale/sources.json) et [calendriers transcrits par Erik Drigsdahl](../research/2026-12-14-calendrier-syllabique/resultats/01-calendriers/inputs.csv).
+- [Index des 2 691 chaînes normalisées](../research/2026-12-14-codes-et-passages/resultats/01-references/register.csv) et [procédure pour les références et les ajouts](../research/2026-12-14-codes-et-passages/METHODS.md).
+- [Correspondance chiffrée étudiée par Daniel Bourdeau](https://cyphersolver.com/visconti1446.html) et [seize versions Git](../research/2026-12-14-messages-en-double/SOURCES.csv). Voir également les [reconstitutions de clés de Florence](https://doi.org/10.60600/YU/XKVOWE).
+- [Michael Greshko, Naibbe](https://www.michaelgreshko.com/naibbe-cipher), [programme de référence](../voynich_20261028/controls/naibbe_cv_vc_reuse.py), [contrôles et empreintes](../research/2026-12-14-tables-inconnues/resultats/01-temoins/pins.json).
+
 ## Conservation des gros fichiers
 
 Les fichiers source volumineux restent dans les dossiers et archives de ressources déjà livrés séparément. Les inventaires présents dans ce dépôt donnent leurs noms, tailles, empreintes et provenance. Les liens temporaires signés de transfert, les identifiants d'authentification et les outils internes de transfert ne font pas partie du dépôt.

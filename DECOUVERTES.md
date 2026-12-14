@@ -2,6 +2,8 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
+[Sept nouvelles études, 102 à 108](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Reproduction et intégrité](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md)
+
 [Bilan final des études 90 à 101](research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md) · [Quatre détails du manuscrit](research/2026-12-14-alphabet-de-ligne/PLANCHE.md) · [Vérifications et sources](research/2026-12-14-alphabet-de-ligne/REPRODUCTION.md)
 
 [Étude 89 et premier arrêt du 14 décembre](research/2026-12-14-gestes-du-scribe/RAPPORT.md) · [Bilan des études 86 à 88](research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) · [Bilan précédent](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [Ordre des signes](research/2026-12-12-unites-de-lecture/grille/RAPPORT.md) · [Étiquettes et conduits](research/2026-12-12-unites-de-lecture/images/VOISINAGE.md) · [Le *Lapidario*](research/2026-12-12-unites-de-lecture/images/lapidaire/RAPPORT.md) · [Lectures concurrentes](research/2026-12-12-unites-de-lecture/lectures/RAPPORT.md)
@@ -29,10 +31,17 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les dix-huit études en tête ont été conduites du 12 au 14 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les vingt-cinq études en tête ont été conduites du 12 au 14 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [108 · Oublier un blanc au hasard](research/2026-12-14-blancs-au-hasard/RAPPORT.md) | À 414 entrées libres et 101 espaces permis par lacune, au moins 5,06 % de pertes dans ZL et 6,76 % dans IT en chiffres arrondis. Un biais de sélection peut simuler une protection des espaces devant `q`. |
+| [107 · Deux versions du même message](research/2026-12-14-messages-en-double/RAPPORT.md) | Les extraits désignent les quatre doubles milanais connus. Aucun des 43 rapprochements du Voynich n’est confirmé sur la suite. Le test perd sa sensibilité avec trop de variantes. |
+| [106 · Le minimum de cases pour trois tables](research/2026-12-14-tables-inconnues/RAPPORT.md) | Sur 917 lignes, il faut et il suffit de 600 entrées. Avec 138 entrées par rôle le nombre minimal de blancs à rétablir est 265 ou 266. Aucun son n’est attribué. |
+| [105 · Les jours du cercle des Gémeaux](research/2026-12-14-calendrier-syllabique/RAPPORT.md) | Les répétitions entrecroisées de `okal` et `okaly` à f72r2 contredisent deux calendriers en ordre de jours. En ordre libre et avec trois lectures concordantes les deux restent possibles. |
+| [104 · Un texte clair parmi 2 691 documents](research/2026-12-14-codes-et-passages/RAPPORT.md) | Aucune des 87 prévisions évaluables ne réussit. Sur la copie mot à mot, les [7 950 décisions](research/2026-12-14-codes-et-passages/PARATEXTE.md) restent négatives même après retrait de quatre lignes contestées. |
+| [103 · Les rayons de f68v2 et les vents](research/2026-12-14-rose-des-vents/RAPPORT.md) | La composition de deux noms en ordre inverse permet de prédire quatre paires sur quatre dans un tableau de Munich et aucune sur le panneau du Voynich. |
+| [102 · Rotation des signes](research/2026-12-14-rotation-des-signes/RAPPORT.md) | Même avec une table par vue, 26 543 positions de signes regroupés sur 29 814 ne peuvent pas appartenir à une rotation obligatoire de graphies. Deux lignes de f76v montrent pourquoi. |
 | [101 · Changer d’alphabet en début de ligne](research/2026-12-14-alphabet-de-ligne/RAPPORT.md) | Sur les textes témoins, les deux lecteurs retrouvent assez de la clé dans 24/40 cas latins et 27/40 italiens. Il en fallait 32 dans chaque langue. Les lecteurs s’arrêtent aux contrôles. [Certificat de la borne sur les 70 paires de lignes](research/2026-12-14-alphabet-de-ligne/VERIFICATION.json) |
 | [100 · Une aiguille sur la roue de f57v](research/2026-12-14-quart-de-tour/RAPPORT.md) | 0/17 positions compatibles au point de la fleur, 17/17 au pivot ajusté sur les quatre quarts. En cachant chaque quart à son tour, la règle corrigée retrouve 26 positions sur 68. |
 | [99 · La note au bas de f66r](research/2026-12-14-petite-note-f66r/RAPPORT.md) | Les deux lectures masquées du dernier groupe donnent `deſ` ou `del`. Les erreurs des lecteurs sur les témoins concernent notamment `cl`. La lecture « clef » ne peut servir de point de départ. |

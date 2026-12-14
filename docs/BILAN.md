@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**14 décembre 2026 · [Études 102 à 108](../research/2026-12-14-blancs-au-hasard/BILAN.md).** Le cercle de f72r2, deux lignes de f76v et un dessin de f68v2 permettent de tester des règles précises. Aucun passage n’est lu. Le minimum exact de 600 entrées pour trois tables vaut pour 917 lignes. Le contrôle d’une suppression à 3 % porte sur toutes les lignes P0 classées A ou B. Le résultat plus large sur la préservation des espaces devant `q` est retiré après un contre-exemple de sélection.
+
 **14 décembre 2026 · [Études 90 à 101](../research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md).** La roue de f57v offre une coïncidence ajustée sur 17 rangs, mais seulement 26/68 positions prévues en cachant les quarts à tour de rôle. La colonne voisine sur le même bifeuillet donne 0/15 premières entrées attendues hors des deux repères. D’autres tests bornent les index littéraux et deux générateurs. Les lecteurs de clés s’arrêtent aux témoins. [Quatre exemples illustrés](../research/2026-12-14-alphabet-de-ligne/PLANCHE.md) · [Vérifier les 217 fichiers recalculés](../research/2026-12-14-alphabet-de-ligne/REPRODUCTION.md)
 
 **14 décembre 2026 · [Étude 89](../research/2026-12-14-gestes-du-scribe/RAPPORT.md).** Dans 48 ensembles comparables de ZL, on compte 54 potences `t` traversées sur 77, contre 22 sur 65 pour `k`. Le test conditionnel écarte une règle commune qui ignore le type de potence. L’autre édition du même manuscrit donne le même sens. L’ordre de lecture reste inconnu. Sur les abréviations historiques, une des quatre séries fournit une référence suffisante et le lecteur s’y abstient. La tentative de déchiffrement s’arrête. [Mesures et contre-exemples](../research/2026-12-14-gestes-du-scribe/EXEMPLES.md)
@@ -64,7 +66,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 101 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 108 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 
