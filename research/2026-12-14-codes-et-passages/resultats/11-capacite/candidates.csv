@@ -1,0 +1,475 @@
+layout,word,count,choices,candidates
+1,aiin,10,2,ext/112 init/29
+1,al,2,3,ext/112 extinit/2 init/29
+1,ar,5,2,ext/112 init/29
+1,cfhol,2,2,ext/112 init/29
+1,cfhy,2,4,ext/112 extinit/2 init/29 milrom/6
+1,chaiin,8,2,ext/112 init/29
+1,chain,2,3,ext/112 extinit/2 init/29
+1,chal,2,3,ext/112 extinit/2 init/29
+1,cham,3,2,ext/112 init/29
+1,chan,3,2,ext/112 init/29
+1,char,4,2,ext/112 init/29
+1,chckhy,2,4,ext/112 extinit/2 init/29 milrom/6
+1,chcthody,2,3,ext/112 extinit/2 init/29
+1,chcthy,9,2,ext/112 init/29
+1,cheal,2,3,ext/112 extinit/2 init/29
+1,chear,3,2,ext/112 init/29
+1,cheekey,2,3,ext/112 extinit/2 init/29
+1,cheeor,2,4,ext/112 extinit/2 init/29 milrom/6
+1,chees,2,3,ext/112 extinit/2 init/29
+1,cheey,8,2,ext/112 init/29
+1,cheky,3,2,ext/112 init/29
+1,cheo,3,3,ext/112 init/29 milrom/6
+1,cheody,6,2,ext/112 init/29
+1,cheol,14,2,ext/112 init/29
+1,cheor,11,2,ext/112 init/29
+1,chetchy,2,3,ext/112 extinit/2 init/29
+1,chey,14,2,ext/112 init/29
+1,chkaiin,2,2,ext/112 init/29
+1,chkeey,3,2,ext/112 init/29
+1,cho,6,2,ext/112 init/29
+1,chockhy,3,2,ext/112 init/29
+1,chocthy,6,2,ext/112 init/29
+1,chod,2,3,ext/112 extinit/2 init/29
+1,chodaiin,8,2,ext/112 init/29
+1,chodaly,3,2,ext/112 init/29
+1,chody,8,2,ext/112 init/29
+1,choiin,4,2,ext/112 init/29
+1,chokchol,3,2,ext/112 init/29
+1,chokey,2,3,ext/112 extinit/2 init/29
+1,choky,9,2,ext/112 init/29
+1,chol,54,1,ext/112
+1,cholody,2,2,ext/112 init/29
+1,choly,2,4,ext/112 extinit/2 init/29 milrom/6
+1,chom,5,2,ext/112 init/29
+1,choor,2,4,ext/112 extinit/2 init/29 milrom/6
+1,chor,36,1,ext/112
+1,chory,3,2,ext/112 init/29
+1,chos,2,3,ext/112 extinit/2 init/29
+1,chotaiin,3,2,ext/112 init/29
+1,chotar,2,4,ext/112 extinit/2 init/29 milrom/6
+1,chotchy,2,2,ext/112 init/29
+1,choty,7,2,ext/112 init/29
+1,choy,2,4,ext/112 extinit/2 init/29 milrom/6
+1,chy,14,2,ext/112 init/29
+1,chyty,2,2,ext/112 init/29
+1,ckheey,3,2,ext/112 init/29
+1,ckheody,2,4,ext/112 extinit/2 init/29 milrom/6
+1,ckhey,8,2,ext/112 init/29
+1,ckhol,6,2,ext/112 init/29
+1,ckhor,2,2,ext/112 init/29
+1,ckhy,9,2,ext/112 init/29
+1,cphaiin,3,3,ext/112 init/29 milrom/6
+1,cpheor,2,3,ext/112 extinit/2 init/29
+1,cthain,2,2,ext/112 init/29
+1,cthal,3,3,ext/112 init/29 milrom/6
+1,cthar,2,3,ext/112 extinit/2 init/29
+1,ctheody,3,2,ext/112 init/29
+1,ctheol,3,2,ext/112 init/29
+1,cthey,7,2,ext/112 init/29
+1,cthody,3,2,ext/112 init/29
+1,cthol,18,2,ext/112 init/29
+1,cthom,3,2,ext/112 init/29
+1,cthor,8,2,ext/112 init/29
+1,cthy,21,1,ext/112
+1,daiiin,3,2,ext/112 init/29
+1,daiin,107,1,ext/112
+1,dain,16,2,ext/112 init/29
+1,dair,4,2,ext/112 init/29
+1,dal,17,1,ext/112
+1,dalar,2,4,ext/112 extinit/2 init/29 milrom/6
+1,daldaiin,2,3,ext/112 extinit/2 init/29
+1,dam,6,2,ext/112 init/29
+1,dan,4,2,ext/112 init/29
+1,dar,15,1,ext/112
+1,dary,2,2,ext/112 init/29
+1,dchol,5,2,ext/112 init/29
+1,dchor,4,2,ext/112 init/29
+1,dchy,3,2,ext/112 init/29
+1,do,2,3,ext/112 extinit/2 init/29
+1,doiin,2,3,ext/112 extinit/2 init/29
+1,dol,7,2,ext/112 init/29
+1,dor,7,2,ext/112 init/29
+1,dory,2,4,ext/112 extinit/2 init/29 milrom/6
+1,dshor,2,1,ext/112
+1,dy,12,2,ext/112 init/29
+1,kchol,6,2,ext/112 init/29
+1,kchor,3,2,ext/112 init/29
+1,kchy,4,2,ext/112 init/29
+1,keeor,3,2,ext/112 init/29
+1,keey,2,3,ext/112 extinit/2 init/29
+1,kol,3,2,ext/112 init/29
+1,kor,4,2,ext/112 init/29
+1,l,2,4,ext/112 extinit/2 init/29 milrom/6
+1,o,2,2,ext/112 init/29
+1,oaiin,2,5,ext/112 extinit/2 i/2 init/29 milrom/6
+1,oain,2,4,ext/112 extinit/2 init/29 milrom/6
+1,ochor,2,4,ext/112 extinit/2 i/2 init/29
+1,odaiin,5,3,ext/112 init/29 milrom/6
+1,odar,2,4,ext/112 extinit/2 init/29 milrom/6
+1,oiin,2,3,ext/112 extinit/2 init/29
+1,okaiin,10,2,ext/112 init/29
+1,okal,3,3,ext/112 init/29 milrom/6
+1,okar,3,2,ext/112 init/29
+1,okchor,3,2,ext/112 init/29
+1,okchy,3,3,ext/112 init/29 milrom/6
+1,okeeey,2,3,ext/112 extinit/2 init/29
+1,okeeol,2,3,ext/112 extinit/2 init/29
+1,okeey,3,2,ext/112 init/29
+1,okeol,7,2,ext/112 init/29
+1,okeor,2,3,ext/112 extinit/2 init/29
+1,oko,2,2,ext/112 init/29
+1,okol,4,2,ext/112 init/29
+1,okor,4,2,ext/112 init/29
+1,ol,14,2,ext/112 init/29
+1,olaiin,4,2,ext/112 init/29
+1,oldy,2,3,ext/112 extinit/2 init/29
+1,oly,2,4,ext/112 extinit/2 init/29 milrom/6
+1,om,4,2,ext/112 init/29
+1,opaiin,2,3,ext/112 init/29 milrom/6
+1,or,17,2,ext/112 init/29
+1,orain,2,3,ext/112 extinit/2 init/29
+1,os,2,3,ext/112 extinit/2 init/29
+1,otal,2,4,ext/112 extinit/2 init/29 milrom/6
+1,otar,2,3,ext/112 extinit/2 init/29
+1,otchey,3,2,ext/112 init/29
+1,otcho,2,3,ext/112 extinit/2 init/29
+1,otchol,7,2,ext/112 init/29
+1,otchor,3,2,ext/112 init/29
+1,otchy,7,2,ext/112 init/29
+1,oteeor,2,3,ext/112 extinit/2 init/29
+1,oteey,2,3,ext/112 extinit/2 init/29
+1,otol,9,2,ext/112 init/29
+1,oty,6,2,ext/112 init/29
+1,pcheol,2,3,ext/112 extinit/2 init/29
+1,pchodaiin,2,3,ext/112 extinit/2 init/29
+1,qoaiin,3,2,ext/112 init/29
+1,qockhey,2,4,ext/112 extinit/2 init/29 milrom/6
+1,qockhy,5,2,ext/112 init/29
+1,qodaiin,4,2,ext/112 init/29
+1,qodar,2,2,ext/112 init/29
+1,qodchy,2,5,ext/112 extinit/2 i/2 init/29 milrom/6
+1,qokaiin,4,2,ext/112 init/29
+1,qokalor,2,4,ext/112 extinit/2 init/29 milrom/6
+1,qokar,2,4,ext/112 extinit/2 init/29 milrom/6
+1,qokcheo,2,4,ext/112 extinit/2 i/2 init/29
+1,qokcho,3,2,ext/112 init/29
+1,qokchol,4,1,ext/112
+1,qokchy,16,2,ext/112 init/29
+1,qokeeo,2,2,ext/112 init/29
+1,qokeey,9,2,ext/112 init/29
+1,qokeody,5,2,ext/112 init/29
+1,qokeol,4,2,ext/112 init/29
+1,qokeor,3,2,ext/112 init/29
+1,qokey,3,2,ext/112 init/29
+1,qokol,13,1,ext/112
+1,qokor,6,2,ext/112 init/29
+1,qoky,7,2,ext/112 init/29
+1,qor,4,3,ext/112 init/29 milrom/6
+1,qot,2,3,ext/112 extinit/2 init/29
+1,qotaiin,2,3,ext/112 init/29 milrom/6
+1,qotchey,5,2,ext/112 init/29
+1,qotchod,2,3,ext/112 extinit/2 init/29
+1,qotchor,3,2,ext/112 init/29
+1,qotchy,13,2,ext/112 init/29
+1,qoteey,2,3,ext/112 extinit/2 init/29
+1,qotol,7,2,ext/112 init/29
+1,qotor,3,2,ext/112 init/29
+1,qoty,4,2,ext/112 init/29
+1,r,6,2,ext/112 init/29
+1,s,28,2,ext/112 init/29
+1,saiin,7,2,ext/112 init/29
+1,sal,2,3,ext/112 extinit/2 init/29
+1,sh,3,3,ext/112 init/29 milrom/6
+1,shar,2,3,ext/112 extinit/2 init/29
+1,shcthy,2,2,ext/112 init/29
+1,she,2,3,ext/112 extinit/2 init/29
+1,sheey,4,2,ext/112 init/29
+1,sheo,5,2,ext/112 init/29
+1,sheody,4,2,ext/112 init/29
+1,sheol,6,2,ext/112 init/29
+1,sheor,5,2,ext/112 init/29
+1,shey,8,2,ext/112 init/29
+1,sho,13,2,ext/112 init/29
+1,shocthy,2,5,ext/112 extinit/2 i/2 init/29 milrom/6
+1,shodaiin,5,2,ext/112 init/29
+1,shody,8,2,ext/112 init/29
+1,shoiin,2,3,ext/112 extinit/2 init/29
+1,shokchy,2,4,ext/112 extinit/2 init/29 milrom/6
+1,shol,20,1,ext/112
+1,shom,2,2,ext/112 init/29
+1,shor,9,2,ext/112 init/29
+1,shos,2,2,ext/112 init/29
+1,shy,8,2,ext/112 init/29
+1,sodaiin,2,5,ext/112 extinit/2 i/2 init/29 milrom/6
+1,sol,2,4,ext/112 extinit/2 init/29 milrom/6
+1,sor,6,2,ext/112 init/29
+1,sy,3,4,etiam/39 ext/112 init/29 milrom/6
+1,taiin,2,3,ext/112 extinit/2 init/29
+1,tcheey,2,3,ext/112 extinit/2 init/29
+1,tchody,2,4,ext/112 extinit/2 init/29 milrom/6
+1,tchol,4,2,ext/112 init/29
+1,tchor,5,2,ext/112 init/29
+1,tchos,2,5,ext/112 extinit/2 i/2 init/29 milrom/6
+1,tchy,3,2,ext/112 init/29
+1,tol,6,2,ext/112 init/29
+1,tor,3,2,ext/112 init/29
+1,y,3,2,ext/112 init/29
+1,ycheol,2,3,ext/112 extinit/2 init/29
+1,ycheor,3,2,ext/112 init/29
+1,ychey,2,5,ext/112 extinit/2 i/2 init/29 milrom/6
+1,ychol,5,2,ext/112 init/29
+1,ychor,4,2,ext/112 init/29
+1,ydaiin,2,3,ext/112 extinit/2 init/29
+1,ydain,2,3,ext/112 extinit/2 init/29
+1,ykchor,3,2,ext/112 init/29
+1,ykchy,3,2,ext/112 init/29
+1,ykeey,6,2,ext/112 init/29
+1,ykol,2,2,ext/112 init/29
+1,yky,5,2,ext/112 init/29
+1,ysaiin,2,5,ext/112 extinit/2 i/2 init/29 milrom/6
+1,ytaiin,2,4,ext/112 extinit/2 init/29 milrom/6
+1,ytar,3,2,ext/112 init/29
+1,ytchor,5,2,ext/112 init/29
+1,ytchy,5,2,ext/112 init/29
+1,yteol,2,3,ext/112 extinit/2 init/29
+1,ytol,4,2,ext/112 init/29
+1,ytor,3,2,ext/112 init/29
+2,aiin,10,2,ext/114 init/31
+2,al,2,2,ext/114 init/31
+2,ar,5,2,ext/114 init/31
+2,cfhol,2,2,ext/114 init/31
+2,cfhy,2,4,ext/114 init/31 mil/6 rom/6
+2,chaiin,8,2,ext/114 init/31
+2,chain,2,2,ext/114 init/31
+2,chal,2,2,ext/114 init/31
+2,cham,3,2,ext/114 init/31
+2,chan,3,2,ext/114 init/31
+2,char,4,2,ext/114 init/31
+2,chckhy,2,3,ext/114 init/31 mil/6
+2,chcthody,2,2,ext/114 init/31
+2,chcthy,9,2,ext/114 init/31
+2,cheal,2,2,ext/114 init/31
+2,chear,3,2,ext/114 init/31
+2,cheekey,2,2,ext/114 init/31
+2,cheeor,2,2,ext/114 init/31
+2,chees,2,2,ext/114 init/31
+2,cheey,8,2,ext/114 init/31
+2,cheky,3,2,ext/114 init/31
+2,cheo,3,2,ext/114 init/31
+2,cheody,6,2,ext/114 init/31
+2,cheol,14,2,ext/114 init/31
+2,cheor,11,2,ext/114 init/31
+2,chetchy,2,2,ext/114 init/31
+2,chey,14,2,ext/114 init/31
+2,chkaiin,2,2,ext/114 init/31
+2,chkeey,3,2,ext/114 init/31
+2,cho,6,2,ext/114 init/31
+2,chockhy,3,2,ext/114 init/31
+2,chocthy,6,2,ext/114 init/31
+2,chod,2,2,ext/114 init/31
+2,chodaiin,8,2,ext/114 init/31
+2,chodaly,3,2,ext/114 init/31
+2,chody,8,2,ext/114 init/31
+2,choiin,4,2,ext/114 init/31
+2,chokchol,3,2,ext/114 init/31
+2,chokey,2,2,ext/114 init/31
+2,choky,9,2,ext/114 init/31
+2,chol,54,1,ext/114
+2,cholody,2,2,ext/114 init/31
+2,choly,2,3,ext/114 init/31 mil/6
+2,chom,5,2,ext/114 init/31
+2,choor,2,2,ext/114 init/31
+2,chor,36,1,ext/114
+2,chory,3,3,ext/114 init/31 mil/6
+2,chos,2,2,ext/114 init/31
+2,chotaiin,3,2,ext/114 init/31
+2,chotar,2,2,ext/114 init/31
+2,chotchy,2,2,ext/114 init/31
+2,choty,7,2,ext/114 init/31
+2,choy,2,2,ext/114 init/31
+2,chy,14,2,ext/114 init/31
+2,chyty,2,2,ext/114 init/31
+2,ckheey,3,2,ext/114 init/31
+2,ckheody,2,4,ext/114 init/31 mil/6 rom/6
+2,ckhey,8,2,ext/114 init/31
+2,ckhol,6,2,ext/114 init/31
+2,ckhor,2,2,ext/114 init/31
+2,ckhy,9,2,ext/114 init/31
+2,cphaiin,3,3,ext/114 init/31 rom/6
+2,cpheor,2,2,ext/114 init/31
+2,cthain,2,2,ext/114 init/31
+2,cthal,3,3,ext/114 init/31 mil/6
+2,cthar,2,2,ext/114 init/31
+2,ctheody,3,2,ext/114 init/31
+2,ctheol,3,2,ext/114 init/31
+2,cthey,7,2,ext/114 init/31
+2,cthody,3,2,ext/114 init/31
+2,cthol,18,2,ext/114 init/31
+2,cthom,3,2,ext/114 init/31
+2,cthor,8,2,ext/114 init/31
+2,cthy,21,1,ext/114
+2,daiiin,3,2,ext/114 init/31
+2,daiin,107,1,ext/114
+2,dain,16,2,ext/114 init/31
+2,dair,4,2,ext/114 init/31
+2,dal,17,2,ext/114 init/31
+2,dalar,2,2,ext/114 init/31
+2,daldaiin,2,2,ext/114 init/31
+2,dam,6,2,ext/114 init/31
+2,dan,4,2,ext/114 init/31
+2,dar,15,1,ext/114
+2,dary,2,3,ext/114 init/31 mil/6
+2,dchol,5,2,ext/114 init/31
+2,dchor,4,2,ext/114 init/31
+2,dchy,3,2,ext/114 init/31
+2,do,2,2,ext/114 init/31
+2,doiin,2,2,ext/114 init/31
+2,dol,7,2,ext/114 init/31
+2,dor,7,2,ext/114 init/31
+2,dory,2,3,ext/114 init/31 mil/6
+2,dshor,2,2,ext/114 init/31
+2,dy,12,2,ext/114 init/31
+2,kchol,6,2,ext/114 init/31
+2,kchor,3,2,ext/114 init/31
+2,kchy,4,2,ext/114 init/31
+2,keeor,3,2,ext/114 init/31
+2,keey,2,2,ext/114 init/31
+2,kol,3,2,ext/114 init/31
+2,kor,4,2,ext/114 init/31
+2,l,2,2,ext/114 init/31
+2,o,2,2,ext/114 init/31
+2,oaiin,2,5,ext/114 extincta/2 i/3 init/31 rom/6
+2,oain,2,3,ext/114 init/31 rom/6
+2,ochor,2,3,ext/114 i/3 init/31
+2,odaiin,5,2,ext/114 init/31
+2,odar,2,3,ext/114 init/31 mil/6
+2,oiin,2,2,ext/114 init/31
+2,okaiin,10,2,ext/114 init/31
+2,okal,3,2,ext/114 init/31
+2,okar,3,2,ext/114 init/31
+2,okchor,3,2,ext/114 init/31
+2,okchy,3,2,ext/114 init/31
+2,okeeey,2,2,ext/114 init/31
+2,okeeol,2,2,ext/114 init/31
+2,okeey,3,2,ext/114 init/31
+2,okeol,7,2,ext/114 init/31
+2,okeor,2,2,ext/114 init/31
+2,oko,2,2,ext/114 init/31
+2,okol,4,2,ext/114 init/31
+2,okor,4,2,ext/114 init/31
+2,ol,14,2,ext/114 init/31
+2,olaiin,4,2,ext/114 init/31
+2,oldy,2,2,ext/114 init/31
+2,oly,2,3,ext/114 init/31 mil/6
+2,om,4,2,ext/114 init/31
+2,opaiin,2,2,ext/114 init/31
+2,or,17,2,ext/114 init/31
+2,orain,2,2,ext/114 init/31
+2,os,2,2,ext/114 init/31
+2,otal,2,3,ext/114 init/31 mil/6
+2,otar,2,2,ext/114 init/31
+2,otchey,3,2,ext/114 init/31
+2,otcho,2,2,ext/114 init/31
+2,otchol,7,2,ext/114 init/31
+2,otchor,3,2,ext/114 init/31
+2,otchy,7,2,ext/114 init/31
+2,oteeor,2,2,ext/114 init/31
+2,oteey,2,2,ext/114 init/31
+2,otol,9,2,ext/114 init/31
+2,oty,6,2,ext/114 init/31
+2,pcheol,2,4,ext/114 i/3 init/31 rom/6
+2,pchodaiin,2,2,ext/114 init/31
+2,qoaiin,3,2,ext/114 init/31
+2,qockhey,2,3,ext/114 init/31 mil/6
+2,qockhy,5,2,ext/114 init/31
+2,qodaiin,4,2,ext/114 init/31
+2,qodar,2,2,ext/114 init/31
+2,qodchy,2,4,ext/114 i/3 init/31 rom/6
+2,qokaiin,4,2,ext/114 init/31
+2,qokalor,2,2,ext/114 init/31
+2,qokar,2,2,ext/114 init/31
+2,qokcheo,2,3,ext/114 i/3 init/31
+2,qokcho,3,2,ext/114 init/31
+2,qokchol,4,2,ext/114 init/31
+2,qokchy,16,2,ext/114 init/31
+2,qokeeo,2,2,ext/114 init/31
+2,qokeey,9,2,ext/114 init/31
+2,qokeody,5,2,ext/114 init/31
+2,qokeol,4,2,ext/114 init/31
+2,qokeor,3,2,ext/114 init/31
+2,qokey,3,2,ext/114 init/31
+2,qokol,13,1,ext/114
+2,qokor,6,2,ext/114 init/31
+2,qoky,7,2,ext/114 init/31
+2,qor,4,3,ext/114 init/31 rom/6
+2,qot,2,2,ext/114 init/31
+2,qotaiin,2,2,ext/114 init/31
+2,qotchey,5,2,ext/114 init/31
+2,qotchod,2,2,ext/114 init/31
+2,qotchor,3,2,ext/114 init/31
+2,qotchy,13,2,ext/114 init/31
+2,qoteey,2,2,ext/114 init/31
+2,qotol,7,2,ext/114 init/31
+2,qotor,3,2,ext/114 init/31
+2,qoty,4,2,ext/114 init/31
+2,r,6,2,ext/114 init/31
+2,s,28,2,ext/114 init/31
+2,saiin,7,2,ext/114 init/31
+2,sal,2,2,ext/114 init/31
+2,sh,3,4,ext/114 i/3 init/31 rom/6
+2,shar,2,2,ext/114 init/31
+2,shcthy,2,2,ext/114 init/31
+2,she,2,2,ext/114 init/31
+2,sheey,4,2,ext/114 init/31
+2,sheo,5,2,ext/114 init/31
+2,sheody,4,2,ext/114 init/31
+2,sheol,6,2,ext/114 init/31
+2,sheor,5,2,ext/114 init/31
+2,shey,8,2,ext/114 init/31
+2,sho,13,2,ext/114 init/31
+2,shocthy,2,5,ext/114 i/3 init/31 mil/6 rom/6
+2,shodaiin,5,2,ext/114 init/31
+2,shody,8,2,ext/114 init/31
+2,shoiin,2,2,ext/114 init/31
+2,shokchy,2,2,ext/114 init/31
+2,shol,20,2,ext/114 init/31
+2,shom,2,2,ext/114 init/31
+2,shor,9,2,ext/114 init/31
+2,shos,2,2,ext/114 init/31
+2,shy,8,2,ext/114 init/31
+2,sodaiin,2,4,ext/114 i/3 init/31 rom/6
+2,sol,2,3,ext/114 init/31 rom/6
+2,sor,6,2,ext/114 init/31
+2,sy,3,5,etiam/39 ext/114 init/31 mil/6 rom/6
+2,taiin,2,2,ext/114 init/31
+2,tcheey,2,2,ext/114 init/31
+2,tchody,2,2,ext/114 init/31
+2,tchol,4,2,ext/114 init/31
+2,tchor,5,2,ext/114 init/31
+2,tchos,2,4,ext/114 i/3 init/31 rom/6
+2,tchy,3,2,ext/114 init/31
+2,tol,6,2,ext/114 init/31
+2,tor,3,2,ext/114 init/31
+2,y,3,2,ext/114 init/31
+2,ycheol,2,4,ext/114 i/3 init/31 rom/6
+2,ycheor,3,2,ext/114 init/31
+2,ychey,2,4,ext/114 i/3 init/31 rom/6
+2,ychol,5,2,ext/114 init/31
+2,ychor,4,2,ext/114 init/31
+2,ydaiin,2,2,ext/114 init/31
+2,ydain,2,2,ext/114 init/31
+2,ykchor,3,2,ext/114 init/31
+2,ykchy,3,2,ext/114 init/31
+2,ykeey,6,2,ext/114 init/31
+2,ykol,2,2,ext/114 init/31
+2,yky,5,2,ext/114 init/31
+2,ysaiin,2,4,ext/114 i/3 init/31 rom/6
+2,ytaiin,2,3,ext/114 init/31 mil/6
+2,ytar,3,2,ext/114 init/31
+2,ytchor,5,2,ext/114 init/31
+2,ytchy,5,2,ext/114 init/31
+2,yteol,2,2,ext/114 init/31
+2,ytol,4,2,ext/114 init/31
+2,ytor,3,2,ext/114 init/31

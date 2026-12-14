@@ -1,0 +1,86 @@
+[
+  {
+    "capacities": 10,
+    "error": null,
+    "layout": 1,
+    "overlap": 28,
+    "smallest": [
+      [
+        "ext"
+      ],
+      [
+        "chol",
+        "chor",
+        "cthy",
+        "daiin",
+        "dal",
+        "dar",
+        "dshor",
+        "qokchol",
+        "qokol",
+        "shol"
+      ],
+      289,
+      112
+    ],
+    "window": [
+      10,
+      82,
+      91,
+      [
+        "f16v.9",
+        "f18r.6",
+        "f18v.7",
+        "f21v.3",
+        "f25r.5",
+        "f25v.2",
+        "f3r.3",
+        "f44v.3",
+        "f45r.2",
+        "f88r.27",
+        "f88r.9"
+      ]
+    ]
+  },
+  {
+    "capacities": 14,
+    "error": null,
+    "layout": 2,
+    "overlap": 25,
+    "smallest": [
+      [
+        "ext"
+      ],
+      [
+        "chol",
+        "chor",
+        "cthy",
+        "daiin",
+        "dar",
+        "qokol"
+      ],
+      246,
+      114
+    ],
+    "window": [
+      11,
+      87,
+      106,
+      [
+        "f16v.9",
+        "f18v.7",
+        "f21v.3",
+        "f22v.8",
+        "f23r.7",
+        "f25v.2",
+        "f44v.3",
+        "f45r.2",
+        "f4r.8",
+        "f56v.15",
+        "f88r.27",
+        "f88r.9",
+        "f89r1.8"
+      ]
+    ]
+  }
+]
