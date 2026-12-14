@@ -1,0 +1,28 @@
+{
+  "a": {
+    "X": 8,
+    "median_error": 0.0,
+    "missing": 0,
+    "passed": true,
+    "within5": 32,
+    "worst": 0
+  },
+  "b": {
+    "X": 8,
+    "median_error": 0.0,
+    "missing": 1,
+    "passed": true,
+    "within5": 32,
+    "worst": 0
+  },
+  "before_and_end_counts": true,
+  "delta_at_least_10": 39,
+  "joint": 525,
+  "mean_change": 3.100952380952381,
+  "median_change": 2.0,
+  "median_difference": 1,
+  "passed": true,
+  "rate": 0.9943181818181818,
+  "read_by_both": 527,
+  "same_negative_direction": true
+}
