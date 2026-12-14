@@ -1,0 +1,8 @@
+# Deux vérifications demandées par l'audit de la mesure
+
+Ces diagnostics sont ajoutés après le résultat. Ils ne modifient ni les exclusions ni le critère de [décision](DECISION.md).
+
+- L'étalon vertical ajuste l'indication de sommet au redimensionnement de l'image. Sur les pilotes, refaire l'agrandissement vertical de 10 % **sans communiquer** le changement du sommet, puis déplacer l'indication seule de ±6 unités. Sur les 163 paires, donner les deux sensibilités à une erreur d'indication de ±6 et leur effet différentiel extrême, la potence traversée recevant toujours l'erreur de sens opposé à la potence adjacente. Aucun ajustement de l'algorithme. Cette différence forcée est un exercice de fragilité, sans affirmation que les erreurs vont dans ce sens dans les données.
+- La première relecture a décalé simultanément les deux points, donc conservé leur écart. Faire une nouvelle épreuve sur d'autres emplacements anonymisés, tirés parmi les 302 montants mesurables restants après exclusion des 100 emplacements du premier audit. Centrer les deux points sur le même milieu, changer leur distance d'un facteur 1,10 ou 1/1,10, puis 1,40 ou 1/1,40. Mélanger 20 cas de chaque amplitude et 20 témoins intacts. Demander aux lecteurs si les deux points semblent bien sur les montants, sans leur donner l'amplitude ni leur signaler la classe entière. Rapporter les détections et les fausses alertes. Une réussite avec des décalages grossiers n'établit pas un jugement visuel à 10 %.
+
+L'outil utilise la boîte haute d'un tracé déjà localisé, sans lire la transcription du type de potence. Cette boîte ne devient pas indépendante du registre parce que l'algorithme détecte les montants dans le scan.

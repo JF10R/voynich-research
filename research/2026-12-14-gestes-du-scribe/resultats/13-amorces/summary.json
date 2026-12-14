@@ -1,0 +1,166 @@
+{
+  "height": {
+    "pilot": {
+      "-6": {
+        "above_05": 0.0,
+        "median_factor_error": 1.000491,
+        "median_ratio": 0.999965,
+        "n": 100,
+        "within_08": 0.99,
+        "within_10": 0.99
+      },
+      "6": {
+        "above_05": 0.01,
+        "median_factor_error": 1.000545,
+        "median_ratio": 1.000029,
+        "n": 100,
+        "within_08": 0.99,
+        "within_10": 0.99
+      },
+      "blind_y10": {
+        "above_05": 0.97,
+        "median_factor_error": 1.100126,
+        "median_ratio": 1.100126,
+        "n": 100,
+        "within_08": 0.09,
+        "within_10": 0.49
+      }
+    },
+    "sensitivity": {
+      "-6/-6": {
+        "high": 1.07622,
+        "loo_max": 1.00804,
+        "loo_min": 0.972333,
+        "low": 0.920842,
+        "median": 0.998677,
+        "p": 0.865711,
+        "p2": 1.0,
+        "pairs": 114,
+        "positive": 16,
+        "ratio": 0.993808,
+        "sheets": 33
+      },
+      "-6/6": {
+        "high": 1.051191,
+        "loo_max": 1.004908,
+        "loo_min": 0.978305,
+        "low": 0.919376,
+        "median": 1.025728,
+        "p": 0.702463,
+        "p2": 1.0,
+        "pairs": 109,
+        "positive": 17,
+        "ratio": 0.988024,
+        "sheets": 30
+      },
+      "6/-6": {
+        "high": 1.077688,
+        "loo_max": 1.01223,
+        "loo_min": 0.980374,
+        "low": 0.928993,
+        "median": 1.001374,
+        "p": 0.98525,
+        "p2": 1.0,
+        "pairs": 116,
+        "positive": 20,
+        "ratio": 0.999356,
+        "sheets": 37
+      },
+      "6/6": {
+        "high": 1.055391,
+        "loo_max": 1.006264,
+        "loo_min": 0.982081,
+        "low": 0.924981,
+        "median": 1.027548,
+        "p": 0.772152,
+        "p2": 1.0,
+        "pairs": 111,
+        "positive": 20,
+        "ratio": 0.991299,
+        "sheets": 34
+      }
+    }
+  },
+  "span": {
+    "pilot": {
+      "-6": {
+        "above_05": 0.009615,
+        "median_factor_error": 1.023964,
+        "median_ratio": 0.979018,
+        "n": 104,
+        "within_08": 0.932692,
+        "within_10": 0.961538
+      },
+      "6": {
+        "above_05": 0.259259,
+        "median_factor_error": 1.03338,
+        "median_ratio": 1.032615,
+        "n": 108,
+        "within_08": 0.888889,
+        "within_10": 0.925926
+      },
+      "blind_y10": {
+        "above_05": 0.009434,
+        "median_factor_error": 1.028184,
+        "median_ratio": 0.976777,
+        "n": 106,
+        "within_08": 0.915094,
+        "within_10": 0.95283
+      }
+    },
+    "sensitivity": {
+      "-6/-6": {
+        "high": 1.170661,
+        "loo_max": 1.111297,
+        "loo_min": 1.087107,
+        "low": 1.031093,
+        "median": 1.102297,
+        "p": 0.00246,
+        "p2": 0.00492,
+        "pairs": 121,
+        "positive": 25,
+        "ratio": 1.098011,
+        "sheets": 33
+      },
+      "-6/6": {
+        "high": 1.074958,
+        "loo_max": 1.014675,
+        "loo_min": 0.990426,
+        "low": 0.939568,
+        "median": 1.006455,
+        "p": 0.914691,
+        "p2": 1.0,
+        "pairs": 123,
+        "positive": 17,
+        "ratio": 1.003301,
+        "sheets": 32
+      },
+      "6/-6": {
+        "high": 1.248206,
+        "loo_max": 1.185367,
+        "loo_min": 1.161243,
+        "low": 1.103248,
+        "median": 1.176071,
+        "p": 1e-05,
+        "p2": 2e-05,
+        "pairs": 132,
+        "positive": 32,
+        "ratio": 1.172938,
+        "sheets": 37
+      },
+      "6/6": {
+        "high": 1.149747,
+        "loo_max": 1.08827,
+        "loo_min": 1.06509,
+        "low": 1.011447,
+        "median": 1.06459,
+        "p": 0.01402,
+        "p2": 0.02804,
+        "pairs": 135,
+        "positive": 26,
+        "ratio": 1.077461,
+        "sheets": 36
+      }
+    }
+  }
+}
