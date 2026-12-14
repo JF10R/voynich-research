@@ -1,0 +1,49 @@
+{
+  "lines": 1114,
+  "order": [
+    "a",
+    "x",
+    "cfh",
+    "ckh",
+    "cth",
+    "d",
+    "g",
+    "sh",
+    "p",
+    "cph",
+    "eee",
+    "q",
+    "t",
+    "k",
+    "ee",
+    "y"
+  ],
+  "scores": {
+    "added": {
+      "draws": 32768,
+      "fit": 15,
+      "held": 15,
+      "hit": 1,
+      "mean": "120.855172",
+      "pass_order": 1,
+      "positive": 15,
+      "tail": "3.051757812e-05",
+      "usable": 1,
+      "weakest_sum": "1690.34492"
+    },
+    "original": {
+      "draws": 32768,
+      "fit": 15,
+      "held": 15,
+      "hit": 31605,
+      "mean": "-0.253288187",
+      "pass_order": 0,
+      "positive": 2,
+      "tail": "0.9645080566",
+      "usable": 1,
+      "weakest_sum": "-4.91695101"
+    }
+  },
+  "sha256": "75e3bab72b7b9104d43efa048a17d53986df8f54088f9b4a2a9c9fb578c1bce2",
+  "units": 30
+}

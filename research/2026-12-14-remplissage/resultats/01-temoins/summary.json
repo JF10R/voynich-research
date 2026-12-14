@@ -1,0 +1,35 @@
+{
+  "by_case": {
+    "absence": {
+      "accuracy": 0.4580416666666667,
+      "alerts": 0,
+      "all": 48000,
+      "good": 21986
+    },
+    "formula": {
+      "accuracy": 0.38425,
+      "alerts": 100,
+      "all": 48000,
+      "good": 18444
+    },
+    "half": {
+      "accuracy": 0.9910625,
+      "alerts": 100,
+      "all": 48000,
+      "good": 47571
+    },
+    "shuffled": {
+      "accuracy": 0.47960416666666666,
+      "alerts": 4,
+      "all": 48000,
+      "good": 23021
+    },
+    "table": {
+      "accuracy": 1.0,
+      "alerts": 100,
+      "all": 48000,
+      "good": 48000
+    }
+  },
+  "qualified": true
+}
