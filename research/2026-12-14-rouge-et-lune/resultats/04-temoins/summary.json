@@ -1,0 +1,32 @@
+{
+  "bottom": "1 3 6 9 12 14 17",
+  "bottom_extra": "4",
+  "bottom_missing": "3",
+  "changes": {
+    "single_bit": 361,
+    "single_bit_exact": 0,
+    "swap": 1596,
+    "swap_exact": 38
+  },
+  "gaps": [
+    3,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3
+  ],
+  "origins": [
+    [
+      1,
+      14
+    ],
+    [
+      -1,
+      11
+    ]
+  ],
+  "remainder": 16,
+  "top": "3 6 8 11 14 17 19"
+}

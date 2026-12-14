@@ -1,0 +1,8 @@
+source,red,errors_top,errors_bottom,errors_any,balanced,exact_origins
+USNO,3 6 8 11 14 17 19,0,6,0,1,2
+XIV_departure,2 5 7 10 13 16 18,14,14,0,1,2
+XIV_arrival,3 6 8 11 14 17 19,0,6,0,1,2
+epact_wrap_departure,3 6 9 11 14 17 19,2,4,0,1,2
+XIV_departure_traditional_cycle,2 4 7 10 13 15 18,14,14,0,1,2
+balanced,3 6 9 11 14 17 19,2,4,0,1,2
+published_f103r,1 4 6 9 12 14 17,8,2,0,1,2
