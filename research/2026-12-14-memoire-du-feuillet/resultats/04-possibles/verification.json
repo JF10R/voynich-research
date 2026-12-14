@@ -1,0 +1,199 @@
+{
+  "reserves": {
+    "AZL": {
+      "reserve": 786,
+      "minimum": 2,
+      "avec_ex_aequo": 999
+    },
+    "BZL": {
+      "reserve": 480,
+      "minimum": 6,
+      "avec_ex_aequo": 516
+    },
+    "AIT": {
+      "reserve": 786,
+      "minimum": 2,
+      "avec_ex_aequo": 979
+    },
+    "BIT": {
+      "reserve": 480,
+      "minimum": 6,
+      "avec_ex_aequo": 533
+    }
+  },
+  "unions": {
+    "A": 856,
+    "B": 506,
+    "all": 1078,
+    "ties": 1308
+  },
+  "precedents": {
+    "AZL": {
+      "n": 8087,
+      "normal": 917,
+      "libre": 911
+    },
+    "AIT": {
+      "n": 7974,
+      "normal": 952,
+      "libre": 945
+    },
+    "BZL": {
+      "n": 18099,
+      "normal": 2612,
+      "libre": 2588
+    },
+    "BIT": {
+      "n": 17881,
+      "normal": 2753,
+      "libre": 2723
+    }
+  },
+  "communs": {
+    "A_normalise": {
+      "n": 1631,
+      "deux": 161,
+      "quatre": 142,
+      "quatre_ex_aequo": 121
+    },
+    "A_brut": {
+      "n": 1500,
+      "deux": 135,
+      "quatre": 118,
+      "quatre_ex_aequo": 102
+    },
+    "B_normalise": {
+      "n": 3699,
+      "deux": 442,
+      "quatre": 316,
+      "quatre_ex_aequo": 281
+    },
+    "B_brut": {
+      "n": 3505,
+      "deux": 402,
+      "quatre": 281,
+      "quatre_ex_aequo": 251
+    }
+  },
+  "exemples": [
+    {
+      "g": "A",
+      "locus": "f1v.5",
+      "position": 4,
+      "ZL": 71,
+      "IT": 39,
+      "mot": "cphoal",
+      "antecedent_et_premier_blocage": {
+        "cphoal": "cphoa",
+        "dcphoal": "dcp"
+      }
+    },
+    {
+      "g": "A",
+      "locus": "f27r.10",
+      "position": 2,
+      "ZL": 1134,
+      "IT": 690,
+      "mot": "shes",
+      "antecedent_et_premier_blocage": {
+        "dshes": "dshes",
+        "dshess": "dshes",
+        "shes": "shes",
+        "shess": "shes"
+      }
+    },
+    {
+      "g": "B",
+      "locus": "f82v.16",
+      "position": 5,
+      "ZL": 4879,
+      "IT": 3237,
+      "mot": "shes",
+      "antecedent_et_premier_blocage": {
+        "dshes": "dshes",
+        "shes": "shes"
+      }
+    },
+    {
+      "g": "B",
+      "locus": "f83v.12",
+      "position": 6,
+      "ZL": 5007,
+      "IT": 3338,
+      "mot": "qoal",
+      "antecedent_et_premier_blocage": {
+        "dqoal": "dq",
+        "oal": "oal",
+        "qoal": "qoal"
+      }
+    },
+    {
+      "g": "B",
+      "locus": "f108r.28",
+      "position": 3,
+      "ZL": 7503,
+      "IT": 4834,
+      "mot": "qoal",
+      "antecedent_et_premier_blocage": {
+        "dqoal": "dq",
+        "oal": "oal",
+        "qoal": "qoal"
+      }
+    },
+    {
+      "g": "B",
+      "locus": "f113r.32",
+      "position": 7,
+      "ZL": 8005,
+      "IT": 5144,
+      "mot": "cphoal",
+      "antecedent_et_premier_blocage": {
+        "cphoal": "cphoa",
+        "dcphoal": "dcp"
+      }
+    }
+  ],
+  "transitions": {
+    "all": {
+      "sh e": [
+        "a",
+        "ckh",
+        "cth",
+        "d",
+        "k",
+        "o",
+        "t",
+        "y"
+      ],
+      "h e": [
+        "y"
+      ],
+      "o a": [
+        "i",
+        "ii",
+        "r"
+      ]
+    },
+    "ties": {
+      "sh e": [
+        "a",
+        "ckh",
+        "cth",
+        "d",
+        "k",
+        "o",
+        "t",
+        "y"
+      ],
+      "h e": [
+        "y"
+      ],
+      "o a": [
+        "i",
+        "ii",
+        "r"
+      ]
+    }
+  },
+  "compare": true
+}
