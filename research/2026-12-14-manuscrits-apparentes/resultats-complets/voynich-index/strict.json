@@ -1,0 +1,103 @@
+{
+  "extra_unknowns": false,
+  "ZL3b-n": [
+    {
+      "commas": "join",
+      "labels": 194,
+      "openings": 285,
+      "pairs": 32,
+      "candidate_labels": 15,
+      "position_one_pairs": 0,
+      "position_one_labels": 0,
+      "ordered": 7,
+      "injective": 14,
+      "unknown_labels": 13,
+      "unknown_openings": 10,
+      "additive_bound": 38,
+      "wildcard_injective_bound": 37,
+      "wildcard_ordered_bound": 29
+    },
+    {
+      "commas": "split",
+      "labels": 194,
+      "openings": 285,
+      "pairs": 47,
+      "candidate_labels": 20,
+      "position_one_pairs": 0,
+      "position_one_labels": 0,
+      "ordered": 8,
+      "injective": 19,
+      "unknown_labels": 13,
+      "unknown_openings": 10,
+      "additive_bound": 43,
+      "wildcard_injective_bound": 41,
+      "wildcard_ordered_bound": 30
+    },
+    {
+      "commas": "local",
+      "labels": 194,
+      "openings": 285,
+      "pairs": 52,
+      "candidate_labels": 22,
+      "position_one_pairs": 0,
+      "position_one_labels": 0,
+      "ordered": 8,
+      "injective": 20,
+      "unknown_labels": 13,
+      "unknown_openings": 10,
+      "additive_bound": 45,
+      "wildcard_injective_bound": 42,
+      "wildcard_ordered_bound": 31
+    }
+  ],
+  "IT2a-n": [
+    {
+      "commas": "join",
+      "labels": 195,
+      "openings": 285,
+      "pairs": 43,
+      "candidate_labels": 21,
+      "position_one_pairs": 0,
+      "position_one_labels": 0,
+      "ordered": 9,
+      "injective": 19,
+      "unknown_labels": 5,
+      "unknown_openings": 1,
+      "additive_bound": 27,
+      "wildcard_injective_bound": 25,
+      "wildcard_ordered_bound": 13
+    },
+    {
+      "commas": "split",
+      "labels": 195,
+      "openings": 285,
+      "pairs": 43,
+      "candidate_labels": 21,
+      "position_one_pairs": 0,
+      "position_one_labels": 0,
+      "ordered": 9,
+      "injective": 19,
+      "unknown_labels": 5,
+      "unknown_openings": 1,
+      "additive_bound": 27,
+      "wildcard_injective_bound": 25,
+      "wildcard_ordered_bound": 13
+    },
+    {
+      "commas": "local",
+      "labels": 195,
+      "openings": 285,
+      "pairs": 43,
+      "candidate_labels": 21,
+      "position_one_pairs": 0,
+      "position_one_labels": 0,
+      "ordered": 9,
+      "injective": 19,
+      "unknown_labels": 5,
+      "unknown_openings": 1,
+      "additive_bound": 27,
+      "wildcard_injective_bound": 25,
+      "wildcard_ordered_bound": 13
+    }
+  ]
+}

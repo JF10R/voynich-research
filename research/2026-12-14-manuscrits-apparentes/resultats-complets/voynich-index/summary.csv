@@ -1,0 +1,5 @@
+group,labels,entries,uncertain_label,uncertain_entry,any_match,liberal_bound,ordered,reversed,draws,as_high,histogram,forecasts,exact,comparable,correct
+ZL3b-n-join,194,285,13,14,15,42,7,5,999,739,4=1 5=43 6=216 7=393 8=245 9=87 10=14,0,0,0,0
+ZL3b-n-split,194,285,13,14,20,47,8,7,999,898,6=8 7=93 8=280 9=346 10=194 11=65 12=12 13=1,0,0,0,0
+IT2a-n-join,195,285,5,1,21,27,9,7,999,483,6=25 7=177 8=314 9=285 10=133 11=53 12=11 13=1,0,0,0,0
+IT2a-n-split,195,285,5,1,21,27,9,7,999,483,6=25 7=177 8=314 9=285 10=133 11=53 12=11 13=1,0,0,0,0
