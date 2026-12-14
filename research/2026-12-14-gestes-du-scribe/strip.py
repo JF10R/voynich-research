@@ -55,7 +55,7 @@ def run(out):
                 ref[a["id"]]=np.array(a["matrix"].split(),dtype=float).reshape(2,3)
     variants={"plain":{},"zoom10":{"xscale":1.1},"zoom20":{"xscale":1.2},"shift":{"dx":6}}
     data=[]
-    for k in sorted(set(early)|set(ref),key=lambda x:sites[x]["image"]):
+    for k in sorted(set(early)|set(ref),key=lambda x:(sites[x]["image"],x)):
         r=dict(id=k,pilot=int(k in early))
         for tag,opts in variants.items():
             r[tag]=fmt(fixed(k,**opts)) if k in early or tag=="plain" else ""
