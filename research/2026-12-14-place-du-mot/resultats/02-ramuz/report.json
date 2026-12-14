@@ -1,0 +1,27 @@
+{
+  "accepted": false,
+  "groups": 2895,
+  "lines": 246,
+  "pages": 10,
+  "range": "927735961-927789897",
+  "sha256": "cab5a2abd06e666ccd79029da014785630e2b9547e8d1f7409f299a9448c8933",
+  "source": "CFRAMUZ 2017, la_mort_du_grand_favre",
+  "test": {
+    "H": 0.0587305496361224,
+    "V": -0.03935714955838795,
+    "difference": 0.09808769919451035,
+    "distinct": 1705,
+    "flip_H": 0.19648,
+    "flip_V": 0.83266,
+    "flip_difference": 0.31514,
+    "informative": 188,
+    "n": 188,
+    "p_H": 0.13884,
+    "p_V": 0.76936,
+    "p_difference": 0.24294,
+    "pages": 10,
+    "pairs": 1710,
+    "reps": 49999,
+    "sheets": 10
+  }
+}
