@@ -1,0 +1,20 @@
+{
+  "pass_controls": false,
+  "sources": [
+    {
+      "input": "falcandus",
+      "language": "la",
+      "masked": 17587,
+      "reference": 17586,
+      "sha256": "37ab64f107799d8588224e87e29d3079c47e9d84018af1241c3d084863011d05"
+    },
+    {
+      "input": "pg61542",
+      "language": "it",
+      "masked": 49339,
+      "reference": 49339,
+      "sha256": "c00fb5257afbc03b261cf2e65b0a5be3197903dd78ee212b4e00250f9737d4f2"
+    }
+  ],
+  "swapped": 192
+}
