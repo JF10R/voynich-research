@@ -52,6 +52,10 @@ La migration vérifie les archives ZIP utilisées, les octets des fichiers séle
 
 La copie locale ZIP de phase 5 était illisible au moment de la consolidation. Les 285 fichiers de phase 5 présents dans l'archive valide de phase 6 ont servi de source de récupération. La provenance de chaque fichier est enregistrée, et le PDF de phase 5 a été conservé séparément. Aucun contenu absent n'a été inventé.
 
+## Études 90 à 101 du 14 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-14-alphabet-de-ligne/check_inputs.py` contrôle les inventaires, cinq entrées du dépôt et 217 sorties de calcul sans réseau. Le [guide de reproduction](../research/2026-12-14-alphabet-de-ligne/REPRODUCTION.md) sépare les certificats vérifiables avec le seul dépôt des recalculs qui demandent les sources externes. La copie Git propre a reproduit les 21 fichiers de l’[étude 90](../research/2026-12-14-manuscrits-apparentes/REPLAY.json) et les 196 des [études 91 à 101](../research/2026-12-14-alphabet-de-ligne/REPLAY.json) à données et avis visuels fixés. Le [guide illustré](../research/2026-12-14-alphabet-de-ligne/PLANCHE.md) accompagne la planche locale.
+
 ## Étude 89 du 14 décembre 2026
 
 Le [guide des gestes du scribe](../research/2026-12-14-gestes-du-scribe/REPRODUCTION.md) sépare la vérification des résultats archivés, le recalcul à partir des 106 fichiers externes et la planche locale des 18 détails de Yale. Depuis la racine, cette commande vérifie les tables avec Python seul.
