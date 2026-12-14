@@ -1,0 +1,757 @@
+style,ed,word,H,i,S,j,sheet_h,sheet_s,stratum,edges,x,y,why,hit
+strict,ZL,alod,f95r1.8,9,f104v.39,13,Q2,T2,3-3-d,0000,,,no following,
+strict,ZL,arl,f33v.5,6,f113v.12,3,E1,T4,2-3-l,0000,,olch,exploratory,
+strict,ZL,arodl,f43v.1,6,f107r.42,10,F3,T5,2-3-l,0001,lke,kai,keep,0
+strict,ZL,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+strict,ZL,chctham,f95r2.8,8,f111v.24,11,Q2,T6,3-3-m,0000,,,no following,
+strict,ZL,chechey,f34v.5,4,f111v.30,5,E2,T6,2-3-y,0000,dyk,qok,keep,0
+strict,ZL,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+strict,ZL,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+strict,ZL,chokchaiin,f30r.10,1,f115r.33,10,D3,T2,1-?-n,1000,dcho,,no following,
+strict,ZL,cholchedy,f34r.15,5,f106r.41,3,E2,T4,2-3-y,1000,qok,cheo,exploratory,
+strict,ZL,cholols,f5r.5,4,f58r.37,5,A4,H2,1-3-s,0001,sho,,no following,
+strict,ZL,chorol,f56v.13,3,f104v.20,10,G1,T2,1-3-l,0000,,chda,no following,
+strict,ZL,chot,f8r.11,6,f115r.38,3,A1,T2,1-?-t,0000,chot,qot,exploratory,
+strict,ZL,choto,f8r.7,1,f115v.19,4,A1,T2,1-3-o,1000,kcho,kee,exploratory,
+strict,ZL,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+strict,ZL,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+strict,ZL,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+strict,ZL,daiim,f3v.10,4,f105v.21,2,A3,T3,1-3-m,0000,chol,shee,keep,0
+strict,ZL,fol,f65v.1,7,f107r.18,5,H2,T5,3-3-l,0100,chpd,rol,keep,0
+strict,ZL,kaiiin,f10r.9,5,f107r.33,7,B2,T5,1-3-n,0100,dy,chky,short,
+strict,ZL,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+strict,ZL,kcheodaiin,f32v.1,1,f113r.39,5,D1,T4,1-3-n,1000,,,exploratory,
+strict,ZL,keeeol,f90v1.11,2,f113r.11,7,O1,T4,1-3-l,0000,sheo,keo,exploratory,
+strict,ZL,lkeo,f43v.1,7,f106r.5,10,F3,T4,2-3-o,0001,r,,exploratory,
+strict,ZL,lody,f8r.14,8,f112v.11,6,A1,T5,1-3-y,0100,chol,chcfhy,exploratory,
+strict,ZL,loeees,f2v.2,5,f111v.50,10,A2,T6,1-3-s,0100,qot,ota,keep,0
+strict,ZL,oaiir,f7r.5,1,f105v.38,2,A2,T3,1-3-r,1100,,ain,no following,
+strict,ZL,ochos,f3v.10,1,f112v.11,8,A3,T5,1-3-s,1000,dai,aii,keep,0
+strict,ZL,odaly,f95r2.6,10,f114r.4,4,Q2,T3,3-3-y,0000,,ched,no following,
+strict,ZL,odeey,f42v.16,2,f105r.3,3,F2,T3,1-3-y,0000,,kche,not prose,
+strict,ZL,odl,f11r.6,1,f106v.24,8,B3,T4,1-3-l,1000,,char,exploratory,
+strict,ZL,okchaiin,f94v.10,3,f112r.41,6,Q2,T5,3-3-n,0000,shy,yke,short,
+strict,ZL,okcheody,f93r.9,2,f106v.38,1,Q1,T4,1-3-y,0110,,qok,exploratory,
+strict,ZL,okeaiin,f38v.2,8,f108v.26,2,E3,T6,1-3-n,1100,,cheo,no following,
+strict,ZL,okeodain,f54r.5,3,f111r.16,3,G3,T6,1-3-n,0100,chok,shet,keep,0
+strict,ZL,olchar,f23r.7,2,f108v.53,1,C2,T6,1-3-r,0010,shai,,exploratory,
+strict,ZL,oloiin,f54v.1,3,f113v.44,6,G3,T4,1-3-n,0000,ckhey,,exploratory,
+strict,ZL,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+strict,ZL,opchar,f24r.1,3,f104r.22,8,C1,T2,1-3-r,0000,she,cheo,short,
+strict,ZL,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+strict,ZL,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+strict,ZL,pair,f33r.5,1,f107r.30,1,E1,T5,2-3-r,1010,or,aii,short,
+strict,ZL,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+strict,ZL,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+strict,ZL,pchedain,f40v.1,1,f111v.45,4,E1,T6,2-3-n,1000,chef,opch,keep,0
+strict,ZL,pchodar,f28r.1,1,f115r.29,8,D4,T2,1-?-r,1001,shod,,no following,
+strict,ZL,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+strict,ZL,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+strict,ZL,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+strict,ZL,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+strict,ZL,qoair,f6v.3,1,f105v.32,3,A3,T3,1-3-r,1000,ckhy,ar,short,
+strict,ZL,qocky,f13v.4,6,f104v.7,5,B4,T2,1-3-y,0000,,,no following,
+strict,ZL,qofchol,f90r1.4,7,f107r.27,7,O1,T5,1-3-l,0000,,chka,no following,
+strict,ZL,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+strict,ZL,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+strict,ZL,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+strict,ZL,qokeeaiin,f35r.2,1,f108v.25,11,E3,T6,1-3-n,1001,chok,al,short,
+strict,ZL,qokeeod,f95v1.9,3,f111r.34,10,Q2,T6,3-3-d,0000,rai,lke,keep,0
+strict,ZL,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+strict,ZL,qopchar,f49r.2,5,f104r.36,9,G1,T2,1-3-r,0001,,opa,no following,
+strict,ZL,qopcheody,f21r.1,6,f106r.34,6,C4,T4,1-3-y,0001,ota,qot,exploratory,
+strict,ZL,qosaiin,f3r.19,6,f104v.32,8,A3,T2,1-3-n,0000,,cfheo,no following,
+strict,ZL,qotarain,f94v.2,7,f106r.34,7,Q2,T4,3-3-n,0000,,,exploratory,
+strict,ZL,qoteeey,f2v.7,3,f103r.54,2,A2,T1,1-3-y,0100,chok,dar,keep,0
+strict,ZL,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+strict,ZL,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+strict,ZL,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+strict,ZL,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+strict,ZL,sheekar,f50r.8,2,f111v.43,4,G2,T6,2-3-r,0000,otch,oka,keep,0
+strict,ZL,sheeod,f49v.18,2,f113r.43,2,G1,T4,1-3-d,0100,,lka,exploratory,
+strict,ZL,sheols,f41v.4,10,f58v.7,7,F1,H2,5-3-s,0000,,ote,no following,
+strict,ZL,shkair,f33v.9,5,f113r.34,6,E1,T4,2-3-r,0000,shol,qop,exploratory,
+strict,ZL,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+strict,ZL,shkeody,f87r.6,7,f111r.31,4,O1,T6,1-3-y,0100,sor,qok,keep,0
+strict,ZL,shotchey,f27r.9,3,f106r.38,4,D3,T4,1-3-y,0000,chol,yte,exploratory,
+strict,ZL,shotchy,f16r.8,1,f106r.42,5,B1,T4,1-3-y,1000,yda,,exploratory,
+strict,ZL,sodal,f42v.8,1,f116r.50,1,F2,T1,1-3-l,1110,sai,,no following,
+strict,ZL,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+strict,ZL,taraiin,f40v.4,1,f107v.27,7,E1,T5,2-3-n,1000,oka,sho,short,
+strict,ZL,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+strict,ZL,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+strict,ZL,teedal,f94v.2,5,f112v.37,1,Q2,T5,3-3-l,0010,,sai,no following,
+strict,ZL,toaiin,f96r.3,1,f104r.19,1,Q1,T2,1-3-n,1010,cthho,chda,keep,0
+strict,ZL,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+strict,ZL,tolshey,f46v.11,1,f108v.34,1,F3,T6,2-3-y,1010,ote,oche,not prose,
+strict,ZL,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+strict,ZL,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+strict,ZL,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
+strict,ZL,yair,f54v.3,1,f115v.42,1,G3,T2,1-3-r,1010,yka,,no following,
+strict,ZL,yches,f31r.12,2,f115r.21,1,D2,T2,2-?-s,0010,oke,oai,keep,0
+strict,ZL,yl,f34r.1,3,f105r.5,4,E2,T3,2-3-l,0000,,cheo,no following,
+strict,ZL,yteodaiin,f87v.8,5,f58r.9,3,O1,H2,1-3-n,1100,sheo,qoa,keep,0
+strict,IT,aikhy,f34r.9,5,f111r.11,8,E2,T6,2-3-y,1000,,shka,no following,
+strict,IT,aldam,f54v.14,4,f58r.29,9,G3,H2,1-3-m,0000,,chal,no following,
+strict,IT,alod,f95r1.8,10,f104v.39,15,Q2,T2,3-3-d,0000,,,no following,
+strict,IT,arodl,f43v.1,7,f107r.42,10,F3,T5,2-3-l,0001,lke,kai,keep,0
+strict,IT,chckhol,f32r.11,2,f116r.26,3,D1,T1,1-3-l,0100,n,shech,short,
+strict,IT,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+strict,IT,chctham,f95r2.8,9,f111v.24,11,Q2,T6,3-3-m,0000,,,no following,
+strict,IT,chechey,f34v.5,4,f111v.30,5,E2,T6,2-3-y,0000,dyk,qok,keep,0
+strict,IT,cheeal,f51r.12,4,f111v.44,3,G3,T6,1-3-l,0000,oke,ola,keep,0
+strict,IT,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+strict,IT,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+strict,IT,chodr,f49r.20,2,f105v.23,8,G1,T3,1-3-r,0000,cho,alk,short,
+strict,IT,chokchaiin,f30r.10,1,f115r.33,10,D3,T2,1-?-n,1000,dcho,,no following,
+strict,IT,cholchedy,f34r.15,5,f106v.3,6,E2,T4,2-3-y,1000,qok,yta,exploratory,
+strict,IT,cholols,f5r.5,4,f58r.37,5,A4,H2,1-3-s,0000,sho,chka,short,
+strict,IT,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+strict,IT,chtchy,f42v.2,5,f105v.14,10,F2,T3,1-3-y,0000,cphy,,no following,
+strict,IT,cpheo,f42v.9,7,f104v.6,11,F2,T2,1-3-o,0100,rchy,opch,keep,0
+strict,IT,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+strict,IT,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+strict,IT,dchdar,f39r.7,1,f104v.16,7,E2,T2,2-3-r,1000,ched,chdy,keep,0
+strict,IT,dcheos,f87v.6,1,f113v.5,1,O1,T4,1-3-s,1010,shey,ota,exploratory,
+strict,IT,dm,f40r.8,10,f114v.40,10,E1,T3,2-3-m,0000,,,no following,
+strict,IT,ear,f55v.3,7,f104v.1,7,G2,T2,2-3-r,1000,aii,aii,keep,1
+strict,IT,iir,f39r.15,7,f111r.45,7,E2,T6,2-3-r,0000,ado,oke,keep,0
+strict,IT,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+strict,IT,kcheodaiin,f32v.1,1,f113r.39,5,D1,T4,1-3-n,1000,chol,por,exploratory,
+strict,IT,keeeol,f90v1.11,2,f113r.11,8,O1,T4,1-3-l,0000,sheo,keo,exploratory,
+strict,IT,kshed,f95v1.9,5,f106r.18,1,Q2,T4,3-3-d,0010,qok,dshe,exploratory,
+strict,IT,lchdal,f55r.13,1,f111v.13,9,G2,T6,2-3-l,1000,ockhy,ted,keep,0
+strict,IT,loeees,f2v.2,6,f111v.50,10,A2,T6,1-3-s,0100,qot,ota,keep,0
+strict,IT,lory,f45r.4,1,f115r.11,12,F4,T2,1-?-y,1000,kai,,no following,
+strict,IT,octheody,f90v1.2,9,f104r.10,10,O1,T2,1-3-y,1100,cthchy,chol,keep,0
+strict,IT,odaly,f95r2.6,11,f114r.4,4,Q2,T3,3-3-y,0000,,ched,no following,
+strict,IT,odeedy,f43r.13,3,f112v.11,3,F3,T5,2-3-y,0000,qeo,ote,keep,0
+strict,IT,odeey,f42v.16,2,f105r.3,3,F2,T3,1-3-y,0000,,kche,not prose,
+strict,IT,okas,f46v.1,10,f115v.40,5,F3,T2,2-3-s,0000,ykch,cheo,keep,0
+strict,IT,okchaiin,f94v.10,4,f112r.41,6,Q2,T5,3-3-n,0000,shy,oke,short,
+strict,IT,okchdal,f66v.3,6,f104r.33,3,H1,T2,5-3-l,0000,dar,qok,keep,0
+strict,IT,okeaiin,f38v.2,9,f108v.26,2,E3,T6,1-3-n,1100,oko,cheo,keep,0
+strict,IT,okeam,f90v1.8,9,f111r.44,4,O1,T6,1-3-m,0000,,sheo,no following,
+strict,IT,olchar,f23r.7,2,f108v.53,1,C2,T6,1-3-r,0010,shai,olch,exploratory,
+strict,IT,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+strict,IT,olsar,f23v.6,7,f108v.22,5,C2,T6,1-3-r,0000,,shee,exploratory,
+strict,IT,opchar,f24r.1,3,f104r.22,8,C1,T2,1-3-r,0000,she,cheo,short,
+strict,IT,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+strict,IT,opches,f40r.1,8,f106r.15,7,E1,T4,2-3-s,0000,ar,aii,exploratory,
+strict,IT,opchody,f93v.1,4,f106r.22,10,Q1,T4,1-3-y,0100,opo,,exploratory,
+strict,IT,orcheey,f52r.8,1,f58v.9,7,G4,H2,1-3-y,1001,dor,ola,keep,0
+strict,IT,oshor,f18r.7,1,f58v.39,1,C2,H2,1-3-r,1010,shai,qok,exploratory,
+strict,IT,otaim,f65r.1,1,f111v.3,12,H2,T6,3-3-m,1000,dam,,not prose,
+strict,IT,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+strict,IT,pair,f33r.5,1,f107r.30,1,E1,T5,2-3-r,1010,or,aii,short,
+strict,IT,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+strict,IT,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+strict,IT,pchedain,f40v.1,1,f111v.45,5,E1,T6,2-3-n,1000,chef,opch,keep,0
+strict,IT,pcheeody,f31v.6,1,f106r.22,7,D2,T4,2-3-y,1000,qop,dai,exploratory,
+strict,IT,pchodar,f28r.1,1,f115r.29,8,D4,T2,1-?-r,1001,shod,olch,keep,0
+strict,IT,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+strict,IT,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+strict,IT,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+strict,IT,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+strict,IT,qcthhy,f57r.10,7,f116r.36,10,H1,T1,5-3-y,0101,tcfhy,qok,keep,0
+strict,IT,qekeey,f94v.2,4,f108r.40,8,Q2,T6,3-3-y,0000,ote,or,short,
+strict,IT,qocky,f13v.4,6,f104v.7,5,B4,T2,1-3-y,0000,,cheo,no following,
+strict,IT,qofchol,f90r1.4,8,f107r.27,7,O1,T5,1-3-l,0000,,chka,no following,
+strict,IT,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+strict,IT,qokaim,f40v.16,10,f112v.28,11,E1,T5,2-3-m,0000,,,no following,
+strict,IT,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+strict,IT,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+strict,IT,qokedam,f57r.8,8,f111v.2,10,H1,T6,5-3-m,0001,,chy,no following,
+strict,IT,qokeeaiin,f35r.2,1,f108v.25,11,E3,T6,1-3-n,1001,chok,al,short,
+strict,IT,qokeeod,f95v1.9,6,f111r.34,10,Q2,T6,3-3-d,0000,rai,lke,keep,0
+strict,IT,qokoy,f4v.12,1,f108r.31,5,A4,T6,1-3-y,1000,sho,qot,short,
+strict,IT,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+strict,IT,qopchar,f30r.4,3,f104r.36,9,D3,T2,1-3-r,0001,soi,opa,keep,0
+strict,IT,qopcheody,f21r.1,5,f106r.34,8,C4,T4,1-3-y,0000,ota,qot,exploratory,
+strict,IT,qosaiin,f3r.19,7,f104v.32,9,A3,T2,1-3-n,0000,,cfheo,no following,
+strict,IT,qotolcheo,f31v.1,5,f114v.26,5,D2,T3,2-3-o,0000,s,pchd,short,
+strict,IT,qotoy,f3v.1,3,f114v.18,9,A3,T3,1-3-y,0001,sha,shxa,short,
+strict,IT,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+strict,IT,scheo,f30r.8,4,f104v.7,2,D3,T2,1-3-o,0000,rche,lcho,keep,0
+strict,IT,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+strict,IT,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+strict,IT,sheedo,f46r.6,7,f114r.16,2,F3,T3,2-3-o,0000,odo,lko,keep,0
+strict,IT,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+strict,IT,sheekar,f50r.8,2,f111v.43,5,G2,T6,2-3-r,0000,otch,oka,keep,0
+strict,IT,shkair,f33v.9,6,f113r.34,6,E1,T4,2-3-r,0000,shol,qop,exploratory,
+strict,IT,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+strict,IT,shkeody,f87r.6,7,f111r.31,5,O1,T6,1-3-y,0100,sor,qok,keep,0
+strict,IT,shopchy,f52r.4,2,f58r.1,3,G4,H2,1-3-y,0000,qok,oto,keep,0
+strict,IT,shtshy,f16r.12,3,f116r.13,5,B1,T1,1-3-y,0000,sho,oke,short,
+strict,IT,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+strict,IT,sosar,f96v.12,1,f116r.49,1,Q1,T1,1-3-r,1010,chee,shey,keep,0
+strict,IT,taraiin,f40v.4,1,f107v.27,7,E1,T5,2-3-n,1000,oka,sho,short,
+strict,IT,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+strict,IT,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+strict,IT,tedo,f39r.1,1,f108r.39,2,E2,T6,2-3-o,1000,chshd,lchd,keep,0
+strict,IT,teedal,f94v.2,6,f112v.37,1,Q2,T5,3-3-l,0010,,sai,no following,
+strict,IT,teo,f96v.4,3,f111r.34,1,Q1,T6,1-3-o,0010,cthy,olk,short,
+strict,IT,toaiin,f96r.3,1,f104r.19,1,Q1,T2,1-3-n,1010,ctheo,chda,keep,0
+strict,IT,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+strict,IT,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+strict,IT,tshdol,f95v1.6,1,f104r.12,1,Q2,T2,3-3-l,1010,qok,qot,keep,0
+strict,IT,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+strict,IT,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
+strict,IT,xar,f55r.8,4,f112r.1,4,G2,T5,2-3-r,0000,oda,all,keep,0
+strict,IT,yaiir,f6r.4,7,f105r.12,1,A3,T3,1-3-r,1110,chy,yte,short,
+strict,IT,yair,f54v.3,1,f115v.42,1,G3,T2,1-3-r,1010,yka,al,short,
+strict,IT,ychdy,f41r.3,4,f106v.10,6,F1,T4,5-3-y,0101,kchd,olt,exploratory,
+strict,IT,ychear,f6v.10,2,f111v.22,2,A3,T6,1-3-r,0100,kchd,olsh,keep,0
+strict,IT,yches,f31r.12,2,f115r.21,1,D2,T2,2-?-s,0010,oke,o,short,
+strict,both,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+strict,both,chechey,f34v.5,4,f111v.30,5,E2,T6,2-3-y,0000,dyk,qok,keep,0
+strict,both,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+strict,both,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+strict,both,chokchaiin,f30r.10,1,f115r.33,10,D3,T2,1-?-n,1000,dcho,,no following,
+strict,both,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+strict,both,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+strict,both,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+strict,both,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+strict,both,odeey,f42v.16,2,f105r.3,3,F2,T3,1-3-y,0000,,kche,not prose,
+strict,both,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+strict,both,opchar,f24r.1,3,f104r.22,8,C1,T2,1-3-r,0000,she,cheo,short,
+strict,both,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+strict,both,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+strict,both,pair,f33r.5,1,f107r.30,1,E1,T5,2-3-r,1010,or,aii,short,
+strict,both,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+strict,both,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+strict,both,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+strict,both,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+strict,both,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+strict,both,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+strict,both,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+strict,both,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+strict,both,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+strict,both,qokeeaiin,f35r.2,1,f108v.25,11,E3,T6,1-3-n,1001,chok,al,short,
+strict,both,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+strict,both,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+strict,both,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+strict,both,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+strict,both,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+strict,both,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+strict,both,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+strict,both,taraiin,f40v.4,1,f107v.27,7,E1,T5,2-3-n,1000,oka,sho,short,
+strict,both,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+strict,both,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+strict,both,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+strict,both,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+strict,both,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+strict,both,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
+separate,ZL,akaiin,f46r.13,2,f114r.17,7,F3,T3,2-3-n,0000,shol,otch,keep,0
+separate,ZL,aldam,f54v.14,4,f58r.29,9,G3,H2,1-3-m,0000,,chal,no following,
+separate,ZL,aldar,f43v.10,3,f58r.25,7,F3,H2,2-3-r,0000,chdy,,no following,
+separate,ZL,alod,f95r1.8,9,f104v.39,17,Q2,T2,3-3-d,0000,,,no following,
+separate,ZL,arl,f33v.5,6,f113v.12,3,E1,T4,2-3-l,0000,,olch,exploratory,
+separate,ZL,arodl,f43v.1,6,f107r.42,10,F3,T5,2-3-l,0001,lke,kai,keep,0
+separate,ZL,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+separate,ZL,chctham,f95r2.8,9,f111v.24,11,Q2,T6,3-3-m,0000,,,no following,
+separate,ZL,chechey,f34v.5,5,f111v.30,5,E2,T6,2-3-y,0000,dyk,qok,keep,0
+separate,ZL,cheda,f31r.6,5,f111r.33,8,D2,T6,2-3-a,0000,,chka,no following,
+separate,ZL,cheog,f4v.9,3,f106v.29,11,A4,T4,1-3-g,0000,chcthy,,exploratory,
+separate,ZL,cheop,f57r.1,3,f115r.1,5,H1,T2,5-?-p,0000,sheo,ol,short,
+separate,ZL,cheot,f65v.3,2,f105v.21,5,H2,T3,3-3-t,0000,shky,dai,keep,0
+separate,ZL,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+separate,ZL,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+separate,ZL,chokchaiin,f30r.10,1,f115r.33,11,D3,T2,1-?-n,1000,dcho,,no following,
+separate,ZL,cholchedy,f34r.15,5,f106r.41,4,E2,T4,2-3-y,1000,qok,cheo,exploratory,
+separate,ZL,cholols,f5r.5,4,f58r.37,5,A4,H2,1-3-s,0000,sho,chka,short,
+separate,ZL,choto,f8r.7,1,f115v.19,5,A1,T2,1-3-o,1000,kcho,kee,exploratory,
+separate,ZL,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+separate,ZL,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+separate,ZL,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+separate,ZL,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+separate,ZL,kcheodaiin,f32v.1,1,f113r.39,6,D1,T4,1-3-n,1000,chol,por,exploratory,
+separate,ZL,keam,f3v.14,4,f108r.47,11,A3,T6,1-3-m,0000,,,no following,
+separate,ZL,kedydy,f43r.13,11,f108r.1,11,F3,T6,2-3-y,0000,,,no following,
+separate,ZL,keeeol,f90v1.11,2,f113r.11,9,O1,T4,1-3-l,0000,sheo,keo,exploratory,
+separate,ZL,kshed,f95v1.9,6,f106r.18,1,Q2,T4,3-3-d,0010,qok,dshe,exploratory,
+separate,ZL,lchdal,f55r.13,1,f111v.13,9,G2,T6,2-3-l,1000,ockhy,ted,keep,0
+separate,ZL,lkeees,f44v.9,5,f113v.43,4,F4,T4,1-3-s,0000,ckhy,or,exploratory,
+separate,ZL,loeees,f2v.2,6,f111v.50,10,A2,T6,1-3-s,0100,qot,ota,keep,0
+separate,ZL,ochos,f3v.10,1,f112v.11,8,A3,T5,1-3-s,1000,dai,aii,keep,0
+separate,ZL,odaly,f95r2.6,11,f114r.4,4,Q2,T3,3-3-y,0000,,ched,no following,
+separate,ZL,odeey,f42v.16,2,f105r.3,3,F2,T3,1-3-y,0000,,kche,not prose,
+separate,ZL,okchaiin,f94v.10,4,f112r.41,6,Q2,T5,3-3-n,0000,shy,yke,short,
+separate,ZL,okcheody,f93r.9,2,f106v.38,1,Q1,T4,1-3-y,0110,,qok,exploratory,
+separate,ZL,okeaiin,f38v.2,9,f108v.26,2,E3,T6,1-3-n,1000,o,cheo,short,
+separate,ZL,okeodain,f54r.5,3,f111r.16,3,G3,T6,1-3-n,0100,chok,shet,keep,0
+separate,ZL,olchar,f23r.7,2,f108v.53,1,C2,T6,1-3-r,0010,shai,ol,exploratory,
+separate,ZL,oloiin,f54v.1,3,f113v.44,6,G3,T4,1-3-n,0000,ckhey,,exploratory,
+separate,ZL,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+separate,ZL,oor,f52v.3,1,f114r.2,9,G4,T3,1-3-r,1000,chor,chee,keep,0
+separate,ZL,opchar,f24r.1,5,f104r.22,8,C1,T2,1-3-r,0000,she,cheo,short,
+separate,ZL,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+separate,ZL,opches,f40r.1,9,f106r.15,8,E1,T4,2-3-s,0000,ar,aii,exploratory,
+separate,ZL,otaim,f65r.1,1,f111v.3,12,H2,T6,3-3-m,1000,dam,,not prose,
+separate,ZL,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+separate,ZL,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+separate,ZL,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+separate,ZL,pchedain,f40v.1,1,f111v.45,4,E1,T6,2-3-n,1000,chef,opch,keep,0
+separate,ZL,pcheeody,f31v.6,1,f106r.22,7,D2,T4,2-3-y,1000,qop,dai,exploratory,
+separate,ZL,pchodar,f28r.1,1,f115r.29,8,D4,T2,1-?-r,1000,shod,ol,short,
+separate,ZL,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+separate,ZL,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+separate,ZL,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+separate,ZL,podar,f95v2.1,2,f103r.13,1,Q2,T1,3-3-r,0010,shod,sheo,keep,0
+separate,ZL,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+separate,ZL,qoair,f6v.3,1,f105v.32,3,A3,T3,1-3-r,1000,ckhy,ar,short,
+separate,ZL,qocky,f13v.4,8,f104v.7,5,B4,T2,1-3-y,0000,,cheo,no following,
+separate,ZL,qodor,f11r.2,2,f105r.2,6,B3,T3,1-3-r,0000,y,ches,short,
+separate,ZL,qofchol,f90r1.4,7,f107r.27,7,O1,T5,1-3-l,0000,,chka,no following,
+separate,ZL,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+separate,ZL,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+separate,ZL,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+separate,ZL,qokedam,f57r.8,8,f111v.2,10,H1,T6,5-3-m,0001,,chy,no following,
+separate,ZL,qokeeaiin,f35r.2,1,f108v.25,12,E3,T6,1-3-n,1001,chok,al,short,
+separate,ZL,qokeeod,f95v1.9,7,f111r.34,10,Q2,T6,3-3-d,0000,rai,lke,keep,0
+separate,ZL,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+separate,ZL,qopchar,f49r.2,5,f104r.36,9,G1,T2,1-3-r,0001,,opa,no following,
+separate,ZL,qopcheody,f21r.1,7,f106r.34,8,C4,T4,1-3-y,0001,ota,qot,exploratory,
+separate,ZL,qosaiin,f3r.19,7,f104v.32,10,A3,T2,1-3-n,0000,,cfheo,no following,
+separate,ZL,qotarain,f94v.2,8,f106r.34,9,Q2,T4,3-3-n,0000,,,exploratory,
+separate,ZL,qoteeey,f2v.7,3,f103r.54,2,A2,T1,1-3-y,0100,chok,dar,keep,0
+separate,ZL,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+separate,ZL,scheo,f30r.8,4,f104v.7,2,D3,T2,1-3-o,0000,r,lcho,short,
+separate,ZL,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+separate,ZL,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+separate,ZL,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+separate,ZL,sheefy,f66v.1,7,f105r.28,2,H1,T3,5-3-y,0000,yto,opch,keep,0
+separate,ZL,sheekar,f50r.8,3,f111v.43,5,G2,T6,2-3-r,0000,otch,oka,keep,0
+separate,ZL,sheeod,f49v.18,2,f113r.43,2,G1,T4,1-3-d,0000,kshe,lka,exploratory,
+separate,ZL,sheols,f41v.4,10,f58v.7,7,F1,H2,5-3-s,0000,,ote,no following,
+separate,ZL,shkair,f33v.9,6,f113r.34,6,E1,T4,2-3-r,0000,shol,qop,exploratory,
+separate,ZL,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+separate,ZL,shkeody,f87r.6,7,f111r.31,4,O1,T6,1-3-y,0100,sor,qok,keep,0
+separate,ZL,shotchey,f27r.9,3,f106r.38,6,D3,T4,1-3-y,0000,chol,yte,exploratory,
+separate,ZL,shotchy,f16r.8,1,f106r.42,6,B1,T4,1-3-y,1000,yda,qot,exploratory,
+separate,ZL,sodal,f42v.8,1,f116r.50,1,F2,T1,1-3-l,1110,sai,ch,short,
+separate,ZL,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+separate,ZL,soy,f17r.9,1,f106v.7,1,C1,T4,1-3-y,1010,chckho,,exploratory,
+separate,ZL,taraiin,f40v.4,1,f107v.27,7,E1,T5,2-3-n,1000,oka,sho,short,
+separate,ZL,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+separate,ZL,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+separate,ZL,tedo,f39r.1,1,f108r.39,3,E2,T6,2-3-o,1000,chshd,lchd,keep,0
+separate,ZL,teedal,f94v.2,6,f112v.37,1,Q2,T5,3-3-l,0010,,sai,no following,
+separate,ZL,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+separate,ZL,tolshey,f46v.11,1,f108v.34,1,F3,T6,2-3-y,1010,ote,oche,not prose,
+separate,ZL,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+separate,ZL,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+separate,ZL,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
+separate,ZL,yair,f54v.3,1,f115v.42,1,G3,T2,1-3-r,1010,yka,al,short,
+separate,ZL,yches,f31r.12,2,f115r.21,1,D2,T2,2-?-s,0010,oke,oai,keep,0
+separate,ZL,yl,f34r.1,3,f105r.5,4,E2,T3,2-3-l,0000,,cheo,no following,
+separate,ZL,ysheos,f34v.8,1,f58r.38,2,E2,H2,2-3-s,1000,ota,oka,keep,0
+separate,ZL,yteodaiin,f87v.8,5,f58r.9,3,O1,H2,1-3-n,1100,sheo,qoa,keep,0
+separate,IT,aikhy,f34r.9,5,f111r.11,8,E2,T6,2-3-y,1000,,shka,no following,
+separate,IT,aldam,f54v.14,4,f58r.29,9,G3,H2,1-3-m,0000,,chal,no following,
+separate,IT,alod,f95r1.8,10,f104v.39,15,Q2,T2,3-3-d,0000,,,no following,
+separate,IT,arodl,f43v.1,7,f107r.42,10,F3,T5,2-3-l,0001,lke,kai,keep,0
+separate,IT,chckhol,f32r.11,2,f116r.26,3,D1,T1,1-3-l,0100,n,shech,short,
+separate,IT,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+separate,IT,chctham,f95r2.8,9,f111v.24,11,Q2,T6,3-3-m,0000,,,no following,
+separate,IT,chechey,f34v.5,4,f111v.30,5,E2,T6,2-3-y,0000,dyk,qok,keep,0
+separate,IT,cheeal,f51r.12,4,f111v.44,3,G3,T6,1-3-l,0000,oke,ola,keep,0
+separate,IT,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+separate,IT,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+separate,IT,chodr,f49r.20,2,f105v.23,8,G1,T3,1-3-r,0000,cho,alk,short,
+separate,IT,chokchaiin,f30r.10,1,f115r.33,10,D3,T2,1-?-n,1000,dcho,,no following,
+separate,IT,cholchedy,f34r.15,5,f106v.3,6,E2,T4,2-3-y,1000,qok,yta,exploratory,
+separate,IT,cholols,f5r.5,4,f58r.37,5,A4,H2,1-3-s,0000,sho,chka,short,
+separate,IT,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+separate,IT,chtchy,f42v.2,5,f105v.14,10,F2,T3,1-3-y,0000,cphy,,no following,
+separate,IT,cpheo,f42v.9,7,f104v.6,11,F2,T2,1-3-o,0100,rchy,opch,keep,0
+separate,IT,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+separate,IT,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+separate,IT,dchdar,f39r.7,1,f104v.16,7,E2,T2,2-3-r,1000,ched,chdy,keep,0
+separate,IT,dcheos,f87v.6,1,f113v.5,1,O1,T4,1-3-s,1010,shey,ota,exploratory,
+separate,IT,dm,f40r.8,10,f114v.40,10,E1,T3,2-3-m,0000,,,no following,
+separate,IT,ear,f55v.3,7,f104v.1,7,G2,T2,2-3-r,1000,aii,aii,keep,1
+separate,IT,iir,f39r.15,7,f111r.45,7,E2,T6,2-3-r,0000,ado,oke,keep,0
+separate,IT,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+separate,IT,kcheodaiin,f32v.1,1,f113r.39,5,D1,T4,1-3-n,1000,chol,por,exploratory,
+separate,IT,keeeol,f90v1.11,2,f113r.11,8,O1,T4,1-3-l,0000,sheo,keo,exploratory,
+separate,IT,kshed,f95v1.9,5,f106r.18,1,Q2,T4,3-3-d,0010,qok,dshe,exploratory,
+separate,IT,lchdal,f55r.13,1,f111v.13,9,G2,T6,2-3-l,1000,ockhy,ted,keep,0
+separate,IT,loeees,f2v.2,6,f111v.50,10,A2,T6,1-3-s,0100,qot,ota,keep,0
+separate,IT,lory,f45r.4,1,f115r.11,12,F4,T2,1-?-y,1000,kai,,no following,
+separate,IT,octheody,f90v1.2,9,f104r.10,10,O1,T2,1-3-y,1100,cthchy,chol,keep,0
+separate,IT,odaly,f95r2.6,11,f114r.4,4,Q2,T3,3-3-y,0000,,ched,no following,
+separate,IT,odeedy,f43r.13,3,f112v.11,3,F3,T5,2-3-y,0000,qeo,ote,keep,0
+separate,IT,odeey,f42v.16,2,f105r.3,3,F2,T3,1-3-y,0000,,kche,not prose,
+separate,IT,okas,f46v.1,10,f115v.40,5,F3,T2,2-3-s,0000,ykch,cheo,keep,0
+separate,IT,okchaiin,f94v.10,4,f112r.41,6,Q2,T5,3-3-n,0000,shy,oke,short,
+separate,IT,okchdal,f66v.3,6,f104r.33,3,H1,T2,5-3-l,0000,dar,qok,keep,0
+separate,IT,okeaiin,f38v.2,9,f108v.26,2,E3,T6,1-3-n,1100,oko,cheo,keep,0
+separate,IT,okeam,f90v1.8,9,f111r.44,4,O1,T6,1-3-m,0000,,sheo,no following,
+separate,IT,olchar,f23r.7,2,f108v.53,1,C2,T6,1-3-r,0010,shai,olch,exploratory,
+separate,IT,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+separate,IT,olsar,f23v.6,7,f108v.22,5,C2,T6,1-3-r,0000,,shee,exploratory,
+separate,IT,opchar,f24r.1,3,f104r.22,8,C1,T2,1-3-r,0000,she,cheo,short,
+separate,IT,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+separate,IT,opches,f40r.1,8,f106r.15,7,E1,T4,2-3-s,0000,ar,aii,exploratory,
+separate,IT,opchody,f93v.1,4,f106r.22,10,Q1,T4,1-3-y,0100,opo,,exploratory,
+separate,IT,orcheey,f52r.8,1,f58v.9,7,G4,H2,1-3-y,1001,dor,ola,keep,0
+separate,IT,oshor,f18r.7,1,f58v.39,1,C2,H2,1-3-r,1010,shai,qok,exploratory,
+separate,IT,otaim,f65r.1,1,f111v.3,12,H2,T6,3-3-m,1000,dam,,not prose,
+separate,IT,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+separate,IT,pair,f33r.5,1,f107r.30,1,E1,T5,2-3-r,1010,or,aii,short,
+separate,IT,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+separate,IT,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+separate,IT,pchedain,f40v.1,1,f111v.45,5,E1,T6,2-3-n,1000,chef,opch,keep,0
+separate,IT,pcheeody,f31v.6,1,f106r.22,7,D2,T4,2-3-y,1000,qop,dai,exploratory,
+separate,IT,pchodar,f28r.1,1,f115r.29,8,D4,T2,1-?-r,1001,shod,olch,keep,0
+separate,IT,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+separate,IT,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+separate,IT,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+separate,IT,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+separate,IT,qcthhy,f57r.10,7,f116r.36,10,H1,T1,5-3-y,0101,tcfhy,qok,keep,0
+separate,IT,qekeey,f94v.2,4,f108r.40,8,Q2,T6,3-3-y,0000,ote,or,short,
+separate,IT,qocky,f13v.4,6,f104v.7,5,B4,T2,1-3-y,0000,,cheo,no following,
+separate,IT,qofchol,f90r1.4,8,f107r.27,7,O1,T5,1-3-l,0000,,chka,no following,
+separate,IT,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+separate,IT,qokaim,f40v.16,10,f112v.28,11,E1,T5,2-3-m,0000,,,no following,
+separate,IT,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+separate,IT,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+separate,IT,qokedam,f57r.8,8,f111v.2,10,H1,T6,5-3-m,0001,,chy,no following,
+separate,IT,qokeeaiin,f35r.2,1,f108v.25,11,E3,T6,1-3-n,1001,chok,al,short,
+separate,IT,qokeeod,f95v1.9,6,f111r.34,10,Q2,T6,3-3-d,0000,rai,lke,keep,0
+separate,IT,qokoy,f4v.12,1,f108r.31,5,A4,T6,1-3-y,1000,sho,qot,short,
+separate,IT,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+separate,IT,qopchar,f30r.4,3,f104r.36,9,D3,T2,1-3-r,0001,soi,opa,keep,0
+separate,IT,qopcheody,f21r.1,5,f106r.34,8,C4,T4,1-3-y,0000,ota,qot,exploratory,
+separate,IT,qosaiin,f3r.19,7,f104v.32,9,A3,T2,1-3-n,0000,,cfheo,no following,
+separate,IT,qotolcheo,f31v.1,5,f114v.26,5,D2,T3,2-3-o,0000,s,pchd,short,
+separate,IT,qotoy,f3v.1,3,f114v.18,9,A3,T3,1-3-y,0001,sha,shxa,short,
+separate,IT,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+separate,IT,scheo,f30r.8,4,f104v.7,2,D3,T2,1-3-o,0000,rche,lcho,keep,0
+separate,IT,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+separate,IT,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+separate,IT,sheedo,f46r.6,7,f114r.16,2,F3,T3,2-3-o,0000,odo,lko,keep,0
+separate,IT,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+separate,IT,sheekar,f50r.8,2,f111v.43,5,G2,T6,2-3-r,0000,otch,oka,keep,0
+separate,IT,shkair,f33v.9,6,f113r.34,6,E1,T4,2-3-r,0000,shol,qop,exploratory,
+separate,IT,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+separate,IT,shkeody,f87r.6,7,f111r.31,5,O1,T6,1-3-y,0100,sor,qok,keep,0
+separate,IT,shopchy,f52r.4,2,f58r.1,3,G4,H2,1-3-y,0000,qok,oto,keep,0
+separate,IT,shtshy,f16r.12,3,f116r.13,5,B1,T1,1-3-y,0000,sho,oke,short,
+separate,IT,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+separate,IT,sosar,f96v.12,1,f116r.49,1,Q1,T1,1-3-r,1010,chee,shey,keep,0
+separate,IT,taraiin,f40v.4,1,f107v.27,7,E1,T5,2-3-n,1000,oka,sho,short,
+separate,IT,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+separate,IT,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+separate,IT,tedo,f39r.1,1,f108r.39,2,E2,T6,2-3-o,1000,chshd,lchd,keep,0
+separate,IT,teedal,f94v.2,6,f112v.37,1,Q2,T5,3-3-l,0010,,sai,no following,
+separate,IT,teo,f96v.4,3,f111r.34,1,Q1,T6,1-3-o,0010,cthy,olk,short,
+separate,IT,toaiin,f96r.3,1,f104r.19,1,Q1,T2,1-3-n,1010,ctheo,chda,keep,0
+separate,IT,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+separate,IT,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+separate,IT,tshdol,f95v1.6,1,f104r.12,1,Q2,T2,3-3-l,1010,qok,qot,keep,0
+separate,IT,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+separate,IT,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
+separate,IT,xar,f55r.8,4,f112r.1,4,G2,T5,2-3-r,0000,oda,all,keep,0
+separate,IT,yaiir,f6r.4,7,f105r.12,1,A3,T3,1-3-r,1110,chy,yte,short,
+separate,IT,yair,f54v.3,1,f115v.42,1,G3,T2,1-3-r,1010,yka,al,short,
+separate,IT,ychdy,f41r.3,4,f106v.10,6,F1,T4,5-3-y,0101,kchd,olt,exploratory,
+separate,IT,ychear,f6v.10,2,f111v.22,2,A3,T6,1-3-r,0100,kchd,olsh,keep,0
+separate,IT,yches,f31r.12,2,f115r.21,1,D2,T2,2-?-s,0010,oke,o,short,
+separate,both,aldam,f54v.14,4,f58r.29,9,G3,H2,1-3-m,0000,,chal,no following,
+separate,both,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+separate,both,chctham,f95r2.8,9,f111v.24,11,Q2,T6,3-3-m,0000,,,no following,
+separate,both,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+separate,both,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+separate,both,cholols,f5r.5,4,f58r.37,5,A4,H2,1-3-s,0000,sho,chka,short,
+separate,both,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+separate,both,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+separate,both,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+separate,both,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+separate,both,lchdal,f55r.13,1,f111v.13,9,G2,T6,2-3-l,1000,ockhy,ted,keep,0
+separate,both,loeees,f2v.2,6,f111v.50,10,A2,T6,1-3-s,0100,qot,ota,keep,0
+separate,both,odaly,f95r2.6,11,f114r.4,4,Q2,T3,3-3-y,0000,,ched,no following,
+separate,both,odeey,f42v.16,2,f105r.3,3,F2,T3,1-3-y,0000,,kche,not prose,
+separate,both,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+separate,both,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+separate,both,otaim,f65r.1,1,f111v.3,12,H2,T6,3-3-m,1000,dam,,not prose,
+separate,both,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+separate,both,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+separate,both,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+separate,both,pcheeody,f31v.6,1,f106r.22,7,D2,T4,2-3-y,1000,qop,dai,exploratory,
+separate,both,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+separate,both,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+separate,both,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+separate,both,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+separate,both,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+separate,both,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+separate,both,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+separate,both,qokedam,f57r.8,8,f111v.2,10,H1,T6,5-3-m,0001,,chy,no following,
+separate,both,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+separate,both,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+separate,both,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+separate,both,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+separate,both,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+separate,both,shkair,f33v.9,6,f113r.34,6,E1,T4,2-3-r,0000,shol,qop,exploratory,
+separate,both,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+separate,both,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+separate,both,taraiin,f40v.4,1,f107v.27,7,E1,T5,2-3-n,1000,oka,sho,short,
+separate,both,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+separate,both,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+separate,both,teedal,f94v.2,6,f112v.37,1,Q2,T5,3-3-l,0010,,sai,no following,
+separate,both,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+separate,both,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+separate,both,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+separate,both,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
+separate,both,yair,f54v.3,1,f115v.42,1,G3,T2,1-3-r,1010,yka,al,short,
+join,ZL,alod,f95r1.8,9,f104v.39,13,Q2,T2,3-3-d,0000,,,no following,
+join,ZL,arl,f33v.5,6,f113v.12,3,E1,T4,2-3-l,0000,,olch,exploratory,
+join,ZL,arodl,f43v.1,6,f107r.42,10,F3,T5,2-3-l,0001,lke,kai,keep,0
+join,ZL,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+join,ZL,chctham,f95r2.8,8,f111v.24,11,Q2,T6,3-3-m,0000,,,no following,
+join,ZL,chechey,f34v.5,4,f111v.30,5,E2,T6,2-3-y,0000,dyk,qok,keep,0
+join,ZL,cheokchy,f5r.7,3,f106v.3,3,A4,T4,1-3-y,0100,shod,sar,exploratory,
+join,ZL,cheykaiin,f8v.6,4,f111v.48,4,A1,T6,1-3-n,0000,dai,tai,exploratory,
+join,ZL,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+join,ZL,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+join,ZL,chokchaiin,f30r.10,1,f115r.33,10,D3,T2,1-?-n,1000,dcho,,no following,
+join,ZL,cholols,f5r.5,4,f58r.37,5,A4,H2,1-3-s,0001,sho,chka,short,
+join,ZL,chorol,f56v.13,3,f104v.20,10,G1,T2,1-3-l,0000,shosh,chda,keep,0
+join,ZL,chot,f8r.11,6,f115r.38,3,A1,T2,1-?-t,0000,chot,qot,exploratory,
+join,ZL,choto,f8r.7,1,f115v.19,4,A1,T2,1-3-o,1000,kcho,kee,exploratory,
+join,ZL,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+join,ZL,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+join,ZL,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+join,ZL,daiim,f3v.10,4,f105v.21,2,A3,T3,1-3-m,0000,chol,shee,keep,0
+join,ZL,dcheodain,f32r.3,6,f115r.43,1,D1,T2,1-?-n,1110,dai,sheo,keep,0
+join,ZL,fol,f65v.1,7,f107r.18,5,H2,T5,3-3-l,0100,chpd,rol,keep,0
+join,ZL,kaiiin,f10r.9,5,f107r.33,7,B2,T5,1-3-n,0100,dy,chky,short,
+join,ZL,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+join,ZL,kcheodaiin,f32v.1,1,f113r.39,5,D1,T4,1-3-n,1000,chol,por,exploratory,
+join,ZL,keeeol,f90v1.11,2,f113r.11,7,O1,T4,1-3-l,0000,sheo,keo,exploratory,
+join,ZL,lkeo,f43v.1,7,f106r.5,10,F3,T4,2-3-o,0001,r,,exploratory,
+join,ZL,loeees,f2v.2,5,f111v.50,10,A2,T6,1-3-s,0100,qot,ota,keep,0
+join,ZL,oaiir,f7r.5,1,f105v.38,2,A2,T3,1-3-r,1100,,ain,no following,
+join,ZL,ochos,f3v.10,1,f112v.11,8,A3,T5,1-3-s,1000,dai,aii,keep,0
+join,ZL,odaly,f95r2.6,10,f114r.4,4,Q2,T3,3-3-y,0000,,ched,no following,
+join,ZL,odl,f11r.6,1,f106v.24,8,B3,T4,1-3-l,1000,dsy,char,exploratory,
+join,ZL,okchaiin,f94v.10,3,f112r.41,6,Q2,T5,3-3-n,0000,shy,yke,short,
+join,ZL,okcheody,f93r.9,2,f106v.38,1,Q1,T4,1-3-y,0110,,qok,exploratory,
+join,ZL,okeaiin,f38v.2,8,f108v.26,2,E3,T6,1-3-n,1100,oko,cheo,keep,0
+join,ZL,okeodain,f54r.5,3,f111r.16,3,G3,T6,1-3-n,0100,chok,shet,keep,0
+join,ZL,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+join,ZL,oor,f33v.10,5,f114r.2,7,E1,T3,2-3-r,0000,oke,chee,keep,0
+join,ZL,opchar,f24r.1,3,f104r.22,8,C1,T2,1-3-r,0000,she,cheo,short,
+join,ZL,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+join,ZL,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+join,ZL,pair,f33r.5,1,f107r.30,1,E1,T5,2-3-r,1010,or,aii,short,
+join,ZL,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+join,ZL,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+join,ZL,pchedain,f40v.1,1,f111v.45,4,E1,T6,2-3-n,1000,chef,opch,keep,0
+join,ZL,pchodar,f28r.1,1,f115r.29,8,D4,T2,1-?-r,1001,shod,olch,keep,0
+join,ZL,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+join,ZL,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+join,ZL,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+join,ZL,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+join,ZL,qoair,f6v.3,1,f105v.32,3,A3,T3,1-3-r,1000,ckhy,ar,short,
+join,ZL,qocky,f13v.4,6,f104v.7,5,B4,T2,1-3-y,0000,,cheo,no following,
+join,ZL,qofchol,f90r1.4,7,f107r.27,7,O1,T5,1-3-l,0000,,chka,no following,
+join,ZL,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+join,ZL,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+join,ZL,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+join,ZL,qokeeaiin,f35r.2,1,f108v.25,11,E3,T6,1-3-n,1001,chok,al,short,
+join,ZL,qokeeod,f95v1.9,3,f111r.34,10,Q2,T6,3-3-d,0000,rai,lke,keep,0
+join,ZL,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+join,ZL,qopchar,f49r.2,5,f104r.36,9,G1,T2,1-3-r,0001,,opa,no following,
+join,ZL,qopcheody,f21r.1,6,f106r.34,6,C4,T4,1-3-y,0001,ota,qot,exploratory,
+join,ZL,qosaiin,f3r.19,6,f104v.32,8,A3,T2,1-3-n,0000,,cfheo,no following,
+join,ZL,qotarain,f94v.2,7,f106r.34,7,Q2,T4,3-3-n,0000,,,exploratory,
+join,ZL,qoteeey,f2v.7,3,f103r.54,2,A2,T1,1-3-y,0100,chok,dar,keep,0
+join,ZL,qotolchy,f45v.3,5,f106r.18,9,F4,T4,1-3-y,0000,ky,qot,exploratory,
+join,ZL,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+join,ZL,saraiir,f26v.2,1,f104v.36,1,D2,T2,2-3-r,1010,chek,sheo,keep,0
+join,ZL,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+join,ZL,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+join,ZL,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+join,ZL,sheekar,f50r.8,2,f111v.43,4,G2,T6,2-3-r,0000,otch,oka,keep,0
+join,ZL,sheeod,f49v.18,2,f113r.43,2,G1,T4,1-3-d,0100,kshe,lka,exploratory,
+join,ZL,sheols,f41v.4,10,f58v.7,7,F1,H2,5-3-s,0000,,ote,no following,
+join,ZL,shkair,f33v.9,5,f113r.34,6,E1,T4,2-3-r,0000,shol,qop,exploratory,
+join,ZL,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+join,ZL,shkeody,f87r.6,7,f111r.31,4,O1,T6,1-3-y,0100,sor,qok,keep,0
+join,ZL,sholaiin,f47r.6,4,f58r.9,1,F2,H2,1-3-n,0010,shol,chee,keep,0
+join,ZL,shotchey,f27r.9,3,f106r.38,4,D3,T4,1-3-y,0000,chol,yte,exploratory,
+join,ZL,shotchy,f16r.8,1,f106r.42,5,B1,T4,1-3-y,1000,yda,qot,exploratory,
+join,ZL,sodal,f42v.8,1,f116r.50,1,F2,T1,1-3-l,1110,sai,chal,keep,0
+join,ZL,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+join,ZL,sorain,f8v.11,1,f103r.10,13,A1,T1,1-3-n,1000,,,exploratory,
+join,ZL,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+join,ZL,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+join,ZL,teedal,f94v.2,5,f112v.37,1,Q2,T5,3-3-l,0010,,sai,no following,
+join,ZL,toaiin,f96r.3,1,f104r.19,1,Q1,T2,1-3-n,1010,cthho,chda,keep,0
+join,ZL,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+join,ZL,tolshey,f46v.11,1,f108v.34,1,F3,T6,2-3-y,1010,ote,oche,not prose,
+join,ZL,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+join,ZL,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+join,ZL,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
+join,ZL,ycheockhy,f87v.3,1,f58v.28,1,O1,H2,1-3-y,1010,oke,oke,keep,1
+join,ZL,yches,f31r.12,2,f115r.21,1,D2,T2,2-?-s,0010,oke,oai,keep,0
+join,ZL,ykcheor,f22v.5,2,f113r.43,1,C3,T4,1-3-r,0110,dai,shee,exploratory,
+join,ZL,yl,f34r.1,3,f105r.5,4,E2,T3,2-3-l,0000,,cheo,no following,
+join,ZL,ysair,f34r.8,5,f106v.45,1,E2,T4,2-3-r,1010,air,oke,exploratory,
+join,ZL,ysheol,f21r.12,4,f113r.47,1,C4,T4,1-3-l,0010,chor,kee,exploratory,
+join,ZL,yteodaiin,f87v.8,5,f58r.9,3,O1,H2,1-3-n,1100,sheo,qoa,keep,0
+join,IT,aikhy,f34r.9,5,f111r.11,8,E2,T6,2-3-y,1000,,shka,no following,
+join,IT,aldam,f54v.14,4,f58r.29,9,G3,H2,1-3-m,0000,,chal,no following,
+join,IT,alod,f95r1.8,10,f104v.39,15,Q2,T2,3-3-d,0000,,,no following,
+join,IT,arodl,f43v.1,7,f107r.42,10,F3,T5,2-3-l,0001,lke,kai,keep,0
+join,IT,chckhol,f32r.11,2,f116r.26,3,D1,T1,1-3-l,0100,n,shech,short,
+join,IT,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+join,IT,chctham,f95r2.8,9,f111v.24,11,Q2,T6,3-3-m,0000,,,no following,
+join,IT,chechey,f34v.5,4,f111v.30,5,E2,T6,2-3-y,0000,dyk,qok,keep,0
+join,IT,cheeal,f51r.12,4,f111v.44,3,G3,T6,1-3-l,0000,oke,ola,keep,0
+join,IT,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+join,IT,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+join,IT,chodr,f49r.20,2,f105v.23,8,G1,T3,1-3-r,0000,cho,alk,short,
+join,IT,chokchaiin,f30r.10,1,f115r.33,10,D3,T2,1-?-n,1000,dcho,,no following,
+join,IT,cholchedy,f34r.15,5,f106v.3,6,E2,T4,2-3-y,1000,qok,yta,exploratory,
+join,IT,cholols,f5r.5,4,f58r.37,5,A4,H2,1-3-s,0000,sho,chka,short,
+join,IT,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+join,IT,chtchy,f42v.2,5,f105v.14,10,F2,T3,1-3-y,0000,cphy,,no following,
+join,IT,cpheo,f42v.9,7,f104v.6,11,F2,T2,1-3-o,0100,rchy,opch,keep,0
+join,IT,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+join,IT,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+join,IT,dchdar,f39r.7,1,f104v.16,7,E2,T2,2-3-r,1000,ched,chdy,keep,0
+join,IT,dcheos,f87v.6,1,f113v.5,1,O1,T4,1-3-s,1010,shey,ota,exploratory,
+join,IT,dm,f40r.8,10,f114v.40,10,E1,T3,2-3-m,0000,,,no following,
+join,IT,ear,f55v.3,7,f104v.1,7,G2,T2,2-3-r,1000,aii,aii,keep,1
+join,IT,iir,f39r.15,7,f111r.45,7,E2,T6,2-3-r,0000,ado,oke,keep,0
+join,IT,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+join,IT,kcheodaiin,f32v.1,1,f113r.39,5,D1,T4,1-3-n,1000,chol,por,exploratory,
+join,IT,keeeol,f90v1.11,2,f113r.11,8,O1,T4,1-3-l,0000,sheo,keo,exploratory,
+join,IT,kshed,f95v1.9,5,f106r.18,1,Q2,T4,3-3-d,0010,qok,dshe,exploratory,
+join,IT,lchdal,f55r.13,1,f111v.13,9,G2,T6,2-3-l,1000,ockhy,ted,keep,0
+join,IT,loeees,f2v.2,6,f111v.50,10,A2,T6,1-3-s,0100,qot,ota,keep,0
+join,IT,lory,f45r.4,1,f115r.11,12,F4,T2,1-?-y,1000,kai,,no following,
+join,IT,octheody,f90v1.2,9,f104r.10,10,O1,T2,1-3-y,1100,cthchy,chol,keep,0
+join,IT,odaly,f95r2.6,11,f114r.4,4,Q2,T3,3-3-y,0000,,ched,no following,
+join,IT,odeedy,f43r.13,3,f112v.11,3,F3,T5,2-3-y,0000,qeo,ote,keep,0
+join,IT,odeey,f42v.16,2,f105r.3,3,F2,T3,1-3-y,0000,,kche,not prose,
+join,IT,okas,f46v.1,10,f115v.40,5,F3,T2,2-3-s,0000,ykch,cheo,keep,0
+join,IT,okchaiin,f94v.10,4,f112r.41,6,Q2,T5,3-3-n,0000,shy,oke,short,
+join,IT,okchdal,f66v.3,6,f104r.33,3,H1,T2,5-3-l,0000,dar,qok,keep,0
+join,IT,okeaiin,f38v.2,9,f108v.26,2,E3,T6,1-3-n,1100,oko,cheo,keep,0
+join,IT,okeam,f90v1.8,9,f111r.44,4,O1,T6,1-3-m,0000,,sheo,no following,
+join,IT,olchar,f23r.7,2,f108v.53,1,C2,T6,1-3-r,0010,shai,olch,exploratory,
+join,IT,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+join,IT,olsar,f23v.6,7,f108v.22,5,C2,T6,1-3-r,0000,,shee,exploratory,
+join,IT,opchar,f24r.1,3,f104r.22,8,C1,T2,1-3-r,0000,she,cheo,short,
+join,IT,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+join,IT,opches,f40r.1,8,f106r.15,7,E1,T4,2-3-s,0000,ar,aii,exploratory,
+join,IT,opchody,f93v.1,4,f106r.22,10,Q1,T4,1-3-y,0100,opo,,exploratory,
+join,IT,orcheey,f52r.8,1,f58v.9,7,G4,H2,1-3-y,1001,dor,ola,keep,0
+join,IT,oshor,f18r.7,1,f58v.39,1,C2,H2,1-3-r,1010,shai,qok,exploratory,
+join,IT,otaim,f65r.1,1,f111v.3,12,H2,T6,3-3-m,1000,dam,,not prose,
+join,IT,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+join,IT,pair,f33r.5,1,f107r.30,1,E1,T5,2-3-r,1010,or,aii,short,
+join,IT,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+join,IT,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+join,IT,pchedain,f40v.1,1,f111v.45,5,E1,T6,2-3-n,1000,chef,opch,keep,0
+join,IT,pcheeody,f31v.6,1,f106r.22,7,D2,T4,2-3-y,1000,qop,dai,exploratory,
+join,IT,pchodar,f28r.1,1,f115r.29,8,D4,T2,1-?-r,1001,shod,olch,keep,0
+join,IT,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+join,IT,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+join,IT,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+join,IT,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+join,IT,qcthhy,f57r.10,7,f116r.36,10,H1,T1,5-3-y,0101,tcfhy,qok,keep,0
+join,IT,qekeey,f94v.2,4,f108r.40,8,Q2,T6,3-3-y,0000,ote,or,short,
+join,IT,qocky,f13v.4,6,f104v.7,5,B4,T2,1-3-y,0000,,cheo,no following,
+join,IT,qofchol,f90r1.4,8,f107r.27,7,O1,T5,1-3-l,0000,,chka,no following,
+join,IT,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+join,IT,qokaim,f40v.16,10,f112v.28,11,E1,T5,2-3-m,0000,,,no following,
+join,IT,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+join,IT,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+join,IT,qokedam,f57r.8,8,f111v.2,10,H1,T6,5-3-m,0001,,chy,no following,
+join,IT,qokeeaiin,f35r.2,1,f108v.25,11,E3,T6,1-3-n,1001,chok,al,short,
+join,IT,qokeeod,f95v1.9,6,f111r.34,10,Q2,T6,3-3-d,0000,rai,lke,keep,0
+join,IT,qokoy,f4v.12,1,f108r.31,5,A4,T6,1-3-y,1000,sho,qot,short,
+join,IT,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+join,IT,qopchar,f30r.4,3,f104r.36,9,D3,T2,1-3-r,0001,soi,opa,keep,0
+join,IT,qopcheody,f21r.1,5,f106r.34,8,C4,T4,1-3-y,0000,ota,qot,exploratory,
+join,IT,qosaiin,f3r.19,7,f104v.32,9,A3,T2,1-3-n,0000,,cfheo,no following,
+join,IT,qotolcheo,f31v.1,5,f114v.26,5,D2,T3,2-3-o,0000,s,pchd,short,
+join,IT,qotoy,f3v.1,3,f114v.18,9,A3,T3,1-3-y,0001,sha,shxa,short,
+join,IT,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+join,IT,scheo,f30r.8,4,f104v.7,2,D3,T2,1-3-o,0000,rche,lcho,keep,0
+join,IT,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+join,IT,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+join,IT,sheedo,f46r.6,7,f114r.16,2,F3,T3,2-3-o,0000,odo,lko,keep,0
+join,IT,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+join,IT,sheekar,f50r.8,2,f111v.43,5,G2,T6,2-3-r,0000,otch,oka,keep,0
+join,IT,shkair,f33v.9,6,f113r.34,6,E1,T4,2-3-r,0000,shol,qop,exploratory,
+join,IT,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+join,IT,shkeody,f87r.6,7,f111r.31,5,O1,T6,1-3-y,0100,sor,qok,keep,0
+join,IT,shopchy,f52r.4,2,f58r.1,3,G4,H2,1-3-y,0000,qok,oto,keep,0
+join,IT,shtshy,f16r.12,3,f116r.13,5,B1,T1,1-3-y,0000,sho,oke,short,
+join,IT,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+join,IT,sosar,f96v.12,1,f116r.49,1,Q1,T1,1-3-r,1010,chee,shey,keep,0
+join,IT,taraiin,f40v.4,1,f107v.27,7,E1,T5,2-3-n,1000,oka,sho,short,
+join,IT,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+join,IT,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+join,IT,tedo,f39r.1,1,f108r.39,2,E2,T6,2-3-o,1000,chshd,lchd,keep,0
+join,IT,teedal,f94v.2,6,f112v.37,1,Q2,T5,3-3-l,0010,,sai,no following,
+join,IT,teo,f96v.4,3,f111r.34,1,Q1,T6,1-3-o,0010,cthy,olk,short,
+join,IT,toaiin,f96r.3,1,f104r.19,1,Q1,T2,1-3-n,1010,ctheo,chda,keep,0
+join,IT,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+join,IT,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+join,IT,tshdol,f95v1.6,1,f104r.12,1,Q2,T2,3-3-l,1010,qok,qot,keep,0
+join,IT,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+join,IT,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
+join,IT,xar,f55r.8,4,f112r.1,4,G2,T5,2-3-r,0000,oda,all,keep,0
+join,IT,yaiir,f6r.4,7,f105r.12,1,A3,T3,1-3-r,1110,chy,yte,short,
+join,IT,yair,f54v.3,1,f115v.42,1,G3,T2,1-3-r,1010,yka,al,short,
+join,IT,ychdy,f41r.3,4,f106v.10,6,F1,T4,5-3-y,0101,kchd,olt,exploratory,
+join,IT,ychear,f6v.10,2,f111v.22,2,A3,T6,1-3-r,0100,kchd,olsh,keep,0
+join,IT,yches,f31r.12,2,f115r.21,1,D2,T2,2-?-s,0010,oke,o,short,
+join,both,chcthal,f18r.9,2,f113r.32,3,C2,T4,1-3-l,0000,oksh,oksh,exploratory,
+join,both,chechey,f34v.5,4,f111v.30,5,E2,T6,2-3-y,0000,dyk,qok,keep,0
+join,both,chkaly,f35v.17,3,f107v.33,7,E3,T5,1-3-y,0100,chol,rai,keep,0
+join,both,chodol,f96r.3,6,f58v.17,6,Q1,H2,1-3-l,0100,oty,qok,keep,0
+join,both,chokchaiin,f30r.10,1,f115r.33,10,D3,T2,1-?-n,1000,dcho,,no following,
+join,both,cholols,f5r.5,4,f58r.37,5,A4,H2,1-3-s,0001,sho,chka,short,
+join,both,chpal,f54v.1,2,f107v.20,6,G3,T5,1-3-l,0000,olo,cheo,keep,0
+join,both,cphoal,f1v.5,4,f113r.32,7,A1,T4,1-3-l,0000,,ota,exploratory,
+join,both,cthan,f8v.6,2,f116r.29,1,A1,T1,1-3-n,0010,,chee,exploratory,
+join,both,kchdal,f47r.4,6,f104r.5,1,F2,T2,1-3-l,0010,,qot,no following,
+join,both,kcheodaiin,f32v.1,1,f113r.39,5,D1,T4,1-3-n,1000,chol,por,exploratory,
+join,both,olos,f43v.9,2,f106v.29,9,F3,T4,2-3-s,0000,aii,aii,exploratory,
+join,both,opchar,f24r.1,3,f104r.22,8,C1,T2,1-3-r,0000,she,cheo,short,
+join,both,opchear,f51r.1,3,f113r.37,7,G3,T4,1-3-r,0100,ypch,opch,exploratory,
+join,both,otchodar,f49v.32,4,f106r.24,4,G1,T4,1-3-r,0000,,cho,exploratory,
+join,both,pair,f33r.5,1,f107r.30,1,E1,T5,2-3-r,1010,or,aii,short,
+join,both,pchdol,f43v.6,7,f114v.1,1,F3,T3,2-3-l,0010,ote,dar,keep,0
+join,both,pchear,f42r.1,5,f103v.30,1,F2,T1,1-3-r,0010,,oka,no following,
+join,both,pchodar,f28r.1,1,f115r.29,8,D4,T2,1-?-r,1001,shod,olch,keep,0
+join,both,pochedy,f50v.3,1,f108r.8,1,G2,T6,2-3-y,1010,qok,shy,short,
+join,both,podaiir,f36r.4,1,f58r.26,7,E4,H2,1-3-r,1000,cphy,,no following,
+join,both,podair,f31v.1,1,f114r.4,9,D2,T3,2-3-r,1001,shee,oche,keep,0
+join,both,pshdar,f43r.10,1,f106r.1,1,F3,T4,2-3-r,1010,shed,shoe,exploratory,
+join,both,qocky,f13v.4,6,f104v.7,5,B4,T2,1-3-y,0000,,cheo,no following,
+join,both,qokaiiin,f29r.6,6,f104v.18,2,D4,T2,1-3-n,1000,,qok,no following,
+join,both,qokalchdy,f39r.3,1,f108r.35,9,E2,T6,2-3-y,1001,chek,opch,keep,0
+join,both,qokcheey,f56r.17,2,f113r.18,10,G1,T4,1-3-y,0001,sche,rche,exploratory,
+join,both,qokeeaiin,f35r.2,1,f108v.25,11,E3,T6,1-3-n,1001,chok,al,short,
+join,both,qopal,f3r.1,2,f112r.39,2,A3,T5,1-3-l,0000,chol,ote,keep,0
+join,both,qotsheod,f46r.5,7,f104r.36,5,F3,T2,2-3-d,0000,yte,qot,keep,0
+join,both,shaikhy,f45r.1,2,f103v.20,5,F4,T1,1-3-y,0000,oty,ote,keep,0
+join,both,sheear,f25r.3,4,f58r.13,2,D1,H2,1-3-r,0000,s,cheo,short,
+join,both,sheeeky,f43r.8,6,f113r.30,5,F3,T4,2-3-y,0000,ched,ota,exploratory,
+join,both,shkchy,f13r.2,4,f103r.48,6,B4,T1,1-3-y,0000,yda,opch,keep,0
+join,both,sokeey,f90r2.4,6,f107r.42,2,O1,T5,1-3-y,0100,qok,aii,keep,0
+join,both,tchdor,f95r1.6,1,f115v.11,1,Q2,T2,3-3-r,1010,or,shor,short,
+join,both,tchoky,f56r.9,1,f103r.24,1,G1,T1,1-3-y,1010,kcho,oke,keep,0
+join,both,toky,f94v.7,1,f113v.8,11,Q2,T4,3-3-y,1000,shey,,exploratory,
+join,both,torshor,f13r.1,1,f107r.8,1,B4,T5,1-3-r,1010,opch,shee,keep,0
+join,both,tshedar,f46r.4,1,f104r.22,1,F3,T2,2-3-r,1010,chol,chll,keep,0
+join,both,tshod,f95r2.5,1,f106v.22,1,Q2,T4,3-3-d,1010,qok,qok,exploratory,
