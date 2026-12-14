@@ -1,0 +1,11 @@
+witness,model,expected,cycles,distinct_bundles,forecasts,unique,fit,correct,recovered
+elements,same,0,0,0,6 3 6 6,0,0,0,0
+elements,agreement,1,1,1,2 1 1 2,2,2,2,1
+seasons,same,0,0,0,0 0 0 0,0,0,0,0
+seasons,agreement,1,1,1,2 1 1 1,3,3,3,1
+humours,same,0,0,0,0 0 0 0,0,0,0,0
+humours,agreement,0,0,0,0 0 0 0,0,0,0,0
+pairs,same,1,5,5,5 5 5 5,0,0,0,1
+pairs,agreement,0,0,0,0 0 0 0,0,0,0,0
+prose,same,1,982,982,5705 4769 5497 4694,0,0,0,1
+prose,agreement,0,3,3,588 765 899 791,0,0,0,0

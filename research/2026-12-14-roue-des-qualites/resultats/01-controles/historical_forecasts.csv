@@ -1,0 +1,41 @@
+witness,model,held,true_pair,options,included,forecast,correct
+elements,same,1,calidus siccus,6,0,,0
+elements,same,2,calidus humidus,3,0,,0
+elements,same,3,frigida humida,6,0,,0
+elements,same,4,frigida sicca,6,0,,0
+elements,agreement,1,calidus siccus,2,1,,0
+elements,agreement,2,calidus humidus,1,1,calidus humidus,1
+elements,agreement,3,frigida humida,1,1,frigida humida,1
+elements,agreement,4,frigida sicca,2,1,,0
+seasons,same,1,calida sicca,0,0,,0
+seasons,same,2,calidus humidus,0,0,,0
+seasons,same,3,frigida humida,0,0,,0
+seasons,same,4,frigidus siccus,0,0,,0
+seasons,agreement,1,calida sicca,2,1,,0
+seasons,agreement,2,calidus humidus,1,1,calidus humidus,1
+seasons,agreement,3,frigida humida,1,1,frigida humida,1
+seasons,agreement,4,frigidus siccus,1,1,frigidus siccus,1
+humours,same,1,calida sicca,0,0,,0
+humours,same,2,calidus humidus,0,0,,0
+humours,same,3,frigidum humidum,0,0,,0
+humours,same,4,frigida humida,0,0,,0
+humours,agreement,1,calida sicca,0,0,,0
+humours,agreement,2,calidus humidus,0,0,,0
+humours,agreement,3,frigidum humidum,0,0,,0
+humours,agreement,4,frigida humida,0,0,,0
+pairs,same,1,caliente umido,5,1,,0
+pairs,same,2,caliente seco,5,1,,0
+pairs,same,3,frio seco,5,1,,0
+pairs,same,4,frio umido,5,1,,0
+pairs,agreement,1,caliente umido,0,0,,0
+pairs,agreement,2,caliente seco,0,0,,0
+pairs,agreement,3,frio seco,0,0,,0
+pairs,agreement,4,frio umido,0,0,,0
+prose,same,1,caliente umido,5705,1,,0
+prose,same,2,caliente seco,4769,1,,0
+prose,same,3,frio seco,5497,1,,0
+prose,same,4,frio umido,4694,1,,0
+prose,agreement,1,caliente umido,588,0,,0
+prose,agreement,2,caliente seco,765,0,,0
+prose,agreement,3,frio seco,899,0,,0
+prose,agreement,4,frio umido,791,0,,0
