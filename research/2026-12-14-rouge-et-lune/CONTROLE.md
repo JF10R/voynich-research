@@ -1,0 +1,7 @@
+# Contrôle supplémentaire des centres déjà localisés
+
+Le détecteur proposé en amont atteint 33 des 36 centres rouges, pour 55 taches candidates sur les cinq premières pages. Les pointes rouges et les traces voisines peuvent entrer dans les détections. Les trois centres manqués apparaissent tous sur f111v. Voir les [détections](resultats/02-couleur/peaks.csv) et le [contrôle](resultats/02-couleur/control.csv).
+
+Je fige un second contrôle de la couleur avant de faire lire les dix-huit autres pages. Il prend les coordonnées des centres lues à la vue, puis compare les médianes de R, G et B dans un carré de onze pixels de côté. Classer rouge si R−G ≥ 38, R−B ≥ 30 et G < 122. Le seuil 38 est ajusté sur les cinq premières pages. Sur celles-ci R−G va jusqu’à 37 pour les autres centres et commence à 40 pour les rouges. Ne pas réajuster les seuils sur les autres pages. Ce classement exige des coordonnées et ne peut pas découvrir d'étoile.
+
+Les lecteurs automatiques des autres pages recevront uniquement les images entières et la question de la position et de la couleur des centres. Conserver leur inventaire comme première série. Comparer à ZL quant aux nombres et aux positions et à la mesure des pixels quant aux couleurs. Si un centre est mal localisé ou une marque mal classée, rapporter la série brute, les corrections justifiées visuellement et les incertitudes. Ne pas imposer d’alternance. Comparer aussi les scores de report du cycle avant et après ces décisions. Aucun de ces contrôles ne remplace une expertise indépendante sur les pigments.
