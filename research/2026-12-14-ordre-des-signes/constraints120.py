@@ -204,9 +204,11 @@ class Table:
             self.masscache[mask,k]=(weight,deleted)
         return self.masscache[mask,k]
 
-    def clumps(self,mode,k,budgets):
+    def clumps(self,mode,k,budgets,limit=None):
         """Worst unavoidable letter fraction. Exact minimum of the SCC bound."""
-        full=(1<<len(self.chars))-1
+        # A subgraph suffices for a valid lower bound. Omitted vertices
+        # retain all their mass in the denominator, even when silent.
+        full=(1<<len(self.chars[:limit]))-1
         arcs=self.adjacent(mode,k)
         def components(active):
             reach={v:(arcs[v]&active)|v for v in arcs if v&active}
@@ -233,6 +235,10 @@ class Table:
             def score(g):
                 weight,loss=self.loss(g,k)
                 return Fraction(weight-loss,max(1,denom-loss))
+            if full==silent:
+                for b in choices:
+                    best[b]=(Fraction(0),silent,0)
+                return
             main=max(components(full^silent),key=score)
             value=score(main)
             for b in choices:
