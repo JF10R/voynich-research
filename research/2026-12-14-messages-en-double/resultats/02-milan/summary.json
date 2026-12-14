@@ -1,0 +1,51 @@
+{
+  "fragment": {
+    "enrolled": 16,
+    "found": [
+      [
+        23,
+        24
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        64,
+        65
+      ]
+    ],
+    "missed": [],
+    "reciprocals": 6,
+    "wrong": []
+  },
+  "main": {
+    "enrolled": 14,
+    "found": [
+      [
+        23,
+        24
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        36,
+        37
+      ],
+      [
+        64,
+        65
+      ]
+    ],
+    "missed": [],
+    "reciprocals": 5,
+    "wrong": []
+  },
+  "qualified": true
+}
