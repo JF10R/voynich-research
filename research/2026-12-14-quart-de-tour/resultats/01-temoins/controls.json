@@ -1,0 +1,14 @@
+{
+  "positive_all": 100,
+  "real": {
+    "half": [
+      82,
+      94
+    ],
+    "hour": [
+      48,
+      48
+    ]
+  },
+  "rejected_all": 100
+}
