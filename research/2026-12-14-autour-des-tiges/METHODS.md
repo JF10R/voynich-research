@@ -1,0 +1,9 @@
+# 92 · Boundaries at illustrations
+
+The [design](PROTOCOLE.md) and [decision rules](REGLES.md) separate external word recognition from a test of graphic resemblance. [Latin](latin92.py) uses the 77 previously deposited Macer items for training, reciprocal unique location agreement within eight pixels for testing and matching readings after u/v and i/j folding. [Voynich](border92.py) uses aligned strict ZL and IT P0 on sheets with no herbal panel for training. Units include ch, sh and c[kptf]h. Single EVA symbols are a sensitivity analysis. For edge pair ab the score is (I + 0.5)/(I + S N/M + 1), with internal and spaced counts I and S, total counts N and M. Require > 0.5. A concordance or AUC is the probability of correctly ranking two opposite classes with half credit for a tie.
+
+[Calibration](calibration92.py) draws simulated insertions before [testing](targets92.py). Match sheet, hand, Currier class, lengths and line-edge flags. Only the exchange test also requires one interruption per line. The one-sided Hoeffding cap is (mean sheet hit rate + sqrt(log(100)/(2m))) / mean sheet sensitivity for m sheets. It assumes the same split probability at eligible sites and treats the reference cell sensitivities as fixed. The cells use class and left/right lengths truncated at three. False hits are retained. This is not a prevalence estimate for all drawings.
+
+[Check the BPE data](tauber92.py) separately with `python3 -B tauber92.py` and compare stdout with `TAUBER.json`. The first stored point in the series is merge one. Match all 30 stored merge counts between the two tables. Compare the displayed 95th percentile directly. No new segmentation enters the test.
+
+See the [offline reproduction guide](../2026-12-14-alphabet-de-ligne/REPRODUCTION.md) for input layout, versions and commands.
