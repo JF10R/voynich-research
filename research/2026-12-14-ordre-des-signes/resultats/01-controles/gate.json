@@ -1,0 +1,35 @@
+{
+  "all_blocks": 38,
+  "below_22": 0,
+  "highest_frequency": 0.133553,
+  "passed": true,
+  "summary": [
+    {
+      "errors": 0,
+      "mode": "L",
+      "negative": 38,
+      "passed": true,
+      "planted": 76,
+      "raw_rejected": 38,
+      "rejected": 38
+    },
+    {
+      "errors": 0,
+      "mode": "C",
+      "negative": 38,
+      "passed": true,
+      "planted": 76,
+      "raw_rejected": 38,
+      "rejected": 38
+    },
+    {
+      "errors": 0,
+      "mode": "D",
+      "negative": 38,
+      "passed": true,
+      "planted": 76,
+      "raw_rejected": 38,
+      "rejected": 38
+    }
+  ]
+}

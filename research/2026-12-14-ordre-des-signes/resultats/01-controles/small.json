@@ -1,0 +1,17 @@
+{
+  "C_rank_checks": 270,
+  "C_rank_tight": 227,
+  "C_share_checks": 810,
+  "C_share_tight": 192,
+  "D_rank_checks": 270,
+  "D_rank_tight": 238,
+  "D_share_checks": 810,
+  "D_share_tight": 205,
+  "L_rank_checks": 270,
+  "L_rank_tight": 219,
+  "L_share_checks": 810,
+  "L_share_tight": 438,
+  "named_examples": 15,
+  "ordered_words_checked": 16380,
+  "passed": true
+}
