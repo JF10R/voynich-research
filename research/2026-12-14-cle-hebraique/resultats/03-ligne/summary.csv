@@ -1,0 +1,5 @@
+witness,forms,signs,letters,exact,many_to_one,pairs_in_conflict,permutations,feasible_orders,feasible_broad
+ACL,27,14,15,0,0,1,72,0,0
+ACL,22,14,14,0,0,2,72,0,0
+Moment,27,14,14,4,4,0,72,1,1
+Moment,22,14,13,0,4,1,72,0,1

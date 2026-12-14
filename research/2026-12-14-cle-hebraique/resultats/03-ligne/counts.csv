@@ -1,0 +1,51 @@
+witness,forms,vector,from_code,to_hebrew,same
+ACL,27,0 0 0 0 0 0 0 0 0 1,8,נ,True
+ACL,27,0 0 0 0 0 0 1 0 0 0,Q,ב ח,False
+ACL,27,0 0 0 0 1 1 0 0 0 1,Z,א,True
+ACL,27,0 0 0 0 1 1 1 0 1 1,O,י,True
+ACL,27,0 0 0 1 0 0 0 0 0 0,M P,כ ן,True
+ACL,27,0 0 1 0 0 1 1 0 1 0,R,ל,True
+ACL,27,0 1 0 0 0 0 0 0 1 0,F,ע,True
+ACL,27,0 1 0 0 1 0 0 0 0 1,E,ש,True
+ACL,27,1 0 0 0 0 0 0 0 0 0,S V,מ צ ת,False
+ACL,27,1 0 0 0 0 0 1 0 0 0,2,,False
+ACL,27,1 1 0 0 0 1 1 1 0 1,9,ו,True
+ACL,27,1 1 1 2 0 0 0 0 0 0,A,ה,True
+ACL,22,0 0 0 0 0 0 0 0 0 1,8,,False
+ACL,22,0 0 0 0 0 0 1 0 0 0,Q,ב ח,False
+ACL,22,0 0 0 0 1 1 0 0 0 1,Z,א,True
+ACL,22,0 0 0 0 1 1 1 0 1 1,O,י,True
+ACL,22,0 0 0 1 0 0 0 0 0 0,M P,כ,False
+ACL,22,0 0 0 1 0 0 0 0 0 1,,נ,False
+ACL,22,0 0 1 0 0 1 1 0 1 0,R,ל,True
+ACL,22,0 1 0 0 0 0 0 0 1 0,F,ע,True
+ACL,22,0 1 0 0 1 0 0 0 0 1,E,ש,True
+ACL,22,1 0 0 0 0 0 0 0 0 0,S V,מ צ ת,False
+ACL,22,1 0 0 0 0 0 1 0 0 0,2,,False
+ACL,22,1 1 0 0 0 1 1 1 0 1,9,ו,True
+ACL,22,1 1 1 2 0 0 0 0 0 0,A,ה,True
+Moment,27,0 0 0 0 0 0 0 0 0 1,8,נ,True
+Moment,27,0 0 0 0 0 0 1 0 0 0,Q,ב,True
+Moment,27,0 0 0 0 1 1 0 0 0 1,Z,א,True
+Moment,27,0 0 0 0 1 1 1 0 1 1,O,י,True
+Moment,27,0 0 0 1 0 0 0 0 0 0,M P,כ ן,True
+Moment,27,0 0 1 0 0 1 1 0 1 0,R,ל,True
+Moment,27,0 1 0 0 0 0 0 0 1 0,F,ע,True
+Moment,27,0 1 0 0 1 0 0 0 0 1,E,ש,True
+Moment,27,1 0 0 0 0 0 0 0 0 0,S V,מ צ,True
+Moment,27,1 0 0 0 0 0 1 0 0 0,2,ת,True
+Moment,27,1 1 0 0 0 1 1 1 0 1,9,ו,True
+Moment,27,1 1 1 2 0 0 0 0 0 0,A,ה,True
+Moment,22,0 0 0 0 0 0 0 0 0 1,8,,False
+Moment,22,0 0 0 0 0 0 1 0 0 0,Q,ב,True
+Moment,22,0 0 0 0 1 1 0 0 0 1,Z,א,True
+Moment,22,0 0 0 0 1 1 1 0 1 1,O,י,True
+Moment,22,0 0 0 1 0 0 0 0 0 0,M P,כ,False
+Moment,22,0 0 0 1 0 0 0 0 0 1,,נ,False
+Moment,22,0 0 1 0 0 1 1 0 1 0,R,ל,True
+Moment,22,0 1 0 0 0 0 0 0 1 0,F,ע,True
+Moment,22,0 1 0 0 1 0 0 0 0 1,E,ש,True
+Moment,22,1 0 0 0 0 0 0 0 0 0,S V,מ צ,True
+Moment,22,1 0 0 0 0 0 1 0 0 0,2,ת,True
+Moment,22,1 1 0 0 0 1 1 1 0 1,9,ו,True
+Moment,22,1 1 1 2 0 0 0 0 0 0,A,ה,True
