@@ -99,7 +99,7 @@ def run(dest):
     fields=dict(base=len(base),added=len(chosen),total=len(base)+len(chosen),pool=len(vocab-base),
         sites=len(rows),types=len(set(x["word"] for x in info.values())),unique_clauses=len(clauses),
         minimal=len(reduce_clauses(clauses)),lower_sites=len(set(t["id"] for t in out)),
-        affected_pages=len(set(t["page"] for t in out)),
+        affected_pages=len(set(t["page"] for t in out)),  # pages of the lower-bound witness only
         single_clause_count=sum(len(u)==1 for u in clauses),
         printed_targets=sum(w in {x["word"] for x in info.values()} for w in chosen),
         covered_by_direct=sum(x["added_word"] for x in locked))
