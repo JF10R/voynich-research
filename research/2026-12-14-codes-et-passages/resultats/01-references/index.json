@@ -1,0 +1,20 @@
+{
+  "alt": {
+    "eligible": 1279,
+    "starts": 12993407,
+    "units": 13115238
+  },
+  "distinct_strings": 2691,
+  "letters": {
+    "eligible": 2571,
+    "starts": 94764094,
+    "units": 95014988
+  },
+  "records": 2691,
+  "sha256": "709d66835e716923bb8d8bf08e3756befd9c4d4fe4bd0861073ce43a8c31b453",
+  "words": {
+    "eligible": 2323,
+    "starts": 16822760,
+    "units": 17058742
+  }
+}

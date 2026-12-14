@@ -1,0 +1,23 @@
+{
+  "bede": {
+    "chapters": 14,
+    "excerpt_sha256": "26d0f41b14455907c61690474d885c68f3b00dd899c3a39a51565efee121b98e",
+    "url": "https://la.wikisource.org/w/index.php?title=De_natura_rerum_(Beda)&oldid=174328",
+    "words": 1577
+  },
+  "macer": "c251598bbab3f9f93de40a72d4e039c17f52ce079dd95e86c7322f9a2283893b",
+  "viandier": [
+    {
+      "file": "viandier-sion.htm",
+      "paragraphs": 132,
+      "sha256_text": "b635546f78e6b496cb0cbea3c698e1310efa944dca1f478c7c5a50b9786c277f",
+      "words": 4231
+    },
+    {
+      "file": "vi-vat.htm",
+      "paragraphs": 169,
+      "sha256_text": "f48877606f5635ada019d9289c84472e15c2fac3743040da7bbad816eb9843f0",
+      "words": 7558
+    }
+  ]
+}

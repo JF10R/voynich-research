@@ -1,0 +1,37 @@
+{
+  "0": {
+    "draws": 40,
+    "mix": {
+      "no_match": 40
+    },
+    "positive": {
+      "ambiguous": 3,
+      "success": 37
+    },
+    "qualified": true,
+    "swap": {
+      "ambiguous": 3,
+      "wrong": 37
+    }
+  },
+  "1": {
+    "draws": 170,
+    "mix": {
+      "low_information": 5,
+      "no_match": 35
+    },
+    "no_variants": 4,
+    "positive": {
+      "ambiguous": 11,
+      "success": 28,
+      "wrong": 1
+    },
+    "qualified": false,
+    "swap": {
+      "ambiguous": 11,
+      "wrong": 29
+    },
+    "weak_fit": 105,
+    "weak_suffix": 21
+  }
+}

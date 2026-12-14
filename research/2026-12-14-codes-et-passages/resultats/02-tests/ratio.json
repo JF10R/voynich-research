@@ -1,0 +1,22 @@
+{
+  "example": [
+    {
+      "ratio": "1",
+      "seq": "AABCBC"
+    },
+    {
+      "ratio": "3",
+      "seq": "aabcde"
+    },
+    {
+      "ratio": "0",
+      "seq": "adbcbc"
+    }
+  ],
+  "totals": {
+    "codes_and_keys": 5832,
+    "equal": 1212,
+    "larger": 2112,
+    "smaller": 2508
+  }
+}
