@@ -1,0 +1,24 @@
+{
+  "external": {
+    "ita1885_vpl": {
+      "bytes": "4672832",
+      "path": "ita1885_vpl.zip",
+      "range": "",
+      "sha256": "5cecd38ac89342b46dc5ba43e166959f393a3f450329531b1ace9632f083156c",
+      "url": "https://ebible.org/Scriptures/ita1885_vpl.zip"
+    },
+    "latVUC_vpl": {
+      "bytes": "4920211",
+      "path": "latVUC_vpl.zip",
+      "range": "",
+      "sha256": "e9414a60cc1787669c5a299482da4917905546951d4cdce55b0553222e67285b",
+      "url": "https://ebible.org/Scriptures/latVUC_vpl.zip"
+    }
+  },
+  "regression": {
+    "generated/naibbe_ciphertext.txt": "0a513353388ab77af3650c2e9906bc8d5d9563f90bee3fa34ebc7f4089891f60",
+    "input/nathist_book16.txt": "7d105774267c4b474777b53b8aa693aea3b4f35b722f9fb1de702db77d1d1fe7",
+    "naibbe_cv_vc_reuse.py": "542fbd28602c256974a525baac62d8d5f4bf7a18a6d5f91805b86baff57ca025",
+    "references/naibbe_tables.csv": "434683bbae338737f88b14dde7f2f1e74c9b3b4ba8ee06b7a3b0ac08cfbae533"
+  }
+}

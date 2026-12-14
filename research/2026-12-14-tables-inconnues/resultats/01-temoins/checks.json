@@ -1,0 +1,20 @@
+{
+  "highs": "1.16.1",
+  "known": 1,
+  "new_keys": 6,
+  "new_original_tables": 6,
+  "numpy": "2.4.6",
+  "qualified": true,
+  "toy": {
+    "cases": 339,
+    "enumerated": 291837,
+    "exact_free_tokens": 339,
+    "exact_free_types": 339,
+    "exact_outside_tokens": 296,
+    "exact_outside_types": 327,
+    "exact_size": 333,
+    "exact_sum_min": 339,
+    "separated": 25,
+    "valid": 12204
+  }
+}
