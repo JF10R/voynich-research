@@ -1,0 +1,9 @@
+# 98 · Testing two proposed correspondences and a decimal serial
+
+[Design](PROTOCOLE.md) and [follow-up](VERIFICATION.md). Credit to RemoteFox and Bystroushaak for the two source tables and the proposed visual links, pinned in the [report](RAPPORT.md). This is a new implementation of a narrower prediction test. [Enumeration](anneau98.py) uses all 17 starts and 16 nonzero steps modulo 17. The grouped reading allows p/f, I/e/c, [d:j]/d and the removal of the v component. The station 12 change and an extra rare-sign assimilation are sensitivities. A longest common subsequence and an unordered multiplicity bound allow skipping signs. The fixed pair code compares equality partitions. Unique pairs alone cannot identify a free code.
+
+[Cards](cartes98.py) use the original photographed regions and frozen cutouts. [Scoring](lectures98.py) couples the stored blind votes with their independently shuffled targets. The same two model instances are not human experts. [Serial search](serie98.py) limits the signed step by the observed maxima, uses suffix congruences and solves the remaining fixed-digit constraints. Four ZL choices plus IT, GC and FG are seven readings. Reversing vertical order adds nothing with both step signs. The real calendar is a positive control on numerical transcriptions and has no role in choosing the Voynich glyph segmentation.
+
+[Independent check](verifier98.py) needs GC and FG in `PLACE_91`. Optional `--z3` checks integer constraints. With `deck98` also in this directory, 12 plate hashes are checked. The [receipt](CONTROLE.json) records 89 inconsistent systems and three satisfiable controls in the optional pass, not 92 independent manuscript tests.
+
+See the [offline reproduction guide](../2026-12-14-alphabet-de-ligne/REPRODUCTION.md) for input layout, versions and commands.

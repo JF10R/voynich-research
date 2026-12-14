@@ -1,0 +1,93 @@
+{
+  "numbers": {
+    "drop": 210,
+    "drop_open": 10,
+    "gaps": 1904,
+    "gaps_open": 45,
+    "pairs.csv": 18,
+    "synthetic_unique": 10,
+    "words.csv": 14
+  },
+  "ratings": {
+    "files_verified": 12,
+    "readers": {
+      "1": {
+        "column": 17,
+        "rare": {
+          "C09": [
+            13,
+            16,
+            1,
+            false
+          ],
+          "C23": [
+            17,
+            "",
+            2,
+            true
+          ],
+          "C27": [
+            17,
+            12,
+            1,
+            true
+          ]
+        },
+        "wheel": 16
+      },
+      "2": {
+        "column": 17,
+        "rare": {
+          "C09": [
+            13,
+            16,
+            1,
+            false
+          ],
+          "C23": [
+            17,
+            "",
+            2,
+            true
+          ],
+          "C27": [
+            17,
+            13,
+            1,
+            true
+          ]
+        },
+        "wheel": 16
+      }
+    }
+  },
+  "transfer": {
+    "ceilings": {
+      "literal_Q1": 8,
+      "literal_Q2": 10,
+      "literal_Q3": 10,
+      "literal_Q4": 10,
+      "more_permissive": 12,
+      "pooled": 11,
+      "s_in_12": 12
+    },
+    "code_layouts": 12,
+    "comparison_modes": 6,
+    "longest": {
+      "literal_Q1": 8,
+      "literal_Q2": 9,
+      "literal_Q3": 8,
+      "literal_Q4": 8,
+      "more_permissive": 10,
+      "pooled": 9,
+      "s_in_12": 10
+    },
+    "transfer_versions": 7,
+    "unseen_hits": 0,
+    "walks": 272
+  },
+  "z3": {
+    "sat": 3,
+    "unsat": 89
+  }
+}
