@@ -1,0 +1,55 @@
+{
+  "French1": {
+    "between": {
+      "single": 100
+    },
+    "excess": {
+      "single": 100
+    },
+    "planted": {
+      "ok": 100
+    }
+  },
+  "French2": {
+    "between": {
+      "single": 100
+    },
+    "excess": {
+      "single": 100
+    },
+    "planted": {
+      "ok": 100
+    }
+  },
+  "GKS1": {
+    "between": {
+      "single": 100
+    },
+    "excess": {
+      "single": 100
+    },
+    "planted": {
+      "ok": 100
+    }
+  },
+  "GKS2": {
+    "between": {
+      "single": 100
+    },
+    "excess": {
+      "single": 100
+    },
+    "planted": {
+      "ok": 100
+    }
+  },
+  "qualified": true,
+  "toy": {
+    "fd_joint": 13,
+    "fd_ok": 97,
+    "joint": 97,
+    "length": 3888,
+    "ok": 1009,
+    "single": 624
+  }
+}
