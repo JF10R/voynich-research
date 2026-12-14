@@ -1,0 +1,9 @@
+metric,role,target,word,reference,n,delta_raw
+gap,before,f1v.2.w4,ochy,f8r.1.w3,1,-130
+gap,before,f26r.2.w7,dy,f31r.14.w4,1,-48
+gap,end,f99v.10.w10,dain,f99r.15.w3,2,-91
+gap,end,f99r.29.w10,dald,f99r.15.w3,2,-78
+width,before,f40r.10.w3,chdy,f40r.3.w3,1,0.19900124599261027
+width,before,f27r.3.w7,chy,f27r.4.w4,3,-0.16849792404819475
+width,end,f106v.38.w10,oty,f106v.45.w7,1,-0.5538851132264377
+width,end,f77v.6.w11,dal,f77v.18.w6,3,-0.5296548028173245

@@ -1,0 +1,17 @@
+no,which,id,word,oid,n,region,url,sha256
+1,target,f1v.2.w4,ochy,1006077,1,"689,1939,590,162","https://collections.library.yale.edu/iiif/2/1006077/689,1939,590,162/full/0/default.jpg",43065eacad8a743816eb2b7d9acd8cf882a9bb498f1cea84602d12fede99f77d
+1,reference,f8r.1.w3,otshal,1006090,1,"257,1122,805,241","https://collections.library.yale.edu/iiif/2/1006090/257,1122,805,241/full/0/default.jpg",2dfbbfab02ca4220a7ad1ade4b6be69d0401df9a64762e3883ffa87640e07e7e
+2,target,f26r.2.w7,dy,1006124,1,"1280,481,625,165","https://collections.library.yale.edu/iiif/2/1006124/1280,481,625,165/full/0/default.jpg",a593efb741d70ec23ae25c3725dbf2c8e8b3f8d2392cea6eb06921ac5949a6db
+2,reference,f31r.14.w4,daiin,1006134,1,"351,1268,665,153","https://collections.library.yale.edu/iiif/2/1006134/351,1268,665,153/full/0/default.jpg",3968b083d7346a556796d60e97a9ea66a4bb911fa1d085cfa046e9e0b37edc64
+3,target,f99v.10.w10,dain,1006247,2,"1857,547,705,172","https://collections.library.yale.edu/iiif/2/1006247/1857,547,705,172/full/0/default.jpg",111f6dfc34b8ecb9230cb5a0d144afef4cbd788048ddda2f440108941c91d5e5
+3,reference,f99r.15.w3,daiin,1006246,2,"467,797,961,164","https://collections.library.yale.edu/iiif/2/1006246/467,797,961,164/full/0/default.jpg",f17eba5496a1b1d92f589c33ee9be256a379ec8d2bba3da1ebe2ff5a2e3e2901
+4,target,f99r.29.w10,dald,1006246,2,"1774,1541,694,161","https://collections.library.yale.edu/iiif/2/1006246/1774,1541,694,161/full/0/default.jpg",f17eba5496a1b1d92f589c33ee9be256a379ec8d2bba3da1ebe2ff5a2e3e2901
+4,reference,f99r.15.w3,daiin,1006246,2,"467,797,961,164","https://collections.library.yale.edu/iiif/2/1006246/467,797,961,164/full/0/default.jpg",f17eba5496a1b1d92f589c33ee9be256a379ec8d2bba3da1ebe2ff5a2e3e2901
+5,target,f40r.10.w3,chdy,1006152,1,"652,1336,354,173","https://collections.library.yale.edu/iiif/2/1006152/652,1336,354,173/full/0/default.jpg",540cff9e3a031c5de5ba9d5c7e388cd50980b0d225a1f89b97bda2c6f0de60b7
+5,reference,f40r.3.w3,chdy,1006152,1,"543,909,330,176","https://collections.library.yale.edu/iiif/2/1006152/543,909,330,176/full/0/default.jpg",540cff9e3a031c5de5ba9d5c7e388cd50980b0d225a1f89b97bda2c6f0de60b7
+6,target,f27r.3.w7,chy,1006126,3,"1364,680,313,156","https://collections.library.yale.edu/iiif/2/1006126/1364,680,313,156/full/0/default.jpg",978616e82efb3a452075ab98f7cde7351c373af0ecf668896c77af4f48abb9d5
+6,reference,f27r.4.w4,chy,1006126,3,"920,745,323,152","https://collections.library.yale.edu/iiif/2/1006126/920,745,323,152/full/0/default.jpg",978616e82efb3a452075ab98f7cde7351c373af0ecf668896c77af4f48abb9d5
+7,target,f106v.38.w10,oty,1006261,1,"2309,2560,271,175","https://collections.library.yale.edu/iiif/2/1006261/2309,2560,271,175/full/0/default.jpg",41e4c5cd7a0b171517dea7724fc3b858ffe38293f043f317061e93a99c47ffc5
+7,reference,f106v.45.w7,oty,1006261,1,"1618,3063,308,192","https://collections.library.yale.edu/iiif/2/1006261/1618,3063,308,192/full/0/default.jpg",41e4c5cd7a0b171517dea7724fc3b858ffe38293f043f317061e93a99c47ffc5
+8,target,f77v.6.w11,dal,1006213,3,"2467,761,278,157","https://collections.library.yale.edu/iiif/2/1006213/2467,761,278,157/full/0/default.jpg",e2e2f629753bfe6a9c111d8157ac63cfc4524966cbf367ddaaffece07cffdab2
+8,reference,f77v.18.w6,dal,1006213,3,"1907,1497,317,167","https://collections.library.yale.edu/iiif/2/1006213/1907,1497,317,167/full/0/default.jpg",e2e2f629753bfe6a9c111d8157ac63cfc4524966cbf367ddaaffece07cffdab2
