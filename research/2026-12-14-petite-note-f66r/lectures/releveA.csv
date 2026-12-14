@@ -1,0 +1,43 @@
+id,reading,alternative,confidence,note
+01,def,clef,1,Attaque fermée ou cl joint et finale barrée floue
+02,clas,das,1,Hampe bouclée soudée au c et s anguleux
+03,clerc,-,2,c suivi d’une haute hampe bouclée et c ouvert en fin
+04,muaſ,muſ,0,Jambages serrés et petite boucle avant la longue finale suivie de ponctuation
+05,mor,-,2,Trois jambages puis o et r à losange
+06,des,-,2,d incliné et s à deux pans
+07,deſ,del,0,Attaque empâtée et hampe finale recourbée sans barre nette
+08,mua,nma,1,Cinq jambages avant a
+09,dat,clat,1,Hampe droite jointe à la panse et t court
+10,ſeul,-,2,Longue initiale descendante et l bouclé
+11,dec,des,0,d couché et dernier crochet peu distinct sous un point
+12,dei,-,1,d très étiré et i détaché avec trait suscrit
+13,dun,dim,1,d incliné puis quatre jambages dont le dernier plonge
+14,prouf,-,2,p et f sous la ligne
+15,dun,dim,0,d couché puis ondulations à terminaison plongeante
+16,chef,-,2,c lié au h et f barré
+17,clere,dere,1,c soudé à la hampe droite et e final à losange
+18,chief,-,2,h à retour sous la ligne et f barré
+19,mco,meo,1,Trois jambages puis lettre ouverte collée au o
+20,mus,mis,0,Jambages mal séparés et finale à deux boucles
+21,chef,-,2,h et e se touchent et f descend
+22,dun,dim,1,d incliné et quatre jambages avec retour final
+23,nul,mil,1,Quatre jambages puis l droit
+24,bel,-,2,b et e accolés et l bouclé
+25,mie,mue,0,Ligne basse à attaque ondulée et finale tronquée
+26,duo,-,2,d à double boucle et o fermé
+27,dan,dau,0,Première panse tachée et deux jambages peu liés à la fin
+28,deo,-,2,d droit et o fermé
+29,clef,def,1,Hampe bouclée liée au c et f très allongé
+30,Brief,-,2,B rehaussé et f barré
+31,don,-,2,d et o accolés et n angulaire
+32,ui?,ni?,0,Début coupé et point sur un jambage puis contact avec le bord droit
+33,Dum,Dim,1,Initiale haute et suite de jambages indistincts
+34,ſeul,-,2,Longue initiale et l à boucle
+35,dēm,dem,1,Trait fin au-dessus du groupe et trois jambages finaux
+36,clar,dar,1,Hampe initiale bouclée et dernier losange lié au a
+37,des,-,2,d à panse anguleuse et s à deux pans
+38,uel,nel,0,Ligne basse à deux ondulations et hampe finale isolée
+39,deſ,-,2,d incliné et longue finale sans traverse
+40,mea,-,1,Trois jambages initiaux et a ouvert
+41,dēi,dei,0,Fin trait suscrit et contact avec la ligne haute avant le dernier jambage
+42,nef,-,2,Deux jambages initiaux liés et f barré

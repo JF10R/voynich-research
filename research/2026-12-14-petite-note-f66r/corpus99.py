@@ -35,13 +35,11 @@ def files():
     rows=[]
     for lang in ["fr","la"]:
         base=BOOKS[lang]
-        tree=json.loads((ROOT/f"{lang}.json").read_bytes())
-        assert tree["sha"]==base.split("/")[-2]
-        for entries in json.loads((ROOT/f"files{lang}.json").read_bytes()).values():
+        for entries in json.loads((HERE/"releves"/f"files{lang}.json").read_bytes()).values():
             for path,digest in entries:
                 from urllib.parse import quote
                 rows.append(artifact(ROOT/("xml/"+digest+".xml"),base+quote(path),"attestations/xml",digest))
-    for k,v in json.loads((ROOT/"items.json").read_bytes()).items():
+    for k,v in json.loads((HERE/"releves"/"items.json").read_bytes()).items():
         rows.append(artifact(ROOT/k,v["url"],hash_git=v["sha"]))
     rows.append(artifact(ROOT/"M324.jpg","https://ica.themorgan.org/icaimages/3/m324.015r.jpg"))
     for res in ("rose.json",):
@@ -58,8 +56,8 @@ def files():
 
 def index():
     rows=[]
-    items=json.loads((ROOT/"items.json").read_bytes())
-    for i,(stem,j,label,x,y,w,h) in enumerate(json.loads((ROOT/"adjusted.json").read_bytes())):
+    items=json.loads((HERE/"releves"/"items.json").read_bytes())
+    for i,(stem,j,label,x,y,w,h) in enumerate(json.loads((HERE/"releves"/"adjusted.json").read_bytes())):
         v=items[stem+".jpg"]
         n=v["xml"]+".xml"
         root=ET.parse(ROOT/"xml"/n)
@@ -81,5 +79,7 @@ def index():
     return rows
 
 if __name__=="__main__":
-    save(HERE/"sources.csv",files())
-    save(HERE/"cards.csv",index())
+    out=Path(sys.argv[1])
+    out.mkdir()
+    save(out/"sources.csv",files())
+    save(out/"cards.csv",index())

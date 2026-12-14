@@ -1,0 +1,21 @@
+reader,control,n,first,clear,unsure,no_read,missed
+A,word,39,28,19,7,1,K38 K14 K34 K30 K29 K21 K26 K33 K32 K17 K31
+A,start,21,20,8,3,0,K38
+A,starts_d,15,15,7,3,0,
+A,starts_cl,6,5,1,0,0,K38
+A,end,14,13,9,2,1,K33
+A,ends_f,8,8,6,0,0,
+A,ends_l,6,5,3,2,1,K33
+A,m_initial,6,6,2,2,0,
+A,m_final,6,6,2,2,0,
+A,clef,2,1,0,0,0,K38
+B,word,39,32,22,4,0,K31 K17 K30 K14 K33 K26 K37
+B,start,21,19,14,1,0,K17 K14
+B,starts_d,15,15,11,0,0,
+B,starts_cl,6,4,3,1,0,K17 K14
+B,end,14,13,9,3,0,K33
+B,ends_f,8,8,6,1,0,
+B,ends_l,6,5,3,2,0,K33
+B,m_initial,6,6,2,1,0,
+B,m_final,6,6,2,1,0,
+B,clef,2,2,1,1,0,

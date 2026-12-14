@@ -1,0 +1,72 @@
+{
+  "kbr0478.jpg": {
+    "locale": "fr",
+    "file": "data/kbr_9232-examensMoraux/BE-KBR00_B-18374984_0000-00-00_00_0478.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval/bc4a105f6e8316a9b30d9ce5d98dda2ba947d7d4/data/kbr_9232-examensMoraux/BE-KBR00_B-18374984_0000-00-00_00_0478.jpg",
+    "sha": "8f10cf61242f2d2fb2100b4030ac3569e6eb578f",
+    "xml": "fa68cc217a00373e5dd55ef3d4fc2cd7b81fc7f9"
+  },
+  "kbr0480.jpg": {
+    "locale": "fr",
+    "file": "data/kbr_9232-examensMoraux/BE-KBR00_B-18374984_0000-00-00_00_0480.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval/bc4a105f6e8316a9b30d9ce5d98dda2ba947d7d4/data/kbr_9232-examensMoraux/BE-KBR00_B-18374984_0000-00-00_00_0480.jpg",
+    "sha": "c340598ca35dd28553610a04d9aab311b85eeebe",
+    "xml": "3ea5be1d4cd36f7a00d2d08fc7e37a8e0ecaf05f"
+  },
+  "penns51r.jpg": {
+    "locale": "fr",
+    "file": "data/pennsylvania_codex_909-eneide/51r.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval/bc4a105f6e8316a9b30d9ce5d98dda2ba947d7d4/data/pennsylvania_codex_909-eneide/51r.jpg",
+    "sha": "0b96200a905c60e82dd3654120ee6ee2a9e94d40",
+    "xml": "0927a9c12c52037a395d35a81e43e3572141f5cc"
+  },
+  "penns52r.jpg": {
+    "locale": "fr",
+    "file": "data/pennsylvania_codex_909-eneide/52r.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval/bc4a105f6e8316a9b30d9ce5d98dda2ba947d7d4/data/pennsylvania_codex_909-eneide/52r.jpg",
+    "sha": "018756483b71ed572b9061ad5ba07b1189e627e8",
+    "xml": "73bef0f2d1a9957b84700c01a5160370d984a7a5"
+  },
+  "penns53r.jpg": {
+    "locale": "fr",
+    "file": "data/pennsylvania_codex_909-eneide/53r.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval/bc4a105f6e8316a9b30d9ce5d98dda2ba947d7d4/data/pennsylvania_codex_909-eneide/53r.jpg",
+    "sha": "d75881286a21c0fffc43613145ba0c4634a98775",
+    "xml": "e70f1499f3ec11e7a2403915c266b383282ea774"
+  },
+  "BGO.jpg": {
+    "locale": "la",
+    "file": "data/BGO-511/SBB_PK_Mgo511_026r.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval-lat/292525969ad98380b398e6606a9c2a36d51913ae/data/BGO-511/SBB_PK_Mgo511_026r.jpg",
+    "sha": "7a96f5ea0d847fe031955dd0f9a9cd07b4dae67c",
+    "xml": "f54777ca9d6f1edb81d4ac67531bbb9f582935fe"
+  },
+  "Laure41v.jpg": {
+    "locale": "la",
+    "file": "data/LaurentianusPluteus39.34/1v.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval-lat/292525969ad98380b398e6606a9c2a36d51913ae/data/LaurentianusPluteus39.34/1v.jpg",
+    "sha": "2bd6404532de687e6435850e3838e59d7c56f13a",
+    "xml": "451a02a341cb9f3c456c89850bacf75c60e99a22"
+  },
+  "PalLa-2v.jpg": {
+    "locale": "la",
+    "file": "data/PalLat373/Biblioteca Apostolica Vaticana, ms. Cod. pal. lat. 373 - 2v.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval-lat/292525969ad98380b398e6606a9c2a36d51913ae/data/PalLat373/Biblioteca%20Apostolica%20Vaticana%2C%20ms.%20Cod.%20pal.%20lat.%20373%20-%202v.jpg",
+    "sha": "da4c29291e9b4b515490ebae5aa3b09fb8c2c0d9",
+    "xml": "a62420c1fe7121eb743d1ae0742da9496513f07e"
+  },
+  "PalLa-3r.jpg": {
+    "locale": "la",
+    "file": "data/PalLat373/Biblioteca Apostolica Vaticana, ms. Cod. pal. lat. 373 - 3r.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval-lat/292525969ad98380b398e6606a9c2a36d51913ae/data/PalLat373/Biblioteca%20Apostolica%20Vaticana%2C%20ms.%20Cod.%20pal.%20lat.%20373%20-%203r.jpg",
+    "sha": "0c234f1d2cc45078f4aca07903d1a8c34ea3e2b0",
+    "xml": "b40e797ae3ed76caa87db6605ba2b4966f0190c9"
+  },
+  "Phi10-0.jpg": {
+    "locale": "la",
+    "file": "data/Phi_10a135/6025_0010-0.jpg",
+    "url": "https://raw.githubusercontent.com/HTR-United/cremma-medieval-lat/292525969ad98380b398e6606a9c2a36d51913ae/data/Phi_10a135/6025_0010-0.jpg",
+    "sha": "3d98420a3e90897a22742ac3d51509ecb5ee38ca",
+    "xml": "6405836070eefc2bf5d437fc7632c38b40fa88cb"
+  }
+}
