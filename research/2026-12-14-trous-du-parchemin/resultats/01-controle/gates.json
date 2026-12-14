@@ -1,0 +1,16 @@
+{
+  "r": {
+    "accept": 100,
+    "correct": 100,
+    "passed": true,
+    "removed_accept": 1,
+    "removed_high": 1
+  },
+  "v": {
+    "accept": 100,
+    "correct": 100,
+    "passed": true,
+    "removed_accept": 0,
+    "removed_high": 1
+  }
+}
