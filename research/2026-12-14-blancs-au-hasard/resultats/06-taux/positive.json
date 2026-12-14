@@ -1,0 +1,12 @@
+{
+  "alerts": {
+    "15pct": 100,
+    "3pct": 0,
+    "mixed": 0
+  },
+  "checks": {
+    "bounds": 3638,
+    "outcomes": 8190
+  },
+  "qualified": true
+}
