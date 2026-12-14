@@ -2,7 +2,7 @@
 
 **Si chaque légende végétale devait être recopiée au début d’une notice distincte, une grande majorité manquerait à l’appel.** Les deux transcriptions autorisent au maximum **46 renvois sur 194** et **25 sur 195**. On a laissé la liberté de mélanger tous les feuillets et même de résoudre les espaces faibles différemment à chaque occurrence. Ce sont des plafonds délibérément généreux. Aucun de ces nombres ne compte des traductions établies.
 
-[Protocole](INDEX-AVANT.md) · [Décision après le témoin](INDEX-DECISION.md) · [Détails des rapprochements](resultats-complets/voynich-index/matches.csv) · [Certificats des maxima](resultats-complets/voynich-index/assignment.json)
+[Comparer trois photos de `otaly`](OTALY.md) · [Protocole](INDEX-AVANT.md) · [Décision après le témoin](INDEX-DECISION.md) · [Détails des rapprochements](resultats-complets/voynich-index/matches.csv) · [Certificats des maxima](resultats-complets/voynich-index/assignment.json)
 
 ## Le geste qu'on a pu vérifier à Florence
 

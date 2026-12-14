@@ -47,7 +47,10 @@ def florence(name, key):
         nums = x["numero"]
         number = nums if nums.isdigit() and nums == y["numero"] else ""
         ranks[k] += 1
-        token = x["nom"].lower().split()[0].removesuffix("?")
+        pieces = x["nom"].lower().split()
+        if pieces[:1] == ["herba"]:
+            pieces = pieces[1:]
+        token = (pieces[0] if pieces else "").removesuffix("?")
         if not re.fullmatch(r"[a-z]+", token):
             token = ""
         out.append(Slot(f"fi-{k:04}.{ranks[k]}", str(k), (token,), number))

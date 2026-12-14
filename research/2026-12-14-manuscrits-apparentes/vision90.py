@@ -1,7 +1,7 @@
 """Small CPU inference path for the pinned, frozen DINOv2-S/14 checkpoint.
 
 No downloaded code. Only the public binary parameter file is needed.
-The caller supplies the pixels. See METHOD.md for the preprocessing and sources.
+The caller supplies the pixels. See METHODS.md for the preprocessing and sources.
 """
 from pathlib import Path
 import hashlib
