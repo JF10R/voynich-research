@@ -2,7 +2,9 @@
 
 ## État au 14 décembre 2026
 
-Les 51 phases et 108 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 112 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 112.** La seule disposition des centres rouges de f103r ne peut départager le cycle intercalaire et l’espacement régulier. [Le relevé](../research/2026-12-14-rouge-et-lune/INVENTAIRE.md) permet de vérifier la prémisse sur les scans. Une autre épreuve doit distinguer les deux explications au moyen de données extérieures à ces couleurs et prédire des positions avant de les choisir. Les [trois contradictions entre décans](../research/2026-12-14-degres-et-astres/RAPPORT.md) ne supposent aucun ordre de parcours.
 
 **Reprise après l’étude 101.** Des témoins historiques ont permis de tester des prédictions supplémentaires sur les dessins et les doubles chiffrés. Les [études 102 à 108](../research/2026-12-14-blancs-au-hasard/BILAN.md) bornent également des familles de tables et les copies littérales d’une source unique. L’objectif d’une lecture indépendante reste ouvert.
 

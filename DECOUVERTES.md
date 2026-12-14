@@ -2,7 +2,7 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
-[Sept nouvelles études, 102 à 108](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Reproduction et intégrité](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md)
+[Études 109 à 112 et vérification des 89 résultats](research/2026-12-14-deux-voix/BILAN.md) · [Études 102 à 108](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Reproduction et intégrité](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md)
 
 [Bilan final des études 90 à 101](research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md) · [Quatre détails du manuscrit](research/2026-12-14-alphabet-de-ligne/PLANCHE.md) · [Vérifications et sources](research/2026-12-14-alphabet-de-ligne/REPRODUCTION.md)
 
@@ -31,10 +31,14 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les vingt-cinq études en tête ont été conduites du 12 au 14 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les vingt-neuf études en tête ont été conduites du 12 au 14 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [112 · Les couleurs et le texte](research/2026-12-14-deux-voix/RAPPORT.md) | Dans ZL, les ouvertures classent 64 paires sur 113. La position seule en classe 76. Le contrôle des deux rôles fonctionne chez Thomas d'Aquin mais manque un seuil sur le dialogue d'Alcuin. |
+| [111 · Rouge et lune](research/2026-12-14-rouge-et-lune/RAPPORT.md) | Les 19 motifs de sept rouges sur f103r à départ libre sont ceux d’un espacement régulier. Aucune des 22 autres pages du cahier n’admet le même cycle de couleurs. |
+| [110 · Les maîtres des décans](research/2026-12-14-degres-et-astres/RAPPORT.md) | `okeey.ary` au Taureau et aux Gémeaux ne désigne pas isolément un même maître de décan. Deux autres répétitions donnent la même contradiction. |
+| [109 · Les signes de remplissage](research/2026-12-14-remplissage/RAPPORT.md) | Au plus quatorze signes distincts dans les seize dernières positions des 251 fins concordantes retenues. Aucune suite d’ordre commun transférée au seuil prévu. |
 | [108 · Oublier un blanc au hasard](research/2026-12-14-blancs-au-hasard/RAPPORT.md) | À 414 entrées libres et 101 espaces permis par lacune, au moins 5,06 % de pertes dans ZL et 6,76 % dans IT en chiffres arrondis. Un biais de sélection peut simuler une protection des espaces devant `q`. |
 | [107 · Deux versions du même message](research/2026-12-14-messages-en-double/RAPPORT.md) | Les extraits désignent les quatre doubles milanais connus. Aucun des 43 rapprochements du Voynich n’est confirmé sur la suite. Le test perd sa sensibilité avec trop de variantes. |
 | [106 · Le minimum de cases pour trois tables](research/2026-12-14-tables-inconnues/RAPPORT.md) | Sur 917 lignes, il faut et il suffit de 600 entrées. Avec 138 entrées par rôle le nombre minimal de blancs à rétablir est 265 ou 266. Aucun son n’est attribué. |

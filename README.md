@@ -1,8 +1,10 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 14 décembre 2026.** 51 phases et 108 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 14 décembre 2026.** 51 phases et 112 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Sept essais sur les signes, les dessins et les lectures possibles](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Vérifier les 509 fichiers](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md) · [Résultats sur les 2 691 documents](research/2026-12-14-codes-et-passages/PARATEXTE.md)
+**Aucun passage déchiffré.** [Quatre épreuves sur les dessins, les couleurs et les fins de paragraphes](research/2026-12-14-deux-voix/BILAN.md) · [Les 324 étoiles du dernier cahier](research/2026-12-14-rouge-et-lune/INVENTAIRE.md) · [La même inscription au Taureau et aux Gémeaux](research/2026-12-14-degres-et-astres/RAPPORT.md)
+
+[Sept essais sur les signes, les dessins et les lectures possibles](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Vérifier les 509 fichiers](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md) · [Résultats sur les 2 691 documents](research/2026-12-14-codes-et-passages/PARATEXTE.md)
 
 [Bilan de l’arrêt après l’étude 101](research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md) · [Quatre détails sur les photos de Yale](research/2026-12-14-alphabet-de-ligne/PLANCHE.md) · [Reproduire les études 90 à 101](research/2026-12-14-alphabet-de-ligne/REPRODUCTION.md)
 
@@ -10,7 +12,7 @@
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les vingt-cinq études du 12 au 14 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les vingt-neuf études du 12 au 14 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -21,7 +23,7 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 108 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 112 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 
@@ -30,6 +32,8 @@ Les transcriptions possèdent une organisation graphique prédictible. Des solve
 Les espaces incertains restent des variantes. Les rapprochements entre les marges et le texte principal restent des hypothèses. Le traitement de 22 captures multispectrales de f116v n'a pas levé de façon sûre l'ambiguïté initiale `oror/aror sheey`.
 
 ## Résultats du 14 décembre
+
+**Les couleurs permettent-elles de lire ?** À f103r, un [cycle lunaire et une règle de répartition régulière](research/2026-12-14-rouge-et-lune/RAPPORT.md) produisent exactement les mêmes dix-neuf motifs. Sur les autres pages, l’alternance simple domine. Les [quatre premiers groupes voisins](research/2026-12-14-deux-voix/RAPPORT.md) indiquent moins bien la couleur que la position de l’étoile dans une paire.
 
 **Combien d’entrées faut-il pour écrire 917 lignes ?** Pour un groupe formé d’une entrée ou d’un début suivi d’une fin, le minimum est [600 entrées au total](research/2026-12-14-tables-inconnues/RAPPORT.md). Avec 138 par rôle, rétablir 266 blancs suffit et moins de 265 est impossible. Les entrées restent sans traduction. Le [contrôle de la perte des blancs](research/2026-12-14-blancs-au-hasard/RAPPORT.md) fait apparaître un risque de sélection des lignes lisibles.
 

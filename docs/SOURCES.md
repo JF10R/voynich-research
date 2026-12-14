@@ -74,3 +74,10 @@ Les contrôles emploient des trajectoires d’Omniglot, les clichés de Yale et 
 ## Conservation des gros fichiers
 
 Les fichiers source volumineux restent dans les dossiers et archives de ressources déjà livrés séparément. Les inventaires présents dans ce dépôt donnent leurs noms, tailles, empreintes et provenance. Les liens temporaires signés de transfert, les identifiants d'authentification et les outils internes de transfert ne font pas partie du dépôt.
+
+## Études 109 à 112 du 14 décembre 2026
+
+- [Dépêches milanaises et note éditoriale de dbourdeau](../research/2026-12-14-remplissage/RAPPORT.md), [table des faces exposée par Deborah Houlding et tables de Ptolémée](../research/2026-12-14-degres-et-astres/PROTOCOLE.md).
+- [END, The Sky](https://end.rito.one/solved/sky.html), test 2, pour le rapprochement initial. [Zandbergen](https://voynich.nu/q20/index.html) pour la description du cahier et le total de 324 marques. [Photographies de Yale](../research/2026-12-14-rouge-et-lune/resultats/01-sources/images.csv) et [détails contrôlés](../research/2026-12-14-rouge-et-lune/verification.tsv).
+- [Denys le Petit](https://www.ccel.org/ccel/pearse/morefathers/files/dionysius_exiguus_easter_01.htm), [Bède](https://www.uecf.net/books/bede-on-the-nature-of-things/chapter4.html) et [USNO](https://aa.usno.navy.mil/faq/jewish) pour les conventions de calcul du calendrier.
+- [Alcuin](https://www.thelatinlibrary.com/alcuin/rhetorica.shtml) et [Thomas d’Aquin](https://www.thelatinlibrary.com/aquinas/q1.2.shtml), version The Latin Library collectée par CLTK. [Origine et transformation des coordonnées de Ryan Allen](../research/2026-12-14-deux-voix/METHODS.md).

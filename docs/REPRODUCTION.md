@@ -98,3 +98,15 @@ Les deux recalculs isolés ont rendu [522 fichiers sur 522](../research/2026-12-
 ## Seize études des 8 et 9 décembre 2026
 
 Les seize études antérieures de `research/2026-12-08-…` à `research/2027-01-02-…` (hors initiales masquées et unités de lecture) ont chacune une section « Reproduction » dans leur `RAPPORT.md`. Elles demandent en plus : un compilateur C++ (`g++`), SciPy, et le téléchargement de textes latins et italiens dont les adresses et empreintes sont dans `research/2026-12-08-message-ou-generateur/SOURCES_LATIN.json` et `SOURCES_ITALIEN.json`. Les images Yale se récupèrent aux adresses de `voynich_resources/yale/image_index.json`. Aucune de ces chaînes n'a été rejouée d'un bout à l'autre dans un dossier neuf.
+
+## Études 109 à 112 du 14 décembre 2026
+
+Le [bilan](../research/2026-12-14-deux-voix/BILAN.md) renvoie aux quatre méthodes. Pour vérifier les [89 résultats](../research/2026-12-14-deux-voix/RESULTATS.csv) sans connexion, puis refaire les deux contrôles arithmétiques des dernières études à partir des fichiers conservés, exécuter depuis la racine du dépôt avec Python standard.
+
+```sh
+python3 -B research/2026-12-14-deux-voix/verify112.py
+python3 -B research/2026-12-14-rouge-et-lune/audit111.py
+python3 -B research/2026-12-14-deux-voix/audit112.py
+```
+
+Ces trois commandes ne téléchargent pas les sources. Elles ne refont ni les examens visuels ni l’étalonnage.

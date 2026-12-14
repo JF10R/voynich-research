@@ -71,3 +71,9 @@ Les seize études effectuées les 8 et 9 décembre avec Claude portent des dates
 ## Règle pour les prochaines contributions
 
 Conserver les hypothèses abandonnées, expliquer chaque changement de protocole, enregistrer les versions et graines, distinguer les résultats calculés des interprétations et réserver des données avant d'ajuster les clés. Toute traduction proposée doit fournir une règle reproductible, des prédictions hors ajustement et des vérifications linguistiques indépendantes.
+
+## 14 décembre 2026 UTC · Études 109 à 112
+
+- [Remplissage des fins](../research/2026-12-14-remplissage/RAPPORT.md) et [maîtres de décan](../research/2026-12-14-degres-et-astres/RAPPORT.md). Deux familles de règles déterministes rencontrent des contradictions. Une occurrence rare ou une valeur dépendant du contexte reste possible.
+- [Étoiles et calendrier](../research/2026-12-14-rouge-et-lune/RAPPORT.md). Les 322 commentaires de ZL correspondent à 324 objets visibles en tenant compte d’une petite compagne à f106r et de la dernière étoile de f107v. Une abstention à f108r a été distinguée d’un accord. Le contrôle de couleur ajusté sur cinq pages manque douze centres sombres dans les autres. Les variantes conservent le constat d’absence de reprise exacte du cycle.
+- [Texte voisin](../research/2026-12-14-deux-voix/RAPPORT.md). Le contraste de couleurs n'est pas prédit au seuil prévu dans les six calculs. L’étalon sur deux rôles réguliers passe, celui sur les interlocuteurs d’Alcuin échoue à l’un des critères. Les [89 fichiers de résultats](../research/2026-12-14-deux-voix/RESULTATS.csv) ont été retrouvés à l’identique à partir du code extrait et des intrants indiqués.
