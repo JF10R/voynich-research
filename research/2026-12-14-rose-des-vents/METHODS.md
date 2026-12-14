@@ -1,0 +1,19 @@
+# 103 · Opposite-order compounds on f68v2
+
+The [plan](PROTOCOLE.md) uses the locations in an [earlier geometric study](../2026-11-18-etoile-en-images/reperes/REPERES.md). The assay follows the clockwise order in IVTFF. The four pairs were fixed as (.9,.10), (.12,.13), (.15,.16) and (.18,.7), with .8, .11, .14, .17 as markers. This is a model of order and composition, with no wind identified in the Voynich manuscript.
+
+## Inference
+
+Take ordered pairs of strings. In one quadrant they must be `ABT / BAT` with two distinct nonempty substrings A, B and a shared, possibly empty T. The next pair must use `BCT / CBT`, then `CDT / DCT`, then `DAT / ADT`. The four components must be distinct. All proper splits and suffix lengths are considered. Every three consecutive pairs fitting the template predict a set of possible fourth pairs. [rose.py](rose.py) receives only the three visible pairs for this operation. A success requires exactly one forecast and both hidden strings matching it in order. The alternative direction allows a simultaneous swap of all pairs. A descriptive permutation control rearranges four intact pairs in all 24 orders and swaps the members of any subset in 16 ways, including cyclic and reflected solutions.
+
+The character multiset gap is the larger sum of positive differences between character histograms in the two directions. A substitution can reduce each directional sum by at most one. The same holds for a deletion or insertion. Equality of histograms is necessary even in the presence of an invariant suffix. It is much weaker than the full composition test. The sum in the French report concerns eight disjoint runs of literal EVA characters after word boundary removal.
+
+## Data handling
+
+* [Steinmeyer and Sievers, III, p. 608](https://archive.org/download/diealthochdeuts03stei/page/n623_w1350.jpg), MLXVII b and d. [Clm 15825](https://glossen.germ-ling.uni-bamberg.de/glossed_contents/12771) and [Clm 18628](https://glossen.germ-ling.uni-bamberg.de/glossed_contents/12806) are distinct physical witnesses. The printed edition is a joint reference. The Germanic readings were chosen for their visible relevance and are known controls. Lowercase, erase nonletters and map v to u in the Germanic material. The Latin d control keeps v and u distinct. Note 4 retains two adjacent Latin words at one position. Note 5 gives the spelling corrected after initial review. [controls.py](controls.py) lists all inputs. Synthetic controls use common random seeds for the three versions at each index. Full four-pair success is required.
+* [rays.py](rays.py) reads ZL3b and IT2a from `voynich_20261028/data`. All 16 entries happen to be present as simple dot-separated strings. The assertions stop on unknown characters or unexpected breaks. Analyze each edition and the Cartesian product of readings per position. The full string has eight combinations, the first group four and the last group two. They are sensitivity checks on the same ink. See [source hashes](resultats/02-yale/sources.json) and [cycle tests](resultats/02-yale/cycles.csv). The image of Yale MS 408 f68v2 is a region of the whole verso.
+* The historical transcriptions and the selection of the tested rings were not blind. The hidden quadrant is withheld from the algorithm only. The successful known control and the failed Latin and irregular Germanic examples show that the test distinguishes a compositional constraint, not a subject or language.
+
+## Reproduction
+
+From this directory, using standard Python 3.14.6 without optimization, run `python3 controls.py` followed by `python3 rays.py`. To also validate the four original images, place the files named in [sources.json](resultats/02-yale/sources.json) in a separate directory and pass that directory to `python3 rays.py` as the only argument. The URLs address the specific regions or page used. The images themselves are not copied into this study.
