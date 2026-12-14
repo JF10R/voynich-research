@@ -1,0 +1,116 @@
+{
+  "base": {
+    "all": 71,
+    "size": [
+      {
+        "file": "viandier-sion.htm",
+        "paragraphs": 132,
+        "sha256_text": "b635546f78e6b496cb0cbea3c698e1310efa944dca1f478c7c5a50b9786c277f",
+        "words": 4231
+      },
+      {
+        "file": "vi-vat.htm",
+        "paragraphs": 169,
+        "sha256_text": "f48877606f5635ada019d9289c84472e15c2fac3743040da7bbad816eb9843f0",
+        "words": 7558
+      }
+    ],
+    "stats": {
+      "cells": 9,
+      "exact": "1/71850240",
+      "exchangeable_slots": 24,
+      "expected": 4.136363636363637,
+      "fixed_hits": 1,
+      "fixed_score_slots": 4,
+      "hits": 14,
+      "n": 28,
+      "p": 1.3917837991912067e-08,
+      "pmf_counts": [
+        0,
+        6700812480,
+        24654430080,
+        44089012800,
+        50721635520,
+        41008400640,
+        24377025600,
+        10784672640,
+        3557796480,
+        862142400,
+        151752960,
+        19206720,
+        1702080,
+        97920,
+        2880
+      ]
+    }
+  },
+  "body": {
+    "all": 54,
+    "size": [
+      {
+        "file": "viandier-sion.htm",
+        "paragraphs": 131,
+        "sha256_text": "b635546f78e6b496cb0cbea3c698e1310efa944dca1f478c7c5a50b9786c277f",
+        "words": 3853
+      },
+      {
+        "file": "vi-vat.htm",
+        "paragraphs": 158,
+        "sha256_text": "f48877606f5635ada019d9289c84472e15c2fac3743040da7bbad816eb9843f0",
+        "words": 6731
+      }
+    ],
+    "stats": {
+      "cells": 6,
+      "exact": "1/1440",
+      "exchangeable_slots": 13,
+      "expected": 2.6666666666666665,
+      "fixed_hits": 1,
+      "fixed_score_slots": 3,
+      "hits": 7,
+      "n": 16,
+      "p": 0.0006944444444444445,
+      "pmf_counts": [
+        0,
+        15336,
+        33984,
+        31320,
+        16992,
+        5112,
+        864,
+        72
+      ]
+    }
+  },
+  "simulated": {
+    "cells": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      7
+    ],
+    "counts": {
+      "exploratory": 29,
+      "keep": 29,
+      "no following": 22,
+      "not prose": 2,
+      "short": 10
+    },
+    "n": 29,
+    "passed": true,
+    "significant": {
+      "copied": 1000,
+      "null": 0
+    }
+  }
+}
