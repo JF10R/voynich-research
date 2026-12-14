@@ -1,0 +1,32 @@
+{
+  "advantage": -0.21817,
+  "agreement_R": {
+    "J": {
+      "agreement": 0.848837,
+      "matches": 73.0,
+      "n": 86
+    },
+    "K": {
+      "agreement": 0.823171,
+      "matches": 67.5,
+      "n": 82
+    },
+    "L": {
+      "agreement": 0.831395,
+      "matches": 71.5,
+      "n": 86
+    },
+    "total": 97,
+    "unanimous": 67,
+    "visual": {
+      "agreement": 0.839286,
+      "matches": 70.5,
+      "n": 84
+    }
+  },
+  "favorable": 2,
+  "passed": false,
+  "sheets": 12,
+  "source_equal_weight_lines": 0.791667,
+  "visual_both": false
+}
