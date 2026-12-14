@@ -1,0 +1,34 @@
+{
+  "detail": [
+    {
+      "forced": 7,
+      "hits": 7,
+      "inner": 6,
+      "trainable": 17
+    },
+    {
+      "forced": 10,
+      "hits": 10,
+      "inner": 8,
+      "trainable": 17
+    },
+    {
+      "forced": 7,
+      "hits": 7,
+      "inner": 6,
+      "trainable": 17
+    },
+    {
+      "forced": 2,
+      "hits": 2,
+      "inner": 2,
+      "trainable": 17
+    }
+  ],
+  "total": {
+    "forced": 26,
+    "hits": 26,
+    "inner": 22,
+    "trainable": 68
+  }
+}
