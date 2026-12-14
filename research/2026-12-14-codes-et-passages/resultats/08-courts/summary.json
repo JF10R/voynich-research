@@ -1,0 +1,60 @@
+{
+  "A0": {
+    "decisions": {
+      "short_length": 2239,
+      "short_rejected": 1031,
+      "window_rejected": 705
+    },
+    "layouts": 3975,
+    "remaining": []
+  },
+  "A1": {
+    "decisions": {
+      "short_length": 1325,
+      "short_open": 8,
+      "short_rejected": 1937,
+      "window_open": 11,
+      "window_rejected": 694
+    },
+    "layouts": 3975,
+    "remaining": [
+      35,
+      37,
+      42,
+      44,
+      69,
+      445,
+      605,
+      926,
+      966,
+      1091,
+      1744,
+      2157
+    ]
+  },
+  "B0": {
+    "decisions": {
+      "short_length": 3318,
+      "short_rejected": 467,
+      "window_rejected": 190
+    },
+    "layouts": 3975,
+    "remaining": []
+  },
+  "B1": {
+    "decisions": {
+      "short_length": 2092,
+      "short_open": 2,
+      "short_rejected": 1691,
+      "window_open": 3,
+      "window_rejected": 187
+    },
+    "layouts": 3975,
+    "remaining": [
+      35,
+      37,
+      605,
+      966
+    ]
+  }
+}
