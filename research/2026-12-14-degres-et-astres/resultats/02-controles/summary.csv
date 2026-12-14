@@ -1,0 +1,16 @@
+model,kind,experiments,codes,forced,errors,known_ok,conflicts,shuffled,unique
+Egypt,three,100,900,0,0,100,100,97,1
+Egypt,two,100,1600,10,0,100,100,89,3
+Egypt,dense,100,3978,3978,0,100,100,,
+Ptolemy,three,100,900,2,0,100,100,94,1
+Ptolemy,two,100,1600,1,0,100,100,84,0
+Ptolemy,dense,100,3980,3980,0,100,100,,
+LibraM,three,100,900,0,0,100,100,93,0
+LibraM,two,100,1600,1,0,100,100,86,0
+LibraM,dense,100,3972,3972,0,100,100,,
+faces,three,100,900,281,0,100,100,1,3
+faces,two,100,1600,561,0,100,100,0,9
+faces,dense,100,5447,5447,0,100,100,,
+one,three,100,900,0,0,100,100,77,5
+one,two,100,1600,0,0,100,100,61,8
+one,dense,100,5481,5481,0,100,100,,

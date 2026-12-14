@@ -71,6 +71,12 @@ class Block:
             self.patterns[marks]={c:v for c,v in opts.items() if v}
         return self.patterns[marks]
 
+    @lru_cache(maxsize=20000)
+    def supported(self,allowed):
+        # Distinct starts partition the rows of one block, but share sign paths.
+        return sum(r for r,p in self.openings if p&allowed)
+
+    @lru_cache(maxsize=25000)
     def paths(self,left):
         if left==self.all:
             return -1
@@ -162,6 +168,10 @@ class Constraints:
             self.axes[code]=tuple(ops)
             for b,opts in ops.items():
                 arr[b]&=sum(opts[v] for v in vals)
+        counts=Counter(b for indexes in self.axes.values() for b in indexes)
+        self.degree={c:sum(counts[b] for b in indexes)+1000*int(
+                     len(indexes)>len(set(board.owner[b] for b in indexes)))
+                     for c,indexes in self.axes.items()}
         self.begin=arr
         self.simple=all(arr)
         self.initial={}
@@ -188,7 +198,7 @@ class Constraints:
             if not options:
                 return None
             todo.append((code,options))
-        todo.sort(key=lambda x:(len(x[1]),-len(self.axes[x[0]])))
+        todo.sort(key=lambda x:(len(x[1]),-self.degree[x[0]],-len(self.axes[x[0]])))
 
         def visit(todo,arr,mask):
             if not todo:
@@ -197,41 +207,75 @@ class Constraints:
                     assert board.legal(d,self.groups,choice)
                     return (choice.copy(),d)
                 return choice.copy()
-            best=None
-            limit=10**6
-            for i,(key,options) in enumerate(todo):
-                feasible=[]
-                for c,req in options.items():
-                    if all(arr[b]&t for b,t in req):
-                        feasible.append((c,req))
-                if not feasible:
-                    return None
-                if len(feasible)<limit:
-                    limit=len(feasible)
-                    best=(i,key,feasible)
-                    if limit==1:
-                        break
-            i,key,feasible=best
-            reduced=todo[:i]+todo[i+1:]
-            for c,req in feasible:
-                updated=arr.copy()
-                paths=mask.copy()
-                for b,t in req:
-                    if (arr[b]&t)==arr[b]:
-                        continue
-                    updated[b]&=t
+            # Remove rows that have no compatible path. Remove values lacking
+            # a row in any linked block, and rows that cannot use any such value.
+            # No nonempty solution is lost. Stop at a fixed point.
+            while True:
+                dirty=set()
+                next_todo=[]
+                for key,options in todo:
+                    opts={c:req for c,req in options.items()
+                          if all(arr[b]&t for b,t in req)}
+                    if not opts:
+                        return None
+                    if (len(opts)<len(options) or key in (require or {}) or key in (avoid or {})):
+                        for b in self.axes[key]:
+                            retained=sum(self.codes[key][c][self.axes[key].index(b)][1] for c in opts)
+                            if arr[b] & ~retained:
+                                arr[b]&=retained
+                                dirty.add(b)
+                    next_todo.append((key,opts))
+                todo=next_todo
+                for b in dirty:
                     s=board.owner[b]
-                    paths[s]&=board.blocks[b].paths(updated[b])
-                    if not paths[s]:
-                        break
-                else:
-                    choice[key]=c
-                    result=visit(reduced,updated,paths)
-                    if result is not None:
-                        return result
-                    choice.pop(key)
-            return None
-        return visit(todo,self.begin,self.initial)
+                    mask[s]&=board.blocks[b].paths(arr[b])
+                    if not mask[s]:
+                        return None
+                any_change=bool(dirty)
+                for s,bs in board.by_sign.items():
+                    if mask[s]==(1<<len(board.places[s]))-1:
+                        continue
+                    for b in bs:
+                        supported=board.blocks[b].supported(mask[s])
+                        if arr[b] & ~supported:
+                            arr[b]&=supported
+                            assert arr[b]
+                            any_change=True
+                if not any_change:
+                    break
+            # All singleton choices are now guaranteed by the remaining rows.
+            forced={k:next(iter(opts)) for k,opts in todo if len(opts)==1}
+            choice.update(forced)
+            pending=[(k,v) for k,v in todo if len(v)>1]
+            if not pending:
+                result=visit([],arr,mask)
+            else:
+                i=min(range(len(pending)),key=lambda i:(
+                     -(self.degree[pending[i][0]]//1000),len(pending[i][1])))
+                key,options=pending[i]
+                reduced=pending[:i]+pending[i+1:]
+                result=None
+                for c,req in options.items():
+                    updated=arr.copy()
+                    paths=mask.copy()
+                    for b,t in req:
+                        if (arr[b]&t)==arr[b]:
+                            continue
+                        updated[b]&=t
+                        s=board.owner[b]
+                        paths[s]&=board.blocks[b].paths(updated[b])
+                        if not paths[s]:
+                            break
+                    else:
+                        choice[key]=c
+                        result=visit(reduced,updated,paths)
+                        choice.pop(key)
+                        if result is not None:
+                            break
+            for k in forced:
+                choice.pop(k)
+            return result
+        return visit(todo,self.begin.copy(),self.initial.copy())
 
     def domains(self):
         out={c:[] for c in self.codes}
