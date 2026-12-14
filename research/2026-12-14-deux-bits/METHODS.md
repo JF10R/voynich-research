@@ -1,0 +1,9 @@
+# 97 · Conditional entropy and suffix exchange
+
+The [entropy script](bits97.py) computes plug-in H(next | current) on strict P0 runs. It never creates edges across line breaks, unresolved groups or drawing breaks. The modal predictor is fitted separately from the evaluation split. Published [split](../2026-12-12-initiales-masquees/resultats/01-inventaire/split.json) labels on the same manuscript are reused. I1 and J1 contribute only to the global figures. An Euler trail per run preserves the full directed pair table, including spaces. This construction demonstrates non-identification without claiming a historical mechanism.
+
+[Conditional test](paths97.py) and [application](transfer97.py). For k equal to one or two, intersect paths at a fixed central k-gram within strata of panel, position class and length. Drop the entire cell if any recombination would retokenize. The primary alphabet groups benches. For a product of independent finite-memory path probabilities all eligible suffix assignments have equal probability conditional on the observed margins. The score counts tokens in the fixed fit lexicon. Enumerate the finite assignment laws and convolve them, including ties in the tail. Require p ≤ 0.005, directional robustness and gains on at least two thirds of variable sheets. Neither external controls nor IT provide new independent Voynich leaves.
+
+[Witness export](witness97.py) verifies a deterministic suffix draw, preserving position-specific internal (k+1)-grams and all adjacent pairs including spaces. A single draw does not determine the reported probability. The [independent implementation](verifier97.py) recomputes all 12 exact tails from the editions, checks stored distributions and sheet counts. Reproduce with `python3 -B verifier97.py ../..`.
+
+See the [offline reproduction guide](../2026-12-14-alphabet-de-ligne/REPRODUCTION.md) for input layout, versions and commands.
