@@ -1,0 +1,31 @@
+{
+  "historical_gate": false,
+  "order_test_applied": false,
+  "order_test_eligible": false,
+  "simulated_gate": false,
+  "source_hashes": {
+    "extensions.csv": "40ac69daabaa68f23e4ff97d16b27adae7447e670a5d11960bb51d8897fe9a89",
+    "labels.csv": "1a9cb86fb0c9b895965da2540be548c57e7a659332a34628197853caccdc350b"
+  },
+  "surface": {
+    "ambiguous_control": "cth added to I",
+    "both_prefix_free": true,
+    "differ": 4,
+    "example": {
+      "distinct": 1,
+      "eva": "octhey",
+      "index": 1,
+      "len_I": 5,
+      "len_II": 4,
+      "location": "f68r1.13",
+      "rendered_eva_I": "octhey",
+      "rendered_eva_II": "octhey",
+      "table_I": "o ct h e y",
+      "table_II": "o cth e y"
+    },
+    "places": 41,
+    "qualification": "Same EVA strings; no imposed unit-to-gesture relation or raw pixel prediction.",
+    "theoretical_control": "octy",
+    "words": 43
+  }
+}
