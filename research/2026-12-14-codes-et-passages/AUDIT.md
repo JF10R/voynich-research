@@ -1,6 +1,6 @@
 # Rectification du test des répétitions
 
-Le [rapport sur le répertoire](../2026-12-16-repertoire/RAPPORT.md) étudiait le nombre de mots identiques consécutifs, divisé par sa moyenne si on mélangeait librement chaque page. Il indique qu’un code avec plusieurs graphies par mot ne pourrait que faire baisser ce rapport. C’est une erreur mathématique. Elle est distincte des valeurs numériques publiées.
+Le [rapport sur le répertoire](../2026-12-16-repertoire/RAPPORT.md) étudiait le nombre de mots identiques consécutifs, divisé par sa moyenne si on mélangeait librement chaque page. Il indique qu’un code avec plusieurs graphies par mot ne pourrait que faire baisser ce rapport. C’est une erreur mathématique, déjà identifiée dans le [protocole sur les répétitions de l’étude 84](../2026-12-12-initiales-masquees/protocoles/10-repetitions.md). Elle est distincte des valeurs numériques publiées.
 
 Pour six mots `A A B C B C`, on observe une répétition. L’attente est (2 + 2 + 2)/6 = 1, car chaque mot a deux exemplaires. Le rapport vaut 1. Avec deux graphies différentes pour B et pour C, écrivons `a a b c d e`. Le décodage reste déterministe. On observe toujours une répétition, l’attente tombe à 2/6 et le rapport monte à 3. Si l’on varie seulement A en écrivant `a d b c b c`, l’attente demeure positive et le rapport tombe à zéro. Cette possibilité dépend de la réalisation du choix des variantes. Elle réfute une affirmation universelle sans établir sa fréquence.
 
