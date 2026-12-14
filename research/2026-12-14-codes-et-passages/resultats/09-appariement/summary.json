@@ -1,0 +1,55 @@
+{
+  "aborted": [],
+  "draws": 1576,
+  "positive": {
+    "ambiguous": 176,
+    "few": 195,
+    "n": 1458,
+    "success": 1087,
+    "unique": 1282
+  },
+  "positive_8_13_room": {
+    "ambiguous": 108,
+    "n": 787,
+    "success": 679,
+    "unique": 679
+  },
+  "positive_originally_tested": {
+    "ambiguous": 7,
+    "n": 24,
+    "success": 17,
+    "unique": 17
+  },
+  "positive_room": {
+    "ambiguous": 142,
+    "n": 1229,
+    "success": 1087,
+    "unique": 1087
+  },
+  "rate_met": false,
+  "swap": {
+    "ambiguous": 176,
+    "few": 189,
+    "n": 1452,
+    "unique": 1276,
+    "wrong": 1087
+  },
+  "swap_8_13_room": {
+    "ambiguous": 108,
+    "n": 787,
+    "unique": 679,
+    "wrong": 679
+  },
+  "swap_originally_tested": {
+    "ambiguous": 7,
+    "n": 24,
+    "unique": 17,
+    "wrong": 17
+  },
+  "swap_room": {
+    "ambiguous": 142,
+    "n": 1229,
+    "unique": 1087,
+    "wrong": 1087
+  }
+}
