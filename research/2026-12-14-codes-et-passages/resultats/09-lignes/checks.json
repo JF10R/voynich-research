@@ -1,0 +1,48 @@
+{
+  "distance_tests": 16320,
+  "injected": 2000,
+  "known_constraints": 152980,
+  "negative": {
+    "conflict": [
+      [
+        2,
+        2,
+        "x",
+        [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        1,
+        0
+      ]
+    ],
+    "lines": [
+      "x x",
+      "x y x"
+    ],
+    "sequence": [
+      1,
+      1,
+      3,
+      4,
+      2,
+      9,
+      2,
+      3,
+      4,
+      2,
+      3,
+      4,
+      1,
+      6,
+      5,
+      2
+    ]
+  },
+  "qualified": true,
+  "shape_tests": 32130
+}
