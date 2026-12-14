@@ -1,0 +1,11 @@
+{
+  "cal_geometry": 4,
+  "cal_ok": 182,
+  "no_target_lines": 725,
+  "source_ok": 28,
+  "transfer_different_sequence": 42,
+  "transfer_geometry": 4,
+  "transfer_no_map": 3,
+  "transfer_ok": 248,
+  "transfer_unavailable": 3
+}
