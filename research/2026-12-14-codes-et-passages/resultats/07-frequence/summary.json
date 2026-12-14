@@ -1,0 +1,40 @@
+{
+  "A0": {
+    "documents": 2,
+    "doubles": 51,
+    "positions": 5299,
+    "remaining": []
+  },
+  "A1": {
+    "documents": 31,
+    "doubles": 16,
+    "positions": 1875,
+    "remaining": [
+      35,
+      37,
+      42,
+      44,
+      69,
+      445,
+      605
+    ]
+  },
+  "B0": {
+    "documents": 1,
+    "doubles": 107,
+    "positions": 12078,
+    "remaining": []
+  },
+  "B1": {
+    "documents": 7,
+    "doubles": 41,
+    "positions": 4862,
+    "remaining": [
+      35,
+      37,
+      605
+    ]
+  },
+  "exhaustive": 5832,
+  "injected": 500
+}

@@ -1,0 +1,5 @@
+id,ref,offset,direction,alphabet,distance,group,origin,at,predicted,actual
+3178,1279,286,-1,ilux,5,qotchdy,f104v.17:7,f104v.15:10,i,x
+3178,1279,286,1,ilux,2,aiin,f104v.16:5,f104v.25:9,x,u
+3178,1279,506,-1,ciux,5,qotchdy,f104v.17:7,f104v.15:10,i,x
+3178,1279,506,1,ciux,2,aiin,f104v.16:5,f104v.25:9,x,u

@@ -1,0 +1,42 @@
+{
+  "checked": 9328,
+  "requests": 6404,
+  "tallies": {
+    "IT": {
+      "eligible": 2776,
+      "predicted": 402,
+      "right": 72,
+      "starts": 372,
+      "unique_scored": 48,
+      "windows": 4184
+    },
+    "Timm": {
+      "eligible": 941,
+      "predicted": 54,
+      "right": 12,
+      "starts": 36,
+      "unique_scored": 5,
+      "windows": 968
+    },
+    "ZL": {
+      "compatible_96": 2,
+      "compatible_96_qualified_predictions": 0,
+      "eligible": 2567,
+      "predicted": 331,
+      "right": 52,
+      "starts": 341,
+      "unique_scored": 39,
+      "windows": 4056
+    },
+    "control": {
+      "compatible_96": 43,
+      "compatible_96_qualified_predictions": 43,
+      "eligible": 120,
+      "predicted": 1550,
+      "right": 1476,
+      "starts": 86,
+      "unique_scored": 74,
+      "windows": 120
+    }
+  }
+}
