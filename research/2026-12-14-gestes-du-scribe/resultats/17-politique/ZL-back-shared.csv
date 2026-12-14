@@ -1,0 +1,7 @@
+gid,group,section,hand,page,pre,post,role,sheet,half,word,units,complete,t,crossed
+1,A,H,1,f17v,,Ey,body,C1,test,f17v.7.w2,CkEy,1,0,0
+1,A,H,1,f17v,,Ey,body,C1,test,f17v.22.w6,TEy,1,1,1
+2,A,H,1,f3v,,y,end,A3,test,f3v.9.w5,Ty,1,1,1
+2,A,H,1,f3v,,y,end,A3,test,f3v.13.w6,Cky,1,0,0
+3,A,H,1,f96r,,ey,body,Q1,test,f96r.5.w3,Tey,1,1,1
+3,A,H,1,f96r,,ey,body,Q1,test,f96r.7.w4,Ckey,1,0,0

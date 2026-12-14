@@ -1,0 +1,5 @@
+gid,group,section,hand,page,pre,post,role,sheet,half,word,units,complete,t,crossed
+1,A,H,1,f8r,,y,body,A1,fit,f8r.5.w8,Cky,0,0,0
+1,A,H,1,f8r,,y,body,A1,fit,f8r.16.w6,Ty,0,1,1
+2,A,P,1,f101r,,ey,body,S2,fit,f101r.2.w3,Ckey,0,0,0
+2,A,P,1,f101r,,ey,body,S2,fit,f101r.2.w4,Tey,0,1,1

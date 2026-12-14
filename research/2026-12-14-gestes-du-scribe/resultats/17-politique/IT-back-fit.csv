@@ -1,0 +1,14 @@
+gid,group,section,hand,page,pre,post,role,sheet,half,word,units,complete,t,crossed
+1,A,H,1,f14v,,y,body,B3,fit,f14v.2.w6,Ty,0,1,1
+1,A,H,1,f14v,,y,body,B3,fit,f14v.5.w4,Cky,0,0,0
+1,A,H,1,f14v,,y,body,B3,fit,f14v.6.w3,Ty,0,1,1
+2,A,H,1,f37r,,ol,body,E4,fit,f37r.3.w3,Tol,0,1,1
+2,A,H,1,f37r,,ol,body,E4,fit,f37r.5.w4,Ckol,1,0,0
+3,A,H,1,f45v,,o,body,F4,fit,f45v.1.w2,Cko,0,0,0
+3,A,H,1,f45v,,o,body,F4,fit,f45v.3.w9,To,0,1,1
+4,A,H,1,f8r,,y,body,A1,fit,f8r.5.w8,Cky,0,0,0
+4,A,H,1,f8r,,y,body,A1,fit,f8r.16.w7,Ty,0,1,1
+5,A,P,1,f101r,,ey,body,S2,fit,f101r.2.w3,Ckey,0,0,0
+5,A,P,1,f101r,,ey,body,S2,fit,f101r.2.w4,Tey,0,1,1
+6,B,B,2,f78r,C,y,body,M4,fit,f78r.29.w5,CKy,0,0,1
+6,B,B,2,f78r,C,y,body,M4,fit,f78r.30.w8,CCty,0,1,0
