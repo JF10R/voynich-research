@@ -1,0 +1,16 @@
+{
+  "exact": {
+    "removals": 45056,
+    "tails": 1364,
+    "weakened": 41283
+  },
+  "qualified": true,
+  "rejections": {
+    "added": 1,
+    "clean": 0,
+    "fair": 0,
+    "protected": 100
+  },
+  "tests": 13104,
+  "threshold": "1/262080"
+}
