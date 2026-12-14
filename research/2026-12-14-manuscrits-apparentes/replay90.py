@@ -83,6 +83,8 @@ def main():
     source=Path(os.environ["VOYNICH_90"]).resolve()
     os.environ["VOYNICH_90"]=str(source)
     verify(source)
+    run("availability90.py",output=work/"COUVERTURE.csv")
+    assert (work/"COUVERTURE.csv").read_bytes()==(HERE/"COUVERTURE.csv").read_bytes()
     def extract(stage):
         run("extract90.py",args.weights.resolve(),cache,stage)
     extract("external")

@@ -46,6 +46,8 @@ def replay(stage,work,z3=False):
         out=top/"copy"/"resultats"
     elif stage==92:
         proc("tests92.py")
+        proc("tauber92.py",write=top/"TAUBER.json")
+        assert (top/"TAUBER.json").read_bytes()==(src/"TAUBER.json").read_bytes()
         proc("latin92.py",out/"01-latin")
         proc("calibration92.py",out/"02-calibration")
         proc("targets92.py",out/"03-sites")
@@ -82,6 +84,8 @@ def replay(stage,work,z3=False):
         proc("conditions96.py",out/"01-controle")
         proc("lines96.py",out/"02-resultats",out/"01-controle")
         proc("evidence96.py",out/"03-traces")
+        proc("pages96.py",write=top/"PAGES.json")
+        assert (top/"PAGES.json").read_bytes()==(src/"PAGES.json").read_bytes()
     elif stage==97:
         proc("bits97.py",out/"01-bits")
         proc("paths97.py",out/"02-tables")
@@ -93,7 +97,9 @@ def replay(stage,work,z3=False):
         proc("cartes98.py",top/"deck")
         proc("lectures98.py",out/"lectures",top/"deck")
         proc("serie98.py",out/"serie")
-        proc("verifier98.py",*(["--z3"] if z3 else []),write=top/"proof.json")
+        proc("verifier98.py","--deck",top/"deck",*(["--z3"] if z3 else []),write=top/"proof.json")
+        if z3:
+            assert (top/"proof.json").read_bytes()==(src/"CONTROLE.json").read_bytes()
     elif stage==99:
         proc("corpus99.py",top/"index")
         for f in ("sources.csv","cards.csv"):
@@ -106,6 +112,7 @@ def replay(stage,work,z3=False):
                               ("holdout","04-masque"),("photo","05-photo"),("spaces","06-espaces")]:
             proc(script+"100.py",out/folder)
         proc("verifier100.py",write=top/"proof.json")
+        assert (top/"proof.json").read_bytes()==(src/"CONTROLE.json").read_bytes()
     elif stage==101:
         cmd=ENV.get("CXX","c++")
         exe=top/"assignment"

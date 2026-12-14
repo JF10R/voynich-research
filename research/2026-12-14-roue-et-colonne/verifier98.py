@@ -448,7 +448,7 @@ def blind_key(j):
     return mapping
 
 
-def audit_readers(study,place,parts,w):
+def audit_readers(study,place,parts,w,deck=None):
     file=study/'resultats/lectures'
     scores=read_json(file/'scores.json')
     truth_ids=[1,2,5,6,7,10,12,14,17,18,19,24,25,26,30,31,34]
@@ -461,7 +461,10 @@ def audit_readers(study,place,parts,w):
     assert len(saved)==102
     ledger={(int(r['reader']),r['id']):r for r in saved}
     summary={}
-    deck=place/'deck98'
+    if deck is None:
+        deck=place/'deck98'
+    else:
+        assert deck.is_dir(), deck
     scanned=0
     for name in ('1006187.jpg','f57v_prstence.tsv','f66r_sloupce.tsv'):
         p=place/name
@@ -536,6 +539,7 @@ def run():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('study',nargs='?',type=Path,default=Path(__file__).resolve().parent)
     parser.add_argument('--place',type=Path,default=os.environ.get('PLACE_91'))
+    parser.add_argument('--deck',type=Path,help='Vérifier également les douze planches régénérées par cartes98.py.')
     parser.add_argument('--z3',action='store_true',help='Valider aussi les équations entières avec z3 -in.')
     args=parser.parse_args()
     if args.place is None:
@@ -544,7 +548,7 @@ def run():
     place=args.place.resolve()
     data,quarters=load_inputs(study,place)
     wheel,transfer=audit_walks(study,data,quarters)
-    ratings=audit_readers(study,place,data,wheel)
+    ratings=audit_readers(study,place,data,wheel,args.deck)
     numbers,smt=audit_numbers(study,data,args.z3)
     print(json.dumps(dict(numbers=numbers,z3=smt,transfer=transfer,ratings=ratings),
                      indent=2,sort_keys=True,ensure_ascii=False))
