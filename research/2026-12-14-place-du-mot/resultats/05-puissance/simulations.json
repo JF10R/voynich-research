@@ -1,0 +1,39 @@
+{
+  "informative": 141,
+  "n": 162,
+  "ok": false,
+  "pages": 42,
+  "randomizations": 1999,
+  "results": {
+    "H": {
+      "H": 26,
+      "H_signal": 194,
+      "V": 0,
+      "V_signal": 9,
+      "abstain": 974,
+      "avg_H": 0.23842377777777773,
+      "avg_V": 0.020439777777777755
+    },
+    "V": {
+      "H": 0,
+      "H_signal": 2,
+      "V": 49,
+      "V_signal": 234,
+      "abstain": 951,
+      "avg_H": 0.033442761904761885,
+      "avg_V": 0.25374212698412696
+    },
+    "null": {
+      "H": 0,
+      "H_signal": 4,
+      "V": 0,
+      "V_signal": 2,
+      "abstain": 1000,
+      "avg_H": 0.0077717777777777785,
+      "avg_V": -0.002209555555555551
+    }
+  },
+  "seed": 912806,
+  "sheets": 25,
+  "simulations": 1000
+}

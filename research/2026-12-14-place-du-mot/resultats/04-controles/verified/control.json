@@ -1,0 +1,116 @@
+{
+  "exact_comparisons": 40,
+  "known_layout": {
+    "H": {
+      "H": 0.9999999999999999,
+      "V": -0.9999999999999999,
+      "difference": 1.9999999999999998,
+      "distinct": 896,
+      "flip_H": 0.0005,
+      "flip_V": 1.0,
+      "flip_difference": 0.0005,
+      "informative": 256,
+      "n": 256,
+      "p_H": 0.0005,
+      "p_V": 1.0,
+      "p_difference": 0.0005,
+      "pages": 32,
+      "pairs": 896,
+      "reps": 1999,
+      "sheets": 32
+    },
+    "V": {
+      "H": -0.9999999999999999,
+      "V": 0.9999999999999999,
+      "difference": -1.9999999999999998,
+      "distinct": 896,
+      "flip_H": 1.0,
+      "flip_V": 0.0005,
+      "flip_difference": 0.0005,
+      "informative": 256,
+      "n": 256,
+      "p_H": 1.0,
+      "p_V": 0.0005,
+      "p_difference": 0.0005,
+      "pages": 32,
+      "pairs": 896,
+      "reps": 1999,
+      "sheets": 32
+    },
+    "neither": {
+      "H": 0.0,
+      "V": 0.0,
+      "difference": 0.0,
+      "distinct": 0,
+      "flip_H": 1.0,
+      "flip_V": 1.0,
+      "flip_difference": 1.0,
+      "informative": 256,
+      "n": 256,
+      "p_H": 1.0,
+      "p_V": 1.0,
+      "p_difference": 1.0,
+      "pages": 32,
+      "pairs": 896,
+      "reps": 1999,
+      "sheets": 32
+    }
+  },
+  "rejections_in_1000": {
+    "compressed": 1000,
+    "uniform": 0
+  },
+  "white_space": {
+    "forward": {
+      "interval99": [
+        98.5,
+        98.5
+      ],
+      "mean_D": 118.5,
+      "mean_E": 20.0,
+      "mean_sheet": 98.5,
+      "median_site": 98.5,
+      "n": 256,
+      "negative": 0,
+      "p_flip": 0.0005,
+      "p_sign": 4.656612873077393e-10,
+      "positive": 32,
+      "sheets": 32,
+      "zero": 0
+    },
+    "reverse": {
+      "interval99": [
+        -98.5,
+        -98.5
+      ],
+      "mean_D": 20.0,
+      "mean_E": 118.5,
+      "mean_sheet": -98.5,
+      "median_site": -98.5,
+      "n": 256,
+      "negative": 32,
+      "p_flip": 0.0005,
+      "p_sign": 4.656612873077393e-10,
+      "positive": 0,
+      "sheets": 32,
+      "zero": 0
+    },
+    "symmetric": {
+      "interval99": [
+        0.0,
+        0.0
+      ],
+      "mean_D": 20.0,
+      "mean_E": 20.0,
+      "mean_sheet": 0.0,
+      "median_site": 0.0,
+      "n": 256,
+      "negative": 0,
+      "p_flip": 1.0,
+      "p_sign": 1.0,
+      "positive": 0,
+      "sheets": 32,
+      "zero": 32
+    }
+  }
+}

@@ -128,10 +128,10 @@ class Design:
             obs=z@raw
             h=z@np.ascontiguousarray(signs[:,:,0].T)
             v=z@np.ascontiguousarray(signs[:,:,1].T)
-            a=tail(h,obs[:,0])
-            b=tail(v,obs[:,1])
+            a=tail(h.T,obs[:,0])
+            b=tail(v.T,obs[:,1])
             dif=obs[:,0]-obs[:,1]
-            c=tail(h-v,dif,True)
+            c=tail((h-v).T,dif,True)
             hwin=(a<=.005)&(c<=.005)&(dif>0)
             vwin=(b<=.005)&(c<=.005)&(dif<0)
             result[mode]=dict(H=int(hwin.sum()),V=int(vwin.sum()),abstain=int((~(hwin|vwin)).sum()),

@@ -1,0 +1,29 @@
+{
+  "both": 329,
+  "controls": {
+    "a": {
+      "empty": 8,
+      "median_error": 1.0,
+      "missed": 5,
+      "ok": true,
+      "within8": 32,
+      "worst": 3
+    },
+    "b": {
+      "empty": 8,
+      "median_error": 1.0,
+      "missed": 6,
+      "ok": true,
+      "within8": 32,
+      "worst": 2
+    }
+  },
+  "fraction": 0.9908814589665653,
+  "left": 162,
+  "median_difference": 1,
+  "passed": true,
+  "real": 336,
+  "right": 164,
+  "sites": 159,
+  "within10": 326
+}
