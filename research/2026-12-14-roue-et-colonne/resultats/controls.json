@@ -1,0 +1,196 @@
+{
+  "injected_unseen_positions": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "no_collisions": {
+    "error_histogram": {
+      "0": 272
+    },
+    "first_maps": [
+      {
+        "first_station": 1,
+        "pins_sent_to": [
+          5,
+          12
+        ],
+        "step": 1
+      },
+      {
+        "first_station": 1,
+        "pins_sent_to": [
+          9,
+          6
+        ],
+        "step": 2
+      },
+      {
+        "first_station": 1,
+        "pins_sent_to": [
+          13,
+          17
+        ],
+        "step": 3
+      }
+    ],
+    "n_distinct_pairs": 17,
+    "n_maps_with_pins": 1,
+    "n_valid_maps": 272,
+    "pair_repeats": [],
+    "pinned": [
+      {
+        "equality_errors": [],
+        "first_station": 6,
+        "pins_sent_to": [
+          10,
+          17
+        ],
+        "step": 1
+      }
+    ],
+    "type": "pairs",
+    "wheel_repeats": []
+  },
+  "one_collision_maps": {
+    "2": 136
+  },
+  "positive_pairs": {
+    "error_histogram": {
+      "0": 2,
+      "2": 270
+    },
+    "first_maps": [
+      {
+        "first_station": 6,
+        "pins_sent_to": [
+          10,
+          17
+        ],
+        "step": 1
+      },
+      {
+        "first_station": 10,
+        "pins_sent_to": [
+          6,
+          16
+        ],
+        "step": 16
+      }
+    ],
+    "n_distinct_pairs": 16,
+    "n_maps_with_pins": 1,
+    "n_valid_maps": 2,
+    "pair_repeats": [
+      [
+        7,
+        16
+      ]
+    ],
+    "pinned": [
+      {
+        "equality_errors": [],
+        "first_station": 6,
+        "pins_sent_to": [
+          10,
+          17
+        ],
+        "step": 1
+      }
+    ],
+    "type": "pairs",
+    "wheel_repeats": [
+      [
+        4,
+        12
+      ]
+    ]
+  },
+  "real_quarters": [
+    {
+      "literal": 15,
+      "pooled": 17,
+      "source": 1,
+      "target": 2
+    },
+    {
+      "literal": 14,
+      "pooled": 17,
+      "source": 1,
+      "target": 3
+    },
+    {
+      "literal": 14,
+      "pooled": 17,
+      "source": 1,
+      "target": 4
+    },
+    {
+      "literal": 15,
+      "pooled": 17,
+      "source": 2,
+      "target": 1
+    },
+    {
+      "literal": 16,
+      "pooled": 17,
+      "source": 2,
+      "target": 3
+    },
+    {
+      "literal": 16,
+      "pooled": 17,
+      "source": 2,
+      "target": 4
+    },
+    {
+      "literal": 14,
+      "pooled": 17,
+      "source": 3,
+      "target": 1
+    },
+    {
+      "literal": 16,
+      "pooled": 17,
+      "source": 3,
+      "target": 2
+    },
+    {
+      "literal": 17,
+      "pooled": 17,
+      "source": 3,
+      "target": 4
+    },
+    {
+      "literal": 14,
+      "pooled": 17,
+      "source": 4,
+      "target": 1
+    },
+    {
+      "literal": 16,
+      "pooled": 17,
+      "source": 4,
+      "target": 2
+    },
+    {
+      "literal": 17,
+      "pooled": 17,
+      "source": 4,
+      "target": 3
+    }
+  ],
+  "reversed_inside_four_pairs": 17
+}

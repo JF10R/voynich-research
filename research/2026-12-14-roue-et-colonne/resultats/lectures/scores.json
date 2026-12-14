@@ -1,0 +1,92 @@
+{
+  "1": {
+    "image_sha256": {
+      "bank11.png": "3914da2fad40f1333450993f14fad6097654a1bce9a9b50ece04ccc564c02535",
+      "bank12.png": "838a01005e3a448becb1557d080487162ff01ee6db6a8b9bc0cfec28557fac0a",
+      "bank13.png": "9921d4c85a1d4426738bf3a72f923a61dcfecdb68d622df5f5a8351cf3247464",
+      "target11.png": "3d6e884cef9eab228dea3387c639667dd3f311b8261ec69db1ab3b966edd48b2",
+      "target12.png": "8bd6eaf23d7238f8329a16236cfc4c7269d690351ea0df809e9c95f2b7bd8c6c",
+      "target13.png": "e70be681b62f0204226049c4c62e98d290aae7b601c6f6a4c61e2377f5077a4c"
+    },
+    "n": {
+      "column": 17,
+      "wheel": 16
+    },
+    "queries": {
+      "9": {
+        "elsewhere": [],
+        "first": 13,
+        "fit": 1,
+        "second": 16,
+        "test_ok": false,
+        "wheel_first": 10
+      },
+      "23": {
+        "elsewhere": [
+          "C27"
+        ],
+        "first": 17,
+        "fit": 2,
+        "second": "",
+        "test_ok": true,
+        "wheel_first": 17
+      },
+      "27": {
+        "elsewhere": [
+          "C23"
+        ],
+        "first": 17,
+        "fit": 1,
+        "second": 12,
+        "test_ok": true,
+        "wheel_first": 17
+      }
+    },
+    "usable": true
+  },
+  "2": {
+    "image_sha256": {
+      "bank21.png": "be6b58aac04b69464e9ff49fb4118747b13bac645a37fb5105379fa434662a1c",
+      "bank22.png": "40f97f0abecc135b2a94bbe7ddd0df3ba8088f00a423698ae333641e10f50375",
+      "bank23.png": "a11c67bd44e71dad9dc04870c6af55e102567bb67c9dc91e658ecfa61f216e60",
+      "target21.png": "744a159dea847faaf5b377bf84379f60adb695871359eea9995d290e0b440d83",
+      "target22.png": "0700ff2b9b454bcd78543c22a68f9b7150365dbf973c27846822280ae2e027fe",
+      "target23.png": "fff0306658881d92c61b93e7d4f3377e4a589f84acfba31ff54f33b38285fb77"
+    },
+    "n": {
+      "column": 17,
+      "wheel": 16
+    },
+    "queries": {
+      "9": {
+        "elsewhere": [],
+        "first": 13,
+        "fit": 1,
+        "second": 16,
+        "test_ok": false,
+        "wheel_first": 10
+      },
+      "23": {
+        "elsewhere": [
+          "C27"
+        ],
+        "first": 17,
+        "fit": 2,
+        "second": "",
+        "test_ok": true,
+        "wheel_first": 17
+      },
+      "27": {
+        "elsewhere": [
+          "C23"
+        ],
+        "first": 17,
+        "fit": 1,
+        "second": 13,
+        "test_ok": true,
+        "wheel_first": 17
+      }
+    },
+    "usable": true
+  }
+}
