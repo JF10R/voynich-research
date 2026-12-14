@@ -1,0 +1,15 @@
+{
+  "blocks": 1152,
+  "passed": false,
+  "reserved_counts": {
+    "Ezek": 18730,
+    "Isa": 16932,
+    "Jer": 21836,
+    "Job": 8343,
+    "MT": 16110,
+    "MT_joined": 15492,
+    "Ps": 18523
+  },
+  "training_tokens": 220079,
+  "vocabulary": 29469
+}
