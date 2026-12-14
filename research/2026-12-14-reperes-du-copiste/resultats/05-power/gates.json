@@ -1,0 +1,18 @@
+{
+  "gap_before": {
+    "0": true,
+    "1": false
+  },
+  "gap_end": {
+    "0": true,
+    "1": true
+  },
+  "width_before": {
+    "0": true,
+    "1": true
+  },
+  "width_end": {
+    "0": true,
+    "1": true
+  }
+}
