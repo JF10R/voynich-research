@@ -1,0 +1,24 @@
+[
+  {
+    "conditions": {
+      "A": true,
+      "B": true,
+      "IT": true,
+      "p_ZL": true,
+      "spread": true
+    },
+    "memory": 1,
+    "reject": true
+  },
+  {
+    "conditions": {
+      "A": true,
+      "B": true,
+      "IT": true,
+      "p_ZL": true,
+      "spread": false
+    },
+    "memory": 2,
+    "reject": false
+  }
+]
