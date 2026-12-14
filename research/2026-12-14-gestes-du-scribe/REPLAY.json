@@ -1,0 +1,212 @@
+{
+  "architecture": "arm64",
+  "archived": 75,
+  "identical": 75,
+  "inputs": "Same pinned files and recorded votes. No new visual ratings.",
+  "mode": "full",
+  "numpy": "2.4.6",
+  "opencv": "4.13.0",
+  "outputs": {
+    "00-pilote/drawings.csv": "6fd5367e9777739cdbd43a73632f8b830f2242e4eb07f57dea9c939584b6c428",
+    "00-pilote/summary.json": "be5f3e975aadf1909d96549159bab8967922865739a1162638ab926bc726402c",
+    "01-evaluation/drawings.csv": "d1b4daa07025ca96051f0081aa4831f168b9ce29ea30ac3cdffda871381b581c",
+    "01-evaluation/summary.json": "6cafcdee1059370d4019ba02a3d3c712b51966b4ae24f80d3c4b4bbde3e0be98",
+    "02-inventaire/counts.json": "d12fcdfacaab084edb984385bc0d8e0e6f59e64b394a1dc4ddf2fc17cb3347e7",
+    "02-inventaire/eligible.csv": "3c115c9af5e8133018061697505874d73a39bce495e660d923f982176627f035",
+    "02-inventaire/pages.csv": "2f28ed77991160b67541654352d83868f57a4262b67f5b0ce50a40da128660e6",
+    "02-inventaire/pairs.csv": "7366869b541fca6e5e88d4277e7aae3c66bd7f25c2923688340a58227925f3fb",
+    "02-inventaire/sites.csv": "5ca3b7495176537f45f4cdc6e950b75c83828a905247e7dc72969cb881ee8542",
+    "03-ancrages/anchors.csv": "9a2270dd1cb741cd1729ef0838355e82e1ca52599fed259ea712a5f575493e64",
+    "03-ancrages/counts.json": "b1c98e0b45d207e48530e4b9606b3a2057267c2ad69d579f18d558c6102af629",
+    "04-pilote/controls.json": "3f0343a30e112905a0b25542fe3eb1e1b6b231d164cbf0fa2534323d3cbb277b",
+    "04-pilote/pilot.csv": "cb79ca31029a74511a64794a48c91ead43a6596e3586a6d2f6bf0716447c6435",
+    "04-pilote/registered.csv": "f86320438443c3ca157e4bb6635bad221b3546d85c01d9ab96556267e531f7fd",
+    "05-photos/registered.csv": "13682e85798a4da2c71ed6a3f8b6034041dcf716ce118222d5a4f09fda34e765",
+    "05-photos/summary.json": "07bb9f42b5c29519981a144e591f38f48e4deeb99f4650db2e8838393f83fc0f",
+    "06-mesures/bars.json": "6339d30f75fcf6a738fd94af46c48ba93ba4ee7642f8902f947523e31eda9139",
+    "06-mesures/points.csv": "9cccf3ad7283d221df04bcf6a08fafe2977cccfb395bba4a38f7fff5d51205b5",
+    "07-contrastes/estimates.csv": "cfa4533f89c11690835b653e5d07f494d46ac51a4b110ab1c80328382a3de40d",
+    "07-contrastes/ratios.csv": "914029395e3727648503e32aa02a1569fa03ec42123f548829e39da0ea49f5f8",
+    "07-contrastes/summary.json": "dd4790ee7d5595c068589f6b709154011b6499228702b5bd8640c0209e1628eb",
+    "08-relecture/key.csv": "bebe940d0af1a0c525262d96bbeb5ba82a2b1ce2b7da0878b18da4f5cc0041b1",
+    "09-controle/review.csv": "df0903aa6294a763cbeba621a68e8035caa594e90d65a4342f2d4daaa6df7854",
+    "09-controle/summary.json": "ce05de5c25e10a93c9d77a42c86deb507ba878e8f199c3a6a343d5ece0d71e53",
+    "10-etalon/controls.csv": "8de2b115270b8eedc649211299e4dce309d1321ea5d90bff4eb72adb2f493d0c",
+    "10-etalon/controls.json": "c851c12fe7dd291b14616d83f12d57f79148bfd3063ea70f8992c98f3a48b34e",
+    "11-espace/position.json": "f2292472501e84b7df7b6b3b1a5e7ed458d783db8e13007c43cc0b6202a217c0",
+    "11-espace/positions.csv": "662b7a13deacc6678b175145eaf6cd0bdb61edf8c53427ec9974f66eb4ddff38",
+    "11-espace/width.csv": "c88b48f52acbebf27e086ee533ca7f5da809bca9dd67974f9865923659f6fdba",
+    "11-espace/width.json": "4c346f59ce74db301b85267b145ef1366e69200489e835d36969cc8be9650f28",
+    "12-espacement/key.csv": "5f768e24eb51d5c3797d0282a5730d2fbdd018014d34ac5adacfb07fdeb39ec8",
+    "13-amorces/altered.csv": "415169885dffed7dac65804ef154cadc7ad6d36e22676b24476269ef8e506f21",
+    "13-amorces/summary.json": "3f3a3fa1565882b1305206b110a48a807aedeb5175d85f5fcb3f7bdba63d2fe6",
+    "14-votes/grades.json": "c5859ed24815bb3556cc1a17032cfc2348191718ae9ef4e4636a3e0383c35425",
+    "15-bande/controls.json": "08604355303737ce417c2517f578e6bc6119d64f63bea6f7ca40296a078f2e7f",
+    "15-bande/fixed.csv": "f3476b4a3ddf05f90601098599b84f88f5d162a337e6287f15bf57593b1334bc",
+    "15-bande/pilot.csv": "330dd9606fac8c62bff1906f72b15e9c41c1ff1e5980bea16b5c71af0184dc2f",
+    "15-bande/result.json": "fa8802f62256d32cd81e95487f60f71acd34ef67408fb06146dda743cf3c0ec3",
+    "16-temoin/reference.json": "9cf5ed54a83182b14deac7ba8d803e6ae5cf54d7e613b0b9dc4327378b0335f1",
+    "17-politique/IT-back-all.csv": "9a932992f3aacb9f0ffd6e8a353b281c36c6e04c821318c9c2b57b87a84ed50e",
+    "17-politique/IT-back-fit.csv": "2b60f570e6815fb822fcc48a2d4c98a7b184ce37b47cc9a5a17fa2dafe92d8b2",
+    "17-politique/IT-back-shared.csv": "6b24ec93440627d131b8cc3817cca43d1e0b6af5fa84334f0438653b5b1b90b9",
+    "17-politique/IT-back-test.csv": "04c78b501b6b5e6ad2d10d9dfe74006692656d034dd5493109391a3e11fcf2df",
+    "17-politique/IT-front-all.csv": "b82eb81536eb627232d3f3ee71bf26c58424b7e7ad41c8af559ae7cb9a040e64",
+    "17-politique/IT-front-fit.csv": "47221d147e950ba10dbdfb2bab05c35e6ef40ea396ed11f41ba6e53ad637a40c",
+    "17-politique/IT-front-shared.csv": "bad805026bbbd9ab452c722bc678b9068781a273f9f5154454b72d3a3fecf13f",
+    "17-politique/IT-front-test.csv": "799f3f76a77a4891ce9fe60b1773e63eae1070e1a1eee8bd6d00ceba89b4e4e8",
+    "17-politique/ZL-back-all.csv": "f9349131521587f3485f7bbc3ed8d68b0db6cef3d5c9ea5727c66ac82f1ea3e9",
+    "17-politique/ZL-back-fit.csv": "6f1b9edd30ec97a5b726360d2227bb5fa98b5985679ddbfa938ad1c8d0c6c500",
+    "17-politique/ZL-back-shared.csv": "6b24ec93440627d131b8cc3817cca43d1e0b6af5fa84334f0438653b5b1b90b9",
+    "17-politique/ZL-back-test.csv": "38d4376f17ac18098accdaa5a34ebb44feef6bc1e05c4c2f011eae57ade3a2e6",
+    "17-politique/ZL-front-all.csv": "73c3e9caa7ed5afe47efb9b1049891383bc980f880a8d02ea0be0d467c5626d0",
+    "17-politique/ZL-front-fit.csv": "7ed0885f7b980b1c745ecf8ae66d0a319d1cab3efd641f753273808d4c6abb74",
+    "17-politique/ZL-front-shared.csv": "bad805026bbbd9ab452c722bc678b9068781a273f9f5154454b72d3a3fecf13f",
+    "17-politique/ZL-front-test.csv": "c63bb80aa585015eba43a78d53e6ccfa368dec7432a3686a83d48f06780acffb",
+    "17-politique/counts.json": "6159e3cf2fea0f2c9ec26b7e75e8436a40e76e2f19d295d802f099ebd5c738fb",
+    "17-politique/decision.json": "7ef536b45b7edf19c892496a254423169185535a265e1418a41e184d93ba2181",
+    "17-politique/results.csv": "8c788d3e20e5185994afe2c1104689e27b421b04fdfc2a3a7bf619e35f015ef0",
+    "18-ordre-pilote/decision.json": "3abf2d09b9d330dcb158417827ee1ffb9036eec2b05df6d8bb3b1acd8dd06a4e",
+    "18-ordre-pilote/episodes.csv": "89e3a235474332832e9ea888b9418510acdb88753d3e5bbf3bf4bac3e166d358",
+    "18-ordre-pilote/scores.csv": "cf7726cfc4630204fb8835fb32df38f534121a7101aba7aa58d4a7be8378f335",
+    "19-ordre-types/decision.json": "3abf2d09b9d330dcb158417827ee1ffb9036eec2b05df6d8bb3b1acd8dd06a4e",
+    "19-ordre-types/episodes.csv": "fab053df5e818b30da9bb9491ecdf72b22f409976cf49ad1b664af572c9e8ce9",
+    "19-ordre-types/scores.csv": "1e2acf3720af606c99ed11e570ef54eb2ae99a19ddcd3602051c6ddf7f0a61f8",
+    "20-ordre/decision.json": "f23e38a87bbc70610d59b653e691cd77c3c5e41a186de6a6bca94bc6b55d39d0",
+    "20-ordre/episodes.csv": "5f2ee52d6a148ee5f570d5ce739d8fed9e7cc2e25b9dcc57b9f0d4ed0ec416e7",
+    "20-ordre/scores.csv": "08397000903770652a879b374e85295e38a86d6bc4b5fd78eed5efac43eb4af7",
+    "21-historique/decisions.csv": "52f49aafb3156eaaacc347e902d208fe0245df6c236fcb8ced5298f2fff12ea5",
+    "21-historique/split.json": "6afaf733fe77fc6c0e35ed6d01585ed12183b7bfafe5b990c2d8f739cba4bc74",
+    "22-arbitrage/alignment.csv": "891c49a46078270c1162900d8584fffc180aa85725fcdcbbdc5e7f90d587ac4a",
+    "22-arbitrage/decision.json": "6d1510cfefb837d53b1e6e06247c40b49e1b75dd2a72de693454df7065321091",
+    "22-arbitrage/scores.csv": "e1d3be6c796dafab68f0b17cc3a9e599106656d743026a94892cfd2149536877",
+    "23-limites/audit.json": "e8ac56d5820585d632c14afdcb92726393406b4856e5e9e0b791b5a69f5448f7",
+    "23-limites/by_position.csv": "c48f8bb5fc2f3a1281599697b01e4a44a2e9b0b0bc73098375c8be567d5b55aa",
+    "23-limites/roundtrip.csv": "0b2b82ec4f4e24feb1240acc83feeb689904c34a540a96b95c94da15e0fe5162"
+  },
+  "pillow": "12.2.0",
+  "polars": "1.35.2",
+  "python": "3.14.6",
+  "reused": 0,
+  "steps": [
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "00-pilote"
+    },
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "01-evaluation"
+    },
+    {
+      "copied": false,
+      "files": 5,
+      "folder": "02-inventaire"
+    },
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "03-ancrages"
+    },
+    {
+      "copied": false,
+      "files": 3,
+      "folder": "04-pilote"
+    },
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "05-photos"
+    },
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "06-mesures"
+    },
+    {
+      "copied": false,
+      "files": 3,
+      "folder": "07-contrastes"
+    },
+    {
+      "copied": false,
+      "files": 1,
+      "folder": "08-relecture"
+    },
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "09-controle"
+    },
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "10-etalon"
+    },
+    {
+      "copied": false,
+      "files": 4,
+      "folder": "11-espace"
+    },
+    {
+      "copied": false,
+      "files": 1,
+      "folder": "12-espacement"
+    },
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "13-amorces"
+    },
+    {
+      "copied": false,
+      "files": 1,
+      "folder": "14-votes"
+    },
+    {
+      "copied": false,
+      "files": 4,
+      "folder": "15-bande"
+    },
+    {
+      "copied": false,
+      "files": 1,
+      "folder": "16-temoin"
+    },
+    {
+      "copied": false,
+      "files": 19,
+      "folder": "17-politique"
+    },
+    {
+      "copied": false,
+      "files": 3,
+      "folder": "18-ordre-pilote"
+    },
+    {
+      "copied": false,
+      "files": 3,
+      "folder": "19-ordre-types"
+    },
+    {
+      "copied": false,
+      "files": 3,
+      "folder": "20-ordre"
+    },
+    {
+      "copied": false,
+      "files": 2,
+      "folder": "21-historique"
+    },
+    {
+      "copied": false,
+      "files": 3,
+      "folder": "22-arbitrage"
+    },
+    {
+      "copied": false,
+      "files": 3,
+      "folder": "23-limites"
+    }
+  ]
+}
