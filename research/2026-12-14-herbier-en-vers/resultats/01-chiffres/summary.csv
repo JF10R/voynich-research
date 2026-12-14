@@ -1,0 +1,4 @@
+role,n,unique,eligible_on_original,accepted,accepted_if_eligible,wrong_start,trials,hits
+encoded,1052,1052,941,941,941,0,6379,6379
+scrambled,1052,0,941,0,0,0,0,0
+swapped,1045,1045,941,0,0,0,6379,5255
