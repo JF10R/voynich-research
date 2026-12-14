@@ -2,7 +2,9 @@
 
 ## État au 14 décembre 2026
 
-Les 51 phases et 112 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 115 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 115.** [Les essais astronomiques](../research/2026-12-14-herbier-en-vers/BILAN.md) montrent pourquoi il faut fixer ce que le scribe compterait avant de choisir les correspondances. [La copie de 1478](../research/2026-12-14-herbier-en-vers/RELECTURE.md) permet de rejeter une lecture séduisante en contrôlant même les mots que le score laisse de côté. Une piste qui conserve seulement les longueurs ou choisit plusieurs conventions après coup ne fournit pas de lecture.
 
 **Après l’étude 112.** La seule disposition des centres rouges de f103r ne peut départager le cycle intercalaire et l’espacement régulier. [Le relevé](../research/2026-12-14-rouge-et-lune/INVENTAIRE.md) permet de vérifier la prémisse sur les scans. Une autre épreuve doit distinguer les deux explications au moyen de données extérieures à ces couleurs et prédire des positions avant de les choisir. Les [trois contradictions entre décans](../research/2026-12-14-degres-et-astres/RAPPORT.md) ne supposent aucun ordre de parcours.
 

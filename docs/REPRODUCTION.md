@@ -110,3 +110,7 @@ python3 -B research/2026-12-14-deux-voix/audit112.py
 ```
 
 Ces trois commandes ne téléchargent pas les sources. Elles ne refont ni les examens visuels ni l’étalonnage.
+
+## Études 113 à 115 du 14 décembre 2026
+
+Depuis la racine, `python3 -B research/2026-12-14-herbier-en-vers/verify115.py` vérifie hors ligne les [46 résultats](../research/2026-12-14-herbier-en-vers/RESULTATS.csv). Le recalcul se fait successivement selon les méthodes sur [les phases lunaires](../research/2026-12-14-cinq-figures/METHODS.md), [les éclipses](../research/2026-12-14-eclipse-et-legende/METHODS.md) et [la copie en vers](../research/2026-12-14-herbier-en-vers/METHODS.md). Les références externes vérifiées par empreinte sont précisées dans chaque dossier. Les relevés visuels sont les entrées des calculs. Leur vérification exige de rouvrir les images.

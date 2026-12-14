@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**14 décembre 2026 · [Études 113 à 115](../research/2026-12-14-herbier-en-vers/BILAN.md).** Les deux meilleurs alignements lunaires ne prédisent pas les autres absences d’étoile. Pour l’éclipse de 1415, compter les légendes déplace le résultat d’un personnage. Sur 58 faces par transcription, aucune suite de 18 lignes ne conserve le nombre de mots par vers d’un extrait de même longueur dans une notice du *Macer*. Les adaptations libres échappent à ce test.
+
 **14 décembre 2026 · [Études 109 à 112](../research/2026-12-14-deux-voix/BILAN.md).** Trois répétitions du zodiaque contredisent l’attribution directe des maîtres de décan. Les sept centres rouges de f103r admettent deux constructions exactement équivalentes à origine libre. Sur 323 grandes étoiles, la comparaison du texte voisin ne confirme pas de fonction stable associée aux couleurs. Dans les fins de paragraphes admissibles, aucun parcours de seize valeurs distinctes ne tient sous les hypothèses testées.
 
 **14 décembre 2026 · [Études 102 à 108](../research/2026-12-14-blancs-au-hasard/BILAN.md).** Le cercle de f72r2, deux lignes de f76v et un dessin de f68v2 permettent de tester des règles précises. Aucun passage n’est lu. Le minimum exact de 600 entrées pour trois tables vaut pour 917 lignes. Le contrôle d’une suppression à 3 % porte sur toutes les lignes P0 classées A ou B. Le résultat plus large sur la préservation des espaces devant `q` est retiré après un contre-exemple de sélection.
@@ -68,7 +70,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 112 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 115 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

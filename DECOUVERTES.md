@@ -2,7 +2,7 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
-[Études 109 à 112 et vérification des 89 résultats](research/2026-12-14-deux-voix/BILAN.md) · [Études 102 à 108](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Reproduction et intégrité](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md)
+[Études 113 à 115 et vérification des 46 résultats](research/2026-12-14-herbier-en-vers/BILAN.md) · [Études 109 à 112 et vérification des 89 résultats](research/2026-12-14-deux-voix/BILAN.md) · [Études 102 à 108](research/2026-12-14-blancs-au-hasard/BILAN.md) · [Reproduction et intégrité](research/2026-12-14-blancs-au-hasard/REPRODUCTION.md)
 
 [Bilan final des études 90 à 101](research/2026-12-14-alphabet-de-ligne/BILAN_FINAL.md) · [Quatre détails du manuscrit](research/2026-12-14-alphabet-de-ligne/PLANCHE.md) · [Vérifications et sources](research/2026-12-14-alphabet-de-ligne/REPRODUCTION.md)
 
@@ -31,10 +31,13 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les vingt-neuf études en tête ont été conduites du 12 au 14 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les trente-deux études en tête ont été conduites du 12 au 14 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [115 · Un herbier en vers](research/2026-12-14-herbier-en-vers/RAPPORT.md) | Les dix lignes de f84v de mêmes longueurs que dix vers sur la bétoine imposent des lectures contradictoires. Le contrôle sur la copie de 1478 révèle aussi des erreurs de la méthode. |
+| [114 · La 24e place des Gémeaux](research/2026-12-14-eclipse-et-legende/RAPPORT.md) | Les personnages et les légendes donnent deux étoiles différentes. La suite `ta` commune aux trois étiquettes proposées manque aux deux autres cas lisibles. |
+| [113 · Cinq figures et la Lune](research/2026-12-14-cinq-figures/RAPPORT.md) | Deux positions s’accordent avec 1408. Les deux autres rangs où l’on prévoyait une absence portent chacun une étoile. |
 | [112 · Les couleurs et le texte](research/2026-12-14-deux-voix/RAPPORT.md) | Dans ZL, les ouvertures classent 64 paires sur 113. La position seule en classe 76. Le contrôle des deux rôles fonctionne chez Thomas d'Aquin mais manque un seuil sur le dialogue d'Alcuin. |
 | [111 · Rouge et lune](research/2026-12-14-rouge-et-lune/RAPPORT.md) | Les 19 motifs de sept rouges sur f103r à départ libre sont ceux d’un espacement régulier. Aucune des 22 autres pages du cahier n’admet le même cycle de couleurs. |
 | [110 · Les maîtres des décans](research/2026-12-14-degres-et-astres/RAPPORT.md) | `okeey.ary` au Taureau et aux Gémeaux ne désigne pas isolément un même maître de décan. Deux autres répétitions donnent la même contradiction. |
