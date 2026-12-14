@@ -1,0 +1,10 @@
+{
+  "blank_admitted": 0,
+  "exact": 181,
+  "expected": 198,
+  "feasible": 200,
+  "multiple": 17,
+  "n": 200,
+  "no_answer": 1,
+  "wrong_unique": 1
+}
