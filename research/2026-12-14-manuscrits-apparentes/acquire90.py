@@ -15,7 +15,8 @@ import time
 HOME = Path(__file__).resolve().parent
 RATE = {"tulip.hort.purdue.edu": 0.76, "iiif.bodleian.ox.ac.uk": 1.2, "digi.vatlib.it": 10.1,
         "bl.digirati.io": 1.2, "www.e-manuscripta.ch": 1.4, "weblioteca.uv.es": 1.4,
-        "collections.library.yale.edu": 1.4}
+        "collections.library.yale.edu": 1.4, "improntedigitali.unifi.it": 1.8,
+        "iiif.wellcomecollection.org": 30.2}
 
 
 def sources(filename="external.csv"):

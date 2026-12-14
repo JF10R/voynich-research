@@ -1,0 +1,6 @@
+query,method,series,found,passes,qualified,wrong_successors,wrong_total,draws,shuffled_at_least,shuffled_max,shuffled_hist
+jac,cls,12,11,9,9,0,132,999,0,4,0=451 1=375 2=137 3=29 4=7
+jac,patch,12,10,9,9,0,132,999,0,5,0=451 1=382 2=132 3=29 4=4 5=1
+jac,grid,12,10,5,5,2,132,999,1,5,0=548 1=344 2=89 3=12 4=5 5=1
+jac,object,12,10,9,9,0,132,999,0,4,0=451 1=375 2=137 3=29 4=7
+jac,mix,12,10,8,8,1,132,999,0,5,0=443 1=393 2=127 3=27 4=8 5=1
