@@ -1,0 +1,13 @@
+sample,noise,runs,passes,mean_accuracy
+alcuin,0.1,100,6,0.579192
+alcuin,0.25,100,1,0.540707
+alcuin,0.5,100,0,0.495152
+formulas,0.1,100,100,0.901488
+formulas,0.25,100,100,0.754545
+formulas,0.5,100,0,0.496226
+stripped,0.1,100,100,0.843278
+stripped,0.25,100,100,0.713388
+stripped,0.5,100,0,0.502617
+stripped120,0.1,100,100,0.833667
+stripped120,0.25,100,89,0.70525
+stripped120,0.5,100,1,0.496333
