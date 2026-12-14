@@ -1,0 +1,41 @@
+edition,page,boundary,sector,size,obscure,unique,next,shared,forms
+ZL3b,f85r2,join,N,16,0,15,E,0,
+ZL3b,f85r2,join,E,25,1,24,S,1,oteey
+ZL3b,f85r2,join,S,24,1,23,W,5,ain chedy or qodaiin shedy
+ZL3b,f85r2,join,W,33,2,26,N,2,or oraiin
+ZL3b,f85r2,split,N,19,0,18,E,2,aiin daiin
+ZL3b,f85r2,split,E,27,1,26,S,2,aiin oteey
+ZL3b,f85r2,split,S,26,1,23,W,6,aiin ain chedy or qodaiin shedy
+ZL3b,f85r2,split,W,36,2,27,N,3,aiin chol or
+ZL3b,f86v3,join,N,54,5,37,E,8,aiin am chdy qoedy qokaiin qotaiin ykaiin ytaiin
+ZL3b,f86v3,join,E,50,2,40,S,8,am daiin otaiin qodaiin qotaiin qoteey shedy yteey
+ZL3b,f86v3,join,S,46,2,39,W,7,am chedy daiin qodaiin shedy yteeody yteey
+ZL3b,f86v3,join,W,63,3,59,N,6,aiin am ar chdy qokaiin ykaiin
+ZL3b,f86v3,split,N,58,5,37,E,8,aiin am chdy qoedy qokaiin qotaiin ykaiin ytaiin
+ZL3b,f86v3,split,E,51,2,41,S,8,am daiin otaiin qodaiin qotaiin qoteey shedy yteey
+ZL3b,f86v3,split,S,48,2,39,W,7,am chedy daiin or qodaiin shedy yteey
+ZL3b,f86v3,split,W,65,3,60,N,7,aiin am ar chdy or qokaiin ykaiin
+IT2a,f85r2,join,N,19,0,18,E,2,aiin daiin
+IT2a,f85r2,join,E,27,0,27,S,2,aiin oteey
+IT2a,f85r2,join,S,26,1,23,W,6,aiin ain chedy or qodain shedy
+IT2a,f85r2,join,W,35,0,30,N,3,aiin chol or
+IT2a,f86v3,join,N,55,0,42,E,7,aiin chdy qoedy qokaiin qotaiin ykaiin ytaiin
+IT2a,f86v3,join,E,50,0,42,S,7,daiin otaiin qodaiin qotaiin qoteey shedy yteey
+IT2a,f86v3,join,S,49,0,41,W,6,am daiin or qodaiin shedy yteey
+IT2a,f86v3,join,W,65,2,60,N,8,aiin am ar chdy or qokaiin ychedy ykaiin
+GC2a,f85r2,join,N,19,1,17,E,2,8am am
+GC2a,f85r2,join,E,27,1,26,S,1,am
+GC2a,f85r2,join,S,26,1,23,W,5,1c89 5c89 am an oy
+GC2a,f85r2,join,W,37,2,30,N,3,1oe am oy
+GC2a,f85r2,split,N,19,1,17,E,2,8am am
+GC2a,f85r2,split,E,28,1,27,S,2,am an
+GC2a,f85r2,split,S,26,1,23,W,5,1c89 5c89 am an oy
+GC2a,f85r2,split,W,39,2,31,N,4,1oe 8am am oy
+GC2a,f86v3,join,N,57,2,41,E,6,179 4okam 9ham 9kam am ap
+GC2a,f86v3,join,E,53,2,44,S,7,2c79 4okam 8aZ 8am 9kcc9 ap okam
+GC2a,f86v3,join,S,47,0,44,W,5,2c79 4o8am 8am ap oy
+GC2a,f86v3,join,W,64,3,60,N,6,4oham 9ham am ap ay oy
+GC2a,f86v3,split,N,59,2,41,E,7,179 4okam 8am 9ham 9kam am ap
+GC2a,f86v3,split,E,54,2,45,S,7,2c79 4okam 8aZ 8am 9kcc9 ap okam
+GC2a,f86v3,split,S,49,0,44,W,5,2c79 4o8am 8am ap oy
+GC2a,f86v3,split,W,69,3,62,N,7,4oham 8am 9ham am ap ay oy

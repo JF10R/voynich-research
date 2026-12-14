@@ -1,0 +1,31 @@
+edition,page,boundary,order,cycles,first
+ZL3b,f85r2,join,NESW,0,
+ZL3b,f85r2,join,NEWS,0,
+ZL3b,f85r2,join,NSEW,1,oraiin or oteey ol
+ZL3b,f85r2,split,NESW,34,aiin daiin oteey ain
+ZL3b,f85r2,split,NEWS,18,aiin daiin ol ain
+ZL3b,f85r2,split,NSEW,6,aiin or oteey ol
+ZL3b,f86v3,join,NESW,1996,aiin am daiin chedy
+ZL3b,f86v3,join,NEWS,3189,am aiin chdy chedy
+ZL3b,f86v3,join,NSEW,2688,aiin am daiin chdy
+ZL3b,f86v3,split,NESW,2322,aiin am daiin chedy
+ZL3b,f86v3,split,NEWS,3329,am aiin chdy chedy
+ZL3b,f86v3,split,NSEW,3329,aiin am daiin chdy
+IT2a,f85r2,join,NESW,34,aiin daiin oteey ain
+IT2a,f85r2,join,NEWS,18,aiin daiin ol ain
+IT2a,f85r2,join,NSEW,6,aiin or oteey ol
+IT2a,f86v3,join,NESW,1832,aiin chdy daiin am
+IT2a,f86v3,join,NEWS,2222,am aiin chdy daiin
+IT2a,f86v3,join,NSEW,3066,aiin am daiin chdy
+GC2a,f85r2,join,NESW,7,1oe 8am am 1c89
+GC2a,f85r2,join,NEWS,14,am 8am oe 1c89
+GC2a,f85r2,join,NSEW,1,1oe oy am oe
+GC2a,f85r2,split,NESW,25,1oe 8am am 1c89
+GC2a,f85r2,split,NEWS,25,am 8am an 1c89
+GC2a,f85r2,split,NSEW,17,1oe am an 8am
+GC2a,f86v3,join,NESW,887,4oham 179 2c79 4o8am
+GC2a,f86v3,join,NEWS,710,4okam 179 2C9 2c79
+GC2a,f86v3,join,NSEW,1068,4oham 4okam 2c79 2C9
+GC2a,f86v3,split,NESW,1125,4oham 179 2c79 4o8am
+GC2a,f86v3,split,NEWS,1043,4okam 179 2C9 2c79
+GC2a,f86v3,split,NSEW,1591,4oham 4okam 2c79 2C9
