@@ -1,0 +1,128 @@
+{
+  "inspection": [
+    {
+      "axis": "span",
+      "kind": "planted",
+      "outcomes": {
+        "00": 16
+      },
+      "total": 16
+    },
+    {
+      "axis": "height",
+      "kind": "planted",
+      "outcomes": {
+        "00": 16
+      },
+      "total": 16
+    },
+    {
+      "axis": "span",
+      "kind": "random",
+      "outcomes": {
+        "11": 48
+      },
+      "total": 48
+    },
+    {
+      "axis": "height",
+      "kind": "random",
+      "outcomes": {
+        "00": 1,
+        "11": 43
+      },
+      "total": 44
+    },
+    {
+      "axis": "span",
+      "kind": "challenge",
+      "outcomes": {
+        "00": 1,
+        "11": 19
+      },
+      "total": 20
+    },
+    {
+      "axis": "height",
+      "kind": "challenge",
+      "outcomes": {
+        "0?": 1,
+        "11": 16
+      },
+      "total": 17
+    }
+  ],
+  "sensitivity": {
+    "height": {
+      "direct_larger": 64,
+      "flagged": [
+        "P004",
+        "P112"
+      ],
+      "flagged_only_removed": {
+        "high": 1.083173,
+        "loo_max": 1.014408,
+        "loo_min": 0.981438,
+        "low": 0.927358,
+        "median": 1.012215,
+        "p": 0.97674,
+        "p2": 1.0,
+        "pairs": 118,
+        "positive": 20,
+        "ratio": 1.001069,
+        "sheets": 36
+      },
+      "n_available": 119,
+      "ten_extreme_width_pairs_removed": {
+        "high": 1.031742,
+        "loo_max": 0.984855,
+        "loo_min": 0.963735,
+        "low": 0.90993,
+        "median": 1.012148,
+        "p": 0.333027,
+        "p2": 0.666053,
+        "pairs": 112,
+        "positive": 20,
+        "ratio": 0.972357,
+        "sheets": 35
+      },
+      "unweighted": 1.00122
+    },
+    "span": {
+      "direct_larger": 92,
+      "flagged": [
+        "P004"
+      ],
+      "flagged_only_removed": {
+        "high": 1.180276,
+        "loo_max": 1.120942,
+        "loo_min": 1.098741,
+        "low": 1.043608,
+        "median": 1.085518,
+        "p": 0.00072,
+        "p2": 0.00144,
+        "pairs": 138,
+        "positive": 29,
+        "ratio": 1.109407,
+        "sheets": 38
+      },
+      "lower_larger_of_163": 92,
+      "n_available": 139,
+      "ten_extreme_width_pairs_removed": {
+        "high": 1.151008,
+        "loo_max": 1.101554,
+        "loo_min": 1.08015,
+        "low": 1.034162,
+        "median": 1.084654,
+        "p": 0.00111,
+        "p2": 0.00222,
+        "pairs": 129,
+        "positive": 28,
+        "ratio": 1.090427,
+        "sheets": 37
+      },
+      "unweighted": 1.0981,
+      "upper_larger_of_163": 116
+    }
+  }
+}
