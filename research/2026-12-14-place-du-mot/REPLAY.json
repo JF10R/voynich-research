@@ -1,0 +1,25 @@
+{
+  "Pillow": "12.2.0",
+  "byte_identical": {
+    "01-sites/counts.json": "e7a646c4765bf9f1bb051c04845eccf28a45c522f808a2b6bbab32a47109ce47",
+    "01-sites/images.csv": "ffc591c4ce5afae4c803175905545116c54cb7b270a3f7ab7d65f9098863c96d",
+    "01-sites/sites.csv": "73c62a98e2d6f73ed86eca3d614eb5e5d02cc7385c692546fbed3efebcf5f965",
+    "02-ramuz/lines.csv": "0b7903bf1b61a9d62f1abcb8db6df95ab69a4b771049da551c8828f78b60b091",
+    "02-ramuz/report.json": "54c37a366c5d15553517ec2d9d735d288a99c0df02f10bb768b86d68589e455c",
+    "03-accord/quality.json": "71581329368ff6f332f672cf3c4ad5a7d7ed486deaa393ef7f99bb9fefb5d8f3",
+    "03-accord/readings.csv": "f94e64c7054da61a37aa51f1a71f57eadfc001cd1f7beab9d195f6089dea9003",
+    "04-controles/verified/control.json": "f9a860c1ce69ecce0395c56d4f6cd78482b62fafaa23565139eba3176d1dd1a4",
+    "05-puissance/simulations.json": "3e561a178e1801477cf10483fefa05ebb5a0d597ad1e94a05ae734dd89018670",
+    "06-mesures/associations.csv": "1a2a7f55bef34a8bc51bbfc00aa56a72a0388271828c92a247979e219381fa7e",
+    "06-mesures/margins.csv": "01991abbfdbad4f3d0103754707b9e779dcc1f973a584f953917d61af87511b8",
+    "06-mesures/observations.csv": "7b78da925c73ce6b1402e9c602a5b9370655823cf9d0d777450b3b01541efdb2",
+    "06-mesures/packing.json": "bf799ab0381754cda631c6cb8a876f8963fb22b36aabd160c04a74447b878619",
+    "06-mesures/selected.csv": "d67d3984650726c817e4444de0bf06893bcc75e4c7a03d90fd4c2979ac19e1af"
+  },
+  "direct_arithmetic": true,
+  "numpy": "2.4.6",
+  "python": "3.14.6",
+  "ramuz_fragment_checked": true,
+  "source_images_checked": 64,
+  "strip_hash_list_matched": true
+}

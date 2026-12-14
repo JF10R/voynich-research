@@ -1,0 +1,50 @@
+{
+  "H": {
+    "bound": 0.16600161884174247,
+    "calibration": {
+      "tight": {
+        "mean": 0.9316470302099336,
+        "n": 1000,
+        "reject": 1000
+      },
+      "uniform": {
+        "mean": 0.13226543703502908,
+        "n": 1000,
+        "reject": 0
+      }
+    },
+    "conservative": 81,
+    "fits": 0,
+    "fits_no_gap": 0,
+    "known": 162,
+    "missing": 6,
+    "n": 168,
+    "sheet_rate": 0.42018764495045324,
+    "sheets": 31,
+    "tiny": 114
+  },
+  "V": {
+    "bound": 0.01710734427555664,
+    "calibration": {
+      "tight": {
+        "mean": 0.9744142141802958,
+        "n": 1000,
+        "reject": 1000
+      },
+      "uniform": {
+        "mean": 0.14373406373302008,
+        "n": 1000,
+        "reject": 0
+      }
+    },
+    "conservative": 94,
+    "fits": 0,
+    "fits_no_gap": 1,
+    "known": 162,
+    "missing": 6,
+    "n": 168,
+    "sheet_rate": 0.5061579470497877,
+    "sheets": 31,
+    "tiny": 121
+  }
+}
