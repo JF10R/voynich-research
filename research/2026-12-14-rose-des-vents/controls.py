@@ -10,13 +10,16 @@ CONTROL={
          ('Vuestannord','Norduuestan'),('Nordostan','Ostannord')],
     "b":[('Ostan-svn dan','Svndan ostan'),('Svndan westan','Westan svndan'),
          ('Westan nordvn','Nordvn westan'),('Nordastan','Ostannord')],
-    "Latin_d":[('Eurus','Euroauster'),('Euronothus affricus','Africus'),
+    "Latin_d":[('Eurus','Euroauster'),('Euronothus affricus','Affricus'),
                ('Chorus','Cyrcias'),('Aquilo','Vulturnus')]
 }
 
 
-def norm(x):
-    return re.sub('[^a-z]','',x.lower().replace('v','u'))
+def norm(x,source):
+    text=x.lower()
+    if source in ('b','d'):
+        text=text.replace('v','u')
+    return re.sub('[^a-z]','',text)
 
 
 def main():
@@ -25,7 +28,7 @@ def main():
     decisions=[]
     audit={}
     for name,source in CONTROL.items():
-        data=tuple((norm(a),norm(b)) for a,b in source)
+        data=tuple((norm(a,name),norm(b,name)) for a,b in source)
         for i,(pair,orig) in enumerate(zip(data,source)):
             texts.append(dict(witness=name,q=i+1,first=orig[0],second=orig[1],
                                x=pair[0],y=pair[1],**local(pair)))
