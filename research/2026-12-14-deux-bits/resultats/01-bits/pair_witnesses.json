@@ -1,0 +1,368 @@
+{
+  "IT_EVA": {
+    "different_lines": 4187,
+    "different_slots": 30337,
+    "examples": [
+      {
+        "after": "fatareshr shol s acthor ys kaldy chol aiin y shykory",
+        "before": "fachys ykal ar ataiin shol shory cthres y kor sholdy",
+        "loc": "f1r.1",
+        "opaque_units": "f.a.t.a.r.e.s.h.r. .s.h.o.l. .s. .a.c.t.h.o.r. .y.s. .k.a.l.d.y. .c.h.o.l. .a.i.i.n. .y. .s.h.y.k.o.r.y"
+      },
+      {
+        "after": "shoaiin dar yaraiiir sheky cthod sykain s ory cthesa",
+        "before": "syaiir sheky or ykaiin shod cthoary cthes daraiin sa",
+        "loc": "f1r.3",
+        "opaque_units": "s.h.o.a.i.i.n. .d.a.r. .y.a.r.a.i.i.i.r. .s.h.e.k.y. .c.t.h.o.d. .s.y.k.a.i.n. .s. .o.r.y. .c.t.h.e.s.a"
+      },
+      {
+        "after": "daiir cthain char cphar y cfheaiin",
+        "before": "dair y chear cthaiin cphar cfhaiin",
+        "loc": "f1r.5",
+        "opaque_units": "d.a.i.i.r. .c.t.h.a.i.n. .c.h.a.r. .c.p.h.a.r. .y. .c.f.h.e.a.i.i.n"
+      },
+      {
+        "after": "oar odar ol cphoy shodary sh ydaiin s sho cfhoy",
+        "before": "odar o y shol cphoy oydar sh s cfhoaiin shodary",
+        "loc": "f1r.7",
+        "opaque_units": "o.a.r. .o.d.a.r. .o.l. .c.p.h.o.y. .s.h.o.d.a.r.y. .s.h. .y.d.a.i.i.n. .s. .s.h.o. .c.f.h.o.y"
+      },
+      {
+        "after": "y chy chey dain kokchol oshoshoyschocthy or otchody s",
+        "before": "yshey shody okchoy otchol chocthy oschy dain chor kos",
+        "loc": "f1r.8",
+        "opaque_units": "y. .c.h.y. .c.h.e.y. .d.a.i.n. .k.o.k.c.h.o.l. .o.s.h.o.s.h.o.y.s.c.h.o.c.t.h.y. .o.r. .o.t.c.h.o.d.y. .s"
+      },
+      {
+        "after": "y osain cphy shol shodaiin ytales cpheydain cphes",
+        "before": "ydain cphesaiin ol s cphey ytain shoshy cphodales",
+        "loc": "f1r.11",
+        "opaque_units": "y. .o.s.a.i.n. .c.p.h.y. .s.h.o.l. .s.h.o.d.a.i.i.n. .y.t.a.l.e.s. .c.p.h.e.y.d.a.i.n. .c.p.h.e.s"
+      },
+      {
+        "after": "otain daiin kshokan okshoy o sckhey shol oteodairin",
+        "before": "oksho kshoy otairin oteol okan shodain sckhey daiin",
+        "loc": "f1r.12",
+        "opaque_units": "o.t.a.i.n. .d.a.i.i.n. .k.s.h.o.k.a.n. .o.k.s.h.o.y. .o. .s.c.k.h.e.y. .s.h.o.l. .o.t.e.o.d.a.i.r.i.n"
+      },
+      {
+        "after": "shodails shy dain cthey khoy ckodaiiin cphe cphey old",
+        "before": "shoy ckhey kodaiin cphy cphodaiils cthey she oldain d",
+        "loc": "f1r.13",
+        "opaque_units": "s.h.o.d.a.i.l.s. .s.h.y. .d.a.i.n. .c.t.h.e.y. .k.h.o.y. .c.k.o.d.a.i.i.i.n. .c.p.h.e. .c.p.h.e.y. .o.l.d"
+      }
+    ],
+    "h2_after": 2.1048140821340033,
+    "h2_before": 2.1048140821340033,
+    "segments": 4693,
+    "sha256_paths": "a16226fcb6ae81858147e6cc8451c177bf6bb1d82ec27194629aeaf9fb4322a2",
+    "table_equal": true,
+    "unseen": 8649,
+    "words": 33383
+  },
+  "IT_benches": {
+    "different_lines": 4132,
+    "different_slots": 29944,
+    "examples": [
+      {
+        "after": "fatar achy al kaiin shor sholdykory cthres shol ys y",
+        "before": "fachys ykal ar ataiin shol shory cthres y kor sholdy",
+        "loc": "f1r.1",
+        "opaque_units": "f.a.t.a.r. .a.ch.y. .a.l. .k.a.i.i.n. .sh.o.r. .sh.o.l.d.y.k.o.r.y. .cth.r.e.s. .sh.o.l. .y.s. .y"
+      },
+      {
+        "after": "sarar dain cthes cthod y shor shekykaiiiin oairy sya",
+        "before": "syaiir sheky or ykaiin shod cthoary cthes daraiin sa",
+        "loc": "f1r.3",
+        "opaque_units": "s.a.r.a.r. .d.a.i.n. .cth.e.s. .cth.o.d. .y. .sh.o.r. .sh.e.k.y.k.a.i.i.i.i.n. .o.a.i.r.y. .s.y.a"
+      },
+      {
+        "after": "dain cphair chear y cfhar cthaiiin",
+        "before": "dair y chear cthaiin cphar cfhaiin",
+        "loc": "f1r.5",
+        "opaque_units": "d.a.i.n. .cph.a.i.r. .ch.e.a.r. .y. .cfh.a.r. .cth.a.i.i.i.n"
+      },
+      {
+        "after": "odaiin sh ydar sho cfhodary s oy oar cphol shoy",
+        "before": "odar o y shol cphoy oydar sh s cfhoaiin shodary",
+        "loc": "f1r.7",
+        "opaque_units": "o.d.a.i.i.n. .sh. .y.d.a.r. .sh.o. .cfh.o.d.a.r.y. .s. .o.y. .o.a.r. .cph.o.l. .sh.o.y"
+      },
+      {
+        "after": "y chokchor shoschy octhyshey ol chody dain koy otchos",
+        "before": "yshey shody okchoy otchol chocthy oschy dain chor kos",
+        "loc": "f1r.8",
+        "opaque_units": "y. .ch.o.k.ch.o.r. .sh.o.s.ch.y. .o.cth.y.sh.e.y. .o.l. .ch.o.d.y. .d.a.i.n. .k.o.y. .o.t.ch.o.s"
+      },
+      {
+        "after": "y cphol sain odain ydaiin cpheytales shoshy cphes",
+        "before": "ydain cphesaiin ol s cphey ytain shoshy cphodales",
+        "loc": "f1r.11",
+        "opaque_units": "y. .cph.o.l. .s.a.i.n. .o.d.a.i.n. .y.d.a.i.i.n. .cph.e.y.t.a.l.e.s. .sh.o.sh.y. .cph.e.s"
+      },
+      {
+        "after": "okain oy odain oteokshotan sckhey sho kshol dairiin",
+        "before": "oksho kshoy otairin oteol okan shodain sckhey daiin",
+        "loc": "f1r.12",
+        "opaque_units": "o.k.a.i.n. .o.y. .o.d.a.i.n. .o.t.e.o.k.sh.o.t.a.n. .s.ckh.e.y. .sh.o. .k.sh.o.l. .d.a.i.r.i.i.n"
+      },
+      {
+        "after": "shols cphy dain ckhey cthe shey kodaildaiiin cphoy od",
+        "before": "shoy ckhey kodaiin cphy cphodaiils cthey she oldain d",
+        "loc": "f1r.13",
+        "opaque_units": "sh.o.l.s. .cph.y. .d.a.i.n. .ckh.e.y. .cth.e. .sh.e.y. .k.o.d.a.i.l.d.a.i.i.i.n. .cph.o.y. .o.d"
+      }
+    ],
+    "h2_after": 2.2328879784019615,
+    "h2_before": 2.2328879784019615,
+    "segments": 4693,
+    "sha256_paths": "aa977ceb619d36a76ead0978adfb30048cd1f727e8a1768abc8fb11fe31014b2",
+    "table_equal": true,
+    "unseen": 7489,
+    "words": 33383
+  },
+  "IT_runs": {
+    "different_lines": 4106,
+    "different_slots": 29434,
+    "examples": [
+      {
+        "after": "fatar achy al kaiin sholdykol shor cthry shores ys y",
+        "before": "fachys ykal ar ataiin shol shory cthres y kor sholdy",
+        "loc": "f1r.1",
+        "opaque_units": "f.a.t.a.r. .a.ch.y. .a.l. .k.a.ii.n. .sh.o.l.d.y.k.o.l. .sh.o.r. .cth.r.y. .sh.o.r.e.s. .y.s. .y"
+      },
+      {
+        "after": "saiin daiin cthod ykyaraiiry shes sy oar shor ctheka",
+        "before": "syaiir sheky or ykaiin shod cthoary cthes daraiin sa",
+        "loc": "f1r.3",
+        "opaque_units": "s.a.ii.n. .d.a.ii.n. .cth.o.d. .y.k.y.a.r.a.ii.r.y. .sh.e.s. .s.y. .o.a.r. .sh.o.r. .cth.e.k.a"
+      },
+      {
+        "after": "dar y cphar cthaiin cheair cfhaiin",
+        "before": "dair y chear cthaiin cphar cfhaiin",
+        "loc": "f1r.5",
+        "opaque_units": "d.a.r. .y. .cph.a.r. .cth.a.ii.n. .ch.e.a.i.r. .cfh.a.ii.n"
+      },
+      {
+        "after": "odaiin oy s o ydar shoar sh cfhol cphodary shoy",
+        "before": "odar o y shol cphoy oydar sh s cfhoaiin shodary",
+        "loc": "f1r.7",
+        "opaque_units": "o.d.a.ii.n. .o.y. .s. .o. .y.d.a.r. .sh.o.a.r. .sh. .cfh.o.l. .cph.o.d.a.r.y. .sh.o.y"
+      },
+      {
+        "after": "y kchoyshol octhy shey oschotchody chor dain chy okos",
+        "before": "yshey shody okchoy otchol chocthy oschy dain chor kos",
+        "loc": "f1r.8",
+        "opaque_units": "y. .k.ch.o.y.sh.o.l. .o.cth.y. .sh.e.y. .o.s.ch.o.t.ch.o.d.y. .ch.o.r. .d.a.i.n. .ch.y. .o.k.o.s"
+      },
+      {
+        "after": "ydaiin shoshy cphey ol s cphodain ytain cphesales",
+        "before": "ydain cphesaiin ol s cphey ytain shoshy cphodales",
+        "loc": "f1r.11",
+        "opaque_units": "y.d.a.ii.n. .sh.o.sh.y. .cph.e.y. .o.l. .s. .cph.o.d.a.i.n. .y.t.a.i.n. .cph.e.s.a.l.e.s"
+      },
+      {
+        "after": "otain otey sho odairin kshokshokaiin sckheol oy dan",
+        "before": "oksho kshoy otairin oteol okan shodain sckhey daiin",
+        "loc": "f1r.12",
+        "opaque_units": "o.t.a.i.n. .o.t.e.y. .sh.o. .o.d.a.i.r.i.n. .k.sh.o.k.sh.o.k.a.ii.n. .s.ckh.e.o.l. .o.y. .d.a.n"
+      },
+      {
+        "after": "shey shodaiildaiin dain cthe ckhey ols cphy koy cphod",
+        "before": "shoy ckhey kodaiin cphy cphodaiils cthey she oldain d",
+        "loc": "f1r.13",
+        "opaque_units": "sh.e.y. .sh.o.d.a.ii.l.d.a.ii.n. .d.a.i.n. .cth.e. .ckh.e.y. .o.l.s. .cph.y. .k.o.y. .cph.o.d"
+      }
+    ],
+    "h2_after": 2.306801123881311,
+    "h2_before": 2.306801123881311,
+    "segments": 4693,
+    "sha256_paths": "c605a2badcd8fbee6fa896d84728a74b6f2e8b228fa138aa51883c06b3ebb0c2",
+    "table_equal": true,
+    "unseen": 6780,
+    "words": 33383
+  },
+  "ZL_EVA": {
+    "different_lines": 4313,
+    "different_slots": 23971,
+    "examples": [
+      {
+        "after": "fatarykachol yshor al s aiin shy",
+        "before": "fachys ykal ar ataiin shol shory",
+        "loc": "f1r.1",
+        "opaque_units": "f.a.t.a.r.y.k.a.c.h.o.l. .y.s.h.o.r. .a.l. .s. .a.i.i.n. .s.h.y"
+      },
+      {
+        "after": "s cthoain daiiin od shor shesykaiiry syarar ctheky y",
+        "before": "syaiir sheky or ykaiin shod cthoary cthes daraiin sy",
+        "loc": "f1r.3",
+        "opaque_units": "s. .c.t.h.o.a.i.n. .d.a.i.i.i.n. .o.d. .s.h.o.r. .s.h.e.s.y.k.a.i.i.r.y. .s.y.a.r.a.r. .c.t.h.e.k.y. .y"
+      },
+      {
+        "after": "shoar s oy shoydaiin sh cphol cfhodary",
+        "before": "shol cphoy oydar sh s cfhoaiin shodary",
+        "loc": "f1r.7",
+        "opaque_units": "s.h.o.a.r. .s. .o.y. .s.h.o.y.d.a.i.i.n. .s.h. .c.p.h.o.l. .c.f.h.o.d.a.r.y"
+      },
+      {
+        "after": "ytain sain olshes cpheydaiin cphoshy y",
+        "before": "ydain cphesaiin ols cphey ytain shoshy",
+        "loc": "f1r.11",
+        "opaque_units": "y.t.a.i.n. .s.a.i.n. .o.l.s.h.e.s. .c.p.h.e.y.d.a.i.i.n. .c.p.h.o.s.h.y. .y"
+      },
+      {
+        "after": "oteokshodan dain sckshoy o shokain khey ol otairiin",
+        "before": "oksho kshoy otairin oteol okan shodain sckhey daiin",
+        "loc": "f1r.12",
+        "opaque_units": "o.t.e.o.k.s.h.o.d.a.n. .d.a.i.n. .s.c.k.s.h.o.y. .o. .s.h.o.k.a.i.n. .k.h.e.y. .o.l. .o.t.a.i.r.i.i.n"
+      },
+      {
+        "after": "shoy cthey dain cphy o cphodaildaiiin ckhey shols kod",
+        "before": "shoy ckhey kodaiin cphy cphodaiils cthey sho oldain d",
+        "loc": "f1r.13",
+        "opaque_units": "s.h.o.y. .c.t.h.e.y. .d.a.i.n. .c.p.h.y. .o. .c.p.h.o.d.a.i.l.d.a.i.i.i.n. .c.k.h.e.y. .s.h.o.l.s. .k.o.d"
+      },
+      {
+        "after": "daiin chdain chodain oiin ol chody",
+        "before": "dain oiin chol odaiin chodain chdy",
+        "loc": "f1r.14",
+        "opaque_units": "d.a.i.i.n. .c.h.d.a.i.n. .c.h.o.d.a.i.n. .o.i.i.n. .o.l. .c.h.o.d.y"
+      },
+      {
+        "after": "shoeaiin cho cho shor od shy dan kchy kshol kodam",
+        "before": "sho chol shodan kshy kchy d or chodaiin sho koeam",
+        "loc": "f1r.16",
+        "opaque_units": "s.h.o.e.a.i.i.n. .c.h.o. .c.h.o. .s.h.o.r. .o.d. .s.h.y. .d.a.n. .k.c.h.y. .k.s.h.o.l. .k.o.d.a.m"
+      }
+    ],
+    "h2_after": 2.071392679698178,
+    "h2_before": 2.071392679698178,
+    "segments": 6043,
+    "sha256_paths": "aa6029e81776288d9a473af1af29c7b9fc939833a358216fded0f4686b9d45a9",
+    "table_equal": true,
+    "unseen": 6990,
+    "words": 28711
+  },
+  "ZL_benches": {
+    "different_lines": 4188,
+    "different_slots": 23296,
+    "examples": [
+      {
+        "after": "fatar shol shorykachys al aiin y",
+        "before": "fachys ykal ar ataiin shol shory",
+        "loc": "f1r.1",
+        "opaque_units": "f.a.t.a.r. .sh.o.l. .sh.o.r.y.k.a.ch.y.s. .a.l. .a.i.i.n. .y"
+      },
+      {
+        "after": "sy oain syaiin shod cthorarykar ctheky shes daiiir y",
+        "before": "syaiir sheky or ykaiin shod cthoary cthes daraiin sy",
+        "loc": "f1r.3",
+        "opaque_units": "s.y. .o.a.i.n. .s.y.a.i.i.n. .sh.o.d. .cth.o.r.a.r.y.k.a.r. .cth.e.k.y. .sh.e.s. .d.a.i.i.i.r. .y"
+      },
+      {
+        "after": "shol sh oaiin s cphoydar cfhoy shodary",
+        "before": "shol cphoy oydar sh s cfhoaiin shodary",
+        "loc": "f1r.7",
+        "opaque_units": "sh.o.l. .sh. .o.a.i.i.n. .s. .cph.o.y.d.a.r. .cfh.o.y. .sh.o.d.a.r.y"
+      },
+      {
+        "after": "ydaiin cphes shy ytain osholsain cphey",
+        "before": "ydain cphesaiin ols cphey ytain shoshy",
+        "loc": "f1r.11",
+        "opaque_units": "y.d.a.i.i.n. .cph.e.s. .sh.y. .y.t.a.i.n. .o.sh.o.l.s.a.i.n. .cph.e.y"
+      },
+      {
+        "after": "ol oteotairin oksho sckhey shodan oy kshokaiin dain",
+        "before": "oksho kshoy otairin oteol okan shodain sckhey daiin",
+        "loc": "f1r.12",
+        "opaque_units": "o.l. .o.t.e.o.t.a.i.r.i.n. .o.k.sh.o. .s.ckh.e.y. .sh.o.d.a.n. .o.y. .k.sh.o.k.a.i.i.n. .d.a.i.n"
+      },
+      {
+        "after": "sholdails shodaiin daiin oy ko cphy cthey ckhey cphod",
+        "before": "shoy ckhey kodaiin cphy cphodaiils cthey sho oldain d",
+        "loc": "f1r.13",
+        "opaque_units": "sh.o.l.d.a.i.l.s. .sh.o.d.a.i.i.n. .d.a.i.i.n. .o.y. .k.o. .cph.y. .cth.e.y. .ckh.e.y. .cph.o.d"
+      },
+      {
+        "after": "daiin ol chodain oiin chodain chdy",
+        "before": "dain oiin chol odaiin chodain chdy",
+        "loc": "f1r.14",
+        "opaque_units": "d.a.i.i.n. .o.l. .ch.o.d.a.i.n. .o.i.i.n. .ch.o.d.a.i.n. .ch.d.y"
+      },
+      {
+        "after": "shoean ko or chodaiin d chol kshy sho kchy shodam",
+        "before": "sho chol shodan kshy kchy d or chodaiin sho koeam",
+        "loc": "f1r.16",
+        "opaque_units": "sh.o.e.a.n. .k.o. .o.r. .ch.o.d.a.i.i.n. .d. .ch.o.l. .k.sh.y. .sh.o. .k.ch.y. .sh.o.d.a.m"
+      }
+    ],
+    "h2_after": 2.1977077195025454,
+    "h2_before": 2.1977077195025454,
+    "segments": 6043,
+    "sha256_paths": "2d579dfb5daf7b5873652d2dfb336d9a280ca28b3ba2756b2bf000ad123e5fce",
+    "table_equal": true,
+    "unseen": 5968,
+    "words": 28711
+  },
+  "ZL_runs": {
+    "different_lines": 4110,
+    "different_slots": 22697,
+    "examples": [
+      {
+        "after": "fatar shol shorykachys al aiin y",
+        "before": "fachys ykal ar ataiin shol shory",
+        "loc": "f1r.1",
+        "opaque_units": "f.a.t.a.r. .sh.o.l. .sh.o.r.y.k.a.ch.y.s. .a.l. .a.ii.n. .y"
+      },
+      {
+        "after": "s d yaiiraiin sheky cthesykar oary shor cthodaiin sy",
+        "before": "syaiir sheky or ykaiin shod cthoary cthes daraiin sy",
+        "loc": "f1r.3",
+        "opaque_units": "s. .d. .y.a.ii.r.a.ii.n. .sh.e.k.y. .cth.e.s.y.k.a.r. .o.a.r.y. .sh.o.r. .cth.o.d.a.ii.n. .s.y"
+      },
+      {
+        "after": "shoar cphoydaiin cfhoy s sh ol shodary",
+        "before": "shol cphoy oydar sh s cfhoaiin shodary",
+        "loc": "f1r.7",
+        "opaque_units": "sh.o.a.r. .cph.o.y.d.a.ii.n. .cfh.o.y. .s. .sh. .o.l. .sh.o.d.a.r.y"
+      },
+      {
+        "after": "y shytaiin cphesain ydain oshols cphey",
+        "before": "ydain cphesaiin ols cphey ytain shoshy",
+        "loc": "f1r.11",
+        "opaque_units": "y. .sh.y.t.a.ii.n. .cph.e.s.a.i.n. .y.d.a.i.n. .o.sh.o.l.s. .cph.e.y"
+      },
+      {
+        "after": "okshokain dan kshoteotaiin sho ol oy sckhey odairin",
+        "before": "oksho kshoy otairin oteol okan shodain sckhey daiin",
+        "loc": "f1r.12",
+        "opaque_units": "o.k.sh.o.k.a.i.n. .d.a.n. .k.sh.o.t.e.o.t.a.ii.n. .sh.o. .o.l. .o.y. .s.ckh.e.y. .o.d.a.i.r.i.n"
+      },
+      {
+        "after": "shodain ckhey cphy daiils cpholdaiin koy sho cthey od",
+        "before": "shoy ckhey kodaiin cphy cphodaiils cthey sho oldain d",
+        "loc": "f1r.13",
+        "opaque_units": "sh.o.d.a.i.n. .ckh.e.y. .cph.y. .d.a.ii.l.s. .cph.o.l.d.a.ii.n. .k.o.y. .sh.o. .cth.e.y. .o.d"
+      },
+      {
+        "after": "dain chdaiin odain chol choiin ody",
+        "before": "dain oiin chol odaiin chodain chdy",
+        "loc": "f1r.14",
+        "opaque_units": "d.a.i.n. .ch.d.a.ii.n. .o.d.a.i.n. .ch.o.l. .ch.o.ii.n. .o.d.y"
+      },
+      {
+        "after": "shod kchoean ol kodaiin kshor chy shy cho sho dam",
+        "before": "sho chol shodan kshy kchy d or chodaiin sho koeam",
+        "loc": "f1r.16",
+        "opaque_units": "sh.o.d. .k.ch.o.e.a.n. .o.l. .k.o.d.a.ii.n. .k.sh.o.r. .ch.y. .sh.y. .ch.o. .sh.o. .d.a.m"
+      }
+    ],
+    "h2_after": 2.2717970299874795,
+    "h2_before": 2.2717970299874795,
+    "segments": 6043,
+    "sha256_paths": "69dc83683707aa01d8e4a87d72e19340c660ab02643852c560fdf8c7b200cc0e",
+    "table_equal": true,
+    "unseen": 5267,
+    "words": 28711
+  }
+}

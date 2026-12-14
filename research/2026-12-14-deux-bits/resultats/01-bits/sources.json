@@ -1,0 +1,18 @@
+{
+  "ita1885_vpl.zip": {
+    "member": "ita1885_vpl.txt",
+    "member_sha256": "a5b7237987519ef0bf6828b595dcd0f1cf81e0a5cd748809ec2abe9cba7437de",
+    "sha256": "5cecd38ac89342b46dc5ba43e166959f393a3f450329531b1ace9632f083156c",
+    "url": "https://ebible.org/Scriptures/ita1885_vpl.zip"
+  },
+  "latVUC_vpl.zip": {
+    "member": "latVUC_vpl.txt",
+    "member_sha256": "41de172765e2209386d273d352695df54dc2ac85a8ce522fd807f52f6e3fc398",
+    "sha256": "e9414a60cc1787669c5a299482da4917905546951d4cdce55b0553222e67285b",
+    "url": "https://ebible.org/Scriptures/latVUC_vpl.zip"
+  },
+  "pg98.txt": {
+    "sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+    "url": "https://www.gutenberg.org/cache/epub/98/pg98.txt"
+  }
+}
