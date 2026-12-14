@@ -1,0 +1,118 @@
+{
+  "cases": 1080,
+  "compatible": 817,
+  "details": [
+    {
+      "labels": "JJSMV",
+      "slide": false,
+      "unique": 42,
+      "widths": [
+        2,
+        3
+      ]
+    },
+    {
+      "labels": "SJJJV",
+      "slide": true,
+      "unique": 20,
+      "widths": [
+        2,
+        3
+      ]
+    },
+    {
+      "labels": "JJJMMJ",
+      "slide": false,
+      "unique": 15,
+      "widths": [
+        3,
+        3
+      ]
+    },
+    {
+      "labels": "MJMSMV",
+      "slide": true,
+      "unique": 108,
+      "widths": [
+        3,
+        3
+      ]
+    },
+    {
+      "labels": "MSVMSSS",
+      "slide": false,
+      "unique": 68,
+      "widths": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "labels": "SVSJJMS",
+      "slide": true,
+      "unique": 156,
+      "widths": [
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "labels": "VMMMJSMS",
+      "slide": false,
+      "unique": 248,
+      "widths": [
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "labels": "SVJVSMVM",
+      "slide": true,
+      "unique": 504,
+      "widths": [
+        4,
+        1,
+        3
+      ]
+    },
+    {
+      "labels": "MJMJJSJ",
+      "slide": false,
+      "unique": 40,
+      "widths": [
+        5,
+        2
+      ]
+    },
+    {
+      "labels": "MJSSSMM",
+      "slide": true,
+      "unique": 104,
+      "widths": [
+        5,
+        2
+      ]
+    },
+    {
+      "labels": "JVSMVMSM",
+      "slide": false,
+      "unique": 128,
+      "widths": [
+        4,
+        4
+      ]
+    },
+    {
+      "labels": "JSVVSVSV",
+      "slide": true,
+      "unique": 224,
+      "widths": [
+        4,
+        4
+      ]
+    }
+  ]
+}
