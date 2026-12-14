@@ -1,0 +1,44 @@
+{
+  "A": {
+    "decisions": {
+      "both": 2600,
+      "length": 1325,
+      "line": 25,
+      "open": 8,
+      "previous_both": 5,
+      "previous_line": 8,
+      "previous_open": 6,
+      "word": 17
+    },
+    "forms": 850,
+    "lines": 346,
+    "required": 1877,
+    "shapes": 54,
+    "surviving_documents": [
+      35,
+      38,
+      445,
+      2157
+    ],
+    "with_constraints": 29
+  },
+  "B": {
+    "decisions": {
+      "both": 1872,
+      "length": 2092,
+      "line": 1,
+      "open": 2,
+      "previous_both": 4,
+      "previous_line": 1,
+      "word": 8
+    },
+    "forms": 1492,
+    "lines": 571,
+    "required": 4863,
+    "shapes": 128,
+    "surviving_documents": [
+      38
+    ],
+    "with_constraints": 65
+  }
+}

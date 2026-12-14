@@ -1,0 +1,2525 @@
+cls,word,positions,count,loci
+A,aiin,0,10,f15v.6/5 f17v.7/6 f20v.4/2 f52v.7/3 f54v.7/4 f58r.18/7 f58v.7/8 f58v.18/5 f88r.27/7 f99r.43/9
+A,air,0,1,f99r.44/7
+A,al,0,2,f99r.50/8 f100r.26/9
+A,alchey,0,1,f96v.6/2
+A,aldy,0,1,f87r.11/5
+A,alg,0,1,f23r.7/10
+A,alom,0,1,f58r.30/2
+A,ar,0,5,f20v.8/3 f35v.13/3 f44v.2/8 f58r.30/1 f58v.37/2
+A,aral,0,1,f58v.18/9
+A,araroy,0,1,f100v.21/5
+A,cfham,0,1,f3v.7/3
+A,cfhol,0,2,f1r.9/2 f9v.1/8
+A,cfhy,0,2,f11r.1/2 f58v.12/9
+A,chaiin,0,8,"f4r.12/1,2 f25r.4/6 f36r.8/2 f44v.12/2 f45r.3/6 f47r.3/3 f58r.13/7"
+A,chaiin,0 1,1,"f4r.12/1,2 f25r.4/6 f36r.8/2 f44v.12/2 f45r.3/6 f47r.3/3 f58r.13/7"
+A,chain,0,2,f30r.7/1 f42r.3/3
+A,chal,0,2,f58r.13/6 f58v.18/1
+A,chaly,0,1,f58r.18/5
+A,cham,0,3,f3r.2/4 f3r.5/3 f42r.7/4
+A,chan,0,3,f5r.4/2 f25r.4/5 f35r.6/2
+A,char,0,4,f24r.14/3 f35r.6/1 f35v.13/1 f58r.2/4
+A,chckhaly,0,1,f24r.4/1
+A,chckheody,0,1,f100r.27/3
+A,chckhey,0,1,f53v.5/2
+A,chckhol,0,1,f32r.11/1
+A,chckhor,0,1,f35v.5/2
+A,chckhs,0,1,f93r.16/2
+A,chckhy,0,2,f14r.7/2 f88v.8/5
+A,chcthal,0,1,f18r.9/1
+A,chcthody,0,2,f16v.4/1 f87r.4/4
+A,chcthor,0,1,f10v.2/3
+A,chcthy,0,9,f2r.13/4 f18r.6/4 f19v.4/1 f21r.11/4 f24v.8/1 f44v.12/3 f45r.3/1 f49r.12/4 f58r.36/4
+A,chdy,0,1,f58r.30/4
+A,cheal,0,2,f58r.13/4 f58v.12/2
+A,chear,0,3,f8v.17/1 f35v.13/4 f88r.31/1
+A,checkhey,0,1,f99r.43/2
+A,checkhy,0,1,f30v.4/3
+A,chedal,0,1,f58v.12/4
+A,chedy,0,1,f89r1.7/4
+A,cheeal,0,1,f51r.12/3
+A,cheeckhody,0,1,f56r.8/3
+A,cheeeal,0,1,f100v.21/7
+A,cheekeo,0,1,f96v.12/1
+A,cheekey,0,2,f58v.12/1 f102v2.39/2
+A,cheeky,0,1,f58v.37/7
+A,cheeokeey,0,1,f99r.43/1
+A,cheeol,0,1,f17v.22/4
+A,cheeor,0,2,f88r.9/5 f96r.1/1
+A,chees,0,2,f24r.4/4 f88v.16/5
+A,cheey,0,8,f7v.5/2 f20r.6/3 f24r.14/1 f49r.7/1 f49r.19/2 f49v.52/2 f88r.27/5 f99r.18/3
+A,cheeykam,0,1,f3v.3/5
+A,chekeey,0,1,f100r.26/1
+A,cheky,0,3,f58v.7/9 f100r.25/6 f100v.22/1
+A,cheo,0,3,f20r.8/1 f49r.12/1 f93r.27/1
+A,cheockhy,0,1,f100r.25/8
+A,cheod,0,1,f29r.9/4
+A,cheodaiin,0,1,f93r.7/3
+A,cheodain,0,1,f51v.13/2
+A,cheodal,0,1,f87r.10/2
+A,cheodam,0,1,f93r.15/3
+A,cheodor,0,1,f87r.4/2
+A,cheody,0,6,f20r.8/3 f20r.12/1 f58r.13/5 f88r.9/10 f88v.16/6 f89r1.8/4
+A,cheokam,0,1,f88v.8/8
+A,cheokeey,0,1,f27r.12/1
+A,cheokeol,0,1,f100v.21/8
+A,cheokor,0,1,f52v.14/1
+A,cheoky,0,1,f37v.15/1
+A,cheol,0,14,f2v.8/2 f24v.13/1 f35v.15/1 f44v.2/1 f45r.10/7 f51v.13/1 f58r.30/7 f88r.30/3 f89v1.6/3 f96r.6/4 f100r.25/7 f100r.27/1 f102r2.10/5 f102v1.24/3
+A,cheoldain,0,1,f30r.5/4
+A,cheoldy,0,1,f58r.13/2
+A,cheols,0,1,f100r.26/8
+A,cheoly,0,1,f58r.7/7
+A,cheom,0,1,f88r.31/5
+A,cheor,0,11,f2v.4/2 f3v.6/1 f4v.13/2 f5r.4/4 f17v.7/3 f28v.4/1 f30r.2/5 f88r.22/3 f88r.30/1 f88v.26/2 f102v2.39/1
+A,cheotar,0,1,f47v.8/1
+A,cheotey,0,1,f88r.30/2
+A,cheotol,0,1,f30v.8/1
+A,cheoy,0,1,f88v.8/1
+A,chetchy,0,2,f37v.8/2 f88r.30/5
+A,chetody,0,1,f20r.10/4
+A,chey,0,14,f1r.20/2 f2r.13/2 f17v.22/2 f27r.12/2 f29r.9/2 f30r.2/1 f32r.16/1 f37r.7/1 f47r.10/4 f49r.5/2 f51v.11/3 f56r.3/2 f56v.11/2 f99r.44/2
+A,chiin,0,1,f35r.15/2
+A,chkaiin,0,2,f9v.12/0 f28v.5/3
+A,chkaly,0,1,f35v.17/2
+A,chkchol,0,1,f96r.4/2
+A,chkchy,0,1,f16v.11/1
+A,chkear,0,1,f25v.4/7
+A,chkeey,0,3,f17v.7/1 f30r.2/2 f99r.44/1
+A,chkey,0,1,f96r.7/3
+A,chkol,0,1,f37r.5/3
+A,chkoldy,0,1,f22v.13/1
+A,chkor,0,1,f17v.13/4
+A,chky,0,1,f3v.13/5
+A,chlol,0,1,f18r.5/4
+A,cho,0,6,f6r.7/2 f21v.8/0 f56r.5/1 f56r.12/1 f88v.8/4 f100r.27/2
+A,chochor,0,1,f56r.5/0
+A,chockhey,0,1,f58v.9/2
+A,chockhy,0,3,f58r.36/2 f89r1.7/2 f96r.7/6
+A,chocthy,0,6,f5r.4/5 f19v.6/3 f20v.10/1 f22v.15/2 f29r.4/0 f35v.5/1
+A,chod,0,2,f18v.7/2 f53r.9/5
+A,chodaiin,0,8,f2v.4/3 f3v.11/4 f10v.2/6 f17v.14/3 f35v.11/1 f49v.14/1 f89r1.7/7 f96r.5/1
+A,chodair,0,1,f3v.12/1
+A,chodal,0,1,f13v.2/2
+A,chodaly,0,3,f3v.6/3 f47v.8/2 f56r.5/2
+A,chodar,0,1,f96r.1/6
+A,chody,0,8,f16v.9/7 f16v.12/3 f21v.2/2 f44r.4/3 f51r.2/3 f58r.30/6 f99r.18/4 f99r.44/8
+A,choees,0,1,f20r.6/0
+A,chofaly,0,1,f58v.1/4
+A,chofchy,0,1,f21v.1/1
+A,choiin,0,4,f10v.2/4 f20r.6/6 f28v.3/3 f37v.8/1
+A,chokain,0,1,f47r.4/2
+A,chokal,0,1,f93r.32/1
+A,chokan,0,1,f49r.19/5
+A,chokcheey,0,1,f30v.11/1
+A,chokcheo,0,1,f56r.13/1
+A,chokchol,0,3,f49r.19/4 f56r.3/1 f56v.6/0
+A,chokchor,0,1,f96r.4/3
+A,chokchy,0,1,f56v.8/1
+A,chokeey,0,1,f56r.3/5
+A,chokeol,0,1,f32r.17/0
+A,chokey,0,2,f42v.15/0 f58v.37/6
+A,choko,0,1,f30r.5/0
+A,chokody,0,1,f4v.13/3
+A,chokoishe,0,1,f2v.8/0
+A,chokoldy,0,1,f20r.9/5
+A,choksy,0,1,f56r.3/6
+A,choky,0,9,f15v.4/1 f20r.10/5 f35r.7/2 f49v.22/3 f56r.7/3 f56r.8/2 f58v.37/3 f88v.26/1 f90r1.8/9
+A,chol,0,54,"f2v.8/3 f3r.3/2 f3v.3/1 f5v.6/1 f6r.7/4 f6v.14/1 f9v.10/2 f10r.5/2 f15v.12/2 f16v.5/3 f16v.9/3 f17r.3/0 f17r.11/3 f17v.5/1 f17v.11/3 f17v.13/1,2 f17v.16/1 f18r.9/0 f19r.3/3 f19r.10/2 f20v.10/2 f21r.5/5 f21r.11/1 f21v.6/3 f24v.13/2 f28v.3/1 f28v.5/1 f37v.23/1 f42v.15/1 f45r.2/5,6 f47r.3/1,5 f47r.4/3 f53r.9/1 f54v.12/1 f54v.16/1 f56v.15/1,2 f88r.22/2 f88r.27/1,4 f88r.31/2 f89r1.8/1,3 f93r.31/1 f96r.6/2 f99r.18/1 f99v.23/1 f100r.25/2 f100r.26/2 f100r.27/0 f102r1.5/6"
+A,chol,0 1,3,"f2v.8/3 f3r.3/2 f3v.3/1 f5v.6/1 f6r.7/4 f6v.14/1 f9v.10/2 f10r.5/2 f15v.12/2 f16v.5/3 f16v.9/3 f17r.3/0 f17r.11/3 f17v.5/1 f17v.11/3 f17v.13/1,2 f17v.16/1 f18r.9/0 f19r.3/3 f19r.10/2 f20v.10/2 f21r.5/5 f21r.11/1 f21v.6/3 f24v.13/2 f28v.3/1 f28v.5/1 f37v.23/1 f42v.15/1 f45r.2/5,6 f47r.3/1,5 f47r.4/3 f53r.9/1 f54v.12/1 f54v.16/1 f56v.15/1,2 f88r.22/2 f88r.27/1,4 f88r.31/2 f89r1.8/1,3 f93r.31/1 f96r.6/2 f99r.18/1 f99v.23/1 f100r.25/2 f100r.26/2 f100r.27/0 f102r1.5/6"
+A,chol,0 2,1,"f2v.8/3 f3r.3/2 f3v.3/1 f5v.6/1 f6r.7/4 f6v.14/1 f9v.10/2 f10r.5/2 f15v.12/2 f16v.5/3 f16v.9/3 f17r.3/0 f17r.11/3 f17v.5/1 f17v.11/3 f17v.13/1,2 f17v.16/1 f18r.9/0 f19r.3/3 f19r.10/2 f20v.10/2 f21r.5/5 f21r.11/1 f21v.6/3 f24v.13/2 f28v.3/1 f28v.5/1 f37v.23/1 f42v.15/1 f45r.2/5,6 f47r.3/1,5 f47r.4/3 f53r.9/1 f54v.12/1 f54v.16/1 f56v.15/1,2 f88r.22/2 f88r.27/1,4 f88r.31/2 f89r1.8/1,3 f93r.31/1 f96r.6/2 f99r.18/1 f99v.23/1 f100r.25/2 f100r.26/2 f100r.27/0 f102r1.5/6"
+A,chol,0 3,1,"f2v.8/3 f3r.3/2 f3v.3/1 f5v.6/1 f6r.7/4 f6v.14/1 f9v.10/2 f10r.5/2 f15v.12/2 f16v.5/3 f16v.9/3 f17r.3/0 f17r.11/3 f17v.5/1 f17v.11/3 f17v.13/1,2 f17v.16/1 f18r.9/0 f19r.3/3 f19r.10/2 f20v.10/2 f21r.5/5 f21r.11/1 f21v.6/3 f24v.13/2 f28v.3/1 f28v.5/1 f37v.23/1 f42v.15/1 f45r.2/5,6 f47r.3/1,5 f47r.4/3 f53r.9/1 f54v.12/1 f54v.16/1 f56v.15/1,2 f88r.22/2 f88r.27/1,4 f88r.31/2 f89r1.8/1,3 f93r.31/1 f96r.6/2 f99r.18/1 f99v.23/1 f100r.25/2 f100r.26/2 f100r.27/0 f102r1.5/6"
+A,chol,0 4,1,"f2v.8/3 f3r.3/2 f3v.3/1 f5v.6/1 f6r.7/4 f6v.14/1 f9v.10/2 f10r.5/2 f15v.12/2 f16v.5/3 f16v.9/3 f17r.3/0 f17r.11/3 f17v.5/1 f17v.11/3 f17v.13/1,2 f17v.16/1 f18r.9/0 f19r.3/3 f19r.10/2 f20v.10/2 f21r.5/5 f21r.11/1 f21v.6/3 f24v.13/2 f28v.3/1 f28v.5/1 f37v.23/1 f42v.15/1 f45r.2/5,6 f47r.3/1,5 f47r.4/3 f53r.9/1 f54v.12/1 f54v.16/1 f56v.15/1,2 f88r.22/2 f88r.27/1,4 f88r.31/2 f89r1.8/1,3 f93r.31/1 f96r.6/2 f99r.18/1 f99v.23/1 f100r.25/2 f100r.26/2 f100r.27/0 f102r1.5/6"
+A,cholaiin,0,1,f58r.18/3
+A,choldaiin,0,1,f17v.8/4
+A,choldar,0,1,f6v.20/1
+A,choldy,0,1,f19r.11/2
+A,cholkeey,0,1,f58r.7/1
+A,cholo,0,1,f2v.4/1
+A,cholody,0,2,f96r.6/3 f100r.26/3
+A,chololy,0,1,f3r.5/1
+A,cholraly,0,1,f58r.18/2
+A,choltaiin,0,1,f17v.9/3
+A,choly,0,2,f35v.17/3 f96r.4/7
+A,chom,0,5,f3r.7/2 f3v.3/4 f3v.6/4 f3v.11/5 f18r.5/5
+A,chon,0,1,f37v.3/2
+A,choor,0,2,f8r.7/2 f14r.6/3
+A,chopcho,0,1,f96r.9/4
+A,chor,0,36,"f1r.20/1 f2v.8/1 f3r.2/1 f3r.14/0 f3v.7/2 f3v.9/3 f6r.12/3 f6v.8/1 f6v.13/3 f6v.21/1 f9v.12/2 f15v.5/1,2 f15v.8/1 f15v.10/1 f15v.12/3 f16v.5/2 f16v.9/4 f17r.3/5 f19r.8/1,4 f19r.12/1 f20r.10/1 f20v.10/5 f21v.3/5 f22v.7/1 f25v.2/2 f28v.3/0 f28v.4/2 f30v.4/2 f35v.21/1,2 f37v.9/1 f49r.5/0 f56v.6/1 f96r.4/1"
+A,chor,0 1,2,"f1r.20/1 f2v.8/1 f3r.2/1 f3r.14/0 f3v.7/2 f3v.9/3 f6r.12/3 f6v.8/1 f6v.13/3 f6v.21/1 f9v.12/2 f15v.5/1,2 f15v.8/1 f15v.10/1 f15v.12/3 f16v.5/2 f16v.9/4 f17r.3/5 f19r.8/1,4 f19r.12/1 f20r.10/1 f20v.10/5 f21v.3/5 f22v.7/1 f25v.2/2 f28v.3/0 f28v.4/2 f30v.4/2 f35v.21/1,2 f37v.9/1 f49r.5/0 f56v.6/1 f96r.4/1"
+A,chor,0 3,1,"f1r.20/1 f2v.8/1 f3r.2/1 f3r.14/0 f3v.7/2 f3v.9/3 f6r.12/3 f6v.8/1 f6v.13/3 f6v.21/1 f9v.12/2 f15v.5/1,2 f15v.8/1 f15v.10/1 f15v.12/3 f16v.5/2 f16v.9/4 f17r.3/5 f19r.8/1,4 f19r.12/1 f20r.10/1 f20v.10/5 f21v.3/5 f22v.7/1 f25v.2/2 f28v.3/0 f28v.4/2 f30v.4/2 f35v.21/1,2 f37v.9/1 f49r.5/0 f56v.6/1 f96r.4/1"
+A,choraly,0,1,f20v.8/1
+A,chorcholsal,0,1,f88r.22/5
+A,chordy,0,1,f19r.10/4
+A,choror,0,1,f37v.11/1
+A,chory,0,3,f22v.7/3 f30r.5/5 f100v.22/2
+A,chos,0,2,f29r.4/2 f100r.26/4
+A,chosar,0,1,f35v.10/1
+A,choshy,0,1,f93r.16/0
+A,chosy,0,1,f21r.5/2
+A,chotaiin,0,3,f25r.6/1 f37v.16/2 f56v.15/4
+A,chotar,0,2,f42r.3/2 f93r.25/1
+A,chotcheol,0,1,f49r.11/0
+A,chotchey,0,1,f56v.11/0
+A,chotchy,0,2,f21v.3/2 f49v.14/0
+A,choto,0,1,f8r.7/0
+A,chotol,0,1,f16v.4/3
+A,chotshol,0,1,f21v.6/2
+A,choty,0,7,f13v.2/5 f15v.6/1 f21v.2/5 f21v.3/4 f35v.3/1 f49v.34/3 f58r.3/3
+A,choy,0,2,f56r.8/1 f100v.21/3
+A,chtoiin,0,1,f13v.1/1
+A,chtshar,0,1,f42r.3/1
+A,chty,0,1,f28v.4/4
+A,chy,0,14,f6v.19/2 f9v.10/3 f11r.4/1 f13v.3/2 f14r.13/1 f17r.3/2 f20r.6/5 f20v.8/4 f20v.10/4 f27r.10/4 f28v.3/2 f32v.11/2 f42r.7/1 f47r.3/2
+A,chykald,0,1,f18r.9/3
+A,chyty,0,2,f16v.5/1 f35v.3/2
+A,ckhaiin,0,1,f6r.8/4
+A,ckhear,0,1,f25v.4/4
+A,ckheey,0,3,f51r.12/1 f52v.14/2 f96r.6/1
+A,ckheody,0,2,f51r.2/1 f93r.27/3
+A,ckheokey,0,1,f87r.4/3
+A,ckheol,0,1,f99r.29/2
+A,ckheos,0,1,f96r.1/2
+A,ckhey,0,8,"f1r.20/4 f25v.2/7 f47r.3/4 f52v.11/3 f99r.29/1 f99r.44/3,4 f102v1.24/1"
+A,ckhey,0 1,1,"f1r.20/4 f25v.2/7 f47r.3/4 f52v.11/3 f99r.29/1 f99r.44/3,4 f102v1.24/1"
+A,ckhocthy,0,1,f96r.7/4
+A,ckhody,0,1,f51r.2/2
+A,ckhol,0,6,f3v.1/4 f25v.4/5 f52v.12/1 f53v.5/1 f99r.18/5 f99r.29/6
+A,ckholy,0,1,f21v.1/6
+A,ckhor,0,2,f6r.8/1 f96r.7/2
+A,ckhos,0,1,f56v.6/2
+A,ckhy,0,9,f3v.11/2 f9v.12/1 f10v.2/2 f17v.5/5 f24r.12/4 f35v.20/3 f52v.12/3 f58r.2/2 f99r.18/9
+A,cphaiin,0,3,f4r.10/3 f37v.14/1 f44v.10/3
+A,cpheodar,0,1,f102r1.3/5
+A,cpheol,0,1,f96r.1/4
+A,cpheor,0,2,f17v.21/5 f96r.1/5
+A,cphey,0,1,f30v.8/3
+A,cphoaiin,0,1,f30v.8/2
+A,cphod,0,1,f16v.4/2
+A,cphody,0,1,f4v.6/2
+A,cphol,0,1,f13v.2/4
+A,cpholdy,0,1,f4r.8/4
+A,cphor,0,1,f3v.1/1
+A,cphorods,0,1,f37v.14/2
+A,cphoy,0,1,f18v.8/2
+A,cphy,0,1,f11r.1/4
+A,cthaiin,0,1,f18r.5/2
+A,cthain,0,2,"f25r.5/2,5"
+A,cthain,0 3,1,"f25r.5/2,5"
+A,cthal,0,3,f3v.13/4 f24r.14/4 f44v.10/4
+A,cthar,0,2,f17r.11/1 f24r.4/2
+A,ctheees,0,1,f53r.9/2
+A,ctheey,0,1,f17v.22/5
+A,ctheody,0,3,f53v.5/4 f87r.10/3 f89r1.8/7
+A,ctheol,0,3,f17v.11/2 f99r.29/4 f100r.25/4
+A,ctheor,0,1,f96r.6/5
+A,cthey,0,7,f4r.13/1 f27r.12/3 f35r.3/1 f47r.4/1 f96r.2/6 f96r.5/2 f102r2.10/8
+A,ctho,0,1,f44v.12/4
+A,cthodal,0,1,f17v.2/2
+A,cthodoaly,0,1,f3v.9/2
+A,cthody,0,3,f13v.3/4 f89v1.6/4 f96r.9/2
+A,cthoiin,0,1,f15v.10/2
+A,cthol,0,18,f3r.5/4 f4r.7/1 f6v.7/3 f6v.14/2 f17v.13/3 f17v.16/3 f18r.5/3 f18r.12/1 f19v.6/2 f36r.8/1 f37v.11/2 f44v.12/5 f49v.22/1 f54v.12/2 f89v1.6/9 f93r.20/1 f93r.30/2 f93r.31/2
+A,cthols,0,1,f37v.21/3
+A,cthom,0,3,f4r.7/3 f6r.12/2 f45r.3/8
+A,cthor,0,8,f15v.3/0 f15v.12/1 f16v.9/5 f19r.10/1 f25r.4/3 f25v.2/1 f52v.6/1 f52v.7/2
+A,cthorchy,0,1,f30r.7/2
+A,cthory,0,1,f35r.3/4
+A,cthos,0,1,f87r.10/1
+A,cthy,0,21,"f3r.3/4 f3v.9/4 f4r.8/3 f6r.12/4 f6v.13/1 f10r.5/3 f10v.2/7 f11r.7/2 f15v.5/4 f15v.10/3 f17v.22/6 f18r.12/4 f22v.8/1 f22v.12/2 f22v.15/1 f35v.4/3 f44v.3/5,6 f45r.2/1 f45r.3/5 f52v.8/1"
+A,cthy,0 1,1,"f3r.3/4 f3v.9/4 f4r.8/3 f6r.12/4 f6v.13/1 f10r.5/3 f10v.2/7 f11r.7/2 f15v.5/4 f15v.10/3 f17v.22/6 f18r.12/4 f22v.8/1 f22v.12/2 f22v.15/1 f35v.4/3 f44v.3/5,6 f45r.2/1 f45r.3/5 f52v.8/1"
+A,cthyd,0,1,f19r.11/3
+A,d,0,1,f20v.8/6
+A,da,0,1,f24r.4/5
+A,daid,0,1,f24v.7/1
+A,daiiin,0,3,f17r.11/4 f28v.5/7 f37v.9/3
+A,daiin,0,107,"f1r.9/0 f1r.12/7 f2r.13/3 f3r.3/3 f4r.7/2 f4r.13/0 f6r.7/0 f6v.7/2 f6v.20/3 f7v.1/6 f8v.17/2 f9v.1/4,9 f10v.2/1,8 f11r.4/4 f13v.5/1 f14r.3/3 f14v.1/5 f15v.3/1 f15v.8/6 f15v.12/0 f16r.8/5 f16v.12/0 f17v.21/6 f18r.12/2 f18v.7/4 f19r.1/7 f19r.10/0 f19r.12/2 f19v.4/3,4 f19v.5/2 f20r.6/4,7 f20r.12/6 f20v.4/4 f20v.8/5 f20v.10/3 f21r.5/1 f21v.2/7 f21v.3/7 f21v.6/5 f22v.8/3 f22v.12/1 f23r.7/9 f24r.8/4 f25r.5/3,4 f25v.2/3,6,8 f25v.4/3,6 f28v.4/8 f28v.5/2 f30v.4/1,5 f30v.10/3 f30v.11/2 f32r.5/2 f35r.6/3 f35r.15/3 f35v.3/3 f35v.17/0 f36r.9/1 f37r.7/4 f37v.3/3 f37v.4/3 f37v.7/1 f37v.8/3 f37v.9/4 f37v.11/3 f37v.15/2 f37v.16/1 f37v.21/2 f37v.23/2 f44v.2/5 f44v.3/4 f45r.3/3 f45r.6/2 f47r.4/4 f47v.8/0 f49r.12/3 f49v.22/2 f49v.52/3 f51r.9/1 f51v.13/0 f52v.11/0 f53v.5/3 f54v.7/0 f54v.16/0 f56r.5/3 f56r.19/2 f56v.15/3 f58v.7/1 f89r1.8/6 f90r2.6/0,3 f93r.21/2 f96r.5/0 f99r.18/6,8 f99r.43/0 f100r.25/3 f100v.22/0 f102r1.6/0"
+A,daiin,0 1,2,"f1r.9/0 f1r.12/7 f2r.13/3 f3r.3/3 f4r.7/2 f4r.13/0 f6r.7/0 f6v.7/2 f6v.20/3 f7v.1/6 f8v.17/2 f9v.1/4,9 f10v.2/1,8 f11r.4/4 f13v.5/1 f14r.3/3 f14v.1/5 f15v.3/1 f15v.8/6 f15v.12/0 f16r.8/5 f16v.12/0 f17v.21/6 f18r.12/2 f18v.7/4 f19r.1/7 f19r.10/0 f19r.12/2 f19v.4/3,4 f19v.5/2 f20r.6/4,7 f20r.12/6 f20v.4/4 f20v.8/5 f20v.10/3 f21r.5/1 f21v.2/7 f21v.3/7 f21v.6/5 f22v.8/3 f22v.12/1 f23r.7/9 f24r.8/4 f25r.5/3,4 f25v.2/3,6,8 f25v.4/3,6 f28v.4/8 f28v.5/2 f30v.4/1,5 f30v.10/3 f30v.11/2 f32r.5/2 f35r.6/3 f35r.15/3 f35v.3/3 f35v.17/0 f36r.9/1 f37r.7/4 f37v.3/3 f37v.4/3 f37v.7/1 f37v.8/3 f37v.9/4 f37v.11/3 f37v.15/2 f37v.16/1 f37v.21/2 f37v.23/2 f44v.2/5 f44v.3/4 f45r.3/3 f45r.6/2 f47r.4/4 f47v.8/0 f49r.12/3 f49v.22/2 f49v.52/3 f51r.9/1 f51v.13/0 f52v.11/0 f53v.5/3 f54v.7/0 f54v.16/0 f56r.5/3 f56r.19/2 f56v.15/3 f58v.7/1 f89r1.8/6 f90r2.6/0,3 f93r.21/2 f96r.5/0 f99r.18/6,8 f99r.43/0 f100r.25/3 f100v.22/0 f102r1.6/0"
+A,daiin,0 2,2,"f1r.9/0 f1r.12/7 f2r.13/3 f3r.3/3 f4r.7/2 f4r.13/0 f6r.7/0 f6v.7/2 f6v.20/3 f7v.1/6 f8v.17/2 f9v.1/4,9 f10v.2/1,8 f11r.4/4 f13v.5/1 f14r.3/3 f14v.1/5 f15v.3/1 f15v.8/6 f15v.12/0 f16r.8/5 f16v.12/0 f17v.21/6 f18r.12/2 f18v.7/4 f19r.1/7 f19r.10/0 f19r.12/2 f19v.4/3,4 f19v.5/2 f20r.6/4,7 f20r.12/6 f20v.4/4 f20v.8/5 f20v.10/3 f21r.5/1 f21v.2/7 f21v.3/7 f21v.6/5 f22v.8/3 f22v.12/1 f23r.7/9 f24r.8/4 f25r.5/3,4 f25v.2/3,6,8 f25v.4/3,6 f28v.4/8 f28v.5/2 f30v.4/1,5 f30v.10/3 f30v.11/2 f32r.5/2 f35r.6/3 f35r.15/3 f35v.3/3 f35v.17/0 f36r.9/1 f37r.7/4 f37v.3/3 f37v.4/3 f37v.7/1 f37v.8/3 f37v.9/4 f37v.11/3 f37v.15/2 f37v.16/1 f37v.21/2 f37v.23/2 f44v.2/5 f44v.3/4 f45r.3/3 f45r.6/2 f47r.4/4 f47v.8/0 f49r.12/3 f49v.22/2 f49v.52/3 f51r.9/1 f51v.13/0 f52v.11/0 f53v.5/3 f54v.7/0 f54v.16/0 f56r.5/3 f56r.19/2 f56v.15/3 f58v.7/1 f89r1.8/6 f90r2.6/0,3 f93r.21/2 f96r.5/0 f99r.18/6,8 f99r.43/0 f100r.25/3 f100v.22/0 f102r1.6/0"
+A,daiin,0 3,4,"f1r.9/0 f1r.12/7 f2r.13/3 f3r.3/3 f4r.7/2 f4r.13/0 f6r.7/0 f6v.7/2 f6v.20/3 f7v.1/6 f8v.17/2 f9v.1/4,9 f10v.2/1,8 f11r.4/4 f13v.5/1 f14r.3/3 f14v.1/5 f15v.3/1 f15v.8/6 f15v.12/0 f16r.8/5 f16v.12/0 f17v.21/6 f18r.12/2 f18v.7/4 f19r.1/7 f19r.10/0 f19r.12/2 f19v.4/3,4 f19v.5/2 f20r.6/4,7 f20r.12/6 f20v.4/4 f20v.8/5 f20v.10/3 f21r.5/1 f21v.2/7 f21v.3/7 f21v.6/5 f22v.8/3 f22v.12/1 f23r.7/9 f24r.8/4 f25r.5/3,4 f25v.2/3,6,8 f25v.4/3,6 f28v.4/8 f28v.5/2 f30v.4/1,5 f30v.10/3 f30v.11/2 f32r.5/2 f35r.6/3 f35r.15/3 f35v.3/3 f35v.17/0 f36r.9/1 f37r.7/4 f37v.3/3 f37v.4/3 f37v.7/1 f37v.8/3 f37v.9/4 f37v.11/3 f37v.15/2 f37v.16/1 f37v.21/2 f37v.23/2 f44v.2/5 f44v.3/4 f45r.3/3 f45r.6/2 f47r.4/4 f47v.8/0 f49r.12/3 f49v.22/2 f49v.52/3 f51r.9/1 f51v.13/0 f52v.11/0 f53v.5/3 f54v.7/0 f54v.16/0 f56r.5/3 f56r.19/2 f56v.15/3 f58v.7/1 f89r1.8/6 f90r2.6/0,3 f93r.21/2 f96r.5/0 f99r.18/6,8 f99r.43/0 f100r.25/3 f100v.22/0 f102r1.6/0"
+A,daiin,0 3 5,1,"f1r.9/0 f1r.12/7 f2r.13/3 f3r.3/3 f4r.7/2 f4r.13/0 f6r.7/0 f6v.7/2 f6v.20/3 f7v.1/6 f8v.17/2 f9v.1/4,9 f10v.2/1,8 f11r.4/4 f13v.5/1 f14r.3/3 f14v.1/5 f15v.3/1 f15v.8/6 f15v.12/0 f16r.8/5 f16v.12/0 f17v.21/6 f18r.12/2 f18v.7/4 f19r.1/7 f19r.10/0 f19r.12/2 f19v.4/3,4 f19v.5/2 f20r.6/4,7 f20r.12/6 f20v.4/4 f20v.8/5 f20v.10/3 f21r.5/1 f21v.2/7 f21v.3/7 f21v.6/5 f22v.8/3 f22v.12/1 f23r.7/9 f24r.8/4 f25r.5/3,4 f25v.2/3,6,8 f25v.4/3,6 f28v.4/8 f28v.5/2 f30v.4/1,5 f30v.10/3 f30v.11/2 f32r.5/2 f35r.6/3 f35r.15/3 f35v.3/3 f35v.17/0 f36r.9/1 f37r.7/4 f37v.3/3 f37v.4/3 f37v.7/1 f37v.8/3 f37v.9/4 f37v.11/3 f37v.15/2 f37v.16/1 f37v.21/2 f37v.23/2 f44v.2/5 f44v.3/4 f45r.3/3 f45r.6/2 f47r.4/4 f47v.8/0 f49r.12/3 f49v.22/2 f49v.52/3 f51r.9/1 f51v.13/0 f52v.11/0 f53v.5/3 f54v.7/0 f54v.16/0 f56r.5/3 f56r.19/2 f56v.15/3 f58v.7/1 f89r1.8/6 f90r2.6/0,3 f93r.21/2 f96r.5/0 f99r.18/6,8 f99r.43/0 f100r.25/3 f100v.22/0 f102r1.6/0"
+A,daiin,0 4,1,"f1r.9/0 f1r.12/7 f2r.13/3 f3r.3/3 f4r.7/2 f4r.13/0 f6r.7/0 f6v.7/2 f6v.20/3 f7v.1/6 f8v.17/2 f9v.1/4,9 f10v.2/1,8 f11r.4/4 f13v.5/1 f14r.3/3 f14v.1/5 f15v.3/1 f15v.8/6 f15v.12/0 f16r.8/5 f16v.12/0 f17v.21/6 f18r.12/2 f18v.7/4 f19r.1/7 f19r.10/0 f19r.12/2 f19v.4/3,4 f19v.5/2 f20r.6/4,7 f20r.12/6 f20v.4/4 f20v.8/5 f20v.10/3 f21r.5/1 f21v.2/7 f21v.3/7 f21v.6/5 f22v.8/3 f22v.12/1 f23r.7/9 f24r.8/4 f25r.5/3,4 f25v.2/3,6,8 f25v.4/3,6 f28v.4/8 f28v.5/2 f30v.4/1,5 f30v.10/3 f30v.11/2 f32r.5/2 f35r.6/3 f35r.15/3 f35v.3/3 f35v.17/0 f36r.9/1 f37r.7/4 f37v.3/3 f37v.4/3 f37v.7/1 f37v.8/3 f37v.9/4 f37v.11/3 f37v.15/2 f37v.16/1 f37v.21/2 f37v.23/2 f44v.2/5 f44v.3/4 f45r.3/3 f45r.6/2 f47r.4/4 f47v.8/0 f49r.12/3 f49v.22/2 f49v.52/3 f51r.9/1 f51v.13/0 f52v.11/0 f53v.5/3 f54v.7/0 f54v.16/0 f56r.5/3 f56r.19/2 f56v.15/3 f58v.7/1 f89r1.8/6 f90r2.6/0,3 f93r.21/2 f96r.5/0 f99r.18/6,8 f99r.43/0 f100r.25/3 f100v.22/0 f102r1.6/0"
+A,daiin,0 5,2,"f1r.9/0 f1r.12/7 f2r.13/3 f3r.3/3 f4r.7/2 f4r.13/0 f6r.7/0 f6v.7/2 f6v.20/3 f7v.1/6 f8v.17/2 f9v.1/4,9 f10v.2/1,8 f11r.4/4 f13v.5/1 f14r.3/3 f14v.1/5 f15v.3/1 f15v.8/6 f15v.12/0 f16r.8/5 f16v.12/0 f17v.21/6 f18r.12/2 f18v.7/4 f19r.1/7 f19r.10/0 f19r.12/2 f19v.4/3,4 f19v.5/2 f20r.6/4,7 f20r.12/6 f20v.4/4 f20v.8/5 f20v.10/3 f21r.5/1 f21v.2/7 f21v.3/7 f21v.6/5 f22v.8/3 f22v.12/1 f23r.7/9 f24r.8/4 f25r.5/3,4 f25v.2/3,6,8 f25v.4/3,6 f28v.4/8 f28v.5/2 f30v.4/1,5 f30v.10/3 f30v.11/2 f32r.5/2 f35r.6/3 f35r.15/3 f35v.3/3 f35v.17/0 f36r.9/1 f37r.7/4 f37v.3/3 f37v.4/3 f37v.7/1 f37v.8/3 f37v.9/4 f37v.11/3 f37v.15/2 f37v.16/1 f37v.21/2 f37v.23/2 f44v.2/5 f44v.3/4 f45r.3/3 f45r.6/2 f47r.4/4 f47v.8/0 f49r.12/3 f49v.22/2 f49v.52/3 f51r.9/1 f51v.13/0 f52v.11/0 f53v.5/3 f54v.7/0 f54v.16/0 f56r.5/3 f56r.19/2 f56v.15/3 f58v.7/1 f89r1.8/6 f90r2.6/0,3 f93r.21/2 f96r.5/0 f99r.18/6,8 f99r.43/0 f100r.25/3 f100v.22/0 f102r1.6/0"
+A,daiin,0 7,1,"f1r.9/0 f1r.12/7 f2r.13/3 f3r.3/3 f4r.7/2 f4r.13/0 f6r.7/0 f6v.7/2 f6v.20/3 f7v.1/6 f8v.17/2 f9v.1/4,9 f10v.2/1,8 f11r.4/4 f13v.5/1 f14r.3/3 f14v.1/5 f15v.3/1 f15v.8/6 f15v.12/0 f16r.8/5 f16v.12/0 f17v.21/6 f18r.12/2 f18v.7/4 f19r.1/7 f19r.10/0 f19r.12/2 f19v.4/3,4 f19v.5/2 f20r.6/4,7 f20r.12/6 f20v.4/4 f20v.8/5 f20v.10/3 f21r.5/1 f21v.2/7 f21v.3/7 f21v.6/5 f22v.8/3 f22v.12/1 f23r.7/9 f24r.8/4 f25r.5/3,4 f25v.2/3,6,8 f25v.4/3,6 f28v.4/8 f28v.5/2 f30v.4/1,5 f30v.10/3 f30v.11/2 f32r.5/2 f35r.6/3 f35r.15/3 f35v.3/3 f35v.17/0 f36r.9/1 f37r.7/4 f37v.3/3 f37v.4/3 f37v.7/1 f37v.8/3 f37v.9/4 f37v.11/3 f37v.15/2 f37v.16/1 f37v.21/2 f37v.23/2 f44v.2/5 f44v.3/4 f45r.3/3 f45r.6/2 f47r.4/4 f47v.8/0 f49r.12/3 f49v.22/2 f49v.52/3 f51r.9/1 f51v.13/0 f52v.11/0 f53v.5/3 f54v.7/0 f54v.16/0 f56r.5/3 f56r.19/2 f56v.15/3 f58v.7/1 f89r1.8/6 f90r2.6/0,3 f93r.21/2 f96r.5/0 f99r.18/6,8 f99r.43/0 f100r.25/3 f100v.22/0 f102r1.6/0"
+A,daiinol,0,1,f19r.12/3
+A,dail,0,1,f45v.4/3
+A,daim,0,1,f51r.9/2
+A,dain,0,16,f1r.20/3 f8r.7/3 f8v.17/0 f10v.2/0 f14r.7/1 f27r.12/0 f35v.14/3 f35v.17/1 f37v.5/3 f37v.15/3 f45v.4/2 f47r.3/6 f47r.10/7 f89v1.6/6 f96v.12/2 f102r1.5/9
+A,dair,0,4,f18r.6/2 f45v.4/4 f47v.7/1 f58r.30/5
+A,dairo,0,1,f23r.7/6
+A,dairodg,0,1,f5v.6/2
+A,daky,0,1,f19r.8/2
+A,dal,0,17,"f16v.4/4 f18r.6/7 f19r.8/3 f21v.3/8 f24r.15/3 f24r.16/2,4 f42r.3/4 f45r.6/6 f45r.10/8 f51r.9/4 f56r.7/4 f58r.7/2 f87r.11/1 f88v.16/8 f89r1.7/3,8"
+A,dal,0 2,1,"f16v.4/4 f18r.6/7 f19r.8/3 f21v.3/8 f24r.15/3 f24r.16/2,4 f42r.3/4 f45r.6/6 f45r.10/8 f51r.9/4 f56r.7/4 f58r.7/2 f87r.11/1 f88v.16/8 f89r1.7/3,8"
+A,dal,0 5,1,"f16v.4/4 f18r.6/7 f19r.8/3 f21v.3/8 f24r.15/3 f24r.16/2,4 f42r.3/4 f45r.6/6 f45r.10/8 f51r.9/4 f56r.7/4 f58r.7/2 f87r.11/1 f88v.16/8 f89r1.7/3,8"
+A,dalaldam,0,1,f58r.3/1
+A,dalar,0,2,f58r.18/6 f58v.37/8
+A,dald,0,1,f99r.29/9
+A,daldaiin,0,2,f45r.11/4 f89r1.7/6
+A,daldy,0,1,f45r.10/5
+A,dalor,0,1,f45r.10/6
+A,daly,0,1,f44v.2/3
+A,dam,0,6,f3r.2/2 f22v.8/4 f24r.16/3 f44r.4/4 f47r.10/8 f89r1.8/8
+A,damo,0,1,f3r.7/4
+A,dan,0,4,f16v.5/5 f32r.19/2 f35v.20/4 f49v.14/2
+A,dar,0,15,"f17v.5/4 f17v.22/1 f18r.6/5,6 f18r.10/0 f18v.4/5 f18v.7/6 f20r.12/7 f23r.7/4 f24v.7/2 f45r.2/8 f45r.7/4 f58v.18/4 f88r.9/7 f88r.31/0"
+A,dar,0 1,1,"f17v.5/4 f17v.22/1 f18r.6/5,6 f18r.10/0 f18v.4/5 f18v.7/6 f20r.12/7 f23r.7/4 f24v.7/2 f45r.2/8 f45r.7/4 f58v.18/4 f88r.9/7 f88r.31/0"
+A,darala,0,1,f90r1.2/5
+A,darar,0,1,f58r.18/0
+A,darom,0,1,f19v.2/5
+A,daror,0,1,f18v.8/3
+A,dary,0,2,f32r.9/1 f45r.6/7
+A,dchaiin,0,1,f35r.3/0
+A,dchain,0,1,f25r.5/1
+A,dchchy,0,1,f17r.8/0
+A,dchckhy,0,1,f25r.4/0
+A,dcheo,0,1,f49r.19/0
+A,dcheodaiin,0,1,f51r.2/0
+A,dchodaiin,0,1,f7v.5/0
+A,dchokchy,0,1,f35v.5/0
+A,dchol,0,5,f11r.4/0 f16v.4/0 f32r.19/1 f49r.11/1 f49v.22/0
+A,dchor,0,4,f6v.20/0 f25v.2/0 f35v.3/0 f37v.5/0
+A,dchoty,0,1,f32r.17/1
+A,dchy,0,3,f20r.10/6 f35v.4/2 f35v.20/2
+A,dchydy,0,1,f19r.1/8
+A,dcthy,0,1,f47v.7/2
+A,ddy,0,1,f18v.8/4
+A,deaiin,0,1,f28r.9/3
+A,deeey,0,1,f30r.5/2
+A,deey,0,1,f28r.9/1
+A,dkeeor,0,1,f30r.5/3
+A,dlos,0,1,f24v.4/5
+A,do,0,2,f24v.13/5 f37v.21/1
+A,doaiin,0,1,f102r2.10/6
+A,doiin,0,2,f15v.4/0 f35v.21/0
+A,doiir,0,1,f32r.15/2
+A,doky,0,1,f18v.9/4
+A,dol,0,7,f6v.7/4 f32r.19/0 f88r.31/3 f93r.15/2 f93r.21/0 f93r.32/0 f102r2.10/4
+A,dolcheey,0,1,f17v.5/2
+A,dolody,0,1,f2v.8/4
+A,dor,0,7,f6v.19/3 f18v.7/1 f19r.3/4 f37v.9/0 f47r.3/0 f89v1.6/0 f99r.43/3
+A,dorl,0,1,f19r.8/5
+A,dory,0,2,f22v.15/4 f96r.9/5
+A,doty,0,1,f19v.5/3
+A,dsheol,0,1,f99r.29/0
+A,dshodal,0,1,f58r.2/0
+A,dshody,0,1,f89r1.7/0
+A,dshor,0,2,"f37v.4/0,2"
+A,dshor,0 2,1,"f37v.4/0,2"
+A,dshy,0,1,f16v.9/0
+A,dy,0,12,f7v.1/5 f11r.4/3 f11r.7/3 f14v.1/3 f17v.8/3 f18v.7/7 f18v.9/5 f19r.1/3 f22v.11/2 f27r.10/6 f37v.3/4 f58v.12/5
+A,dychear,0,1,f17r.8/1
+A,dytchor,0,1,f32r.9/0
+A,dytory,0,1,f37v.4/1
+A,eeey,0,1,f102r2.10/3
+A,eeor,0,1,f24r.4/3
+A,ekey,0,1,f102r1.5/7
+A,ety,0,1,f20v.10/6
+A,fchodees,0,1,f20r.9/0
+A,fochor,0,1,f9v.1/0
+A,kaiin,0,1,f15v.6/2
+A,kair,0,1,f45r.10/4
+A,kal,0,1,f44v.10/5
+A,kar,0,1,f45r.7/3
+A,kchal,0,1,f56r.13/2
+A,kcham,0,1,f3v.12/4
+A,kchar,0,1,f17v.8/1
+A,kchdal,0,1,f47r.4/5
+A,kchey,0,1,f56r.12/2
+A,kcho,0,1,f49r.12/2
+A,kchoan,0,1,f8r.7/1
+A,kchochaiin,0,1,f21v.8/2
+A,kchod,0,1,f13v.1/3
+A,kchol,0,6,f9v.10/1 f17v.9/2 f19v.2/1 f45r.3/2 f56r.7/1 f56v.11/3
+A,kcholy,0,1,f52v.6/3
+A,kchor,0,3,f14r.3/2 f18r.6/1 f19v.6/1
+A,kchos,0,1,f6v.19/1
+A,kchy,0,4,"f11r.4/2 f13r.10/1 f14r.13/2,3"
+A,kchy,0 1,1,"f11r.4/2 f13r.10/1 f14r.13/2,3"
+A,kchydy,0,1,f30v.11/3
+A,keeees,0,1,f21v.3/1
+A,keeodol,0,1,f30r.2/8
+A,keeol,0,1,f56v.11/1
+A,keeor,0,3,f17v.2/1 f17v.22/3 f30r.2/4
+A,keey,0,2,f47r.10/2 f56r.3/3
+A,keody,0,1,f99r.43/6
+A,keol,0,1,f56r.19/1
+A,keolchey,0,1,f49r.19/3
+A,key,0,1,f88v.8/7
+A,koaiin,0,1,f3v.1/0
+A,koair,0,1,f13v.1/0
+A,kochky,0,1,f24v.8/0
+A,kodaiin,0,1,f52v.8/0
+A,kol,0,3,f14v.1/6 f51r.12/2 f56v.8/4
+A,kolor,0,1,f102r2.8/0
+A,kor,0,4,f3v.6/2 f29r.9/3 f37r.7/2 f90r1.8/0
+A,kshaiin,0,1,f42r.7/2
+A,kshar,0,1,f58r.26/0
+A,ksho,0,1,f30r.2/3
+A,kshody,0,1,f53v.8/1
+A,kshoy,0,1,f1r.12/1
+A,kyty,0,1,f9v.10/4
+A,l,0,2,f21v.8/1 f45r.11/0
+A,laldan,0,1,f45r.11/3
+A,lchar,0,1,f45r.7/0
+A,lchedy,0,1,f58v.7/4
+A,lchol,0,1,f99v.23/5
+A,loiiin,0,1,f102r1.3/3
+A,lor,0,1,f96r.6/0
+A,los,0,1,f93r.27/2
+A,lsho,0,1,f44v.10/0
+A,ly,0,1,f100v.21/4
+A,n,0,1,f32r.11/2
+A,o,0,2,f28v.4/3 f58r.7/8
+A,oaiin,0,2,f49v.34/1 f54v.11/0
+A,oain,0,2,f88r.9/0 f93r.23/0
+A,oal,0,1,f17v.21/0
+A,oaorar,0,1,f16v.13/1
+A,ocheodaiin,0,1,f93r.26/0
+A,ochoaiin,0,1,f20r.10/0
+A,ochol,0,1,f93r.15/0
+A,ocholy,0,1,f6v.19/0
+A,ochor,0,2,f3r.3/0 f35r.15/0
+A,ockhey,0,1,f58v.18/6
+A,ockhoees,0,1,f24r.15/0
+A,ockhy,0,1,f14r.6/4
+A,octham,0,1,f6v.21/2
+A,octhos,0,1,f13v.1/6
+A,od,0,1,f35v.13/2
+A,odaiim,0,1,f24v.16/1
+A,odaiin,0,5,f17v.2/4 f21v.1/4 f24v.4/4 f58r.18/4 f89v1.12/1
+A,odain,0,1,f102r2.8/5
+A,odal,0,1,f4r.10/0
+A,odar,0,2,f52v.14/0 f87r.4/6
+A,odor,0,1,f24v.13/3
+A,ody,0,1,f93r.7/2
+A,oeees,0,1,f24r.15/1
+A,oeeesoy,0,1,f21v.2/0
+A,oeeey,0,1,f24v.13/0
+A,oees,0,1,f6v.13/4
+A,oeksa,0,1,f99r.44/9
+A,oeor,0,1,f24v.5/0
+A,ofadain,0,1,f58r.26/3
+A,ofal,0,1,f88r.30/6
+A,oiin,0,2,f15v.8/3 f99r.44/6
+A,oiir,0,1,f96r.7/0
+A,oir,0,1,f14r.6/1
+A,okai,0,1,f3v.3/6
+A,okaiin,0,10,"f6r.7/5 f15v.3/4 f16v.9/1,2 f17r.11/2 f24v.4/3 f45r.10/0 f45r.11/1 f47r.3/7 f88r.22/1"
+A,okaiin,0 1,1,"f6r.7/5 f15v.3/4 f16v.9/1,2 f17r.11/2 f24v.4/3 f45r.10/0 f45r.11/1 f47r.3/7 f88r.22/1"
+A,okal,0,3,f17v.2/5 f25r.6/0 f58r.18/8
+A,okan,0,1,f1r.12/4
+A,okar,0,3,f23r.7/0 f58v.37/1 f100v.21/6
+A,okchain,0,1,f22v.13/0
+A,okchar,0,1,f45r.6/1
+A,okcheey,0,1,f35v.10/0
+A,okcheol,0,1,f17v.16/0
+A,okchey,0,1,f6v.8/2
+A,okcho,0,1,f45r.11/2
+A,okchody,0,1,f44r.11/2
+A,okchokshy,0,1,f27v.8/1
+A,okchol,0,1,f11r.7/1
+A,okchom,0,1,f17r.3/6
+A,okchor,0,3,f18v.9/0 f20r.6/1 f44v.3/1
+A,okchy,0,3,f35v.15/2 f45v.4/0 f56r.13/0
+A,okeal,0,1,f24r.16/1
+A,okeeaiin,0,1,f25v.2/5
+A,okeeey,0,2,f90v2.4/3 f99r.43/7
+A,okeeol,0,2,f17v.14/2 f100r.26/7
+A,okeey,0,3,f3r.14/2 f99r.29/8 f99r.50/1
+A,okeoaiin,0,1,f21r.5/7
+A,okeol,0,7,"f3v.9/1 f17v.14/4 f17v.16/2 f99r.29/3,7 f99v.23/6 f100r.25/9"
+A,okeol,0 4,1,"f3v.9/1 f17v.14/4 f17v.16/2 f99r.29/3,7 f99v.23/6 f100r.25/9"
+A,okeoldy,0,1,f99v.23/2
+A,okeoly,0,1,f99r.18/7
+A,okeom,0,1,f88r.9/4
+A,okeor,0,2,f15v.3/3 f51r.12/4
+A,okesy,0,1,f99r.50/3
+A,okey,0,1,f42v.15/2
+A,oko,0,2,f13v.2/0 f90r1.8/3
+A,okodaiin,0,1,f102r1.6/3
+A,okoiin,0,1,f90r2.6/2
+A,okol,0,4,f6v.20/2 f17v.2/3 f24v.4/2 f96r.5/6
+A,okolchy,0,1,f58r.30/8
+A,okom,0,1,f3v.3/0
+A,okor,0,4,f14r.6/2 f17r.3/4 f93r.23/1 f100v.21/1
+A,okorory,0,1,f13r.10/2
+A,okshal,0,1,f18r.9/2
+A,okshes,0,1,f27v.8/0
+A,oksho,0,1,f1r.12/0
+A,oky,0,1,f45r.10/3
+A,okytaiin,0,1,f16v.11/0
+A,ol,0,14,f15v.8/2 f17v.8/2 f17v.9/4 f18r.10/3 f23r.7/8 f24r.15/2 f32r.15/3 f32v.11/0 f35v.13/0 f52v.8/4 f58r.13/8 f88r.22/4 f93r.31/0 f100v.21/2
+A,olaiin,0,4,"f102r1.5/3 f102r2.3/1,4 f102r2.8/1"
+A,olaiin,0 3,1,"f102r1.5/3 f102r2.3/1,4 f102r2.8/1"
+A,olaly,0,1,f58v.9/7
+A,olchar,0,1,f23r.7/1
+A,olchear,0,1,f58r.2/3
+A,olcheody,0,1,f88v.8/2
+A,olcheol,0,1,f100r.25/5
+A,olchey,0,1,f56r.3/0
+A,olchod,0,1,f93r.31/3
+A,olchokal,0,1,f58r.2/8
+A,olchor,0,1,f100r.26/5
+A,olchy,0,1,f14r.3/1
+A,oldaiin,0,1,f54v.16/2
+A,oldal,0,1,f88r.27/8
+A,oldam,0,1,f102r2.3/5
+A,oldy,0,2,f99r.43/4 f102r1.6/2
+A,olkees,0,1,f93r.18/0
+A,olkeey,0,1,f58v.37/0
+A,olo,0,1,f17v.14/0
+A,olol,0,1,f14r.3/4
+A,olom,0,1,f24v.7/3
+A,ols,0,1,f99r.43/10
+A,olsheeosol,0,1,f96r.1/3
+A,olsho,0,1,f102r2.3/2
+A,oly,0,2,f3v.1/7 f58r.13/9
+A,om,0,4,"f24r.8/2 f45r.2/9 f88r.9/2,9"
+A,om,0 7,1,"f24r.8/2 f45r.2/9 f88r.9/2,9"
+A,opaiin,0,2,"f58v.1/2,3"
+A,opaiin,0 1,1,"f58v.1/2,3"
+A,opal,0,1,f58v.1/7
+A,opaldaiin,0,1,f58v.1/8
+A,opcheear,0,1,f58r.26/2
+A,opchey,0,1,f58v.12/7
+A,opod,0,1,f53v.8/5
+A,opolkod,0,1,f102r2.8/4
+A,opor,0,1,f102r2.8/2
+A,oporody,0,1,f9v.1/1
+A,opsheolaiin,0,1,f58r.26/4
+A,opy,0,1,f9v.1/2
+A,opydaiin,0,1,f58r.26/5
+A,or,0,17,"f3v.6/0 f6r.12/0 f6v.13/5 f17r.3/1 f17v.21/3 f19r.8/0 f20v.4/1 f24r.4/0 f58r.2/1 f88r.9/1,8 f88r.27/6 f96r.4/0,5 f96r.7/1,5 f99r.50/7"
+A,or,0 4,1,"f3v.6/0 f6r.12/0 f6v.13/5 f17r.3/1 f17v.21/3 f19r.8/0 f20v.4/1 f24r.4/0 f58r.2/1 f88r.9/1,8 f88r.27/6 f96r.4/0,5 f96r.7/1,5 f99r.50/7"
+A,or,0 5,1,"f3v.6/0 f6r.12/0 f6v.13/5 f17r.3/1 f17v.21/3 f19r.8/0 f20v.4/1 f24r.4/0 f58r.2/1 f88r.9/1,8 f88r.27/6 f96r.4/0,5 f96r.7/1,5 f99r.50/7"
+A,or,0 7,1,"f3v.6/0 f6r.12/0 f6v.13/5 f17r.3/1 f17v.21/3 f19r.8/0 f20v.4/1 f24r.4/0 f58r.2/1 f88r.9/1,8 f88r.27/6 f96r.4/0,5 f96r.7/1,5 f99r.50/7"
+A,oraiin,0,1,f24v.5/1
+A,orain,0,2,f102r1.5/4 f102v2.39/3
+A,oraroekeol,0,1,f102r1.5/5
+A,orcheey,0,1,f58v.9/6
+A,oreeey,0,1,f58v.12/0
+A,orey,0,1,f100v.21/9
+A,oro,0,1,f24v.5/3
+A,orol,0,1,f53r.9/4
+A,os,0,2,f17v.7/4 f53r.9/3
+A,oscheor,0,1,f19r.3/0
+A,osh,0,1,f3v.12/0
+A,oshctho,0,1,f37v.21/0
+A,osos,0,1,f93r.20/2
+A,otain,0,1,f5r.4/0
+A,otair,0,1,f58v.37/4
+A,otairin,0,1,f1r.12/2
+A,otal,0,2,f27r.12/4 f58r.18/9
+A,otaldy,0,1,f58r.30/9
+A,otaly,0,1,f58r.3/5
+A,otam,0,1,f88r.9/3
+A,otar,0,2,f45r.6/5 f89v1.6/8
+A,otaro,0,1,f36r.9/2
+A,otcham,0,1,f3v.7/1
+A,otchar,0,1,f45r.6/0
+A,otcheolom,0,1,f17v.16/4
+A,otcheor,0,1,f30v.10/2
+A,otchey,0,3,f20r.12/2 f30v.4/0 f56r.19/0
+A,otcho,0,2,f14r.7/0 f47r.10/1
+A,otchol,0,7,f3r.7/0 f13v.2/3 f17r.11/0 f24v.16/0 f32r.16/0 f44v.2/4 f56v.15/0
+A,otchor,0,3,f13r.4/2 f15v.5/0 f56r.7/2
+A,otchy,0,7,"f13v.1/2,5 f13v.3/3 f15v.6/3 f20r.12/3 f47r.10/5 f58r.3/4"
+A,otchy,0 3,1,"f13v.1/2,5 f13v.3/3 f15v.6/3 f20r.12/3 f47r.10/5 f58r.3/4"
+A,oteeor,0,2,f96r.2/1 f102r1.3/4
+A,oteey,0,2,f90v2.4/1 f96r.2/3
+A,oteol,0,1,f1r.12/3
+A,oteor,0,1,f58v.7/7
+A,otey,0,1,f58r.7/6
+A,otol,0,9,f5v.6/0 f13v.1/4 f16r.8/4 f21r.5/4 f28v.5/0 f44v.3/3 f53r.9/0 f58v.37/5 f87v.9/2
+A,otolchey,0,1,f100r.27/4
+A,otolodal,0,1,f24v.13/6
+A,otoly,0,1,f37r.5/4
+A,otor,0,1,f16v.12/2
+A,otshol,0,1,f7v.1/4
+A,oty,0,6,f9v.10/0 f15v.8/4 f19v.13/2 f22v.11/1 f37v.6/3 f52v.6/2
+A,otyky,0,1,f21r.11/5
+A,otyshy,0,1,f14v.1/2
+A,oyshy,0,1,f30v.8/0
+A,pchar,0,1,f6r.8/2
+A,pcheol,0,2,f3r.11/0 f52v.7/0
+A,pcho,0,1,f42r.7/0
+A,pchodaiin,0,2,f20r.10/3 f47v.7/0
+A,pchodal,0,1,f51r.12/6
+A,pchor,0,1,f19r.1/0
+A,pdychoiin,0,1,f14v.1/0
+A,poaly,0,1,f58v.12/8
+A,podaiin,0,1,f49r.12/0
+A,podaiir,0,1,f58r.26/6
+A,poiis,0,1,f17v.7/2
+A,polaiin,0,1,f102r1.3/0
+A,polyshy,0,1,f7v.1/0
+A,psheodshy,0,1,f87r.11/0
+A,qchodal,0,1,f51r.9/3
+A,qkeeey,0,1,f102r2.10/7
+A,qkeeody,0,1,f100r.25/1
+A,qo,0,1,f45r.3/0
+A,qoaiin,0,3,f45r.3/4 f58v.18/8 f88v.8/0
+A,qocheor,0,1,f3r.3/1
+A,qockhey,0,2,f51r.12/5 f102r2.10/1
+A,qockhos,0,1,f87r.4/1
+A,qockhy,0,5,f44r.11/1 f45v.4/1 f54v.11/1 f58v.18/3 f89v1.6/5
+A,qocphy,0,1,f20r.9/4
+A,qoctheol,0,1,f54v.7/2
+A,qocthy,0,1,f89r1.7/1
+A,qod,0,1,f24r.14/2
+A,qodaiin,0,4,f3r.7/1 f6r.7/1 f52v.11/2 f89r1.8/2
+A,qodair,0,1,f3r.14/1
+A,qodal,0,1,f53v.10/1
+A,qodam,0,1,f17r.3/3
+A,qodar,0,2,"f90r1.8/2,6"
+A,qodar,0 4,1,"f90r1.8/2,6"
+A,qodchy,0,2,f13r.4/0 f19r.1/1
+A,qody,0,1,f51r.9/5
+A,qoear,0,1,f24r.8/3
+A,qoeey,0,1,f88v.8/6
+A,qoekar,0,1,f52v.12/0
+A,qoekeol,0,1,f88v.8/3
+A,qoekeor,0,1,f88r.31/4
+A,qoeol,0,1,f102r2.8/7
+A,qoetam,0,1,f51r.9/6
+A,qofol,0,1,f9v.1/6
+A,qofshey,0,1,f21v.1/2
+A,qokaiin,0,4,f15v.10/4 f25v.4/0 f45r.2/4 f58v.9/4
+A,qokaiinos,0,1,f58v.9/5
+A,qokalor,0,2,f58r.30/3 f58v.7/5
+A,qokam,0,1,f54v.11/2
+A,qokar,0,2,f58v.7/3 f89v1.12/0
+A,qokay,0,1,f18v.4/1
+A,qokchain,0,1,f44v.2/2
+A,qokcheo,0,2,f17v.11/0 f47r.4/0
+A,qokchey,0,1,f20r.9/3
+A,qokcho,0,3,f25v.4/1 f56v.8/2 f93r.30/1
+A,qokchol,0,4,"f18r.10/2 f22v.7/2 f23r.7/3,5"
+A,qokchol,0 2,1,"f18r.10/2 f22v.7/2 f23r.7/3,5"
+A,qokchon,0,1,f37v.3/0
+A,qokchos,0,1,f19v.2/3
+A,qokchy,0,16,"f3v.13/2 f10r.5/0 f13v.3/0 f18r.12/3 f18v.4/2 f18v.9/2 f19v.2/0 f21v.2/1,4 f22v.15/3 f24r.12/0 f32r.5/1 f32r.15/0 f37r.5/1 f44v.10/1 f49r.7/2"
+A,qokchy,0 3,1,"f3v.13/2 f10r.5/0 f13v.3/0 f18r.12/3 f18v.4/2 f18v.9/2 f19v.2/0 f21v.2/1,4 f22v.15/3 f24r.12/0 f32r.5/1 f32r.15/0 f37r.5/1 f44v.10/1 f49r.7/2"
+A,qokechy,0,1,f89r1.8/5
+A,qokeechom,0,1,f99v.23/8
+A,qokeed,0,1,f90r1.8/7
+A,qokeee,0,1,f17v.22/0
+A,qokeeo,0,2,"f99r.50/0,4"
+A,qokeeo,0 4,1,"f99r.50/0,4"
+A,qokeeody,0,1,f96r.2/5
+A,qokeey,0,9,f3r.14/3 f17v.8/0 f52v.8/2 f56r.3/4 f58v.7/2 f58v.18/7 f90r1.8/5 f99r.50/2 f99v.23/0
+A,qokeody,0,5,"f88r.9/6 f88v.16/3,7 f89r1.7/5 f96r.2/4"
+A,qokeody,0 4,1,"f88r.9/6 f88v.16/3,7 f89r1.7/5 f96r.2/4"
+A,qokeol,0,4,f24r.8/5 f89r1.8/0 f96r.5/5 f100r.26/6
+A,qokeolo,0,1,f99v.23/4
+A,qokeor,0,3,f49r.7/0 f88r.30/4 f99r.18/0
+A,qokey,0,3,f58v.12/3 f99r.29/5 f99r.44/0
+A,qokochy,0,1,f30r.5/1
+A,qokod,0,1,f13v.3/1
+A,qokoiiin,0,1,f37v.17/1
+A,qokoiin,0,1,f21r.5/3
+A,qokoiir,0,1,f17v.11/1
+A,qokokchy,0,1,f56r.12/3
+A,qokol,0,13,"f3r.5/0 f13v.2/1 f18v.7/3,5 f22v.8/2 f45r.2/3 f88r.27/0,2,3 f89v1.6/2 f99v.23/3 f102r1.5/8 f102r2.3/3"
+A,qokol,0 1,1,"f3r.5/0 f13v.2/1 f18v.7/3,5 f22v.8/2 f45r.2/3 f88r.27/0,2,3 f89v1.6/2 f99v.23/3 f102r1.5/8 f102r2.3/3"
+A,qokol,0 2,2,"f3r.5/0 f13v.2/1 f18v.7/3,5 f22v.8/2 f45r.2/3 f88r.27/0,2,3 f89v1.6/2 f99v.23/3 f102r1.5/8 f102r2.3/3"
+A,qokol,0 2 3,1,"f3r.5/0 f13v.2/1 f18v.7/3,5 f22v.8/2 f45r.2/3 f88r.27/0,2,3 f89v1.6/2 f99v.23/3 f102r1.5/8 f102r2.3/3"
+A,qokol,0 3,1,"f3r.5/0 f13v.2/1 f18v.7/3,5 f22v.8/2 f45r.2/3 f88r.27/0,2,3 f89v1.6/2 f99v.23/3 f102r1.5/8 f102r2.3/3"
+A,qokom,0,1,f6v.8/3
+A,qokor,0,6,f6v.14/0 f15v.3/2 f37r.7/3 f90r2.6/1 f93r.16/1 f93r.27/0
+A,qokshe,0,1,f29r.9/0
+A,qoky,0,7,f13v.5/0 f15v.4/3 f19r.1/6 f45r.2/2 f58r.36/3 f88v.16/4 f90r1.2/4
+A,qolaiin,0,1,f58v.9/1
+A,qolody,0,1,f19r.11/1
+A,qoor,0,1,f102v1.24/2
+A,qoos,0,1,f29r.4/1
+A,qopchy,0,1,f7v.1/3
+A,qopchypcho,0,1,f9v.1/5
+A,qor,0,4,f24r.14/0 f29r.9/1 f30r.7/0 f45r.7/1
+A,qoscheody,0,1,f87v.9/1
+A,qot,0,2,f10v.2/5 f19v.5/4
+A,qotaiin,0,2,f4r.7/0 f25r.5/6
+A,qotan,0,1,f49r.5/4
+A,qotchain,0,1,f25r.4/7
+A,qotcham,0,1,f3r.2/3
+A,qotchar,0,1,f49v.10/2
+A,qotcheaiin,0,1,f25r.5/0
+A,qotcheeaiin,0,1,f35v.11/0
+A,qotcheol,0,1,f21r.5/6
+A,qotchey,0,5,f15v.6/0 f20r.9/2 f27r.10/0 f28v.5/5 f35r.3/2
+A,qotchod,0,2,f15v.4/4 f30v.4/4
+A,qotchol,0,1,f10r.5/1
+A,qotchor,0,3,f37r.5/2 f37v.7/0 f90r1.2/3
+A,qotchy,0,13,f7v.5/1 f11r.7/0 f18v.4/0 f18v.9/1 f19r.1/5 f19r.11/0 f19v.5/0 f21v.2/3 f22v.8/0 f24r.12/1 f32r.5/0 f35v.4/1 f54v.7/5
+A,qoteey,0,2,f19v.5/1 f20r.12/5
+A,qoteol,0,1,f102r1.3/2
+A,qotodaiin,0,1,f52v.6/0
+A,qotody,0,1,f49r.7/3
+A,qotoiin,0,1,f37v.11/0
+A,qotol,0,7,"f19v.4/2 f20r.6/2 f21v.3/0,6 f28v.4/5 f32r.15/1 f37v.5/1"
+A,qotol,0 6,1,"f19v.4/2 f20r.6/2 f21v.3/0,6 f28v.4/5 f32r.15/1 f37v.5/1"
+A,qotor,0,3,f37v.8/0 f37v.16/0 f44v.2/7
+A,qotoy,0,1,f3v.1/2
+A,qotshey,0,1,f28v.5/6
+A,qotshy,0,1,f19r.1/2
+A,qoty,0,4,f4v.13/5 f28v.4/9 f53r.9/6 f87r.10/4
+A,r,0,6,f15v.6/4 f17v.14/1 f20r.8/2 f23r.7/7 f49r.19/1 f49v.52/1
+A,s,0,28,"f3r.5/2 f3v.1/6 f3v.7/4 f3v.12/5 f4v.13/1 f5r.4/3 f6r.7/3,6 f6v.13/2 f15v.5/5 f17v.7/5 f19v.6/4 f20v.8/7 f24r.8/1 f24r.15/4 f25r.4/4 f25v.2/4 f27r.10/2 f35r.15/1 f52v.8/3 f54v.7/3 f54v.12/3 f58r.3/7 f87r.4/5 f90r1.8/8 f93r.7/4 f96r.4/4 f99r.43/8"
+A,s,0 3,1,"f3r.5/2 f3v.1/6 f3v.7/4 f3v.12/5 f4v.13/1 f5r.4/3 f6r.7/3,6 f6v.13/2 f15v.5/5 f17v.7/5 f19v.6/4 f20v.8/7 f24r.8/1 f24r.15/4 f25r.4/4 f25v.2/4 f27r.10/2 f35r.15/1 f52v.8/3 f54v.7/3 f54v.12/3 f58r.3/7 f87r.4/5 f90r1.8/8 f93r.7/4 f96r.4/4 f99r.43/8"
+A,saiin,0,7,f16r.9/0 f16v.11/2 f37v.6/2 f42v.8/1 f58r.7/0 f88v.26/0 f90v2.4/2
+A,sain,0,1,f24v.8/3
+A,sal,0,2,f47v.8/3 f52v.11/4
+A,salal,0,1,f58v.9/0
+A,saldal,0,1,f87r.11/3
+A,sar,0,1,f99r.50/5
+A,schaiin,0,1,f35r.6/0
+A,schar,0,1,f17r.8/2
+A,schoal,0,1,f11r.1/1
+A,schodain,0,1,f20r.8/0
+A,schol,0,1,f56r.8/0
+A,schos,0,1,f93r.32/2
+A,sckhey,0,1,f1r.12/6
+A,seees,0,1,f3v.3/3
+A,sh,0,3,f18v.8/1 f24v.4/1 f56r.12/0
+A,sha,0,1,f3v.1/3
+A,shaiin,0,1,f23r.7/2
+A,shain,0,1,f20v.8/0
+A,sham,0,1,f24r.16/0
+A,shan,0,1,f42r.7/5
+A,shar,0,2,f3v.13/0 f45r.10/1
+A,shckhol,0,1,f21v.1/3
+A,shcthy,0,2,f44v.3/2 f93r.21/3
+A,she,0,2,f30r.2/7 f102r1.5/2
+A,sheal,0,1,f58v.18/2
+A,shecthy,0,1,f17v.21/4
+A,shee,0,1,f87r.11/2
+A,sheear,0,1,f58r.13/1
+A,sheetchy,0,1,f53v.8/4
+A,sheey,0,4,f51v.11/1 f53v.8/0 f89v1.6/1 f99r.43/5
+A,sheo,0,5,f6r.8/3 f49v.34/2 f88v.16/1 f96r.9/1 f102r2.8/6
+A,sheockhy,0,1,f96r.4/6
+A,sheodol,0,1,f99v.23/7
+A,sheody,0,4,f5r.4/1 f53v.8/3 f54v.7/1 f88v.16/2
+A,sheol,0,6,f3r.11/3 f17v.13/5 f28v.4/6 f90r1.8/1 f96r.2/2 f102r1.5/1
+A,sheoldy,0,1,f30v.10/1
+A,sheols,0,1,f58v.7/6
+A,sheor,0,5,f17v.21/1 f49r.5/1 f90r1.2/2 f96r.5/4 f100r.25/0
+A,shes,0,1,f27r.10/1
+A,sheseky,0,1,f99r.50/6
+A,shey,0,8,"f3r.11/4 f7v.1/1 f11r.1/5 f21r.11/6 f21v.1/5 f30r.2/6 f102r2.8/3,8"
+A,shey,0 5,1,"f3r.11/4 f7v.1/1 f11r.1/5 f21r.11/6 f21v.1/5 f30r.2/6 f102r2.8/3,8"
+A,shfydaiin,0,1,f11r.1/3
+A,shkaiin,0,1,f3v.13/1
+A,sho,0,13,f2r.13/0 f2v.4/0 f3v.11/0 f20v.4/0 f20v.8/2 f21v.6/0 f22v.15/0 f24v.13/4 f30v.10/0 f32v.11/1 f37v.9/2 f56r.7/0 f87r.10/0
+A,shocho,0,1,f49v.34/0
+A,shockho,0,1,f3v.11/1
+A,shockhy,0,1,f102r2.10/0
+A,shocthy,0,2,f25r.4/1 f102r1.3/1
+A,shodaiin,0,5,f4v.13/4 f49v.10/1 f53v.10/2 f93r.18/1 f93r.30/0
+A,shodain,0,1,f1r.12/5
+A,shodal,0,1,f93r.15/1
+A,shody,0,8,f1r.9/3 f4v.13/0 f16r.8/3 f20r.9/1 f21r.11/8 f93r.18/2 f93r.23/2 f93r.25/2
+A,shoekar,0,1,f58r.36/6
+A,shoiin,0,2,f20r.12/0 f28v.5/4
+A,shok,0,1,f1r.20/0
+A,shokaiin,0,1,f20v.10/0
+A,shokal,0,1,f58r.36/1
+A,shokchy,0,2,f4v.6/1 f58v.1/1
+A,shokocfhy,0,1,f96r.9/3
+A,shoky,0,1,f58r.26/1
+A,shol,0,20,"f3r.11/1 f3v.3/2 f4r.8/1,2 f6r.12/1 f9v.1/7 f15v.4/2 f15v.8/5 f17v.9/1 f20v.4/3 f21r.11/0,2 f24v.8/2 f25v.4/2 f44v.2/6 f49v.10/0 f58r.18/1 f87r.11/4 f93r.7/1 f93r.21/1"
+A,shol,0 1,1,"f3r.11/1 f3v.3/2 f4r.8/1,2 f6r.12/1 f9v.1/7 f15v.4/2 f15v.8/5 f17v.9/1 f20v.4/3 f21r.11/0,2 f24v.8/2 f25v.4/2 f44v.2/6 f49v.10/0 f58r.18/1 f87r.11/4 f93r.7/1 f93r.21/1"
+A,shol,0 2,1,"f3r.11/1 f3v.3/2 f4r.8/1,2 f6r.12/1 f9v.1/7 f15v.4/2 f15v.8/5 f17v.9/1 f20v.4/3 f21r.11/0,2 f24v.8/2 f25v.4/2 f44v.2/6 f49v.10/0 f58r.18/1 f87r.11/4 f93r.7/1 f93r.21/1"
+A,sholdaiin,0,1,f102r1.3/6
+A,sholoiin,0,1,f52v.7/1
+A,sholor,0,1,f17v.21/2
+A,sholteol,0,1,f58r.7/4
+A,shom,0,2,f3r.7/3 f58r.7/3
+A,shor,0,9,f4r.8/0 f4r.10/1 f9v.1/3 f18r.5/1 f18r.10/1 f28v.4/7 f45r.2/0 f52v.11/1 f93r.7/0
+A,shory,0,1,f35v.10/2
+A,shos,0,2,f1r.9/1 f32r.11/0
+A,shosaiin,0,1,f35r.7/0
+A,shotaiin,0,1,f42r.7/3
+A,shotchy,0,1,f16r.8/0
+A,shotoly,0,1,f22v.13/2
+A,shoty,0,1,f58r.3/6
+A,shoyty,0,1,f11r.1/7
+A,shy,0,8,f19r.3/1 f19r.8/6 f35v.14/1 f35v.20/1 f37v.3/1 f45v.4/5 f47r.10/0 f88v.26/3
+A,shyshol,0,1,f4r.10/2
+A,skaiin,0,1,f58r.36/0
+A,sodaiin,0,2,f14r.13/0 f35v.20/0
+A,sodal,0,1,f42v.8/0
+A,sody,0,1,f20r.10/2
+A,soiiin,0,1,f37v.15/0
+A,soiin,0,1,f4r.12/0
+A,sokaiin,0,1,f22v.11/0
+A,sokar,0,1,f16v.13/0
+A,sokchor,0,1,f37v.17/0
+A,sol,0,2,f30v.11/0 f102r2.10/2
+A,sols,0,1,f3r.11/2
+A,sor,0,6,f15v.10/0 f17v.7/0 f19v.2/2 f37r.7/0 f93r.26/2 f96r.6/6
+A,soraiin,0,1,f87r.4/0
+A,sorain,0,1,f8v.11/0
+A,soral,0,1,f100v.21/0
+A,sosar,0,1,f96v.12/0
+A,sotchy,0,1,f13r.10/0
+A,sotoiiin,0,1,f37v.13/0
+A,soty,0,1,f32r.16/2
+A,sy,0,3,f17v.8/5 f30r.2/9 f96v.6/3
+A,taiin,0,2,f35r.3/3 f58v.18/0
+A,tal,0,1,f58r.2/5
+A,tar,0,1,f35v.14/2
+A,tch,0,1,f35v.15/3
+A,tchain,0,1,f56v.11/4
+A,tchalody,0,1,f6v.14/3
+A,tchar,0,1,f24v.5/2
+A,tcheain,0,1,f35v.14/0
+A,tcheey,0,2,f7v.5/3 f56v.8/3
+A,tchey,0,1,f27r.10/5
+A,tcho,0,1,f21v.3/3
+A,tchody,0,2,f7v.1/2 f11r.1/6
+A,tchol,0,4,f17v.5/3 f21r.11/3 f21v.2/6 f47r.10/6
+A,tcholol,0,1,f45r.6/4
+A,tcholy,0,1,f58v.9/3
+A,tchor,0,5,f3v.7/0 f3v.11/3 f3v.12/3 f18r.5/0 f35r.7/1
+A,tchory,0,1,f17v.14/5
+A,tchos,0,2,f90v2.4/0 f93r.26/1
+A,tchy,0,3,f19r.1/4 f20r.12/4 f58r.7/9
+A,tdaiin,0,1,f19r.3/2
+A,techol,0,1,f87v.9/0
+A,teey,0,1,f49r.5/3
+A,teodar,0,1,f96v.6/1
+A,teol,0,1,f44v.12/1
+A,teols,0,1,f93r.23/3
+A,tod,0,1,f24r.12/3
+A,todaiin,0,1,f21v.6/4
+A,todain,0,1,f37v.14/0
+A,todar,0,1,f96r.9/0
+A,tol,0,6,f24r.12/2 f44v.3/0 f51r.9/0 f54v.12/0 f58v.1/0 f96r.5/3
+A,tolair,0,1,f58v.12/6
+A,toldshy,0,1,f21v.1/0
+A,tolol,0,1,f18v.8/0
+A,tor,0,3,f47r.10/3 f90r1.2/1 f96r.1/0
+A,toshy,0,1,f42r.3/0
+A,toy,0,1,f20r.10/7
+A,tsheody,0,1,f53v.8/2
+A,tsho,0,1,f21v.6/1
+A,tshodody,0,1,f7v.1/7
+A,tshoiin,0,1,f28v.4/0
+A,tshol,0,1,f11r.1/0
+A,tshy,0,1,f44v.10/2
+A,ty,0,1,f16v.9/6
+A,y,0,3,f27r.10/3 f45r.7/2 f58v.7/0
+A,yaiin,0,1,f100r.26/0
+A,ychair,0,1,f18r.12/0
+A,ycheey,0,1,f17v.2/0
+A,ycheoky,0,1,f51v.11/0
+A,ycheol,0,2,f17v.9/0 f24v.7/0
+A,ycheor,0,3,f3r.2/0 f6v.21/0 f102r2.3/0
+A,ychey,0,2,f44v.12/0 f88r.22/0
+A,ychky,0,1,f22v.12/0
+A,ychockhy,0,1,f93r.20/0
+A,ychocthy,0,1,f53v.10/0
+A,ychody,0,1,f30r.2/0
+A,ychol,0,5,f6r.8/0 f6v.7/1 f14r.6/0 f17v.5/0 f18v.7/0
+A,ychom,0,1,f29r.9/5
+A,ychor,0,4,f6v.8/0 f22v.7/0 f24r.8/0 f44r.4/0
+A,ychos,0,1,f6v.7/0
+A,ychoy,0,1,f19v.6/0
+A,ychy,0,1,f18r.6/0
+A,yd,0,1,f36r.8/3
+A,ydaiin,0,2,f14r.3/0 f18r.10/4
+A,ydain,0,2,f14v.1/7 f16r.8/1
+A,ydal,0,1,f24v.4/0
+A,ydl,0,1,f18v.4/4
+A,ydy,0,1,f53v.5/5
+A,yees,0,1,f19v.13/0
+A,yfodain,0,1,f14v.1/1
+A,ykaiin,0,1,f45r.2/7
+A,ykam,0,1,f18v.8/6
+A,ykchey,0,1,f44r.4/1
+A,ykcho,0,1,f18v.4/3
+A,ykchody,0,1,f52v.12/2
+A,ykchokeo,0,1,f49v.52/0
+A,ykchol,0,1,f19v.13/1
+A,ykchon,0,1,f37v.5/2
+A,ykchor,0,3,f19r.10/3 f19r.12/0 f56v.8/0
+A,ykchy,0,3,f17r.8/3 f19v.2/4 f44r.4/2
+A,ykechod,0,1,f58r.3/0
+A,ykeeey,0,1,f88r.30/0
+A,ykeeol,0,1,f102r1.6/1
+A,ykeeols,0,1,f37v.17/2
+A,ykeeshy,0,1,f58r.36/5
+A,ykeey,0,6,f2r.13/1 f21r.5/0 f45r.3/7 f51v.11/2 f90r1.8/4 f99r.44/5
+A,ykeody,0,1,f14r.13/4
+A,ykeol,0,1,f58r.13/3
+A,ykeor,0,1,f17v.13/0
+A,ykoaiin,0,1,f3v.1/5
+A,ykol,0,2,f35v.15/0 f99r.18/2
+A,yky,0,5,f16r.8/2 f16v.12/1 f19r.3/5 f37r.5/0 f45r.10/2
+A,yodaiin,0,1,f6v.13/0
+A,yoees,0,1,f51r.12/0
+A,yokor,0,1,f37v.6/0
+A,yolkol,0,1,f44v.2/0
+A,yotaiin,0,1,f102v2.39/0
+A,ypal,0,1,f58v.1/6
+A,ypar,0,1,f58v.1/5
+A,ypchor,0,1,f14v.1/4
+A,ysaiin,0,2,f93r.25/0 f102v1.24/0
+A,ysheey,0,1,f53v.5/0
+A,ysheod,0,1,f88v.16/0
+A,yshol,0,1,f90r1.2/0
+A,ytaiin,0,2,f16r.9/1 f19v.13/6
+A,ytain,0,1,f35r.15/4
+A,ytal,0,1,f58r.2/6
+A,ytalody,0,1,f58r.7/5
+A,ytam,0,1,f58r.3/2
+A,ytar,0,3,f19v.13/4 f58r.2/7 f58r.13/0
+A,ytch,0,1,f19v.4/0
+A,ytcheear,0,1,f3v.9/0
+A,ytchey,0,1,f25r.4/2
+A,ytchody,0,1,f45r.6/3
+A,ytchol,0,1,f28r.9/0
+A,ytchor,0,5,f15v.5/3 f15v.8/0 f19v.13/5 f36r.8/0 f37v.6/1
+A,ytchoy,0,1,f4v.6/0
+A,ytchy,0,5,"f3v.12/2 f13r.4/1 f16v.5/0,4 f35v.4/0"
+A,ytchy,0 4,1,"f3v.12/2 f13r.4/1 f16v.5/0,4 f35v.4/0"
+A,yteeody,0,1,f96v.6/0
+A,yteey,0,1,f89v1.6/7
+A,yteol,0,2,f21r.11/7 f28r.9/2
+A,yto,0,1,f37v.23/0
+A,ytodaly,0,1,f36r.9/0
+A,ytol,0,4,f18r.6/3 f18v.9/3 f96r.2/0 f102r1.5/0
+A,ytor,0,3,f18v.8/5 f19v.13/3 f58r.30/0
+A,ytsho,0,1,f44r.11/0
+A,yty,0,1,f3v.13/3
+B,aiiin,0,7,f76v.31/3 f78v.29/7 f86v6.9/8 f86v5.11/8 f106v.14/5 f112v.5/1 f113r.18/7
+B,aiil,0,1,f105v.28/4
+B,aiily,0,1,f107v.40/5
+B,aiin,0,51,"f33r.7/2,4 f34v.2/9 f43v.16/2 f46r.12/5 f66r.78/1 f76v.41/7 f79v.40/1 f80v.39/1 f82r.26/5 f84v.39/2 f86v6.9/10 f86v5.24/1 f86v5.27/2 f86v5.32/6,11 f86v5.34/8 f104r.39/2,7 f104v.19/11 f105r.15/3 f105v.16/5,7 f105v.19/1 f105v.26/6 f106r.11/1,3,9 f106r.40/2 f107r.2/2,6 f107r.40/4 f107r.42/2 f107v.40/4 f107v.45/8 f111r.14/4 f111v.5/2 f112r.25/7 f112v.11/1,8 f112v.15/7 f112v.27/1 f112v.28/2 f113r.16/9 f114v.9/2 f114v.24/7 f114v.25/1 f114v.28/5 f115v.21/6 f115v.36/1 f116r.5/8"
+B,aiin,0 2,3,"f33r.7/2,4 f34v.2/9 f43v.16/2 f46r.12/5 f66r.78/1 f76v.41/7 f79v.40/1 f80v.39/1 f82r.26/5 f84v.39/2 f86v6.9/10 f86v5.24/1 f86v5.27/2 f86v5.32/6,11 f86v5.34/8 f104r.39/2,7 f104v.19/11 f105r.15/3 f105v.16/5,7 f105v.19/1 f105v.26/6 f106r.11/1,3,9 f106r.40/2 f107r.2/2,6 f107r.40/4 f107r.42/2 f107v.40/4 f107v.45/8 f111r.14/4 f111v.5/2 f112r.25/7 f112v.11/1,8 f112v.15/7 f112v.27/1 f112v.28/2 f113r.16/9 f114v.9/2 f114v.24/7 f114v.25/1 f114v.28/5 f115v.21/6 f115v.36/1 f116r.5/8"
+B,aiin,0 2 8,1,"f33r.7/2,4 f34v.2/9 f43v.16/2 f46r.12/5 f66r.78/1 f76v.41/7 f79v.40/1 f80v.39/1 f82r.26/5 f84v.39/2 f86v6.9/10 f86v5.24/1 f86v5.27/2 f86v5.32/6,11 f86v5.34/8 f104r.39/2,7 f104v.19/11 f105r.15/3 f105v.16/5,7 f105v.19/1 f105v.26/6 f106r.11/1,3,9 f106r.40/2 f107r.2/2,6 f107r.40/4 f107r.42/2 f107v.40/4 f107v.45/8 f111r.14/4 f111v.5/2 f112r.25/7 f112v.11/1,8 f112v.15/7 f112v.27/1 f112v.28/2 f113r.16/9 f114v.9/2 f114v.24/7 f114v.25/1 f114v.28/5 f115v.21/6 f115v.36/1 f116r.5/8"
+B,aiin,0 4,1,"f33r.7/2,4 f34v.2/9 f43v.16/2 f46r.12/5 f66r.78/1 f76v.41/7 f79v.40/1 f80v.39/1 f82r.26/5 f84v.39/2 f86v6.9/10 f86v5.24/1 f86v5.27/2 f86v5.32/6,11 f86v5.34/8 f104r.39/2,7 f104v.19/11 f105r.15/3 f105v.16/5,7 f105v.19/1 f105v.26/6 f106r.11/1,3,9 f106r.40/2 f107r.2/2,6 f107r.40/4 f107r.42/2 f107v.40/4 f107v.45/8 f111r.14/4 f111v.5/2 f112r.25/7 f112v.11/1,8 f112v.15/7 f112v.27/1 f112v.28/2 f113r.16/9 f114v.9/2 f114v.24/7 f114v.25/1 f114v.28/5 f115v.21/6 f115v.36/1 f116r.5/8"
+B,aiin,0 5,2,"f33r.7/2,4 f34v.2/9 f43v.16/2 f46r.12/5 f66r.78/1 f76v.41/7 f79v.40/1 f80v.39/1 f82r.26/5 f84v.39/2 f86v6.9/10 f86v5.24/1 f86v5.27/2 f86v5.32/6,11 f86v5.34/8 f104r.39/2,7 f104v.19/11 f105r.15/3 f105v.16/5,7 f105v.19/1 f105v.26/6 f106r.11/1,3,9 f106r.40/2 f107r.2/2,6 f107r.40/4 f107r.42/2 f107v.40/4 f107v.45/8 f111r.14/4 f111v.5/2 f112r.25/7 f112v.11/1,8 f112v.15/7 f112v.27/1 f112v.28/2 f113r.16/9 f114v.9/2 f114v.24/7 f114v.25/1 f114v.28/5 f115v.21/6 f115v.36/1 f116r.5/8"
+B,aiin,0 6,1,"f33r.7/2,4 f34v.2/9 f43v.16/2 f46r.12/5 f66r.78/1 f76v.41/7 f79v.40/1 f80v.39/1 f82r.26/5 f84v.39/2 f86v6.9/10 f86v5.24/1 f86v5.27/2 f86v5.32/6,11 f86v5.34/8 f104r.39/2,7 f104v.19/11 f105r.15/3 f105v.16/5,7 f105v.19/1 f105v.26/6 f106r.11/1,3,9 f106r.40/2 f107r.2/2,6 f107r.40/4 f107r.42/2 f107v.40/4 f107v.45/8 f111r.14/4 f111v.5/2 f112r.25/7 f112v.11/1,8 f112v.15/7 f112v.27/1 f112v.28/2 f113r.16/9 f114v.9/2 f114v.24/7 f114v.25/1 f114v.28/5 f115v.21/6 f115v.36/1 f116r.5/8"
+B,aiin,0 7,1,"f33r.7/2,4 f34v.2/9 f43v.16/2 f46r.12/5 f66r.78/1 f76v.41/7 f79v.40/1 f80v.39/1 f82r.26/5 f84v.39/2 f86v6.9/10 f86v5.24/1 f86v5.27/2 f86v5.32/6,11 f86v5.34/8 f104r.39/2,7 f104v.19/11 f105r.15/3 f105v.16/5,7 f105v.19/1 f105v.26/6 f106r.11/1,3,9 f106r.40/2 f107r.2/2,6 f107r.40/4 f107r.42/2 f107v.40/4 f107v.45/8 f111r.14/4 f111v.5/2 f112r.25/7 f112v.11/1,8 f112v.15/7 f112v.27/1 f112v.28/2 f113r.16/9 f114v.9/2 f114v.24/7 f114v.25/1 f114v.28/5 f115v.21/6 f115v.36/1 f116r.5/8"
+B,aiin,0 8,1,"f33r.7/2,4 f34v.2/9 f43v.16/2 f46r.12/5 f66r.78/1 f76v.41/7 f79v.40/1 f80v.39/1 f82r.26/5 f84v.39/2 f86v6.9/10 f86v5.24/1 f86v5.27/2 f86v5.32/6,11 f86v5.34/8 f104r.39/2,7 f104v.19/11 f105r.15/3 f105v.16/5,7 f105v.19/1 f105v.26/6 f106r.11/1,3,9 f106r.40/2 f107r.2/2,6 f107r.40/4 f107r.42/2 f107v.40/4 f107v.45/8 f111r.14/4 f111v.5/2 f112r.25/7 f112v.11/1,8 f112v.15/7 f112v.27/1 f112v.28/2 f113r.16/9 f114v.9/2 f114v.24/7 f114v.25/1 f114v.28/5 f115v.21/6 f115v.36/1 f116r.5/8"
+B,aiip,0,1,f111r.1/2
+B,ail,0,2,f105r.34/1 f105v.19/7
+B,ain,0,5,"f80v.43/1 f108v.24/5 f111v.21/2,5 f111v.36/6"
+B,ain,0 3,1,"f80v.43/1 f108v.24/5 f111v.21/2,5 f111v.36/6"
+B,air,0,5,f104v.8/4 f105v.8/9 f105v.22/3 f107v.20/2 f111v.21/1
+B,airody,0,1,f113r.51/3
+B,airol,0,1,f113v.38/2
+B,airols,0,1,f105r.25/5
+B,airorlchy,0,1,f115r.13/7
+B,airoy,0,1,f114r.26/8
+B,aky,0,1,f112r.27/2
+B,al,0,22,"f33v.11/1 f76v.9/5 f77r.22/1 f78v.29/5 f81v.2/8 f83v.16/9 f86v6.42/5 f105r.34/6,8 f105v.28/2 f107r.35/8 f107r.36/5 f107v.45/9 f108r.8/3 f111r.29/7 f111r.47/5 f112r.10/1 f112v.27/6 f115r.28/2 f115v.6/9 f116r.15/9 f116r.16/4"
+B,al,0 2,1,"f33v.11/1 f76v.9/5 f77r.22/1 f78v.29/5 f81v.2/8 f83v.16/9 f86v6.42/5 f105r.34/6,8 f105v.28/2 f107r.35/8 f107r.36/5 f107v.45/9 f108r.8/3 f111r.29/7 f111r.47/5 f112r.10/1 f112v.27/6 f115r.28/2 f115v.6/9 f116r.15/9 f116r.16/4"
+B,alam,0,2,f108r.12/10 f111v.21/14
+B,alchdy,0,1,f76r.20/11
+B,alchey,0,1,f82v.37/3
+B,alchor,0,1,f107r.36/1
+B,alkaiin,0,4,"f105v.26/8,10 f107v.4/6 f107v.18/8"
+B,alkaiin,0 2,1,"f105v.26/8,10 f107v.4/6 f107v.18/8"
+B,alkain,0,1,f114v.25/4
+B,alkam,0,2,f105r.34/10 f106v.14/6
+B,alkan,0,1,f108r.30/7
+B,alkchdy,0,1,f104r.39/3
+B,aloiin,0,1,f108r.12/3
+B,alol,0,1,f50r.2/4
+B,am,0,6,f95v1.2/10 f105v.19/10 f111r.1/9 f112v.4/8 f112v.15/8 f114v.24/8
+B,ar,0,37,"f33r.7/7 f50r.2/10 f50r.5/5,9 f66r.77/1 f79v.13/1 f80v.13/1 f83v.25/3 f86v6.9/7 f86v5.5/9 f86v5.31/9 f103v.44/2,3 f104r.7/9 f104r.27/8 f104r.39/1 f105r.34/9 f105v.28/1 f106r.40/1 f106v.18/5 f107r.5/9 f107r.42/8 f111r.12/8 f111r.29/8 f111v.17/8 f111v.20/10 f111v.30/8 f111v.36/4,5,8 f111v.50/7 f112r.30/1 f112r.35/8,9 f113v.9/1 f114v.28/4 f115v.30/6"
+B,ar,0 1,3,"f33r.7/7 f50r.2/10 f50r.5/5,9 f66r.77/1 f79v.13/1 f80v.13/1 f83v.25/3 f86v6.9/7 f86v5.5/9 f86v5.31/9 f103v.44/2,3 f104r.7/9 f104r.27/8 f104r.39/1 f105r.34/9 f105v.28/1 f106r.40/1 f106v.18/5 f107r.5/9 f107r.42/8 f111r.12/8 f111r.29/8 f111v.17/8 f111v.20/10 f111v.30/8 f111v.36/4,5,8 f111v.50/7 f112r.30/1 f112r.35/8,9 f113v.9/1 f114v.28/4 f115v.30/6"
+B,ar,0 1 4,1,"f33r.7/7 f50r.2/10 f50r.5/5,9 f66r.77/1 f79v.13/1 f80v.13/1 f83v.25/3 f86v6.9/7 f86v5.5/9 f86v5.31/9 f103v.44/2,3 f104r.7/9 f104r.27/8 f104r.39/1 f105r.34/9 f105v.28/1 f106r.40/1 f106v.18/5 f107r.5/9 f107r.42/8 f111r.12/8 f111r.29/8 f111v.17/8 f111v.20/10 f111v.30/8 f111v.36/4,5,8 f111v.50/7 f112r.30/1 f112r.35/8,9 f113v.9/1 f114v.28/4 f115v.30/6"
+B,ar,0 3,1,"f33r.7/7 f50r.2/10 f50r.5/5,9 f66r.77/1 f79v.13/1 f80v.13/1 f83v.25/3 f86v6.9/7 f86v5.5/9 f86v5.31/9 f103v.44/2,3 f104r.7/9 f104r.27/8 f104r.39/1 f105r.34/9 f105v.28/1 f106r.40/1 f106v.18/5 f107r.5/9 f107r.42/8 f111r.12/8 f111r.29/8 f111v.17/8 f111v.20/10 f111v.30/8 f111v.36/4,5,8 f111v.50/7 f112r.30/1 f112r.35/8,9 f113v.9/1 f114v.28/4 f115v.30/6"
+B,ar,0 4,2,"f33r.7/7 f50r.2/10 f50r.5/5,9 f66r.77/1 f79v.13/1 f80v.13/1 f83v.25/3 f86v6.9/7 f86v5.5/9 f86v5.31/9 f103v.44/2,3 f104r.7/9 f104r.27/8 f104r.39/1 f105r.34/9 f105v.28/1 f106r.40/1 f106v.18/5 f107r.5/9 f107r.42/8 f111r.12/8 f111r.29/8 f111v.17/8 f111v.20/10 f111v.30/8 f111v.36/4,5,8 f111v.50/7 f112r.30/1 f112r.35/8,9 f113v.9/1 f114v.28/4 f115v.30/6"
+B,araiin,0,1,f105v.8/3
+B,aral,0,5,f80v.39/9 f86v5.27/9 f105r.15/11 f108v.45/10 f114v.21/9
+B,aram,0,2,f95r2.3/9 f103v.25/8
+B,arar,0,1,f84r.31/2
+B,araral,0,1,f113v.31/9
+B,arl,0,1,f113v.12/2
+B,arodl,0,1,f107r.42/9
+B,arolkeey,0,1,f108r.28/1
+B,aror,0,1,f79v.21/8
+B,arorochees,0,1,f115r.28/6
+B,arshey,0,1,f106v.14/3
+B,ary,0,3,f78v.29/10 f78v.30/9 f114r.14/10
+B,ch,0,1,f108r.8/7
+B,chaiin,0,5,f95r1.3/7 f107r.36/4 f112v.39/3 f114r.32/1 f114v.15/3
+B,chain,0,2,f107v.7/2 f115v.39/1
+B,chal,0,8,f76r.38/5 f77v.6/4 f81v.27/6 f83v.16/4 f107r.25/1 f107r.40/3 f111v.31/9 f113r.18/2
+B,chalal,0,1,f103r.42/3
+B,chaly,0,1,f76r.43/7
+B,cham,0,2,f77r.11/8 f116r.42/9
+B,char,0,4,f106v.14/2 f107r.25/8 f111v.19/6 f113r.7/5
+B,charaiin,0,1,f104r.21/4
+B,charam,0,1,f108r.44/3
+B,chary,0,1,f83r.8/5
+B,chcfhol,0,1,f95r2.5/3
+B,chcfhor,0,1,f113r.16/5
+B,chcfhy,0,1,f112v.11/6
+B,chchdy,0,1,f115r.18/5
+B,chckh,0,1,f76r.17/1
+B,chckhaiin,0,3,f94r.6/7 f111r.54/1 f113v.31/6
+B,chckhal,0,1,f111v.40/4
+B,chckham,0,1,f46r.12/11
+B,chckhd,0,1,f78r.9/3
+B,chckhdy,0,5,f34v.2/4 f78r.14/3 f78r.22/3 f82v.13/6 f85r1.8/1
+B,chckhedy,0,2,f76v.32/7 f78r.12/7
+B,chckhey,0,4,f95r2.4/5 f104r.22/9 f113r.19/3 f116r.47/3
+B,chckhy,0,29,f40v.5/3 f46r.8/2 f50r.5/1 f75r.31/2 f76r.20/7 f77r.31/1 f77v.26/6 f80r.14/8 f80r.21/4 f80v.39/6 f81v.5/3 f81v.18/8 f82v.13/3 f82v.37/6 f84v.37/0 f86v5.24/5 f94v.12/3 f95r2.3/2 f103r.23/3 f103r.38/3 f103v.44/6 f107r.7/3 f107v.17/3 f108r.34/1 f111r.29/2 f111r.48/5 f111v.17/6 f111v.40/2 f114v.35/4
+B,chckhyfchy,0,1,f95r2.1/5
+B,chcphey,0,2,f77r.38/4 f81r.9/3
+B,chcphy,0,1,f115v.6/2
+B,chcthal,0,1,f113r.32/2
+B,chctham,0,1,f111v.24/10
+B,chcthd,0,1,f112v.39/8
+B,chcthdy,0,3,f85r1.25/2 f114r.14/2 f114v.10/6
+B,chcthedy,0,1,f66r.71/4
+B,chcthody,0,1,f86v5.5/6
+B,chcthy,0,16,f43v.7/5 f77r.26/3 f78v.11/8 f79r.8/5 f80r.14/3 f80r.21/10 f80v.3/3 f81r.7/2 f94v.12/1 f95v1.13/4 f107v.15/7 f107v.35/3 f111v.35/2 f111v.39/3 f112r.25/9 f115v.33/2
+B,chdaiin,0,7,f34v.2/5 f34v.4/4 f95r1.7/4 f114r.10/3 f114v.8/3 f114v.21/3 f115v.9/1
+B,chdain,0,1,f95r1.7/3
+B,chdal,0,2,f108r.27/5 f115v.33/3
+B,chdalal,0,1,f107r.25/9
+B,chdaldy,0,1,f106r.40/10
+B,chdaly,0,1,f103r.30/8
+B,chdam,0,1,f112v.34/7
+B,chdar,0,5,f78r.41/1 f104v.20/10 f108r.35/3 f114r.45/4 f115v.2/7
+B,chdodaiin,0,1,f114r.10/1
+B,chdor,0,3,f77v.40/2 f105v.4/3 f114v.20/7
+B,chdy,0,32,"f39r.5/1 f43v.3/6 f46r.12/10 f66r.70/2,6 f76r.43/9 f76v.17/9 f77v.12/9 f77v.13/2 f78v.11/6 f81v.3/6 f81v.12/2 f81v.16/8 f86v6.42/7 f86v5.3/1 f94v.12/2 f95r1.7/7 f95r1.9/4 f95r2.1/2 f106r.18/10 f106r.35/3 f108r.17/5 f108r.27/9 f108r.33/5 f108r.36/6 f111r.6/9 f112r.23/6 f112v.36/4 f114r.32/7 f114v.11/2 f114v.20/8 f115v.23/2"
+B,chdy,0 4,1,"f39r.5/1 f43v.3/6 f46r.12/10 f66r.70/2,6 f76r.43/9 f76v.17/9 f77v.12/9 f77v.13/2 f78v.11/6 f81v.3/6 f81v.12/2 f81v.16/8 f86v6.42/7 f86v5.3/1 f94v.12/2 f95r1.7/7 f95r1.9/4 f95r2.1/2 f106r.18/10 f106r.35/3 f108r.17/5 f108r.27/9 f108r.33/5 f108r.36/6 f111r.6/9 f112r.23/6 f112v.36/4 f114r.32/7 f114v.11/2 f114v.20/8 f115v.23/2"
+B,cheal,0,11,f82r.26/2 f83v.20/7 f103r.43/1 f108v.43/1 f108v.49/4 f108v.52/6 f111r.44/9 f111r.48/7 f111v.19/1 f111v.31/3 f113v.44/1
+B,chealror,0,1,f83r.16/7
+B,chealy,0,1,f77r.35/7
+B,cheam,0,1,f111r.12/10
+B,chear,0,8,"f83v.19/5 f83v.26/1 f104r.21/2 f111v.21/13 f111v.28/2 f112v.5/5 f113r.33/1,3"
+B,chear,0 2,1,"f83v.19/5 f83v.26/1 f104r.21/2 f111v.21/13 f111v.28/2 f112v.5/5 f113r.33/1,3"
+B,chearaiin,0,1,f106r.21/4
+B,chechey,0,1,f111v.30/4
+B,checkhdy,0,1,f83v.19/8
+B,checkhedy,0,1,f108v.49/9
+B,checkhey,0,2,f31r.7/2 f112v.26/1
+B,checkhol,0,2,f112v.34/6 f113v.9/4
+B,checkhy,0,11,f50v.3/2 f78r.14/1 f80r.15/2 f80r.43/3 f83v.19/6 f84r.29/6 f103r.38/5 f108v.24/2 f112r.36/2 f112v.26/2 f112v.34/2
+B,checthedy,0,1,f83v.2/5
+B,checthey,0,1,f76v.15/4
+B,checthy,0,8,f31r.8/6 f79v.13/5 f80r.25/7 f80r.27/8 f80r.31/1 f80r.44/5 f83r.16/6 f83r.24/1
+B,ched,0,2,f83v.8/3 f114r.45/1
+B,chedaiin,0,9,f31r.12/4 f77r.21/0 f77r.22/6 f77r.35/6 f104v.4/1 f105v.4/7 f112v.33/5 f112v.34/1 f114v.10/1
+B,chedain,0,5,f83r.22/3 f114v.1/2 f114v.2/7 f114v.8/5 f114v.10/4
+B,chedal,0,8,f76v.15/2 f77v.27/2 f105v.22/2 f108r.30/1 f108r.36/7 f108r.42/4 f112v.13/5 f114v.2/4
+B,chedalkedy,0,1,f108v.3/4
+B,chedalos,0,1,f114r.10/4
+B,chedam,0,1,f112r.26/2
+B,chedar,0,5,f78v.19/2 f106r.24/6 f108v.45/3 f114v.6/8 f115r.5/1
+B,chedchey,0,1,f76v.18/6
+B,chedchy,0,1,f83r.6/1
+B,chedkaly,0,1,f116r.47/8
+B,chedol,0,1,f114v.2/6
+B,chedor,0,1,f105v.26/7
+B,chedy,0,127,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 1,1,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 2,4,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 3,3,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 3 7,1,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 4,4,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 4 5,1,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 5,2,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 6,3,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedy,0 7,2,"f31r.7/6 f34v.4/7 f43r.6/1 f43v.7/3 f43v.8/3 f76r.17/9 f76r.19/4 f76r.20/2 f76r.30/3 f76v.13/6 f76v.15/3 f76v.31/9 f76v.32/3,5 f76v.41/2,4 f77r.16/2 f77r.21/5 f77r.35/2 f77v.12/4,7 f77v.13/6,8 f77v.27/6 f77v.30/8 f78r.5/3 f78r.9/5 f78r.32/3 f78r.41/2 f78v.11/1 f78v.13/1,5 f78v.21/0 f78v.27/8 f78v.29/3 f79r.41/7 f79v.4/4 f80r.16/4 f80r.44/3 f80r.45/3 f80v.6/8 f80v.24/7 f81r.19/2 f81r.20/2 f81r.28/1 f81v.15/1,7 f81v.21/4 f82v.8/3,7,8 f82v.18/2 f83r.4/1,8 f83r.6/5 f83r.8/4 f83r.16/4 f83r.22/4 f83r.23/8 f83v.7/3 f83v.16/7 f84r.29/8 f84r.31/10 f84v.38/5 f85r1.22/2 f94r.6/4 f95r2.5/5 f103r.19/5 f103r.36/1 f103r.53/5 f103v.32/5 f104r.7/6 f104v.4/8 f104v.8/8 f104v.15/7 f105r.21/8 f105r.25/2 f105r.36/4 f106v.14/4 f107r.5/6 f107r.25/3 f107r.35/6 f107v.35/7 f108r.17/2,8 f108r.36/8 f108r.42/5 f108r.45/7 f108v.17/2 f108v.35/1 f108v.52/4 f111r.6/3 f111r.10/8 f111r.14/10 f111r.43/4 f111r.47/6,8 f111v.5/5 f111v.20/5 f111v.24/3,8 f111v.39/2,5,9 f112r.4/4 f112r.10/2 f112r.26/1 f112r.30/6 f112r.35/5 f112v.13/3,6 f113r.16/6 f113r.32/9 f113r.44/2 f114r.4/4 f114r.45/5 f114v.5/0 f114v.9/10 f114v.15/1 f115r.32/6,10 f116r.5/4 f116r.8/2 f116r.16/1 f116r.17/7 f116r.22/4,10"
+B,chedydy,0,1,f103v.7/11
+B,chedytey,0,1,f108v.43/7
+B,cheeal,0,1,f111v.44/2
+B,cheedain,0,1,f114v.5/3
+B,cheedalaiin,0,1,f103r.34/2
+B,cheedar,0,2,f83r.16/2 f108r.36/3
+B,cheedy,0,15,f66r.78/5 f76v.9/6 f76v.14/2 f77r.37/4 f77r.44/3 f79r.8/1 f81r.15/2 f81v.24/5 f82r.31/7 f104r.22/6 f104v.10/1 f106r.46/7 f108r.35/7 f108r.38/1 f114v.15/6
+B,cheees,0,1,f106r.7/6
+B,cheeety,0,1,f83r.20/5
+B,cheeey,0,1,f113r.18/5
+B,cheekaiin,0,1,f33r.7/5
+B,cheekey,0,2,f79v.17/6 f112v.33/8
+B,cheeky,0,3,f80r.25/2 f83v.27/4 f113r.44/0
+B,cheeo,0,6,f104v.10/9 f105v.19/4 f106r.25/1 f113r.19/1 f114v.21/1 f115v.21/3
+B,cheeody,0,2,f104v.8/1 f113r.50/6
+B,cheeol,0,2,f77r.29/1 f112v.26/3
+B,cheeoldy,0,1,f112v.5/8
+B,cheeool,0,1,f104v.8/2
+B,cheeor,0,1,f112v.33/1
+B,cheeos,0,2,f113r.50/2 f114v.23/5
+B,chees,0,4,f26v.7/5 f106r.25/9 f111v.50/6 f114v.28/3
+B,cheety,0,1,f112r.25/8
+B,cheey,0,21,f43r.9/3 f76v.9/3 f77r.22/7 f77r.37/5 f77r.39/1 f77r.44/5 f77v.40/3 f79r.7/5 f79r.27/3 f79v.35/1 f80r.46/1 f81r.10/3 f82r.7/8 f82r.23/0 f82v.16/2 f83v.12/4 f105v.16/1 f105v.22/5 f108v.49/2 f111v.21/6 f115r.17/1
+B,chef,0,1,f43v.8/8
+B,chefaiin,0,1,f40v.1/1
+B,chekaiin,0,2,"f95r1.3/4,5"
+B,chekaiin,0 1,1,"f95r1.3/4,5"
+B,chekaim,0,1,f105r.21/10
+B,chekain,0,3,f107r.33/1 f111v.31/2 f112v.21/1
+B,chekal,0,2,f34v.4/1 f104v.19/12
+B,chekar,0,1,f95r1.7/2
+B,chekchy,0,1,f85r1.4/3
+B,cheked,0,1,f41r.11/3
+B,chekeedy,0,2,f41r.11/2 f111r.17/8
+B,chekeek,0,1,f108v.24/1
+B,cheky,0,10,f77v.27/4 f78r.5/1 f80r.45/5 f81v.18/3 f81v.27/4 f82v.34/2 f105r.34/2 f107v.4/1 f112v.36/6 f115v.5/1
+B,chelal,0,1,f55r.12/6
+B,cheo,0,6,f106r.21/2 f107r.33/2 f114v.6/1 f114v.14/1 f114v.31/1 f115r.28/0
+B,cheoaiin,0,1,f113r.18/1
+B,cheockhy,0,2,f107r.2/7 f107v.7/1
+B,cheocthy,0,1,f115r.17/5
+B,cheod,0,1,f31r.8/3
+B,cheodaiin,0,1,f105v.22/1
+B,cheodain,0,1,f111v.24/0
+B,cheodal,0,1,f104r.37/1
+B,cheodeeey,0,1,f114r.18/3
+B,cheodkedy,0,1,f105r.25/1
+B,cheodl,0,1,f104r.27/5
+B,cheody,0,8,f43r.6/3 f103v.33/5 f107v.14/6 f107v.20/6 f108r.44/5 f111r.41/2 f114r.26/7 f115r.28/4
+B,cheoet,0,1,f26v.7/2
+B,cheokaiin,0,1,f114r.4/6
+B,cheokain,0,2,f111v.21/9 f113v.49/6
+B,cheokey,0,2,f106r.11/4 f112r.30/2
+B,cheoky,0,2,f66r.77/4 f86v5.3/5
+B,cheol,0,23,"f31r.8/2,5 f66r.71/1 f76v.36/1 f80r.53/4 f82r.31/0 f83v.20/3 f83v.27/1 f85r1.3/8 f86v6.9/5 f104v.34/6 f106r.11/2 f106v.10/1 f107v.17/7 f108v.43/6 f108v.49/5 f108v.52/1 f112v.21/2 f112v.28/3 f113r.19/4 f113v.31/1 f114v.15/8 f115r.18/0"
+B,cheol,0 3,1,"f31r.8/2,5 f66r.71/1 f76v.36/1 f80r.53/4 f82r.31/0 f83v.20/3 f83v.27/1 f85r1.3/8 f86v6.9/5 f104v.34/6 f106r.11/2 f106v.10/1 f107v.17/7 f108v.43/6 f108v.49/5 f108v.52/1 f112v.21/2 f112v.28/3 f113r.19/4 f113v.31/1 f114v.15/8 f115r.18/0"
+B,cheolchdy,0,1,f76v.7/5
+B,cheolchey,0,1,f76r.30/1
+B,cheolkeedy,0,1,f108v.43/5
+B,cheolkeepchy,0,1,f43r.6/4
+B,cheolshy,0,1,f103r.42/2
+B,cheoltain,0,1,f80r.15/8
+B,cheoly,0,1,f106r.10/3
+B,cheom,0,1,f112r.30/8
+B,cheor,0,4,f76v.11/0 f78v.32/1 f83v.20/1 f104r.22/8
+B,cheos,0,3,f46r.8/9 f104v.10/8 f113v.24/3
+B,cheotaiin,0,1,f114v.24/1
+B,cheotchey,0,1,f107r.7/1
+B,chep,0,1,f115r.42/8
+B,chepcham,0,1,f111r.48/8
+B,chepchar,0,1,f113r.16/10
+B,chepchdy,0,1,f95r1.1/1
+B,chepched,0,1,f114v.11/5
+B,chepchedy,0,1,f111r.1/3
+B,chepy,0,1,f103r.21/5
+B,ches,0,3,f46r.12/6 f80v.39/4 f82r.26/4
+B,chetalshy,0,1,f111r.1/4
+B,chetam,0,1,f114v.28/6
+B,chetchdy,0,1,f95r1.7/6
+B,chetedy,0,1,f81v.12/6
+B,chety,0,4,f66r.81/2 f80r.18/3 f83r.24/2 f115r.32/8
+B,chey,0,59,"f43v.3/9 f43v.16/6 f46r.8/10 f75r.31/5 f76r.17/0 f76r.38/2 f76v.9/1 f77r.19/8 f77r.37/1 f77v.36/8 f79r.7/7 f80r.15/5 f80r.31/3 f80r.50/1 f80v.13/4 f80v.22/3 f80v.39/2 f81r.28/3 f81v.18/1 f82r.23/5 f82v.29/1 f82v.35/1 f82v.37/1 f83r.3/3,5 f83v.2/8 f84v.33/3 f86v5.11/6 f86v5.32/8 f95v1.5/3 f103r.19/1 f103v.7/3 f103v.32/1 f104v.4/6 f106r.40/8 f107r.2/10 f107r.17/1,3 f107r.33/4 f107r.36/9 f107r.40/1 f107v.17/9 f107v.30/9 f108r.38/5 f108r.44/1 f108v.6/1 f108v.35/5 f108v.38/3 f111r.17/6 f111r.29/4 f111v.24/5 f111v.31/5,7 f111v.36/2 f111v.50/3 f113r.50/4 f115r.4/4 f115r.32/1 f116r.17/1"
+B,chey,0 2,3,"f43v.3/9 f43v.16/6 f46r.8/10 f75r.31/5 f76r.17/0 f76r.38/2 f76v.9/1 f77r.19/8 f77r.37/1 f77v.36/8 f79r.7/7 f80r.15/5 f80r.31/3 f80r.50/1 f80v.13/4 f80v.22/3 f80v.39/2 f81r.28/3 f81v.18/1 f82r.23/5 f82v.29/1 f82v.35/1 f82v.37/1 f83r.3/3,5 f83v.2/8 f84v.33/3 f86v5.11/6 f86v5.32/8 f95v1.5/3 f103r.19/1 f103v.7/3 f103v.32/1 f104v.4/6 f106r.40/8 f107r.2/10 f107r.17/1,3 f107r.33/4 f107r.36/9 f107r.40/1 f107v.17/9 f107v.30/9 f108r.38/5 f108r.44/1 f108v.6/1 f108v.35/5 f108v.38/3 f111r.17/6 f111r.29/4 f111v.24/5 f111v.31/5,7 f111v.36/2 f111v.50/3 f113r.50/4 f115r.4/4 f115r.32/1 f116r.17/1"
+B,cheykain,0,1,f80r.32/3
+B,chfaiin,0,1,f78r.42/1
+B,chk,0,1,f94r.6/8
+B,chkaiin,0,3,f50r.3/8 f112v.34/5 f113r.18/4
+B,chkain,0,4,f79r.41/4 f80r.16/9 f83r.11/3 f107v.19/4
+B,chkal,0,2,f107v.15/5 f111v.17/5
+B,chkam,0,1,f95r1.7/8
+B,chkar,0,2,f95r2.3/4 f115r.42/2
+B,chkchedaram,0,1,f106r.24/8
+B,chkedy,0,1,f83r.4/3
+B,chkeedy,0,1,f83r.3/2
+B,chkeeey,0,1,f26v.7/7
+B,chkeey,0,1,f111v.35/8
+B,chky,0,5,f43v.3/4 f46r.8/5 f95r1.3/6 f107r.33/7 f107v.11/4
+B,chl,0,4,f79v.35/3 f105v.16/3 f115v.5/4 f116r.3/1
+B,chlam,0,1,f108r.12/6
+B,chlar,0,1,f108r.33/9
+B,chldaiin,0,1,f83r.16/3
+B,chllo,0,1,f104r.22/1
+B,chlor,0,1,f115v.30/2
+B,cho,0,1,f106r.24/4
+B,choaiin,0,1,f86v5.34/3
+B,chockhy,0,2,f113r.33/4 f114v.22/4
+B,chocphol,0,1,f106r.9/3
+B,chocthy,0,3,f43v.3/3 f104v.15/1 f114r.45/6
+B,chodaiin,0,7,"f105v.16/9 f107r.23/0,2 f114r.26/3 f114r.45/2 f114v.35/5 f115v.2/5"
+B,chodaiin,0 2,1,"f105v.16/9 f107r.23/0,2 f114r.26/3 f114r.45/2 f114v.35/5 f115v.2/5"
+B,chodain,0,1,f104v.21/5
+B,chodalr,0,1,f114v.1/3
+B,choddy,0,1,f114v.2/2
+B,chody,0,10,f43v.8/4 f46r.8/6 f50r.3/5 f66r.71/8 f66r.77/6 f86v5.32/7 f86v5.36/2 f106v.6/6 f107r.25/5 f115v.9/5
+B,chokaiin,0,2,f103v.32/3 f113v.9/3
+B,chokain,0,3,f104v.34/4 f111v.40/3 f112r.4/1
+B,chokal,0,1,f66v.5/3
+B,chokam,0,1,f113v.8/4
+B,chokar,0,2,f104v.4/2 f106r.11/6
+B,chokchedy,0,1,f107r.5/7
+B,chokchy,0,1,f108r.8/5
+B,chokedy,0,2,f107v.10/4 f108r.30/2
+B,chokeey,0,1,f107v.40/0
+B,chokor,0,2,f104r.22/5 f113v.38/4
+B,choky,0,3,f46r.12/3 f94r.6/1 f106r.35/1
+B,chol,0,26,"f76r.17/4 f76r.43/5 f76v.18/5 f77r.11/3 f79v.17/2 f81r.10/0 f82v.26/3 f82v.37/4 f86v5.31/3 f95r1.9/2 f103v.7/2 f104r.39/5 f104v.4/5 f104v.19/1 f106r.9/1 f106v.25/2,4 f107v.18/5 f107v.24/2 f107v.30/5 f112r.2/6 f112r.30/4 f112v.21/4 f112v.33/9 f115r.17/8 f115r.19/5"
+B,chol,0 2,1,"f76r.17/4 f76r.43/5 f76v.18/5 f77r.11/3 f79v.17/2 f81r.10/0 f82v.26/3 f82v.37/4 f86v5.31/3 f95r1.9/2 f103v.7/2 f104r.39/5 f104v.4/5 f104v.19/1 f106r.9/1 f106v.25/2,4 f107v.18/5 f107v.24/2 f107v.30/5 f112r.2/6 f112r.30/4 f112v.21/4 f112v.33/9 f115r.17/8 f115r.19/5"
+B,cholkaiin,0,3,f82v.13/5 f106v.36/3 f113v.9/5
+B,cholkar,0,1,f104r.42/2
+B,cholkeedy,0,1,f115v.9/3
+B,cholkshedy,0,1,f104v.19/3
+B,cholky,0,1,f106r.11/7
+B,cholo,0,1,f79r.8/8
+B,cholor,0,1,f79r.27/7
+B,chols,0,1,f115r.45/4
+B,choltar,0,1,f113v.8/2
+B,chopar,0,1,f104r.36/2
+B,chor,0,5,f95r2.3/1 f104v.20/8 f107v.19/2 f112r.25/6 f115r.4/3
+B,chorol,0,1,f104v.20/9
+B,chos,0,5,f33r.7/1 f112v.26/6 f113r.7/0 f114r.40/8 f115r.28/1
+B,chotain,0,1,f115v.9/2
+B,chotchdy,0,1,f115r.42/9
+B,chotedy,0,1,f104v.8/6
+B,chotyr,0,1,f112r.11/7
+B,chpal,0,1,f107v.20/5
+B,chpcheor,0,1,f104v.19/2
+B,chpchy,0,1,f103r.30/5
+B,chr,0,1,f111r.29/6
+B,chs,0,1,f105v.26/9
+B,chtal,0,1,f95v1.8/4
+B,chy,0,8,f26v.7/3 f46r.8/1 f76r.30/11 f77r.22/5 f81v.16/4 f85r1.3/4 f111v.19/9 f114v.21/2
+B,ckhdy,0,1,f78r.32/1
+B,ckhor,0,1,f114v.14/2
+B,ckhy,0,2,f34v.2/6 f55r.12/1
+B,cphaiin,0,1,f104r.27/6
+B,cphdor,0,1,f76v.10/0
+B,cpheor,0,1,f105v.16/6
+B,cphoal,0,1,f113r.32/6
+B,cpholrory,0,1,f115r.13/8
+B,cphor,0,1,f115v.13/8
+B,cthdy,0,1,f46r.8/7
+B,cthedy,0,2,f76v.14/4 f114v.6/2
+B,cther,0,1,f79v.21/7
+B,cthor,0,1,f82v.35/0
+B,cthy,0,1,f116r.3/3
+B,da,0,1,f76v.7/10
+B,dag,0,1,f79v.38/7
+B,daiiils,0,1,f105r.25/4
+B,daiiin,0,2,f50r.2/8 f113v.31/0
+B,daiin,0,58,"f34v.4/8 f40v.12/1 f43v.8/5 f46r.12/1 f55r.12/4 f66r.76/0 f66r.80/0 f76v.10/8 f76v.11/2 f76v.18/7 f76v.36/0 f77v.16/1 f77v.30/7 f78r.22/2 f78v.11/9 f80v.24/9 f81v.3/1 f81v.5/1,7 f82r.23/4 f82v.29/0 f83r.3/4 f83r.4/4 f83v.12/0 f83v.16/0 f84r.31/5,11 f84v.28/5 f84v.37/5 f85r1.4/2 f85r1.8/0,7 f86v5.5/0 f94v.12/0 f95r2.4/0 f103r.23/0 f103v.7/0 f104r.27/7 f105r.15/10 f105v.16/0 f105v.22/0 f106v.6/0 f107r.35/0 f107v.14/0 f108v.24/0,8 f108v.35/0 f108v.52/8 f111r.41/8 f112v.5/3 f112v.13/4 f113v.44/0 f114r.13/1 f114v.1/9 f114v.20/5 f115r.17/3,4 f116r.15/5"
+B,daiin,0 1,1,"f34v.4/8 f40v.12/1 f43v.8/5 f46r.12/1 f55r.12/4 f66r.76/0 f66r.80/0 f76v.10/8 f76v.11/2 f76v.18/7 f76v.36/0 f77v.16/1 f77v.30/7 f78r.22/2 f78v.11/9 f80v.24/9 f81v.3/1 f81v.5/1,7 f82r.23/4 f82v.29/0 f83r.3/4 f83r.4/4 f83v.12/0 f83v.16/0 f84r.31/5,11 f84v.28/5 f84v.37/5 f85r1.4/2 f85r1.8/0,7 f86v5.5/0 f94v.12/0 f95r2.4/0 f103r.23/0 f103v.7/0 f104r.27/7 f105r.15/10 f105v.16/0 f105v.22/0 f106v.6/0 f107r.35/0 f107v.14/0 f108v.24/0,8 f108v.35/0 f108v.52/8 f111r.41/8 f112v.5/3 f112v.13/4 f113v.44/0 f114r.13/1 f114v.1/9 f114v.20/5 f115r.17/3,4 f116r.15/5"
+B,daiin,0 6,2,"f34v.4/8 f40v.12/1 f43v.8/5 f46r.12/1 f55r.12/4 f66r.76/0 f66r.80/0 f76v.10/8 f76v.11/2 f76v.18/7 f76v.36/0 f77v.16/1 f77v.30/7 f78r.22/2 f78v.11/9 f80v.24/9 f81v.3/1 f81v.5/1,7 f82r.23/4 f82v.29/0 f83r.3/4 f83r.4/4 f83v.12/0 f83v.16/0 f84r.31/5,11 f84v.28/5 f84v.37/5 f85r1.4/2 f85r1.8/0,7 f86v5.5/0 f94v.12/0 f95r2.4/0 f103r.23/0 f103v.7/0 f104r.27/7 f105r.15/10 f105v.16/0 f105v.22/0 f106v.6/0 f107r.35/0 f107v.14/0 f108v.24/0,8 f108v.35/0 f108v.52/8 f111r.41/8 f112v.5/3 f112v.13/4 f113v.44/0 f114r.13/1 f114v.1/9 f114v.20/5 f115r.17/3,4 f116r.15/5"
+B,daiin,0 7,1,"f34v.4/8 f40v.12/1 f43v.8/5 f46r.12/1 f55r.12/4 f66r.76/0 f66r.80/0 f76v.10/8 f76v.11/2 f76v.18/7 f76v.36/0 f77v.16/1 f77v.30/7 f78r.22/2 f78v.11/9 f80v.24/9 f81v.3/1 f81v.5/1,7 f82r.23/4 f82v.29/0 f83r.3/4 f83r.4/4 f83v.12/0 f83v.16/0 f84r.31/5,11 f84v.28/5 f84v.37/5 f85r1.4/2 f85r1.8/0,7 f86v5.5/0 f94v.12/0 f95r2.4/0 f103r.23/0 f103v.7/0 f104r.27/7 f105r.15/10 f105v.16/0 f105v.22/0 f106v.6/0 f107r.35/0 f107v.14/0 f108v.24/0,8 f108v.35/0 f108v.52/8 f111r.41/8 f112v.5/3 f112v.13/4 f113v.44/0 f114r.13/1 f114v.1/9 f114v.20/5 f115r.17/3,4 f116r.15/5"
+B,daiin,0 8,1,"f34v.4/8 f40v.12/1 f43v.8/5 f46r.12/1 f55r.12/4 f66r.76/0 f66r.80/0 f76v.10/8 f76v.11/2 f76v.18/7 f76v.36/0 f77v.16/1 f77v.30/7 f78r.22/2 f78v.11/9 f80v.24/9 f81v.3/1 f81v.5/1,7 f82r.23/4 f82v.29/0 f83r.3/4 f83r.4/4 f83v.12/0 f83v.16/0 f84r.31/5,11 f84v.28/5 f84v.37/5 f85r1.4/2 f85r1.8/0,7 f86v5.5/0 f94v.12/0 f95r2.4/0 f103r.23/0 f103v.7/0 f104r.27/7 f105r.15/10 f105v.16/0 f105v.22/0 f106v.6/0 f107r.35/0 f107v.14/0 f108v.24/0,8 f108v.35/0 f108v.52/8 f111r.41/8 f112v.5/3 f112v.13/4 f113v.44/0 f114r.13/1 f114v.1/9 f114v.20/5 f115r.17/3,4 f116r.15/5"
+B,daiir,0,1,f31r.9/0
+B,daildain,0,1,f114r.18/6
+B,daim,0,1,f111r.48/9
+B,dain,0,24,f76r.40/5 f78r.42/0 f78v.8/8 f79v.13/0 f79v.21/6 f79v.35/6 f81r.10/1 f84v.28/4 f84v.37/3 f103r.24/9 f107v.4/0 f107v.24/0 f107v.38/0 f108r.12/2 f108r.45/0 f111r.6/0 f111v.44/0 f114r.45/0 f114v.10/5 f114v.21/8 f116r.3/0 f116r.5/0 f116r.16/8 f116r.17/0
+B,dair,0,6,f111r.54/2 f112r.10/0 f113v.9/0 f114r.32/8 f114v.21/0 f115v.5/0
+B,dairal,0,1,f115v.39/0
+B,dairiy,0,1,f112r.23/3
+B,dairody,0,1,f105v.1/6
+B,dairol,0,1,f77v.26/0
+B,dairy,0,2,f106v.18/9 f114v.6/9
+B,dal,0,25,"f40r.11/3 f66r.71/5 f66v.5/4 f75v.46/7 f76v.24/2 f77v.6/10 f77v.13/11 f77v.18/5 f77v.30/6 f80v.22/4 f80v.27/5 f83r.14/4,8 f83v.19/7 f83v.25/5 f84v.28/0 f85r1.8/8 f86v5.5/8 f86v3.17/2 f94r.6/5 f105v.16/2 f107r.36/6 f107v.18/9 f107v.45/3 f108r.45/10"
+B,dal,0 4,1,"f40r.11/3 f66r.71/5 f66v.5/4 f75v.46/7 f76v.24/2 f77v.6/10 f77v.13/11 f77v.18/5 f77v.30/6 f80v.22/4 f80v.27/5 f83r.14/4,8 f83v.19/7 f83v.25/5 f84v.28/0 f85r1.8/8 f86v5.5/8 f86v3.17/2 f94r.6/5 f105v.16/2 f107r.36/6 f107v.18/9 f107v.45/3 f108r.45/10"
+B,dalaiin,0,1,f76r.30/6
+B,dalal,0,2,f81v.3/7 f95r2.1/7
+B,dalam,0,1,f108v.37/10
+B,dalar,0,1,f80v.43/5
+B,dalchckhy,0,1,f82v.37/7
+B,dalchedy,0,1,f77r.20/7
+B,daldy,0,3,f75r.31/8 f82r.27/2 f114r.14/5
+B,dalfchy,0,1,f95r2.1/3
+B,dalkar,0,1,f103r.21/2
+B,dalkedy,0,1,f108r.45/8
+B,dalky,0,1,f78r.32/4
+B,dalol,0,2,f50v.3/4 f66r.78/7
+B,dalshdy,0,1,f95r2.5/6
+B,daly,0,5,f43r.6/2 f66r.70/10 f77v.18/6 f80r.40/6 f81r.20/6
+B,dam,0,5,f78r.4/6 f84v.10/6 f86v5.36/8 f104r.22/11 f112r.10/4
+B,dar,0,23,f26v.7/1 f31r.12/5 f33r.7/0 f77v.6/5 f77v.13/4 f78v.8/5 f79v.17/4 f80r.25/0 f80r.26/1 f81v.16/7 f83r.3/9 f83v.2/9 f84r.29/2 f84v.33/4 f86v6.9/2 f95v1.8/5 f107r.36/0 f114v.1/1 f115r.41/0 f116r.8/0 f116r.15/8 f116r.16/0 f116r.22/9
+B,daraiin,0,1,f95r2.1/6
+B,darailchedy,0,1,f115r.19/3
+B,darchey,0,1,f76r.30/0
+B,dardyr,0,1,f115r.4/10
+B,dary,0,4,f43v.3/11 f66r.69/6 f111r.6/12 f114v.20/9
+B,dasy,0,1,f77v.16/7
+B,dchdy,0,2,f39r.5/0 f81v.24/8
+B,dchedain,0,1,f115r.4/0
+B,dchedar,0,1,f111r.14/0
+B,dchedy,0,4,f80v.22/0 f106r.12/4 f114v.1/5 f115r.45/1
+B,dcheedy,0,1,f76r.19/0
+B,dcheeody,0,1,f108r.38/0
+B,dcheeoy,0,1,f104v.18/0
+B,dcheey,0,1,f113r.36/0
+B,dcheoty,0,1,f112v.13/0
+B,dchey,0,1,f107r.2/0
+B,dchodees,0,1,f104r.7/0
+B,dchody,0,1,f95v1.8/0
+B,dchokol,0,1,f78v.13/0
+B,dchol,0,1,f79r.29/6
+B,dchy,0,1,f79r.29/7
+B,decthdy,0,1,f105r.25/3
+B,deedy,0,1,f76v.14/9
+B,deeedy,0,1,f105r.25/0
+B,dkair,0,1,f114r.21/3
+B,dkar,0,1,f66r.80/8
+B,dkedy,0,1,f78v.8/7
+B,dl,0,4,f55r.12/2 f81v.2/11 f104r.27/3 f114v.2/10
+B,dlchd,0,1,f104v.15/6
+B,dlkal,0,1,f107v.14/9
+B,dol,0,11,"f78r.5/2 f78r.14/4 f79v.16/0 f80r.25/6 f83v.2/0 f83v.7/5 f84v.12/5,7 f84v.18/6 f105v.3/5 f116r.22/0"
+B,dol,0 2,1,"f78r.5/2 f78r.14/4 f79v.16/0 f80r.25/6 f83v.2/0 f83v.7/5 f84v.12/5,7 f84v.18/6 f105v.3/5 f116r.22/0"
+B,dolkeedy,0,1,f115r.17/6
+B,dolor,0,1,f84v.38/3
+B,dolshedy,0,1,f82v.9/2
+B,doltshdy,0,1,f85r1.4/6
+B,dor,0,4,f43r.9/2 f66r.78/0 f78r.12/0 f105r.34/0
+B,doteey,0,1,f76v.7/0
+B,dshedal,0,1,f114v.2/0
+B,dshedy,0,8,f43r.9/0 f75r.31/0 f76r.20/0 f76v.10/3 f78r.8/0 f82r.7/0 f86v3.21/0 f105v.3/0
+B,dsheedy,0,1,f104r.21/0
+B,dsheeo,0,1,f111r.12/0
+B,dshees,0,1,f81r.7/0
+B,dsheey,0,2,f84v.18/0 f111v.39/0
+B,dsheody,0,1,f86v3.17/0
+B,dsheol,0,6,f46r.8/0 f66r.56/0 f81v.27/0 f83v.27/0 f106r.18/1 f108v.38/0
+B,dshey,0,3,f79v.21/0 f86v5.32/0 f111r.23/0
+B,dshor,0,1,f86v6.9/0
+B,dy,0,17,f50r.2/5 f75v.45/11 f76r.40/11 f76v.10/9 f77r.44/7 f77v.34/3 f78r.9/7 f78r.32/8 f78r.41/4 f78v.32/3 f80r.14/7 f80v.43/7 f82v.16/8 f83v.7/4 f84v.22/8 f86v5.32/2 f94r.6/6
+B,dychedy,0,2,f34v.2/2 f77v.34/4
+B,dykain,0,1,f81v.3/4
+B,dykeedy,0,1,f79r.26/3
+B,dym,0,1,f82v.35/9
+B,dys,0,1,f84v.37/8
+B,dytain,0,1,f79v.13/3
+B,dyteey,0,1,f105r.36/0
+B,eees,0,2,f43v.16/1 f115v.21/5
+B,eeesal,0,1,f80r.25/9
+B,eey,0,1,f80r.53/1
+B,ekedy,0,1,f77v.18/2
+B,fchedey,0,1,f103v.30/8
+B,fchedy,0,3,f77v.27/3 f78v.26/7 f103v.30/4
+B,fcheey,0,1,f114v.1/4
+B,fcheokair,0,1,f108r.17/0
+B,fchodaiin,0,1,f95v1.8/3
+B,fchor,0,1,f104v.19/9
+B,fdeechdy,0,1,f114r.4/0
+B,fodal,0,1,f105v.8/0
+B,folchear,0,1,f113r.30/0
+B,kaiiin,0,1,f107r.33/6
+B,kaiin,0,4,f86v5.11/4 f86v5.31/1 f104r.36/6 f107r.33/3
+B,kain,0,6,f79v.35/2 f80v.6/3 f80v.27/1 f81v.2/6 f108r.12/9 f112v.21/9
+B,kair,0,2,f81v.2/2 f114v.35/1
+B,kairam,0,1,f107r.42/10
+B,kal,0,4,f66r.71/2 f84v.32/2 f107r.25/2 f111r.17/7
+B,kaldaim,0,1,f107r.35/10
+B,kalkal,0,1,f107v.20/3
+B,kar,0,9,f46r.12/8 f50r.2/6 f50r.3/1 f50r.5/8 f50v.11/1 f78v.27/1 f81v.5/6 f104r.26/2 f105r.34/3
+B,kararo,0,1,f106v.6/9
+B,kary,0,1,f95r2.5/8
+B,kas,0,1,f79r.27/2
+B,kchdy,0,3,f50r.3/6 f50v.11/3 f84v.22/5
+B,kchedy,0,5,f43r.6/0 f85r1.5/1 f104r.22/4 f106v.6/2 f114v.15/9
+B,kcheedy,0,1,f107r.20/1
+B,kcheeky,0,1,f66r.69/4
+B,kcheo,0,1,f107r.36/2
+B,kchey,0,2,f80v.7/6 f105v.19/8
+B,kchody,0,1,f86v5.24/4
+B,kcholchdar,0,1,f111r.1/0
+B,kchor,0,1,f115r.4/5
+B,kechdy,0,1,f78r.12/3
+B,kechey,0,1,f82v.25/2
+B,kechody,0,1,f66r.71/9
+B,kedal,0,1,f108r.8/4
+B,kedar,0,2,f105v.8/1 f108v.17/8
+B,kedarxy,0,1,f108v.6/9
+B,kedy,0,7,f66r.70/9 f78r.14/5 f78r.24/1 f78v.24/8 f80v.6/1 f85r1.5/7 f112r.25/5
+B,keear,0,1,f108v.49/6
+B,keed,0,1,f84v.30/2
+B,keedal,0,1,f112v.28/1
+B,keedor,0,1,f115r.18/3
+B,keedy,0,6,f78r.9/1 f111r.6/10 f111r.17/10 f112v.21/5 f113v.49/9 f116r.15/10
+B,keeedal,0,1,f107v.45/4
+B,keeeody,0,1,f112v.28/4
+B,keeol,0,2,f80v.29/4 f105v.4/6
+B,keeshody,0,1,f111r.23/3
+B,keey,0,3,f33v.11/2 f108r.45/3 f111r.44/7
+B,keody,0,2,"f66r.70/1,3"
+B,keody,0 2,1,"f66r.70/1,3"
+B,keol,0,1,f114v.9/4
+B,kodary,0,1,f66r.54/7
+B,kody,0,1,f115r.45/2
+B,kol,0,1,f115v.13/10
+B,koldy,0,2,f80v.13/5 f84v.18/10
+B,kolfchdy,0,1,f112r.27/4
+B,kolshd,0,1,f80v.23/7
+B,kotaly,0,1,f78r.42/3
+B,kshdor,0,1,f95r1.1/0
+B,kshdy,0,1,f78v.24/6
+B,kshed,0,1,f106r.18/0
+B,kshedy,0,2,f79r.16/3 f95r2.1/0
+B,ksheeol,0,1,f105v.8/4
+B,ksheol,0,1,f79v.28/1
+B,kshey,0,1,f86v3.21/1
+B,laiin,0,5,f77r.19/7 f77r.39/6 f108r.17/6 f113r.7/6 f115r.32/9
+B,lain,0,2,f111v.31/4 f116r.17/4
+B,lam,0,1,f77v.12/10
+B,lar,0,2,f82r.23/8 f115r.13/6
+B,lchal,0,1,f111v.17/9
+B,lchar,0,1,f76r.20/9
+B,lchdy,0,2,f111v.39/10 f115r.42/4
+B,lcheam,0,1,f108v.19/2
+B,lched,0,1,f82r.31/8
+B,lchedal,0,1,f81v.21/6
+B,lchedam,0,2,f82v.16/9 f108v.35/9
+B,lchedar,0,2,f82r.26/3 f115r.5/8
+B,lchedo,0,1,f114r.21/1
+B,lchedr,0,1,f105v.7/6
+B,lchedy,0,44,"f66r.78/4 f76r.20/3 f76r.40/12 f76v.24/3 f77r.22/2 f77r.26/4 f77r.37/6 f77v.12/0 f77v.30/4 f77v.36/4 f78v.19/0 f78v.29/0 f79v.4/7 f80v.14/7 f82r.23/7 f82r.31/3 f82v.9/1 f83r.3/6 f83r.6/7 f83r.11/8 f83r.14/5 f103r.23/2 f103r.53/8 f103v.30/7 f106r.9/4 f106r.10/5 f106r.35/4 f107r.35/3 f108r.45/4 f108r.49/1,5 f108v.6/3 f108v.35/2 f108v.47/8,9 f111r.14/11 f111r.41/6 f113v.31/4 f115v.12/1 f115v.23/5 f115v.33/4 f115v.44/8 f116r.8/9 f116r.16/5"
+B,lchedy,0 1,1,"f66r.78/4 f76r.20/3 f76r.40/12 f76v.24/3 f77r.22/2 f77r.26/4 f77r.37/6 f77v.12/0 f77v.30/4 f77v.36/4 f78v.19/0 f78v.29/0 f79v.4/7 f80v.14/7 f82r.23/7 f82r.31/3 f82v.9/1 f83r.3/6 f83r.6/7 f83r.11/8 f83r.14/5 f103r.23/2 f103r.53/8 f103v.30/7 f106r.9/4 f106r.10/5 f106r.35/4 f107r.35/3 f108r.45/4 f108r.49/1,5 f108v.6/3 f108v.35/2 f108v.47/8,9 f111r.14/11 f111r.41/6 f113v.31/4 f115v.12/1 f115v.23/5 f115v.33/4 f115v.44/8 f116r.8/9 f116r.16/5"
+B,lchedy,0 4,1,"f66r.78/4 f76r.20/3 f76r.40/12 f76v.24/3 f77r.22/2 f77r.26/4 f77r.37/6 f77v.12/0 f77v.30/4 f77v.36/4 f78v.19/0 f78v.29/0 f79v.4/7 f80v.14/7 f82r.23/7 f82r.31/3 f82v.9/1 f83r.3/6 f83r.6/7 f83r.11/8 f83r.14/5 f103r.23/2 f103r.53/8 f103v.30/7 f106r.9/4 f106r.10/5 f106r.35/4 f107r.35/3 f108r.45/4 f108r.49/1,5 f108v.6/3 f108v.35/2 f108v.47/8,9 f111r.14/11 f111r.41/6 f113v.31/4 f115v.12/1 f115v.23/5 f115v.33/4 f115v.44/8 f116r.8/9 f116r.16/5"
+B,lcheedy,0,2,f104v.20/2 f106r.12/1
+B,lcheel,0,1,f107r.33/8
+B,lcheeor,0,1,f82r.31/5
+B,lcheey,0,5,f79r.29/0 f82r.23/3 f113v.24/1 f114r.21/0 f115r.18/1
+B,lcheo,0,1,f114r.21/2
+B,lcheos,0,1,f114r.18/0
+B,lchey,0,16,f50v.11/0 f66r.76/4 f66r.81/0 f76r.38/1 f77r.19/1 f78v.13/7 f80r.14/9 f80r.53/2 f82v.16/1 f84v.39/5 f104v.10/10 f106r.25/3 f111r.14/2 f111r.17/1 f111v.35/4 f115v.9/8
+B,lchg,0,1,f106r.11/11
+B,lchl,0,1,f81r.28/6
+B,lchody,0,1,f86v5.38/4
+B,lchol,0,1,f80r.26/0
+B,lchor,0,1,f80r.53/5
+B,lchsl,0,1,f111v.40/8
+B,lchy,0,2,f76r.40/3 f82v.8/9
+B,ldol,0,1,f77v.26/8
+B,ldy,0,8,f31r.7/7 f66r.77/9 f75r.38/5 f83r.22/8 f111v.31/10 f113r.34/9 f114v.15/10 f116r.8/8
+B,lfchedy,0,1,f113r.37/8
+B,lfchy,0,1,f111r.48/6
+B,lg,0,1,f116r.22/11
+B,lkaiin,0,13,f80r.50/7 f105r.15/6 f105v.7/1 f106r.40/4 f107r.35/5 f107r.36/10 f107v.15/3 f107v.24/4 f107v.30/6 f108v.49/3 f113r.44/3 f113r.50/3 f115v.39/5
+B,lkaiir,0,1,f105v.19/3
+B,lkain,0,14,"f76r.17/5 f78r.32/5 f107v.38/8 f108v.37/7 f111v.21/8 f111v.24/4 f111v.28/3 f111v.30/9 f111v.31/8 f111v.35/3,10 f111v.40/1 f115v.39/7 f116r.5/5"
+B,lkain,0 7,1,"f76r.17/5 f78r.32/5 f107v.38/8 f108v.37/7 f111v.21/8 f111v.24/4 f111v.28/3 f111v.30/9 f111v.31/8 f111v.35/3,10 f111v.40/1 f115v.39/7 f116r.5/5"
+B,lkalol,0,1,f86v6.41/4
+B,lkam,0,1,f107v.17/10
+B,lkar,0,9,f80r.33/2 f86v6.42/6 f103r.19/8 f104v.18/3 f106r.35/2 f107r.33/9 f107r.36/11 f107v.35/4 f107v.45/7
+B,lkchedy,0,4,f114v.31/3 f115v.12/2 f115v.30/3 f115v.36/3
+B,lkchey,0,3,f77v.34/5 f115v.9/7 f115v.39/6
+B,lkechor,0,1,f106r.24/2
+B,lkechy,0,1,f116r.47/5
+B,lkedar,0,1,f111r.43/2
+B,lkedey,0,1,f81v.12/7
+B,lkedy,0,10,"f76r.52/4 f76v.17/8 f82v.18/5 f105r.21/1 f108r.49/8,9 f108v.3/2 f108v.38/7 f112v.36/7 f113r.44/1"
+B,lkedy,0 1,1,"f76r.52/4 f76v.17/8 f82v.18/5 f105r.21/1 f108r.49/8,9 f108v.3/2 f108v.38/7 f112v.36/7 f113r.44/1"
+B,lkeed,0,2,f104v.34/1 f108v.17/1
+B,lkeedain,0,1,f111r.44/2
+B,lkeedar,0,1,f106r.18/5
+B,lkeedy,0,10,"f66r.81/1 f76r.48/2 f106r.21/3 f108v.3/3,5 f111r.12/4 f111r.29/1 f111r.43/1 f111r.48/1 f112v.34/3"
+B,lkeedy,0 2,1,"f66r.81/1 f76r.48/2 f106r.21/3 f108v.3/3,5 f111r.12/4 f111r.29/1 f111r.43/1 f111r.48/1 f112v.34/3"
+B,lkeeed,0,1,f111v.35/9
+B,lkeeey,0,1,f107v.30/7
+B,lkeeo,0,1,f113r.18/6
+B,lkeeody,0,1,f111r.10/9
+B,lkeeol,0,1,f107r.35/2
+B,lkeeor,0,1,f103v.7/5
+B,lkeeshdy,0,1,f115v.21/2
+B,lkeeshedy,0,1,f106r.10/1
+B,lkeey,0,6,f103v.33/1 f106r.26/1 f108v.47/7 f111v.21/7 f111v.39/6 f113v.49/7
+B,lkeody,0,1,f107v.30/3
+B,lkeol,0,2,f66r.80/6 f108r.35/2
+B,lkey,0,1,f107v.35/2
+B,lkl,0,2,f105v.26/0 f107v.18/4
+B,lkldy,0,1,f103r.19/10
+B,lkshedy,0,1,f113r.30/3
+B,lksheey,0,1,f105r.15/0
+B,lky,0,7,f80r.14/2 f106r.24/5 f111v.30/10 f112r.27/6 f112v.36/2 f115v.21/9 f115v.30/7
+B,llchey,0,1,f108v.52/7
+B,lldar,0,1,f83v.12/3
+B,llm,0,1,f111v.31/11
+B,llsan,0,1,f115r.28/5
+B,lo,0,4,f76v.13/10 f83r.11/9 f104v.8/11 f106r.25/2
+B,loar,0,1,f113v.24/2
+B,loary,0,1,f113r.51/6
+B,lochedy,0,1,f82r.27/7
+B,lodaiin,0,1,f66r.78/8
+B,lody,0,1,f112v.11/5
+B,loeees,0,1,f111v.50/9
+B,loees,0,1,f34v.2/7
+B,loety,0,1,f108v.6/4
+B,lokain,0,1,f103r.38/6
+B,lokeedy,0,1,f103r.38/4
+B,lokeey,0,1,f108v.6/2
+B,lol,0,13,f76r.43/8 f77r.16/7 f78v.27/0 f78v.32/0 f79v.8/7 f80r.27/0 f80r.50/0 f80r.53/0 f106r.46/8 f107v.35/9 f108v.3/9 f111v.5/11 f116r.5/10
+B,lolkaiin,0,1,f107r.40/0
+B,lolom,0,1,f80r.45/7
+B,lolor,0,1,f84v.32/6
+B,lols,0,1,f83v.27/5
+B,loly,0,2,f77r.44/6 f81r.12/5
+B,lom,0,3,f77r.28/5 f80r.36/10 f80v.33/7
+B,lor,0,9,f78v.19/4 f80r.44/6 f80v.13/0 f81v.16/0 f84r.29/10 f103r.21/11 f107r.2/12 f107v.40/3 f115v.21/4
+B,losaiin,0,1,f107r.17/2
+B,loty,0,1,f103r.53/9
+B,lpchdy,0,1,f115v.13/5
+B,lpchedy,0,1,f115r.13/4
+B,lr,0,3,f78r.22/4 f78v.29/4 f103r.19/11
+B,lror,0,1,f115v.39/8
+B,ls,0,2,f82r.7/7 f104v.8/3
+B,lshdaiin,0,1,f113r.34/1
+B,lsheckhy,0,1,f75v.46/5
+B,lshedy,0,15,"f66r.78/3 f76r.19/8 f77v.13/10 f78v.21/1 f80r.25/5 f80v.22/7 f81v.16/6 f81v.21/2,3 f84v.39/0 f103v.26/4 f104r.42/1 f111r.17/2 f113r.30/2 f116r.3/4"
+B,lshedy,0 1,1,"f66r.78/3 f76r.19/8 f77v.13/10 f78v.21/1 f80r.25/5 f80v.22/7 f81v.16/6 f81v.21/2,3 f84v.39/0 f103v.26/4 f104r.42/1 f111r.17/2 f113r.30/2 f116r.3/4"
+B,lshee,0,1,f95v1.13/0
+B,lsheedy,0,2,f76r.52/5 f76v.15/1
+B,lsheetal,0,1,f76v.10/6
+B,lsheey,0,4,f76v.24/1 f77r.19/2 f77r.39/3 f103r.39/2
+B,lshekain,0,1,f111v.35/5
+B,lshes,0,1,f115v.23/0
+B,lshety,0,1,f76v.36/3
+B,lshey,0,4,f76v.18/0 f79v.2/3 f111r.12/3 f116r.3/2
+B,lsho,0,1,f81v.21/0
+B,lt,0,1,f86v6.42/4
+B,ltaiin,0,1,f77r.38/6
+B,ltal,0,1,f113v.49/8
+B,ltary,0,1,f81v.15/8
+B,ltedy,0,1,f107v.8/7
+B,lteeal,0,1,f111r.44/8
+B,lteedy,0,1,f103v.44/9
+B,lteey,0,1,f80r.45/6
+B,ly,0,3,f80r.43/7 f81r.10/5 f81v.24/9
+B,o,0,2,f108r.30/3 f111v.5/1
+B,oain,0,2,f55r.12/0 f111v.35/0
+B,oair,0,1,f105v.1/1
+B,oam,0,1,f108v.49/11
+B,oar,0,2,f86v5.24/0 f112r.2/1
+B,ochedain,0,1,f114v.15/0
+B,ochedal,0,1,f114r.4/9
+B,ochedy,0,1,f43v.8/1
+B,ocheey,0,1,f108r.12/4
+B,ochey,0,1,f111r.10/4
+B,ochor,0,1,f112r.25/2
+B,ochos,0,1,f112v.11/7
+B,ockhody,0,1,f50r.2/2
+B,octhdy,0,2,f112r.23/8 f114r.13/2
+B,octhey,0,1,f86v5.11/2
+B,octhy,0,1,f86v6.41/1
+B,odaiiin,0,1,f26v.7/6
+B,odaiin,0,7,f81r.20/4 f86v5.38/1 f86v3.17/4 f95v1.5/2 f104r.7/2 f105r.34/4 f115v.6/1
+B,odain,0,2,f43r.9/4 f95r1.1/8
+B,odal,0,3,f39r.9/2 f77v.6/3 f113v.8/5
+B,odaly,0,1,f114r.4/3
+B,odam,0,1,f50r.3/9
+B,odar,0,3,f86v5.27/7 f105v.8/10 f108v.24/6
+B,odeedaiin,0,1,f85r1.4/0
+B,odeedy,0,1,f112v.11/2
+B,odeeey,0,1,f103r.44/0
+B,odor,0,1,f105v.28/3
+B,ody,0,3,f43v.3/10 f95r1.3/3 f95r2.5/2
+B,oeedy,0,1,f106v.18/7
+B,oeeedain,0,1,f108v.6/0
+B,oeeeody,0,1,f112v.4/2
+B,oeees,0,1,f86v5.27/8
+B,oeeos,0,1,f114v.9/1
+B,oees,0,1,f105r.34/7
+B,oekeedy,0,1,f76v.11/3
+B,oekeey,0,1,f95r1.3/1
+B,oeoar,0,1,f105v.28/0
+B,ofaiin,0,1,f95r1.1/2
+B,ofaiino,0,1,f104r.39/10
+B,ofar,0,2,f95r2.3/7 f108r.17/7
+B,ofchdy,0,1,f79v.12/1
+B,ofcheds,0,1,f114v.14/8
+B,ofchedy,0,1,f79v.28/3
+B,oiiin,0,3,f55r.12/3 f78v.30/5 f81v.27/1
+B,oiin,0,3,f75v.45/4 f79v.40/4 f114r.14/1
+B,oin,0,1,f77r.22/4
+B,okaiiin,0,1,f80r.50/4
+B,okaiin,0,53,"f40v.12/2 f55r.12/5 f66r.56/1 f76v.7/2 f76v.31/6 f77r.27/2 f77r.35/1 f77v.16/2 f79v.16/7 f80v.18/2 f81v.2/1 f81v.5/0 f83v.8/2 f83v.19/4 f84v.37/6 f94v.12/4 f95v1.13/2 f103r.19/0 f103r.30/3 f103v.7/6 f103v.33/4 f104r.37/0 f104v.34/3 f105r.21/9 f105v.22/4 f106r.35/0 f106r.40/9 f107r.7/2 f107r.40/5 f107v.14/2 f107v.17/4 f107v.18/3 f107v.19/3,5 f107v.20/4 f107v.30/2 f108r.12/7 f108r.28/4 f111v.17/2 f111v.35/1 f111v.36/1 f112v.5/7 f112v.39/2 f113r.32/5,8 f113r.50/8 f113r.51/4 f113v.9/2 f113v.31/5 f114r.26/6 f114v.23/2 f114v.31/5 f115r.32/2"
+B,okaiin,0 2,1,"f40v.12/2 f55r.12/5 f66r.56/1 f76v.7/2 f76v.31/6 f77r.27/2 f77r.35/1 f77v.16/2 f79v.16/7 f80v.18/2 f81v.2/1 f81v.5/0 f83v.8/2 f83v.19/4 f84v.37/6 f94v.12/4 f95v1.13/2 f103r.19/0 f103r.30/3 f103v.7/6 f103v.33/4 f104r.37/0 f104v.34/3 f105r.21/9 f105v.22/4 f106r.35/0 f106r.40/9 f107r.7/2 f107r.40/5 f107v.14/2 f107v.17/4 f107v.18/3 f107v.19/3,5 f107v.20/4 f107v.30/2 f108r.12/7 f108r.28/4 f111v.17/2 f111v.35/1 f111v.36/1 f112v.5/7 f112v.39/2 f113r.32/5,8 f113r.50/8 f113r.51/4 f113v.9/2 f113v.31/5 f114r.26/6 f114v.23/2 f114v.31/5 f115r.32/2"
+B,okaiin,0 3,1,"f40v.12/2 f55r.12/5 f66r.56/1 f76v.7/2 f76v.31/6 f77r.27/2 f77r.35/1 f77v.16/2 f79v.16/7 f80v.18/2 f81v.2/1 f81v.5/0 f83v.8/2 f83v.19/4 f84v.37/6 f94v.12/4 f95v1.13/2 f103r.19/0 f103r.30/3 f103v.7/6 f103v.33/4 f104r.37/0 f104v.34/3 f105r.21/9 f105v.22/4 f106r.35/0 f106r.40/9 f107r.7/2 f107r.40/5 f107v.14/2 f107v.17/4 f107v.18/3 f107v.19/3,5 f107v.20/4 f107v.30/2 f108r.12/7 f108r.28/4 f111v.17/2 f111v.35/1 f111v.36/1 f112v.5/7 f112v.39/2 f113r.32/5,8 f113r.50/8 f113r.51/4 f113v.9/2 f113v.31/5 f114r.26/6 f114v.23/2 f114v.31/5 f115r.32/2"
+B,okaim,0,1,f104r.7/10
+B,okain,0,38,"f33r.7/6 f50r.5/10 f50v.3/7 f55r.12/8 f76r.17/8 f76r.48/4 f79r.24/6 f79v.38/5 f79v.40/2 f80r.25/3 f80r.32/6 f80r.33/5 f80r.43/4 f80r.45/0 f80v.18/5 f80v.27/7 f81r.7/1,4 f82v.34/5 f84v.22/2 f95r2.3/8 f95r2.4/4 f103v.30/1 f104v.10/7 f104v.34/5 f106r.21/5 f106r.25/6 f107v.15/4 f107v.30/0 f107v.45/1 f108r.17/4 f108r.34/3 f108v.49/1 f111r.23/6 f111v.28/1 f111v.50/2,5 f113r.33/2"
+B,okain,0 3,2,"f33r.7/6 f50r.5/10 f50v.3/7 f55r.12/8 f76r.17/8 f76r.48/4 f79r.24/6 f79v.38/5 f79v.40/2 f80r.25/3 f80r.32/6 f80r.33/5 f80r.43/4 f80r.45/0 f80v.18/5 f80v.27/7 f81r.7/1,4 f82v.34/5 f84v.22/2 f95r2.3/8 f95r2.4/4 f103v.30/1 f104v.10/7 f104v.34/5 f106r.21/5 f106r.25/6 f107v.15/4 f107v.30/0 f107v.45/1 f108r.17/4 f108r.34/3 f108v.49/1 f111r.23/6 f111v.28/1 f111v.50/2,5 f113r.33/2"
+B,okainy,0,1,f80r.50/8
+B,okair,0,3,f83r.11/6 f105v.3/3 f105v.16/4
+B,okairody,0,1,f105v.7/5
+B,okal,0,18,"f50v.3/8 f77v.12/3 f78v.30/6 f81v.2/3 f82v.16/7 f86v5.24/3 f95r2.5/4 f104r.37/8 f105v.16/8 f107r.33/10 f107r.40/8,9 f107v.11/1 f107v.17/5 f108r.12/8 f111r.54/5 f114v.15/2 f116r.47/7"
+B,okal,0 1,1,"f50v.3/8 f77v.12/3 f78v.30/6 f81v.2/3 f82v.16/7 f86v5.24/3 f95r2.5/4 f104r.37/8 f105v.16/8 f107r.33/10 f107r.40/8,9 f107v.11/1 f107v.17/5 f108r.12/8 f111r.54/5 f114v.15/2 f116r.47/7"
+B,okalain,0,1,f116r.22/6
+B,okalal,0,1,f113r.51/5
+B,okalol,0,1,f80r.31/4
+B,okaly,0,4,f78r.32/7 f80r.31/5 f103r.21/9 f114v.5/2
+B,okam,0,1,f50r.2/11
+B,okar,0,18,"f40v.5/1 f50r.2/9 f50r.5/4 f76r.20/10 f76r.52/6 f78r.8/2 f81v.5/8 f86v5.11/1 f95r1.7/5 f104r.7/8 f104r.36/7 f104r.37/3,5 f108r.33/6 f108r.44/2 f113v.44/3 f114r.18/1 f114r.26/4"
+B,okar,0 2,1,"f40v.5/1 f50r.2/9 f50r.5/4 f76r.20/10 f76r.52/6 f78r.8/2 f81v.5/8 f86v5.11/1 f95r1.7/5 f104r.7/8 f104r.36/7 f104r.37/3,5 f108r.33/6 f108r.44/2 f113v.44/3 f114r.18/1 f114r.26/4"
+B,okaral,0,1,f103r.19/9
+B,okarol,0,1,f106v.25/5
+B,okary,0,1,f86v5.5/10
+B,okchd,0,3,f79r.29/5 f108r.33/1 f112r.25/3
+B,okchdy,0,3,f107v.14/8 f113r.37/4 f115v.2/8
+B,okchedy,0,5,f81v.24/1 f95v1.8/7 f107r.5/3 f108r.30/5 f115v.21/7
+B,okchey,0,3,f83v.8/4 f107v.38/1 f108r.12/1
+B,okcho,0,1,f115r.18/2
+B,okchoiiin,0,1,f112r.27/1
+B,okchor,0,1,f115r.41/4
+B,okchy,0,2,f34v.2/3 f85r1.5/6
+B,okeal,0,2,f103r.24/1 f112r.35/4
+B,okeam,0,1,f111r.44/3
+B,okechdy,0,1,f107v.45/2
+B,okechedy,0,1,f111r.23/8
+B,okechy,0,2,f107v.4/2 f108r.36/0
+B,okedaiin,0,1,f108r.17/1
+B,okedal,0,1,f112v.27/7
+B,okedam,0,1,f108r.27/8
+B,okedar,0,1,f76v.7/9
+B,okedor,0,1,f76r.48/7
+B,okedy,0,23,"f31r.12/2 f43v.3/7 f66r.54/6 f77r.22/8 f78v.8/6 f79v.8/2 f81v.3/3 f84v.8/1 f84v.22/6,9 f84v.32/3 f84v.38/2 f85r1.22/5 f95v1.8/6 f103r.21/6 f108r.27/6 f108r.29/1 f108r.33/3,7,8 f108r.36/4 f111r.41/5 f112v.5/6"
+B,okedy,0 1,1,"f31r.12/2 f43v.3/7 f66r.54/6 f77r.22/8 f78v.8/6 f79v.8/2 f81v.3/3 f84v.8/1 f84v.22/6,9 f84v.32/3 f84v.38/2 f85r1.22/5 f95v1.8/6 f103r.21/6 f108r.27/6 f108r.29/1 f108r.33/3,7,8 f108r.36/4 f111r.41/5 f112v.5/6"
+B,okedy,0 3,1,"f31r.12/2 f43v.3/7 f66r.54/6 f77r.22/8 f78v.8/6 f79v.8/2 f81v.3/3 f84v.8/1 f84v.22/6,9 f84v.32/3 f84v.38/2 f85r1.22/5 f95v1.8/6 f103r.21/6 f108r.27/6 f108r.29/1 f108r.33/3,7,8 f108r.36/4 f111r.41/5 f112v.5/6"
+B,okedy,0 4,1,"f31r.12/2 f43v.3/7 f66r.54/6 f77r.22/8 f78v.8/6 f79v.8/2 f81v.3/3 f84v.8/1 f84v.22/6,9 f84v.32/3 f84v.38/2 f85r1.22/5 f95v1.8/6 f103r.21/6 f108r.27/6 f108r.29/1 f108r.33/3,7,8 f108r.36/4 f111r.41/5 f112v.5/6"
+B,okedy,0 4 5,1,"f31r.12/2 f43v.3/7 f66r.54/6 f77r.22/8 f78v.8/6 f79v.8/2 f81v.3/3 f84v.8/1 f84v.22/6,9 f84v.32/3 f84v.38/2 f85r1.22/5 f95v1.8/6 f103r.21/6 f108r.27/6 f108r.29/1 f108r.33/3,7,8 f108r.36/4 f111r.41/5 f112v.5/6"
+B,okedy,0 5,1,"f31r.12/2 f43v.3/7 f66r.54/6 f77r.22/8 f78v.8/6 f79v.8/2 f81v.3/3 f84v.8/1 f84v.22/6,9 f84v.32/3 f84v.38/2 f85r1.22/5 f95v1.8/6 f103r.21/6 f108r.27/6 f108r.29/1 f108r.33/3,7,8 f108r.36/4 f111r.41/5 f112v.5/6"
+B,okeearam,0,1,f108v.43/8
+B,okeed,0,2,f76r.17/10 f105v.19/6
+B,okeedaiin,0,1,f108v.24/10
+B,okeedain,0,2,f108r.42/7 f115r.17/10
+B,okeedal,0,1,f108v.47/5
+B,okeedy,0,28,"f75v.45/5 f76v.7/6 f78r.11/1 f79v.13/6 f79v.28/7 f79v.38/2 f81v.5/4 f82v.35/7 f84v.8/3 f84v.10/5 f103r.36/2 f105r.15/4 f106r.18/4 f107r.7/4 f108r.8/10 f108r.29/7 f108r.36/2 f108v.6/8 f111r.43/0,3 f112r.35/10 f112v.15/1 f112v.27/4 f112v.33/2 f113r.18/8 f113v.38/3 f114v.25/5 f116r.15/6"
+B,okeedy,0 3,1,"f75v.45/5 f76v.7/6 f78r.11/1 f79v.13/6 f79v.28/7 f79v.38/2 f81v.5/4 f82v.35/7 f84v.8/3 f84v.10/5 f103r.36/2 f105r.15/4 f106r.18/4 f107r.7/4 f108r.8/10 f108r.29/7 f108r.36/2 f108v.6/8 f111r.43/0,3 f112r.35/10 f112v.15/1 f112v.27/4 f112v.33/2 f113r.18/8 f113v.38/3 f114v.25/5 f116r.15/6"
+B,okeeedy,0,2,f76v.13/4 f112v.33/6
+B,okeees,0,1,f106r.11/8
+B,okeeey,0,2,f33r.7/8 f86v5.3/3
+B,okeeo,0,1,f111r.29/5
+B,okeeol,0,1,f105r.15/7
+B,okeeolkcheey,0,1,f107v.45/6
+B,okees,0,1,f66r.69/7
+B,okeesodar,0,1,f107r.1/5
+B,okeey,0,28,"f76v.36/4 f78v.11/3 f81v.24/3 f82v.18/4 f84r.29/1 f103r.32/0 f103r.38/8 f106r.11/10 f106r.12/0 f107r.42/6 f107r.44/1 f107v.15/2 f108r.8/8 f108r.27/3 f108r.42/0 f108r.45/2,5 f108v.52/9 f111r.47/7 f112r.35/6 f112r.36/4 f112v.4/5 f112v.36/1 f113r.7/4 f113r.50/1 f116r.17/3,5 f116r.47/6"
+B,okeey,0 2,1,"f76v.36/4 f78v.11/3 f81v.24/3 f82v.18/4 f84r.29/1 f103r.32/0 f103r.38/8 f106r.11/10 f106r.12/0 f107r.42/6 f107r.44/1 f107v.15/2 f108r.8/8 f108r.27/3 f108r.42/0 f108r.45/2,5 f108v.52/9 f111r.47/7 f112r.35/6 f112r.36/4 f112v.4/5 f112v.36/1 f113r.7/4 f113r.50/1 f116r.17/3,5 f116r.47/6"
+B,okeey,0 3,1,"f76v.36/4 f78v.11/3 f81v.24/3 f82v.18/4 f84r.29/1 f103r.32/0 f103r.38/8 f106r.11/10 f106r.12/0 f107r.42/6 f107r.44/1 f107v.15/2 f108r.8/8 f108r.27/3 f108r.42/0 f108r.45/2,5 f108v.52/9 f111r.47/7 f112r.35/6 f112r.36/4 f112v.4/5 f112v.36/1 f113r.7/4 f113r.50/1 f116r.17/3,5 f116r.47/6"
+B,okeody,0,2,f50r.3/3 f112r.30/3
+B,okeokain,0,1,f111v.30/1
+B,okeol,0,5,f31r.9/3 f107v.8/2 f108r.33/4 f108r.36/1 f108v.47/6
+B,okeolkey,0,1,f108r.29/3
+B,okeshedy,0,1,f103r.43/8
+B,okeshy,0,1,f84v.33/6
+B,okey,0,8,f82r.26/8 f84v.22/7 f84v.33/5 f84v.39/3 f103v.33/3 f108v.37/5 f112r.25/10 f112v.5/2
+B,okol,0,3,f83v.25/4 f95r1.9/5 f114v.31/4
+B,okoldy,0,1,f105v.3/6
+B,okool,0,1,f103r.36/0
+B,okshedy,0,1,f113r.32/3
+B,okshey,0,1,f80v.43/4
+B,okshy,0,2,f86v3.21/7 f95v1.2/0
+B,oky,0,9,f43v.3/5 f50r.2/7 f66r.69/2 f79r.27/9 f79v.12/7 f82v.18/9 f86v5.36/7 f103r.24/11 f103v.44/4
+B,ol,0,69,"f43v.16/0 f66r.69/3 f76r.56/1 f77v.27/8 f77v.30/1 f78r.12/5 f78r.14/8 f78v.11/5 f78v.19/1 f78v.21/4 f78v.24/2 f78v.26/4 f78v.27/4,7 f78v.29/8 f79r.7/4 f79r.27/5 f79r.41/5,6 f79v.17/3 f79v.25/1,8 f79v.35/4,8 f79v.40/3,9 f80r.16/3 f80r.27/4 f80r.32/7 f80r.33/7 f80r.36/9 f80v.13/2 f80v.22/2 f80v.24/6 f80v.29/3 f80v.39/5 f81r.12/2 f81r.15/1 f81v.2/5,9 f81v.12/1 f81v.15/2 f81v.16/3 f81v.18/2,4 f82r.31/1 f84v.18/9 f84v.30/1 f84v.38/4 f86v5.32/9 f86v5.34/1 f95r1.1/3 f95r2.3/5 f103r.43/2 f103v.7/10 f105r.15/1 f105r.36/3 f105v.4/5 f105v.7/3 f107r.35/9 f107v.30/1 f108v.3/1 f108v.24/3 f111v.50/8 f112r.2/4 f112r.30/5 f112r.36/1 f114r.14/4 f115v.30/1"
+B,ol,0 1,1,"f43v.16/0 f66r.69/3 f76r.56/1 f77v.27/8 f77v.30/1 f78r.12/5 f78r.14/8 f78v.11/5 f78v.19/1 f78v.21/4 f78v.24/2 f78v.26/4 f78v.27/4,7 f78v.29/8 f79r.7/4 f79r.27/5 f79r.41/5,6 f79v.17/3 f79v.25/1,8 f79v.35/4,8 f79v.40/3,9 f80r.16/3 f80r.27/4 f80r.32/7 f80r.33/7 f80r.36/9 f80v.13/2 f80v.22/2 f80v.24/6 f80v.29/3 f80v.39/5 f81r.12/2 f81r.15/1 f81v.2/5,9 f81v.12/1 f81v.15/2 f81v.16/3 f81v.18/2,4 f82r.31/1 f84v.18/9 f84v.30/1 f84v.38/4 f86v5.32/9 f86v5.34/1 f95r1.1/3 f95r2.3/5 f103r.43/2 f103v.7/10 f105r.15/1 f105r.36/3 f105v.4/5 f105v.7/3 f107r.35/9 f107v.30/1 f108v.3/1 f108v.24/3 f111v.50/8 f112r.2/4 f112r.30/5 f112r.36/1 f114r.14/4 f115v.30/1"
+B,ol,0 2,1,"f43v.16/0 f66r.69/3 f76r.56/1 f77v.27/8 f77v.30/1 f78r.12/5 f78r.14/8 f78v.11/5 f78v.19/1 f78v.21/4 f78v.24/2 f78v.26/4 f78v.27/4,7 f78v.29/8 f79r.7/4 f79r.27/5 f79r.41/5,6 f79v.17/3 f79v.25/1,8 f79v.35/4,8 f79v.40/3,9 f80r.16/3 f80r.27/4 f80r.32/7 f80r.33/7 f80r.36/9 f80v.13/2 f80v.22/2 f80v.24/6 f80v.29/3 f80v.39/5 f81r.12/2 f81r.15/1 f81v.2/5,9 f81v.12/1 f81v.15/2 f81v.16/3 f81v.18/2,4 f82r.31/1 f84v.18/9 f84v.30/1 f84v.38/4 f86v5.32/9 f86v5.34/1 f95r1.1/3 f95r2.3/5 f103r.43/2 f103v.7/10 f105r.15/1 f105r.36/3 f105v.4/5 f105v.7/3 f107r.35/9 f107v.30/1 f108v.3/1 f108v.24/3 f111v.50/8 f112r.2/4 f112r.30/5 f112r.36/1 f114r.14/4 f115v.30/1"
+B,ol,0 3,1,"f43v.16/0 f66r.69/3 f76r.56/1 f77v.27/8 f77v.30/1 f78r.12/5 f78r.14/8 f78v.11/5 f78v.19/1 f78v.21/4 f78v.24/2 f78v.26/4 f78v.27/4,7 f78v.29/8 f79r.7/4 f79r.27/5 f79r.41/5,6 f79v.17/3 f79v.25/1,8 f79v.35/4,8 f79v.40/3,9 f80r.16/3 f80r.27/4 f80r.32/7 f80r.33/7 f80r.36/9 f80v.13/2 f80v.22/2 f80v.24/6 f80v.29/3 f80v.39/5 f81r.12/2 f81r.15/1 f81v.2/5,9 f81v.12/1 f81v.15/2 f81v.16/3 f81v.18/2,4 f82r.31/1 f84v.18/9 f84v.30/1 f84v.38/4 f86v5.32/9 f86v5.34/1 f95r1.1/3 f95r2.3/5 f103r.43/2 f103v.7/10 f105r.15/1 f105r.36/3 f105v.4/5 f105v.7/3 f107r.35/9 f107v.30/1 f108v.3/1 f108v.24/3 f111v.50/8 f112r.2/4 f112r.30/5 f112r.36/1 f114r.14/4 f115v.30/1"
+B,ol,0 4,2,"f43v.16/0 f66r.69/3 f76r.56/1 f77v.27/8 f77v.30/1 f78r.12/5 f78r.14/8 f78v.11/5 f78v.19/1 f78v.21/4 f78v.24/2 f78v.26/4 f78v.27/4,7 f78v.29/8 f79r.7/4 f79r.27/5 f79r.41/5,6 f79v.17/3 f79v.25/1,8 f79v.35/4,8 f79v.40/3,9 f80r.16/3 f80r.27/4 f80r.32/7 f80r.33/7 f80r.36/9 f80v.13/2 f80v.22/2 f80v.24/6 f80v.29/3 f80v.39/5 f81r.12/2 f81r.15/1 f81v.2/5,9 f81v.12/1 f81v.15/2 f81v.16/3 f81v.18/2,4 f82r.31/1 f84v.18/9 f84v.30/1 f84v.38/4 f86v5.32/9 f86v5.34/1 f95r1.1/3 f95r2.3/5 f103r.43/2 f103v.7/10 f105r.15/1 f105r.36/3 f105v.4/5 f105v.7/3 f107r.35/9 f107v.30/1 f108v.3/1 f108v.24/3 f111v.50/8 f112r.2/4 f112r.30/5 f112r.36/1 f114r.14/4 f115v.30/1"
+B,ol,0 6,1,"f43v.16/0 f66r.69/3 f76r.56/1 f77v.27/8 f77v.30/1 f78r.12/5 f78r.14/8 f78v.11/5 f78v.19/1 f78v.21/4 f78v.24/2 f78v.26/4 f78v.27/4,7 f78v.29/8 f79r.7/4 f79r.27/5 f79r.41/5,6 f79v.17/3 f79v.25/1,8 f79v.35/4,8 f79v.40/3,9 f80r.16/3 f80r.27/4 f80r.32/7 f80r.33/7 f80r.36/9 f80v.13/2 f80v.22/2 f80v.24/6 f80v.29/3 f80v.39/5 f81r.12/2 f81r.15/1 f81v.2/5,9 f81v.12/1 f81v.15/2 f81v.16/3 f81v.18/2,4 f82r.31/1 f84v.18/9 f84v.30/1 f84v.38/4 f86v5.32/9 f86v5.34/1 f95r1.1/3 f95r2.3/5 f103r.43/2 f103v.7/10 f105r.15/1 f105r.36/3 f105v.4/5 f105v.7/3 f107r.35/9 f107v.30/1 f108v.3/1 f108v.24/3 f111v.50/8 f112r.2/4 f112r.30/5 f112r.36/1 f114r.14/4 f115v.30/1"
+B,ol,0 7,1,"f43v.16/0 f66r.69/3 f76r.56/1 f77v.27/8 f77v.30/1 f78r.12/5 f78r.14/8 f78v.11/5 f78v.19/1 f78v.21/4 f78v.24/2 f78v.26/4 f78v.27/4,7 f78v.29/8 f79r.7/4 f79r.27/5 f79r.41/5,6 f79v.17/3 f79v.25/1,8 f79v.35/4,8 f79v.40/3,9 f80r.16/3 f80r.27/4 f80r.32/7 f80r.33/7 f80r.36/9 f80v.13/2 f80v.22/2 f80v.24/6 f80v.29/3 f80v.39/5 f81r.12/2 f81r.15/1 f81v.2/5,9 f81v.12/1 f81v.15/2 f81v.16/3 f81v.18/2,4 f82r.31/1 f84v.18/9 f84v.30/1 f84v.38/4 f86v5.32/9 f86v5.34/1 f95r1.1/3 f95r2.3/5 f103r.43/2 f103v.7/10 f105r.15/1 f105r.36/3 f105v.4/5 f105v.7/3 f107r.35/9 f107v.30/1 f108v.3/1 f108v.24/3 f111v.50/8 f112r.2/4 f112r.30/5 f112r.36/1 f114r.14/4 f115v.30/1"
+B,olaiiin,0,1,f111r.10/7
+B,olaiin,0,8,f77r.39/0 f107v.19/1 f107v.24/1 f111v.44/3 f112r.2/5 f112r.35/1 f113v.49/5 f114v.31/0
+B,olaiiny,0,1,f77r.21/7
+B,olain,0,1,f83v.32/1
+B,olal,0,1,f83v.12/10
+B,olam,0,3,f81r.19/4 f112r.36/5 f114r.26/9
+B,olar,0,1,f105v.4/4
+B,olchain,0,1,f112r.36/3
+B,olchcthy,0,1,f84r.29/9
+B,olchdy,0,1,f76r.40/8
+B,olched,0,1,f106r.7/0
+B,olchedaiin,0,1,f114v.10/3
+B,olchedy,0,7,f75v.45/2 f75v.46/9 f80r.15/3 f83r.6/3 f84r.29/3 f84v.27/4 f111r.6/6
+B,olcheedy,0,3,f77r.28/3 f80r.26/5 f112r.23/2
+B,olcheeey,0,1,f108v.19/1
+B,olcheody,0,1,f111r.17/4
+B,olchey,0,4,f77r.28/0 f84v.39/4 f113v.12/3 f115r.41/2
+B,olcho,0,1,f104v.34/7
+B,olchy,0,3,f84v.33/7 f113v.9/6 f115r.41/1
+B,oldaiin,0,1,f95r1.1/4
+B,oldam,0,1,f34v.2/10
+B,oldar,0,1,f34v.4/5
+B,oldy,0,2,f40v.1/2 f81v.3/8
+B,oleed,0,1,f115v.5/5
+B,oleeedy,0,1,f76v.13/8
+B,olkaiin,0,9,f78v.27/10 f79r.27/4 f80r.27/3 f82v.27/4 f105v.7/4 f106v.6/4 f113r.18/3 f114r.26/5 f114v.24/0
+B,olkaiir,0,1,f114r.26/1
+B,olkaim,0,1,f114v.35/6
+B,olkain,0,11,"f79v.25/5 f80r.27/5 f80r.46/2 f80v.29/1,2 f80v.33/2 f81v.2/7 f82v.34/8 f82v.37/8 f107v.24/3 f113r.7/7"
+B,olkain,0 1,1,"f79v.25/5 f80r.27/5 f80r.46/2 f80v.29/1,2 f80v.33/2 f81v.2/7 f82v.34/8 f82v.37/8 f107v.24/3 f113r.7/7"
+B,olkair,0,2,f79v.28/5 f82v.28/1
+B,olkal,0,2,f84v.27/5 f113r.51/2
+B,olkam,0,4,f80r.18/10 f86v5.11/9 f103v.32/6 f113v.8/3
+B,olkar,0,4,f80v.27/2 f83v.12/7 f86v5.24/7 f107r.40/6
+B,olkchedy,0,2,f104r.21/3 f107r.5/0
+B,olkedy,0,8,f76v.18/8 f78r.4/5 f78r.5/6 f80v.18/3 f81r.11/1 f84r.31/7 f108r.28/3 f114v.22/5
+B,olkeechdy,0,1,f115r.4/2
+B,olkeedy,0,14,f79v.16/5 f81v.3/2 f81v.27/2 f82v.18/7 f82v.23/4 f82v.29/5 f83r.3/0 f84v.12/6 f85r1.5/3 f95r1.9/7 f106r.21/0 f112v.15/3 f112v.27/8 f113r.16/1
+B,olkeeey,0,3,f79r.38/1 f79v.38/0 f103v.25/1
+B,olkeeody,0,1,f105r.15/5
+B,olkeeol,0,1,f105v.4/0
+B,olkees,0,2,f114v.10/0 f115r.5/2
+B,olkeey,0,9,f76v.17/1 f80r.33/4 f84v.6/2 f106r.12/2 f107r.2/8 f107v.35/1 f107v.38/4 f113v.24/0 f114v.9/3
+B,olkeeyr,0,1,f82v.37/9
+B,olkeol,0,1,f66r.77/2
+B,olkey,0,2,f86v5.5/5 f86v5.36/4
+B,olkol,0,1,f82v.37/5
+B,olkshedy,0,1,f83v.7/7
+B,olkshey,0,1,f79v.16/3
+B,olky,0,3,f76r.30/9 f80r.26/10 f112v.11/9
+B,oll,0,1,f82v.23/6
+B,ollchy,0,1,f83v.26/6
+B,olo,0,1,f80r.25/10
+B,oloaiin,0,1,f43v.16/3
+B,oloiin,0,1,f113v.44/5
+B,oloky,0,1,f77r.48/1
+B,olol,0,3,f78r.24/4 f83v.20/2 f84v.38/7
+B,ololchey,0,1,f80v.37/3
+B,olor,0,6,"f79r.29/4 f80r.27/7,9 f80v.13/3 f82v.34/4 f111v.36/9"
+B,olor,0 2,1,"f79r.29/4 f80r.27/7,9 f80v.13/3 f82v.34/4 f111v.36/9"
+B,olpchedy,0,1,f105v.1/4
+B,olpcheey,0,1,f105v.1/2
+B,olpchesd,0,1,f105v.8/2
+B,olr,0,2,f111v.36/7 f116r.15/4
+B,ols,0,3,f78v.27/5 f85r1.4/9 f104v.19/10
+B,olsaly,0,1,f83r.24/4
+B,olshdy,0,3,f78v.24/4 f79v.25/2 f84v.22/10
+B,olshedy,0,6,f78v.21/2 f80v.33/3 f84v.39/6 f85r1.4/4 f85r1.5/5 f103v.36/4
+B,olsheed,0,1,f76r.52/0
+B,olsheol,0,2,f76r.38/3 f81r.11/0
+B,olshey,0,2,f76v.24/4 f79v.13/2
+B,oltaiin,0,1,f80v.27/6
+B,oltain,0,1,f80r.21/9
+B,oltal,0,2,f78v.30/7 f86v5.36/6
+B,oltar,0,1,f78v.27/9
+B,oltchey,0,1,f86v6.41/2
+B,oltedy,0,1,f81r.11/3
+B,olteedy,0,1,f79r.26/1
+B,olteody,0,1,f114v.23/6
+B,oltydy,0,1,f106v.10/6
+B,oly,0,10,f40v.5/2 f66r.69/8 f76r.43/6 f79r.29/8 f79r.41/8 f79v.16/8 f80r.31/7 f81r.8/5 f103v.33/9 f116r.5/12
+B,om,0,2,f86v5.27/10 f107r.25/10
+B,oolals,0,1,f108r.42/9
+B,opaiim,0,1,f105v.16/11
+B,opalal,0,1,f108r.35/6
+B,opalkam,0,1,f107v.20/9
+B,opaly,0,1,f78r.42/2
+B,opam,0,2,f104r.36/9 f116r.16/11
+B,opar,0,1,f103v.25/7
+B,opchar,0,1,f104r.22/7
+B,opchdy,0,2,f106v.18/3 f108r.35/9
+B,opchear,0,1,f113r.37/6
+B,opched,0,1,f105v.3/8
+B,opchedaiin,0,2,f105v.1/5 f114r.4/1
+B,opcheddl,0,1,f105v.8/7
+B,opchedy,0,9,"f79r.26/5 f103r.24/5 f103r.30/6 f103v.30/2 f105v.8/5 f112r.27/3,5 f113r.37/7 f114v.6/5"
+B,opchedy,0 2,1,"f79r.26/5 f103r.24/5 f103r.30/6 f103v.30/2 f105v.8/5 f112r.27/3,5 f113r.37/7 f114v.6/5"
+B,opcheed,0,1,f112v.39/1
+B,opcheeky,0,1,f80r.26/6
+B,opcheey,0,1,f85r1.3/2
+B,opcheol,0,1,f107v.8/5
+B,opchey,0,4,f76r.40/4 f80r.40/1 f103v.33/8 f108r.35/1
+B,opchsd,0,1,f85r1.8/3
+B,opdaiin,0,1,f114r.14/7
+B,opdaildo,0,1,f114r.14/9
+B,opdairody,0,1,f114r.14/8
+B,opshol,0,1,f95r1.1/5
+B,opy,0,2,f80v.23/1 f113r.30/10
+B,or,0,23,f33r.7/3 f76r.56/4 f78r.11/7 f78r.14/2 f78v.26/1 f78v.30/4 f80v.18/4 f80v.22/5 f84r.31/1 f84v.27/1 f86v5.5/1 f86v5.32/5 f86v3.17/3 f95r1.9/9 f95r2.1/1 f95r2.4/3 f104v.20/0 f105v.26/5 f107v.17/1 f107v.20/1 f111v.44/4 f111v.50/11 f112v.33/0
+B,oraiin,0,7,f40v.10/3 f80r.27/6 f85r1.5/4 f85r1.22/3 f103r.32/7 f104r.37/4 f111r.10/10
+B,orain,0,2,f78v.19/6 f79v.21/4
+B,orair,0,1,f115v.13/9
+B,oram,0,5,f33v.11/3 f79v.17/9 f85r1.8/10 f108v.24/11 f112r.4/6
+B,orchedar,0,1,f115r.4/6
+B,orcheory,0,1,f108r.27/1
+B,orchsey,0,1,f105v.4/1
+B,orol,0,3,f80r.25/8 f80r.46/5 f80v.44/1
+B,oror,0,1,f113v.12/4
+B,orsheckhy,0,1,f50r.2/1
+B,ory,0,4,f40r.11/2 f79r.26/7 f79r.27/6 f80r.25/12
+B,osain,0,1,f116r.47/0
+B,oshey,0,3,f84v.22/0 f103r.34/1 f103v.36/3
+B,ot,0,1,f43v.7/7
+B,otaiin,0,32,"f76v.33/1 f78v.21/3 f79v.28/6 f80r.27/2 f80v.3/4 f80v.24/5 f82v.34/3 f83r.22/6 f83r.24/3 f86v6.42/0 f86v5.3/7 f86v5.24/6,8 f95r2.3/6 f104v.10/4 f105r.36/10 f105v.16/10 f105v.26/2 f105v.28/5 f106r.24/7 f107r.1/8 f107v.4/5 f107v.18/7 f107v.30/4 f112v.33/7 f113v.31/7,8 f113v.44/4 f113v.49/4 f114r.32/3 f114v.25/3 f114v.31/6"
+B,otaiin,0 1,1,"f76v.33/1 f78v.21/3 f79v.28/6 f80r.27/2 f80v.3/4 f80v.24/5 f82v.34/3 f83r.22/6 f83r.24/3 f86v6.42/0 f86v5.3/7 f86v5.24/6,8 f95r2.3/6 f104v.10/4 f105r.36/10 f105v.16/10 f105v.26/2 f105v.28/5 f106r.24/7 f107r.1/8 f107v.4/5 f107v.18/7 f107v.30/4 f112v.33/7 f113v.31/7,8 f113v.44/4 f113v.49/4 f114r.32/3 f114v.25/3 f114v.31/6"
+B,otaiin,0 2,1,"f76v.33/1 f78v.21/3 f79v.28/6 f80r.27/2 f80v.3/4 f80v.24/5 f82v.34/3 f83r.22/6 f83r.24/3 f86v6.42/0 f86v5.3/7 f86v5.24/6,8 f95r2.3/6 f104v.10/4 f105r.36/10 f105v.16/10 f105v.26/2 f105v.28/5 f106r.24/7 f107r.1/8 f107v.4/5 f107v.18/7 f107v.30/4 f112v.33/7 f113v.31/7,8 f113v.44/4 f113v.49/4 f114r.32/3 f114v.25/3 f114v.31/6"
+B,otail,0,1,f112r.2/3
+B,otain,0,22,f76r.52/8 f78v.26/3 f79r.24/4 f79v.17/8 f79v.35/7 f81v.5/2 f82v.23/3 f82v.35/5 f86v5.3/8 f107v.15/6 f108r.42/8 f111r.54/4 f111v.17/11 f111v.24/2 f111v.30/7 f111v.50/10 f112r.4/2 f113r.32/7 f113r.50/5 f113v.44/2 f114r.45/3 f114v.2/5
+B,otair,0,3,f80r.26/9 f105v.7/2 f107r.40/7
+B,otal,0,22,"f79r.16/4 f80r.14/11 f80r.33/3 f80v.14/4 f82v.35/6 f86v6.42/2,3 f86v5.5/4 f86v5.11/7 f95v1.2/7 f95v1.5/0 f103r.21/3 f103v.25/5 f105v.26/4 f108v.17/9 f112v.5/4 f113r.32/4 f113r.37/9 f114v.31/7 f116r.5/3 f116r.15/2 f116r.16/3"
+B,otal,0 1,1,"f79r.16/4 f80r.14/11 f80r.33/3 f80v.14/4 f82v.35/6 f86v6.42/2,3 f86v5.5/4 f86v5.11/7 f95v1.2/7 f95v1.5/0 f103r.21/3 f103v.25/5 f105v.26/4 f108v.17/9 f112v.5/4 f113r.32/4 f113r.37/9 f114v.31/7 f116r.5/3 f116r.15/2 f116r.16/3"
+B,otaldy,0,1,f78v.26/8
+B,otalkain,0,1,f114r.32/4
+B,otalor,0,1,f78v.32/5
+B,otalshdy,0,1,f79v.28/4
+B,otaly,0,1,f94r.6/3
+B,otam,0,11,f34v.4/9 f43v.7/6 f86v5.34/7 f104v.20/11 f105r.36/8 f108r.44/4 f108v.38/9 f111r.17/11 f112v.13/8 f112v.39/4 f114v.11/9
+B,otar,0,19,f78r.4/4 f80r.15/7 f81v.21/8 f84r.29/7 f85r1.4/7 f86v6.9/6 f86v5.27/3 f95v1.2/4 f105r.36/2 f105v.26/3 f112r.2/7 f112r.4/3 f113r.30/5 f113v.8/9 f113v.38/1 f115r.4/7 f115v.5/3 f116r.16/9 f116r.22/5
+B,otaral,0,1,f111r.41/9
+B,otarar,0,1,f116r.16/10
+B,otas,0,1,f43v.7/9
+B,otchdy,0,3,f66r.76/8 f85r1.4/8 f114r.40/9
+B,otchedain,0,1,f114r.32/5
+B,otchedey,0,1,f111r.12/2
+B,otchedy,0,4,f83r.22/1 f104r.7/3 f112v.13/2 f114v.25/2
+B,otcheey,0,1,f107r.7/5
+B,otcheochy,0,1,f104v.18/5
+B,otcheodaiin,0,1,f114v.21/5
+B,otcheody,0,1,f114v.31/2
+B,otchey,0,2,f78v.29/1 f79r.24/5
+B,otchodar,0,1,f106r.24/3
+B,otchy,0,1,f85r1.8/5
+B,otdady,0,1,f114v.1/7
+B,oteaiin,0,1,f103v.26/5
+B,oteain,0,1,f111v.31/1
+B,otechd,0,1,f83v.25/2
+B,otechedy,0,1,f103r.38/0
+B,otechy,0,1,f114v.22/6
+B,otedaiin,0,1,f105r.36/1
+B,otedain,0,1,f108v.3/7
+B,otedal,0,2,f114v.21/7 f116r.15/1
+B,otedam,0,3,f85r1.3/10 f107v.8/8 f108r.29/8
+B,otedy,0,28,"f76v.7/4,7 f76v.14/3,5 f76v.17/4 f76v.31/7 f77v.16/6 f78r.12/4 f78v.8/1 f80r.26/3 f81r.10/2 f81r.15/4 f83r.8/1 f83r.22/7 f84v.10/1 f84v.12/2 f85r1.3/1,7 f103r.32/5 f103v.30/5 f106r.10/7 f106r.46/2 f108r.29/6 f108r.38/3 f111v.5/3 f112r.35/7 f115v.23/3 f116r.8/7"
+B,otedy,0 2,1,"f76v.7/4,7 f76v.14/3,5 f76v.17/4 f76v.31/7 f77v.16/6 f78r.12/4 f78v.8/1 f80r.26/3 f81r.10/2 f81r.15/4 f83r.8/1 f83r.22/7 f84v.10/1 f84v.12/2 f85r1.3/1,7 f103r.32/5 f103v.30/5 f106r.10/7 f106r.46/2 f108r.29/6 f108r.38/3 f111v.5/3 f112r.35/7 f115v.23/3 f116r.8/7"
+B,otedy,0 3,1,"f76v.7/4,7 f76v.14/3,5 f76v.17/4 f76v.31/7 f77v.16/6 f78r.12/4 f78v.8/1 f80r.26/3 f81r.10/2 f81r.15/4 f83r.8/1 f83r.22/7 f84v.10/1 f84v.12/2 f85r1.3/1,7 f103r.32/5 f103v.30/5 f106r.10/7 f106r.46/2 f108r.29/6 f108r.38/3 f111v.5/3 f112r.35/7 f115v.23/3 f116r.8/7"
+B,otedy,0 6,1,"f76v.7/4,7 f76v.14/3,5 f76v.17/4 f76v.31/7 f77v.16/6 f78r.12/4 f78v.8/1 f80r.26/3 f81r.10/2 f81r.15/4 f83r.8/1 f83r.22/7 f84v.10/1 f84v.12/2 f85r1.3/1,7 f103r.32/5 f103v.30/5 f106r.10/7 f106r.46/2 f108r.29/6 f108r.38/3 f111v.5/3 f112r.35/7 f115v.23/3 f116r.8/7"
+B,otedyl,0,1,f76r.19/10
+B,oteeam,0,1,f103v.25/9
+B,oteed,0,2,f107r.2/4 f111r.17/9
+B,oteedal,0,1,f115v.30/5
+B,oteedar,0,1,f116r.8/6
+B,oteedy,0,20,f76r.48/6 f76v.7/3 f76v.11/6 f77r.11/7 f78v.8/3 f79r.41/3 f79v.25/4 f79v.35/9 f82v.9/7 f103v.25/3 f104v.10/5 f105v.3/9 f108r.49/0 f108v.35/8 f111r.14/6 f112v.39/5 f113r.50/9 f113v.49/2 f116r.5/6 f116r.15/3
+B,oteeedchey,0,1,f115r.17/9
+B,oteeey,0,2,f107r.5/2 f112v.11/3
+B,oteeodail,0,1,f86v5.3/6
+B,oteeol,0,2,f105r.15/8 f111r.44/1
+B,otees,0,1,f114r.40/7
+B,oteey,0,22,"f76r.38/0 f80r.36/3 f81r.8/4 f82r.26/6 f83v.7/1 f86v5.34/0 f103r.24/10 f103r.39/5 f103v.7/4 f103v.26/3 f106v.10/2 f107r.1/7 f107r.42/3 f107v.38/6,7 f108v.3/8 f111r.12/5 f111r.14/1,8 f112v.4/3 f113v.38/6 f116r.22/8"
+B,oteey,0 1,1,"f76r.38/0 f80r.36/3 f81r.8/4 f82r.26/6 f83v.7/1 f86v5.34/0 f103r.24/10 f103r.39/5 f103v.7/4 f103v.26/3 f106v.10/2 f107r.1/7 f107r.42/3 f107v.38/6,7 f108v.3/8 f111r.12/5 f111r.14/1,8 f112v.4/3 f113v.38/6 f116r.22/8"
+B,oteey,0 7,1,"f76r.38/0 f80r.36/3 f81r.8/4 f82r.26/6 f83v.7/1 f86v5.34/0 f103r.24/10 f103r.39/5 f103v.7/4 f103v.26/3 f106v.10/2 f107r.1/7 f107r.42/3 f107v.38/6,7 f108v.3/8 f111r.12/5 f111r.14/1,8 f112v.4/3 f113v.38/6 f116r.22/8"
+B,oteeykshy,0,1,f103r.30/7
+B,oteodar,0,1,f105r.36/7
+B,oteody,0,4,f43v.8/2 f85r1.25/1 f104r.37/6 f115v.6/7
+B,oteol,0,4,f81r.26/2 f84v.38/6 f103r.19/7 f113r.30/1
+B,oteolair,0,1,f111r.12/7
+B,oteor,0,2,f112r.23/7 f116r.3/5
+B,oteos,0,1,f43v.16/4
+B,otes,0,1,f111r.17/0
+B,otey,0,10,f75v.45/9 f76v.31/5 f78r.11/4 f80v.6/6 f81r.7/3 f81r.28/5 f103r.24/8 f103r.36/6 f103v.33/6 f112r.11/4
+B,otleey,0,1,f105v.19/2
+B,otlol,0,1,f80r.53/6
+B,otody,0,1,f95v1.13/3
+B,otol,0,9,f76v.32/8 f79v.35/5 f80r.21/5 f86v5.5/2 f105r.21/6 f106r.18/3 f107v.11/7 f114v.2/3 f114v.11/6
+B,otoloty,0,1,f86v5.36/5
+B,otor,0,4,f83r.23/7 f107r.1/4 f113v.8/8 f116r.5/7
+B,otorsheey,0,1,f113v.38/8
+B,ototar,0,1,f115v.44/0
+B,otoydy,0,1,f114v.23/7
+B,otshdy,0,1,f79v.21/5
+B,otshedy,0,2,f82v.28/7 f103r.44/4
+B,otsheody,0,1,f113v.12/1
+B,otshey,0,2,f79v.25/6 f86v5.5/3
+B,otshsaiin,0,1,f113r.34/2
+B,oty,0,13,f76r.40/10 f76v.32/9 f79r.27/8 f80r.16/10 f81r.8/2 f95r1.1/7 f95v1.2/5 f103r.24/4 f103v.25/6 f111r.10/11 f111r.44/10 f115v.44/7 f116r.5/9
+B,otychey,0,1,f112r.23/9
+B,oy,0,1,f112v.13/1
+B,oykeedy,0,1,f43v.7/2
+B,paichy,0,1,f107r.42/5
+B,paiin,0,1,f80r.18/0
+B,palar,0,1,f107v.20/0
+B,palshsar,0,1,f113r.34/0
+B,pchdar,0,1,f105v.8/8
+B,pchdarody,0,1,f115v.13/0
+B,pchdlar,0,1,f107r.1/0
+B,pchdol,0,1,f114v.1/0
+B,pchdy,0,2,f50r.3/7 f81v.16/9
+B,pcheam,0,1,f103r.21/0
+B,pchear,0,1,f103v.30/0
+B,pchedain,0,1,f40v.1/0
+B,pchedal,0,1,f83r.8/0
+B,pchedar,0,2,f104r.27/0 f111r.44/0
+B,pchedchdy,0,1,f114v.8/0
+B,pchedey,0,1,f111r.14/9
+B,pchedy,0,6,f26v.7/0 f81r.8/0 f81r.26/0 f82r.27/0 f103r.21/8 f105v.8/6
+B,pcheed,0,1,f115v.13/1
+B,pcheodain,0,1,f115r.19/0
+B,pcheody,0,1,f113r.37/5
+B,pcheol,0,2,f80v.6/2 f82v.38/0
+B,pcheoor,0,1,f113r.16/0
+B,pcheor,0,1,f104v.19/0
+B,pchey,0,1,f79v.28/0
+B,pchodain,0,2,f112v.15/0 f112v.27/0
+B,pchody,0,2,f115r.19/6 f115v.6/0
+B,pchoetal,0,1,f116r.15/0
+B,pchol,0,1,f103v.30/3
+B,pcholkal,0,1,f107v.20/8
+B,pcholkchdy,0,1,f103r.30/0
+B,pcholkeedy,0,1,f112r.27/0
+B,pcholky,0,2,f107r.42/0 f113v.38/0
+B,pcholor,0,1,f104r.39/0
+B,pchor,0,1,f86v5.27/0
+B,pchykar,0,1,f86v5.27/5
+B,pochedy,0,2,f50v.3/0 f108r.8/0
+B,pochey,0,1,f111v.31/0
+B,podair,0,1,f114r.4/8
+B,podshedy,0,1,f106r.24/0
+B,poeokeey,0,1,f111r.48/0
+B,pol,0,3,f77r.38/0 f79r.38/0 f114v.11/8
+B,polaiin,0,1,f79r.26/0
+B,polairy,0,1,f105v.1/0
+B,polched,0,1,f115v.13/4
+B,polchedy,0,4,f79r.7/0 f107v.35/0 f108r.29/0 f115r.19/4
+B,polcheolkain,0,1,f107v.8/0
+B,polshdy,0,1,f80v.37/0
+B,polshol,0,1,f80v.7/0
+B,polteshol,0,1,f80v.23/0
+B,poly,0,1,f103v.30/6
+B,por,0,1,f113r.16/8
+B,porain,0,1,f107v.45/0
+B,pshdy,0,1,f79v.12/0
+B,pshedy,0,1,f114v.23/0
+B,psheedy,0,1,f79r.9/2
+B,psheody,0,1,f104r.36/0
+B,pshoair,0,1,f106r.10/0
+B,pshodalos,0,1,f106v.18/0
+B,pshol,0,1,f80v.27/0
+B,pychory,0,1,f108r.35/0
+B,qaiin,0,1,f108r.8/9
+B,qchar,0,1,f113r.30/6
+B,qckhedy,0,1,f78r.5/0
+B,qcthdys,0,1,f81r.26/6
+B,qcthey,0,1,f82r.23/1
+B,qeear,0,1,f111r.47/4
+B,qeedy,0,1,f76v.36/5
+B,qeeey,0,3,f76r.17/3 f107r.2/11 f108r.38/4
+B,qekaiin,0,1,f83r.4/7
+B,qekchdy,0,2,f76v.17/5 f107v.18/2
+B,qekeeey,0,1,f104r.27/9
+B,qeol,0,1,f112r.11/2
+B,qepchedy,0,1,f77r.44/1
+B,qepoepy,0,1,f114v.6/7
+B,qetain,0,1,f111v.30/6
+B,qetam,0,1,f108r.8/11
+B,qetedy,0,1,f77v.6/0
+B,qkain,0,1,f103v.44/0
+B,qo,0,8,f76r.20/1 f76r.30/4 f76v.7/1 f83v.32/3 f111v.21/11 f112v.4/1 f116r.3/7 f116r.42/0
+B,qoaiin,0,4,f31r.12/0 f104r.37/2 f108r.27/2 f115r.32/5
+B,qoain,0,1,f112r.23/0
+B,qoal,0,2,f83v.12/5 f108r.28/2
+B,qoar,0,1,f104r.39/6
+B,qocheo,0,1,f106r.9/5
+B,qochey,0,2,f79r.29/1 f104v.20/4
+B,qockhed,0,1,f114v.9/6
+B,qockhedy,0,1,f76v.18/1
+B,qocphdy,0,1,f114v.1/6
+B,qocthedy,0,1,f66r.76/2
+B,qocthes,0,1,f82v.13/1
+B,qod,0,1,f111r.29/12
+B,qodaiin,0,6,f85r1.5/2 f86v5.31/6 f95r2.1/4 f95v1.8/2 f106v.10/3 f114r.18/5
+B,qodain,0,5,"f95v1.13/1 f104r.7/4,7 f112r.10/3 f115r.5/4"
+B,qodain,0 3,1,"f95v1.13/1 f104r.7/4,7 f112r.10/3 f115r.5/4"
+B,qodair,0,1,f114r.14/3
+B,qodal,0,1,f85r1.8/6
+B,qodeedy,0,1,f114v.24/5
+B,qodeey,0,1,f76v.18/2
+B,qody,0,1,f79r.29/2
+B,qodykey,0,1,f77v.8/3
+B,qoedaiin,0,2,f105v.3/1 f114r.40/2
+B,qoedeey,0,1,f114r.10/2
+B,qoeedy,0,6,f77r.38/2 f81v.16/2 f84v.6/1 f84v.10/4 f112v.21/3 f114v.8/6
+B,qoeeedy,0,1,f76v.17/6
+B,qoeeey,0,1,f104v.4/9
+B,qoeekeedy,0,1,f76v.14/8
+B,qoeeo,0,1,f83v.12/2
+B,qoeeody,0,1,f114r.18/4
+B,qoeey,0,3,f105r.21/2 f112v.27/3 f112v.28/9
+B,qoeky,0,1,f104v.8/9
+B,qof,0,1,f94r.6/9
+B,qofchdar,0,1,f114v.20/6
+B,qofchdy,0,1,f108r.35/5
+B,qofchedy,0,3,f81v.15/5 f113r.16/4 f115r.19/8
+B,qoiiin,0,1,f111v.50/1
+B,qoiin,0,3,f106r.7/1 f112r.23/1 f112v.28/5
+B,qok,0,2,f82v.25/0 f111r.6/4
+B,qokaiii,0,1,f107v.40/2
+B,qokaiiin,0,1,f104v.18/1
+B,qokaiin,0,67,"f39r.9/3 f40v.10/2 f55r.12/7 f76r.56/0 f76v.32/4 f77r.11/1 f77r.14/4 f77r.16/3 f77r.26/2 f77r.35/5 f77r.38/3 f77v.18/0 f77v.30/5 f77v.40/4 f78v.26/0 f79v.17/5 f80r.26/8 f80v.3/2 f80v.6/5 f82r.26/7 f82v.26/8 f82v.29/4 f82v.38/2 f83r.3/7 f83r.6/4 f83r.11/2 f83r.14/6 f83v.8/1 f83v.16/6 f83v.27/3 f84v.37/1 f85r1.25/3 f86v6.41/0 f94v.7/2 f95r1.1/6 f103r.19/4 f103r.43/10 f103r.53/2 f103v.7/9 f104r.21/1 f104r.27/1 f104r.37/7 f104v.10/2 f104v.18/2 f104v.21/2 f106r.25/4 f106r.46/4 f106v.36/2 f107r.25/4 f107r.40/2 f107r.44/3 f107v.8/4 f107v.10/3 f107v.30/8 f107v.35/6 f107v.38/3 f108r.12/5 f111v.19/0,10 f112v.13/7 f112v.21/6 f113r.37/1 f113r.51/1 f114r.26/2 f114r.32/2 f114v.22/2 f114v.35/3"
+B,qokaiin,0 10,1,"f39r.9/3 f40v.10/2 f55r.12/7 f76r.56/0 f76v.32/4 f77r.11/1 f77r.14/4 f77r.16/3 f77r.26/2 f77r.35/5 f77r.38/3 f77v.18/0 f77v.30/5 f77v.40/4 f78v.26/0 f79v.17/5 f80r.26/8 f80v.3/2 f80v.6/5 f82r.26/7 f82v.26/8 f82v.29/4 f82v.38/2 f83r.3/7 f83r.6/4 f83r.11/2 f83r.14/6 f83v.8/1 f83v.16/6 f83v.27/3 f84v.37/1 f85r1.25/3 f86v6.41/0 f94v.7/2 f95r1.1/6 f103r.19/4 f103r.43/10 f103r.53/2 f103v.7/9 f104r.21/1 f104r.27/1 f104r.37/7 f104v.10/2 f104v.18/2 f104v.21/2 f106r.25/4 f106r.46/4 f106v.36/2 f107r.25/4 f107r.40/2 f107r.44/3 f107v.8/4 f107v.10/3 f107v.30/8 f107v.35/6 f107v.38/3 f108r.12/5 f111v.19/0,10 f112v.13/7 f112v.21/6 f113r.37/1 f113r.51/1 f114r.26/2 f114r.32/2 f114v.22/2 f114v.35/3"
+B,qokaiir,0,1,f82v.27/3
+B,qokaim,0,1,f112v.28/10
+B,qokain,0,86,"f75v.46/6 f76r.30/8 f77r.20/4 f77r.27/1 f77r.28/2 f77r.31/0 f77r.35/3 f77r.37/3 f77v.16/5 f77v.27/1,7 f78r.5/5 f78r.9/4 f78r.22/1 f78r.32/2 f78r.41/3 f78v.8/2 f78v.11/7 f79r.7/6 f79r.16/6 f79r.41/0 f79v.2/4 f79v.13/4 f79v.28/2 f80r.14/4 f80r.15/4 f80r.16/5 f80r.18/2,9 f80r.32/5 f80r.36/4,8 f80r.44/0,4 f80r.46/0,4 f80v.14/1 f80v.27/4 f80v.29/0 f80v.39/3 f82r.31/6 f82v.8/0 f82v.13/4 f82v.16/6 f82v.27/0 f82v.28/6 f82v.34/1 f82v.35/4 f83r.16/5 f83v.12/9 f83v.26/5 f84r.19/5 f84v.18/8 f86v6.42/1,9 f95v1.2/3 f103r.19/6 f103r.38/1 f103v.33/2 f106r.9/2 f106r.10/2 f106r.25/8 f106r.46/6 f106v.6/8 f107r.5/8 f107v.4/3 f107v.7/3 f107v.14/7 f107v.18/0 f108v.37/9 f111v.17/4 f111v.19/3,5 f111v.21/12 f111v.30/3 f111v.31/6 f111v.39/4,8 f112v.15/4 f115r.42/6,7 f115v.39/4 f116r.8/4 f116r.22/3 f116r.42/1,3"
+B,qokain,0 1,1,"f75v.46/6 f76r.30/8 f77r.20/4 f77r.27/1 f77r.28/2 f77r.31/0 f77r.35/3 f77r.37/3 f77v.16/5 f77v.27/1,7 f78r.5/5 f78r.9/4 f78r.22/1 f78r.32/2 f78r.41/3 f78v.8/2 f78v.11/7 f79r.7/6 f79r.16/6 f79r.41/0 f79v.2/4 f79v.13/4 f79v.28/2 f80r.14/4 f80r.15/4 f80r.16/5 f80r.18/2,9 f80r.32/5 f80r.36/4,8 f80r.44/0,4 f80r.46/0,4 f80v.14/1 f80v.27/4 f80v.29/0 f80v.39/3 f82r.31/6 f82v.8/0 f82v.13/4 f82v.16/6 f82v.27/0 f82v.28/6 f82v.34/1 f82v.35/4 f83r.16/5 f83v.12/9 f83v.26/5 f84r.19/5 f84v.18/8 f86v6.42/1,9 f95v1.2/3 f103r.19/6 f103r.38/1 f103v.33/2 f106r.9/2 f106r.10/2 f106r.25/8 f106r.46/6 f106v.6/8 f107r.5/8 f107v.4/3 f107v.7/3 f107v.14/7 f107v.18/0 f108v.37/9 f111v.17/4 f111v.19/3,5 f111v.21/12 f111v.30/3 f111v.31/6 f111v.39/4,8 f112v.15/4 f115r.42/6,7 f115v.39/4 f116r.8/4 f116r.22/3 f116r.42/1,3"
+B,qokain,0 2,2,"f75v.46/6 f76r.30/8 f77r.20/4 f77r.27/1 f77r.28/2 f77r.31/0 f77r.35/3 f77r.37/3 f77v.16/5 f77v.27/1,7 f78r.5/5 f78r.9/4 f78r.22/1 f78r.32/2 f78r.41/3 f78v.8/2 f78v.11/7 f79r.7/6 f79r.16/6 f79r.41/0 f79v.2/4 f79v.13/4 f79v.28/2 f80r.14/4 f80r.15/4 f80r.16/5 f80r.18/2,9 f80r.32/5 f80r.36/4,8 f80r.44/0,4 f80r.46/0,4 f80v.14/1 f80v.27/4 f80v.29/0 f80v.39/3 f82r.31/6 f82v.8/0 f82v.13/4 f82v.16/6 f82v.27/0 f82v.28/6 f82v.34/1 f82v.35/4 f83r.16/5 f83v.12/9 f83v.26/5 f84r.19/5 f84v.18/8 f86v6.42/1,9 f95v1.2/3 f103r.19/6 f103r.38/1 f103v.33/2 f106r.9/2 f106r.10/2 f106r.25/8 f106r.46/6 f106v.6/8 f107r.5/8 f107v.4/3 f107v.7/3 f107v.14/7 f107v.18/0 f108v.37/9 f111v.17/4 f111v.19/3,5 f111v.21/12 f111v.30/3 f111v.31/6 f111v.39/4,8 f112v.15/4 f115r.42/6,7 f115v.39/4 f116r.8/4 f116r.22/3 f116r.42/1,3"
+B,qokain,0 4,4,"f75v.46/6 f76r.30/8 f77r.20/4 f77r.27/1 f77r.28/2 f77r.31/0 f77r.35/3 f77r.37/3 f77v.16/5 f77v.27/1,7 f78r.5/5 f78r.9/4 f78r.22/1 f78r.32/2 f78r.41/3 f78v.8/2 f78v.11/7 f79r.7/6 f79r.16/6 f79r.41/0 f79v.2/4 f79v.13/4 f79v.28/2 f80r.14/4 f80r.15/4 f80r.16/5 f80r.18/2,9 f80r.32/5 f80r.36/4,8 f80r.44/0,4 f80r.46/0,4 f80v.14/1 f80v.27/4 f80v.29/0 f80v.39/3 f82r.31/6 f82v.8/0 f82v.13/4 f82v.16/6 f82v.27/0 f82v.28/6 f82v.34/1 f82v.35/4 f83r.16/5 f83v.12/9 f83v.26/5 f84r.19/5 f84v.18/8 f86v6.42/1,9 f95v1.2/3 f103r.19/6 f103r.38/1 f103v.33/2 f106r.9/2 f106r.10/2 f106r.25/8 f106r.46/6 f106v.6/8 f107r.5/8 f107v.4/3 f107v.7/3 f107v.14/7 f107v.18/0 f108v.37/9 f111v.17/4 f111v.19/3,5 f111v.21/12 f111v.30/3 f111v.31/6 f111v.39/4,8 f112v.15/4 f115r.42/6,7 f115v.39/4 f116r.8/4 f116r.22/3 f116r.42/1,3"
+B,qokain,0 6,1,"f75v.46/6 f76r.30/8 f77r.20/4 f77r.27/1 f77r.28/2 f77r.31/0 f77r.35/3 f77r.37/3 f77v.16/5 f77v.27/1,7 f78r.5/5 f78r.9/4 f78r.22/1 f78r.32/2 f78r.41/3 f78v.8/2 f78v.11/7 f79r.7/6 f79r.16/6 f79r.41/0 f79v.2/4 f79v.13/4 f79v.28/2 f80r.14/4 f80r.15/4 f80r.16/5 f80r.18/2,9 f80r.32/5 f80r.36/4,8 f80r.44/0,4 f80r.46/0,4 f80v.14/1 f80v.27/4 f80v.29/0 f80v.39/3 f82r.31/6 f82v.8/0 f82v.13/4 f82v.16/6 f82v.27/0 f82v.28/6 f82v.34/1 f82v.35/4 f83r.16/5 f83v.12/9 f83v.26/5 f84r.19/5 f84v.18/8 f86v6.42/1,9 f95v1.2/3 f103r.19/6 f103r.38/1 f103v.33/2 f106r.9/2 f106r.10/2 f106r.25/8 f106r.46/6 f106v.6/8 f107r.5/8 f107v.4/3 f107v.7/3 f107v.14/7 f107v.18/0 f108v.37/9 f111v.17/4 f111v.19/3,5 f111v.21/12 f111v.30/3 f111v.31/6 f111v.39/4,8 f112v.15/4 f115r.42/6,7 f115v.39/4 f116r.8/4 f116r.22/3 f116r.42/1,3"
+B,qokain,0 7,1,"f75v.46/6 f76r.30/8 f77r.20/4 f77r.27/1 f77r.28/2 f77r.31/0 f77r.35/3 f77r.37/3 f77v.16/5 f77v.27/1,7 f78r.5/5 f78r.9/4 f78r.22/1 f78r.32/2 f78r.41/3 f78v.8/2 f78v.11/7 f79r.7/6 f79r.16/6 f79r.41/0 f79v.2/4 f79v.13/4 f79v.28/2 f80r.14/4 f80r.15/4 f80r.16/5 f80r.18/2,9 f80r.32/5 f80r.36/4,8 f80r.44/0,4 f80r.46/0,4 f80v.14/1 f80v.27/4 f80v.29/0 f80v.39/3 f82r.31/6 f82v.8/0 f82v.13/4 f82v.16/6 f82v.27/0 f82v.28/6 f82v.34/1 f82v.35/4 f83r.16/5 f83v.12/9 f83v.26/5 f84r.19/5 f84v.18/8 f86v6.42/1,9 f95v1.2/3 f103r.19/6 f103r.38/1 f103v.33/2 f106r.9/2 f106r.10/2 f106r.25/8 f106r.46/6 f106v.6/8 f107r.5/8 f107v.4/3 f107v.7/3 f107v.14/7 f107v.18/0 f108v.37/9 f111v.17/4 f111v.19/3,5 f111v.21/12 f111v.30/3 f111v.31/6 f111v.39/4,8 f112v.15/4 f115r.42/6,7 f115v.39/4 f116r.8/4 f116r.22/3 f116r.42/1,3"
+B,qokain,0 8,1,"f75v.46/6 f76r.30/8 f77r.20/4 f77r.27/1 f77r.28/2 f77r.31/0 f77r.35/3 f77r.37/3 f77v.16/5 f77v.27/1,7 f78r.5/5 f78r.9/4 f78r.22/1 f78r.32/2 f78r.41/3 f78v.8/2 f78v.11/7 f79r.7/6 f79r.16/6 f79r.41/0 f79v.2/4 f79v.13/4 f79v.28/2 f80r.14/4 f80r.15/4 f80r.16/5 f80r.18/2,9 f80r.32/5 f80r.36/4,8 f80r.44/0,4 f80r.46/0,4 f80v.14/1 f80v.27/4 f80v.29/0 f80v.39/3 f82r.31/6 f82v.8/0 f82v.13/4 f82v.16/6 f82v.27/0 f82v.28/6 f82v.34/1 f82v.35/4 f83r.16/5 f83v.12/9 f83v.26/5 f84r.19/5 f84v.18/8 f86v6.42/1,9 f95v1.2/3 f103r.19/6 f103r.38/1 f103v.33/2 f106r.9/2 f106r.10/2 f106r.25/8 f106r.46/6 f106v.6/8 f107r.5/8 f107v.4/3 f107v.7/3 f107v.14/7 f107v.18/0 f108v.37/9 f111v.17/4 f111v.19/3,5 f111v.21/12 f111v.30/3 f111v.31/6 f111v.39/4,8 f112v.15/4 f115r.42/6,7 f115v.39/4 f116r.8/4 f116r.22/3 f116r.42/1,3"
+B,qokair,0,2,f107v.8/1 f107v.10/2
+B,qokal,0,47,"f66r.77/3 f76r.38/4 f76r.48/9 f77v.12/5 f77v.13/7 f77v.18/4 f77v.36/1 f79r.8/2,7 f79r.9/7 f79r.29/3 f79v.21/1 f80r.31/0 f80r.53/3 f80v.22/1 f80v.44/0 f81v.15/0 f81v.24/2 f82v.9/3 f82v.18/6 f82v.25/7 f82v.26/6 f82v.35/8 f83r.6/2 f83r.23/2 f83v.7/6,9 f83v.16/1 f83v.19/3 f83v.32/4 f84r.31/4 f84v.37/7 f86v5.29/4 f95r2.5/1 f103r.21/4 f103r.24/3 f103r.32/3 f103r.43/6 f106r.40/7 f107r.25/7 f107v.14/4,5 f107v.15/1 f108v.49/10 f111r.54/3 f111v.20/1 f111v.39/1"
+B,qokal,0 1,1,"f66r.77/3 f76r.38/4 f76r.48/9 f77v.12/5 f77v.13/7 f77v.18/4 f77v.36/1 f79r.8/2,7 f79r.9/7 f79r.29/3 f79v.21/1 f80r.31/0 f80r.53/3 f80v.22/1 f80v.44/0 f81v.15/0 f81v.24/2 f82v.9/3 f82v.18/6 f82v.25/7 f82v.26/6 f82v.35/8 f83r.6/2 f83r.23/2 f83v.7/6,9 f83v.16/1 f83v.19/3 f83v.32/4 f84r.31/4 f84v.37/7 f86v5.29/4 f95r2.5/1 f103r.21/4 f103r.24/3 f103r.32/3 f103r.43/6 f106r.40/7 f107r.25/7 f107v.14/4,5 f107v.15/1 f108v.49/10 f111r.54/3 f111v.20/1 f111v.39/1"
+B,qokal,0 3,1,"f66r.77/3 f76r.38/4 f76r.48/9 f77v.12/5 f77v.13/7 f77v.18/4 f77v.36/1 f79r.8/2,7 f79r.9/7 f79r.29/3 f79v.21/1 f80r.31/0 f80r.53/3 f80v.22/1 f80v.44/0 f81v.15/0 f81v.24/2 f82v.9/3 f82v.18/6 f82v.25/7 f82v.26/6 f82v.35/8 f83r.6/2 f83r.23/2 f83v.7/6,9 f83v.16/1 f83v.19/3 f83v.32/4 f84r.31/4 f84v.37/7 f86v5.29/4 f95r2.5/1 f103r.21/4 f103r.24/3 f103r.32/3 f103r.43/6 f106r.40/7 f107r.25/7 f107v.14/4,5 f107v.15/1 f108v.49/10 f111r.54/3 f111v.20/1 f111v.39/1"
+B,qokal,0 5,1,"f66r.77/3 f76r.38/4 f76r.48/9 f77v.12/5 f77v.13/7 f77v.18/4 f77v.36/1 f79r.8/2,7 f79r.9/7 f79r.29/3 f79v.21/1 f80r.31/0 f80r.53/3 f80v.22/1 f80v.44/0 f81v.15/0 f81v.24/2 f82v.9/3 f82v.18/6 f82v.25/7 f82v.26/6 f82v.35/8 f83r.6/2 f83r.23/2 f83v.7/6,9 f83v.16/1 f83v.19/3 f83v.32/4 f84r.31/4 f84v.37/7 f86v5.29/4 f95r2.5/1 f103r.21/4 f103r.24/3 f103r.32/3 f103r.43/6 f106r.40/7 f107r.25/7 f107v.14/4,5 f107v.15/1 f108v.49/10 f111r.54/3 f111v.20/1 f111v.39/1"
+B,qokalchdy,0,1,f108r.35/8
+B,qokaldy,0,1,f66r.69/1
+B,qokalol,0,1,f83v.7/2
+B,qokaloro,0,1,f76r.17/11
+B,qokaly,0,3,f66r.76/5 f77r.26/5 f83v.25/7
+B,qokam,0,5,f77v.40/8 f79r.9/8 f79r.16/8 f106r.7/3 f115v.2/9
+B,qokan,0,5,f78r.14/7 f79v.35/10 f80r.45/2 f103v.25/2 f116r.42/8
+B,qokar,0,34,"f66r.54/3 f75r.31/3 f75v.45/1 f76r.19/5 f76r.43/3 f77r.19/5 f78v.21/5 f78v.30/8 f78v.32/4 f79r.7/1,9 f79r.9/3 f79v.40/8 f80r.16/2 f80r.18/5 f80r.43/2 f81r.28/2 f82r.7/2 f82v.13/2 f82v.18/3 f82v.28/4 f83v.26/3 f86v5.3/2 f86v5.29/2 f95v1.2/9 f106r.9/6 f107v.14/3 f107v.17/8 f108r.8/6 f108v.6/7 f111v.24/1,9 f111v.36/3 f115v.2/3"
+B,qokar,0 8,2,"f66r.54/3 f75r.31/3 f75v.45/1 f76r.19/5 f76r.43/3 f77r.19/5 f78v.21/5 f78v.30/8 f78v.32/4 f79r.7/1,9 f79r.9/3 f79v.40/8 f80r.16/2 f80r.18/5 f80r.43/2 f81r.28/2 f82r.7/2 f82v.13/2 f82v.18/3 f82v.28/4 f83v.26/3 f86v5.3/2 f86v5.29/2 f95v1.2/9 f106r.9/6 f107v.14/3 f107v.17/8 f108r.8/6 f108v.6/7 f111v.24/1,9 f111v.36/3 f115v.2/3"
+B,qokas,0,1,f80v.14/3
+B,qokchd,0,1,f113r.30/9
+B,qokchdain,0,1,f115v.6/3
+B,qokchdy,0,12,"f50r.5/2,3,7 f79r.26/4 f81v.18/0 f83r.16/1 f85r1.3/6 f85r1.8/4 f107r.25/6 f114v.21/6 f115v.2/6 f116r.5/2"
+B,qokchdy,0 1,1,"f50r.5/2,3,7 f79r.26/4 f81v.18/0 f83r.16/1 f85r1.3/6 f85r1.8/4 f107r.25/6 f114v.21/6 f115v.2/6 f116r.5/2"
+B,qokchdy,0 1 5,1,"f50r.5/2,3,7 f79r.26/4 f81v.18/0 f83r.16/1 f85r1.3/6 f85r1.8/4 f107r.25/6 f114v.21/6 f115v.2/6 f116r.5/2"
+B,qokchdy,0 4,1,"f50r.5/2,3,7 f79r.26/4 f81v.18/0 f83r.16/1 f85r1.3/6 f85r1.8/4 f107r.25/6 f114v.21/6 f115v.2/6 f116r.5/2"
+B,qokchdy,0 5,1,"f50r.5/2,3,7 f79r.26/4 f81v.18/0 f83r.16/1 f85r1.3/6 f85r1.8/4 f107r.25/6 f114v.21/6 f115v.2/6 f116r.5/2"
+B,qokchedy,0,9,f83r.14/0 f106r.21/1 f106r.24/1 f113v.8/7 f114r.13/0 f114r.40/3 f114v.14/5 f114v.20/4 f115r.13/2
+B,qokcheey,0,1,f113r.18/9
+B,qokchey,0,12,"f79v.2/1 f82v.16/5 f84v.38/0 f86v3.17/1 f107r.36/7 f107v.11/3 f107v.18/1 f107v.38/2 f113r.7/2 f115r.19/1 f115v.44/3,4"
+B,qokchey,0 1,1,"f79v.2/1 f82v.16/5 f84v.38/0 f86v3.17/1 f107r.36/7 f107v.11/3 f107v.18/1 f107v.38/2 f113r.7/2 f115r.19/1 f115v.44/3,4"
+B,qokchy,0,5,f34v.2/1 f77v.26/7 f104v.15/3 f104v.19/6 f107r.1/3
+B,qokeal,0,1,f108v.45/9
+B,qokear,0,3,f77r.44/4 f107r.5/5 f111r.10/3
+B,qokechckhy,0,1,f80r.15/6
+B,qokechedy,0,3,f82v.29/6 f108v.3/6 f111r.23/9
+B,qokechy,0,2,f85r1.4/1 f111r.41/3
+B,qoked,0,1,f75r.31/6
+B,qokedain,0,1,f114v.8/2
+B,qokedal,0,1,f105r.21/4
+B,qokedar,0,3,f34v.4/3 f76r.40/7 f112v.15/6
+B,qokededy,0,1,f78r.14/6
+B,qokedy,0,93,"f26r.6/1 f31r.7/4 f31r.8/1 f50r.3/4 f50v.3/6 f66r.76/3 f66v.5/2 f75r.31/7 f75r.38/2,3 f75v.46/3,4 f76r.52/1,3 f76v.7/8 f76v.11/5,8 f76v.17/7 f76v.18/4 f76v.41/3 f77r.21/3 f77v.6/9 f77v.8/4 f77v.12/2 f77v.16/4 f77v.26/4 f77v.30/3 f77v.34/6 f77v.36/3,5 f78r.4/1 f78r.5/4 f78r.8/1,3 f78r.9/2 f78r.24/3 f78r.32/0 f78v.8/0 f78v.13/2 f79r.24/3 f79v.12/2,4 f80r.15/0 f80r.40/5 f80v.6/7 f81r.19/0 f81v.2/0 f81v.12/4 f81v.18/6,7 f82v.8/5 f82v.9/8 f82v.16/0 f83r.4/2 f83r.11/5 f83r.20/3,6 f83r.23/4 f83v.2/2,6 f84r.31/8 f84v.8/0 f84v.12/1,4 f84v.22/4 f84v.28/2 f84v.30/3 f84v.32/0 f84v.33/2 f95v1.2/6 f103r.32/2 f103r.53/1 f105r.21/3 f105v.3/7 f106r.10/4,6 f108r.27/7 f108r.30/4 f108r.33/2 f108r.34/2 f108r.45/6,9 f108v.38/5 f111r.23/5 f111r.29/10 f111v.5/4 f112r.11/6 f112r.30/7 f112v.33/3 f114v.8/4 f114v.21/4 f115r.5/6 f115v.39/3"
+B,qokedy,0 1,3,"f26r.6/1 f31r.7/4 f31r.8/1 f50r.3/4 f50v.3/6 f66r.76/3 f66v.5/2 f75r.31/7 f75r.38/2,3 f75v.46/3,4 f76r.52/1,3 f76v.7/8 f76v.11/5,8 f76v.17/7 f76v.18/4 f76v.41/3 f77r.21/3 f77v.6/9 f77v.8/4 f77v.12/2 f77v.16/4 f77v.26/4 f77v.30/3 f77v.34/6 f77v.36/3,5 f78r.4/1 f78r.5/4 f78r.8/1,3 f78r.9/2 f78r.24/3 f78r.32/0 f78v.8/0 f78v.13/2 f79r.24/3 f79v.12/2,4 f80r.15/0 f80r.40/5 f80v.6/7 f81r.19/0 f81v.2/0 f81v.12/4 f81v.18/6,7 f82v.8/5 f82v.9/8 f82v.16/0 f83r.4/2 f83r.11/5 f83r.20/3,6 f83r.23/4 f83v.2/2,6 f84r.31/8 f84v.8/0 f84v.12/1,4 f84v.22/4 f84v.28/2 f84v.30/3 f84v.32/0 f84v.33/2 f95v1.2/6 f103r.32/2 f103r.53/1 f105r.21/3 f105v.3/7 f106r.10/4,6 f108r.27/7 f108r.30/4 f108r.33/2 f108r.34/2 f108r.45/6,9 f108v.38/5 f111r.23/5 f111r.29/10 f111v.5/4 f112r.11/6 f112r.30/7 f112v.33/3 f114v.8/4 f114v.21/4 f115r.5/6 f115v.39/3"
+B,qokedy,0 2,5,"f26r.6/1 f31r.7/4 f31r.8/1 f50r.3/4 f50v.3/6 f66r.76/3 f66v.5/2 f75r.31/7 f75r.38/2,3 f75v.46/3,4 f76r.52/1,3 f76v.7/8 f76v.11/5,8 f76v.17/7 f76v.18/4 f76v.41/3 f77r.21/3 f77v.6/9 f77v.8/4 f77v.12/2 f77v.16/4 f77v.26/4 f77v.30/3 f77v.34/6 f77v.36/3,5 f78r.4/1 f78r.5/4 f78r.8/1,3 f78r.9/2 f78r.24/3 f78r.32/0 f78v.8/0 f78v.13/2 f79r.24/3 f79v.12/2,4 f80r.15/0 f80r.40/5 f80v.6/7 f81r.19/0 f81v.2/0 f81v.12/4 f81v.18/6,7 f82v.8/5 f82v.9/8 f82v.16/0 f83r.4/2 f83r.11/5 f83r.20/3,6 f83r.23/4 f83v.2/2,6 f84r.31/8 f84v.8/0 f84v.12/1,4 f84v.22/4 f84v.28/2 f84v.30/3 f84v.32/0 f84v.33/2 f95v1.2/6 f103r.32/2 f103r.53/1 f105r.21/3 f105v.3/7 f106r.10/4,6 f108r.27/7 f108r.30/4 f108r.33/2 f108r.34/2 f108r.45/6,9 f108v.38/5 f111r.23/5 f111r.29/10 f111v.5/4 f112r.11/6 f112r.30/7 f112v.33/3 f114v.8/4 f114v.21/4 f115r.5/6 f115v.39/3"
+B,qokedy,0 3,4,"f26r.6/1 f31r.7/4 f31r.8/1 f50r.3/4 f50v.3/6 f66r.76/3 f66v.5/2 f75r.31/7 f75r.38/2,3 f75v.46/3,4 f76r.52/1,3 f76v.7/8 f76v.11/5,8 f76v.17/7 f76v.18/4 f76v.41/3 f77r.21/3 f77v.6/9 f77v.8/4 f77v.12/2 f77v.16/4 f77v.26/4 f77v.30/3 f77v.34/6 f77v.36/3,5 f78r.4/1 f78r.5/4 f78r.8/1,3 f78r.9/2 f78r.24/3 f78r.32/0 f78v.8/0 f78v.13/2 f79r.24/3 f79v.12/2,4 f80r.15/0 f80r.40/5 f80v.6/7 f81r.19/0 f81v.2/0 f81v.12/4 f81v.18/6,7 f82v.8/5 f82v.9/8 f82v.16/0 f83r.4/2 f83r.11/5 f83r.20/3,6 f83r.23/4 f83v.2/2,6 f84r.31/8 f84v.8/0 f84v.12/1,4 f84v.22/4 f84v.28/2 f84v.30/3 f84v.32/0 f84v.33/2 f95v1.2/6 f103r.32/2 f103r.53/1 f105r.21/3 f105v.3/7 f106r.10/4,6 f108r.27/7 f108r.30/4 f108r.33/2 f108r.34/2 f108r.45/6,9 f108v.38/5 f111r.23/5 f111r.29/10 f111v.5/4 f112r.11/6 f112r.30/7 f112v.33/3 f114v.8/4 f114v.21/4 f115r.5/6 f115v.39/3"
+B,qokedy,0 4,1,"f26r.6/1 f31r.7/4 f31r.8/1 f50r.3/4 f50v.3/6 f66r.76/3 f66v.5/2 f75r.31/7 f75r.38/2,3 f75v.46/3,4 f76r.52/1,3 f76v.7/8 f76v.11/5,8 f76v.17/7 f76v.18/4 f76v.41/3 f77r.21/3 f77v.6/9 f77v.8/4 f77v.12/2 f77v.16/4 f77v.26/4 f77v.30/3 f77v.34/6 f77v.36/3,5 f78r.4/1 f78r.5/4 f78r.8/1,3 f78r.9/2 f78r.24/3 f78r.32/0 f78v.8/0 f78v.13/2 f79r.24/3 f79v.12/2,4 f80r.15/0 f80r.40/5 f80v.6/7 f81r.19/0 f81v.2/0 f81v.12/4 f81v.18/6,7 f82v.8/5 f82v.9/8 f82v.16/0 f83r.4/2 f83r.11/5 f83r.20/3,6 f83r.23/4 f83v.2/2,6 f84r.31/8 f84v.8/0 f84v.12/1,4 f84v.22/4 f84v.28/2 f84v.30/3 f84v.32/0 f84v.33/2 f95v1.2/6 f103r.32/2 f103r.53/1 f105r.21/3 f105v.3/7 f106r.10/4,6 f108r.27/7 f108r.30/4 f108r.33/2 f108r.34/2 f108r.45/6,9 f108v.38/5 f111r.23/5 f111r.29/10 f111v.5/4 f112r.11/6 f112r.30/7 f112v.33/3 f114v.8/4 f114v.21/4 f115r.5/6 f115v.39/3"
+B,qokeeal,0,1,f111r.41/7
+B,qokeear,0,1,f112v.27/5
+B,qokeed,0,5,f75v.45/6 f107r.5/4 f108r.17/3 f111v.5/0 f115r.5/7
+B,qokeedy,0,103,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 1,8,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 1 3,1,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 1 4,1,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 2,2,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 3,5,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 3 4,1,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 4,2,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 5,1,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 6,1,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeedy,0 7,1,"f75r.38/0,1,4 f76r.17/7 f76r.52/2 f76v.14/0 f77r.11/6 f77r.14/6 f77r.16/6 f77r.19/0,3,4 f77r.20/2 f77r.21/2 f77r.26/1 f77r.27/4 f77r.29/2,3 f77v.8/2 f77v.13/3 f77v.40/7 f78r.4/0 f78r.24/0 f78v.8/4 f78v.13/6 f79r.27/0 f79v.4/0,1 f79v.13/7 f79v.16/4 f79v.40/7 f80r.15/1 f80r.16/1,7 f80r.18/4 f80r.31/6 f80v.33/0 f80v.37/1 f80v.39/7 f81r.9/2 f81r.15/3 f82r.26/1 f82r.27/3,6 f82v.18/1,8 f83r.6/6 f83r.14/1 f83r.22/2 f83v.7/8 f83v.12/6 f83v.19/2 f84r.29/0 f84v.8/2 f84v.10/3 f84v.18/1 f84v.38/1 f85r1.4/5 f103r.21/10 f103r.36/3 f104v.4/10 f105v.4/2 f106r.18/2 f106r.46/3 f107v.35/8 f108r.38/2 f108r.42/2 f108r.49/2,3 f108v.6/5 f108v.35/4,7 f108v.38/1,2,4 f108v.45/5,6 f108v.47/3 f108v.49/7 f108v.52/2,3 f111r.6/7 f111r.12/1,6 f111r.29/9 f111r.48/4 f111v.5/7 f111v.40/7 f112r.4/0 f112v.4/4,6 f112v.15/2 f112v.26/4 f112v.33/4 f112v.34/4 f112v.36/5 f113r.16/2 f114r.10/0 f114v.5/1 f115r.4/1 f115r.32/4 f115r.45/3 f115v.2/1"
+B,qokeeedy,0,1,f82r.23/6
+B,qokeeey,0,5,f77v.8/0 f103v.32/0 f108v.47/1 f111v.50/4 f112v.28/7
+B,qokeeo,0,1,f106r.12/3
+B,qokeeody,0,4,"f66r.54/0,5 f107r.44/2 f113r.50/7"
+B,qokeeody,0 5,1,"f66r.54/0,5 f107r.44/2 f113r.50/7"
+B,qokeeol,0,2,f108v.19/0 f113r.16/7
+B,qokeeor,0,1,f113v.8/1
+B,qokeeos,0,1,f108v.17/3
+B,qokees,0,3,f79v.40/0 f84v.12/0 f95r1.3/2
+B,qokeey,0,74,"f75v.45/7,8 f76r.19/2,3 f76r.56/3 f76v.11/4 f76v.24/0 f77r.19/6 f77r.21/4 f77r.31/2 f77v.40/0 f78r.24/2 f79r.38/3 f79v.8/5 f79v.25/0 f79v.38/1,4 f80r.33/1 f80r.36/0 f80r.43/6 f80v.24/1 f80v.33/5 f81r.8/1 f81r.12/4 f81r.20/3 f82r.7/5 f82r.23/2 f82v.35/3 f83r.20/2 f83v.7/0 f83v.16/3,5 f84v.6/4 f84v.37/4 f103r.36/4,7 f103r.39/1 f103r.44/1 f103r.53/4,6,7 f103v.26/1 f103v.36/2 f104v.20/3 f104v.21/4 f107v.11/5 f108r.27/4 f108r.42/1,3,6 f108r.49/7 f108v.6/6 f108v.17/0 f108v.35/6 f108v.43/4 f108v.45/2 f108v.47/4 f108v.49/8 f108v.52/5,10 f111r.10/6 f111r.17/5 f111r.23/4 f111r.41/4 f111r.47/1 f111v.5/6 f111v.30/5 f111v.40/6 f112r.11/3,5 f113v.49/3 f115r.32/3 f116r.8/3 f116r.17/2"
+B,qokeey,0 1,3,"f75v.45/7,8 f76r.19/2,3 f76r.56/3 f76v.11/4 f76v.24/0 f77r.19/6 f77r.21/4 f77r.31/2 f77v.40/0 f78r.24/2 f79r.38/3 f79v.8/5 f79v.25/0 f79v.38/1,4 f80r.33/1 f80r.36/0 f80r.43/6 f80v.24/1 f80v.33/5 f81r.8/1 f81r.12/4 f81r.20/3 f82r.7/5 f82r.23/2 f82v.35/3 f83r.20/2 f83v.7/0 f83v.16/3,5 f84v.6/4 f84v.37/4 f103r.36/4,7 f103r.39/1 f103r.44/1 f103r.53/4,6,7 f103v.26/1 f103v.36/2 f104v.20/3 f104v.21/4 f107v.11/5 f108r.27/4 f108r.42/1,3,6 f108r.49/7 f108v.6/6 f108v.17/0 f108v.35/6 f108v.43/4 f108v.45/2 f108v.47/4 f108v.49/8 f108v.52/5,10 f111r.10/6 f111r.17/5 f111r.23/4 f111r.41/4 f111r.47/1 f111v.5/6 f111v.30/5 f111v.40/6 f112r.11/3,5 f113v.49/3 f115r.32/3 f116r.8/3 f116r.17/2"
+B,qokeey,0 2,4,"f75v.45/7,8 f76r.19/2,3 f76r.56/3 f76v.11/4 f76v.24/0 f77r.19/6 f77r.21/4 f77r.31/2 f77v.40/0 f78r.24/2 f79r.38/3 f79v.8/5 f79v.25/0 f79v.38/1,4 f80r.33/1 f80r.36/0 f80r.43/6 f80v.24/1 f80v.33/5 f81r.8/1 f81r.12/4 f81r.20/3 f82r.7/5 f82r.23/2 f82v.35/3 f83r.20/2 f83v.7/0 f83v.16/3,5 f84v.6/4 f84v.37/4 f103r.36/4,7 f103r.39/1 f103r.44/1 f103r.53/4,6,7 f103v.26/1 f103v.36/2 f104v.20/3 f104v.21/4 f107v.11/5 f108r.27/4 f108r.42/1,3,6 f108r.49/7 f108v.6/6 f108v.17/0 f108v.35/6 f108v.43/4 f108v.45/2 f108v.47/4 f108v.49/8 f108v.52/5,10 f111r.10/6 f111r.17/5 f111r.23/4 f111r.41/4 f111r.47/1 f111v.5/6 f111v.30/5 f111v.40/6 f112r.11/3,5 f113v.49/3 f115r.32/3 f116r.8/3 f116r.17/2"
+B,qokeey,0 2 3,1,"f75v.45/7,8 f76r.19/2,3 f76r.56/3 f76v.11/4 f76v.24/0 f77r.19/6 f77r.21/4 f77r.31/2 f77v.40/0 f78r.24/2 f79r.38/3 f79v.8/5 f79v.25/0 f79v.38/1,4 f80r.33/1 f80r.36/0 f80r.43/6 f80v.24/1 f80v.33/5 f81r.8/1 f81r.12/4 f81r.20/3 f82r.7/5 f82r.23/2 f82v.35/3 f83r.20/2 f83v.7/0 f83v.16/3,5 f84v.6/4 f84v.37/4 f103r.36/4,7 f103r.39/1 f103r.44/1 f103r.53/4,6,7 f103v.26/1 f103v.36/2 f104v.20/3 f104v.21/4 f107v.11/5 f108r.27/4 f108r.42/1,3,6 f108r.49/7 f108v.6/6 f108v.17/0 f108v.35/6 f108v.43/4 f108v.45/2 f108v.47/4 f108v.49/8 f108v.52/5,10 f111r.10/6 f111r.17/5 f111r.23/4 f111r.41/4 f111r.47/1 f111v.5/6 f111v.30/5 f111v.40/6 f112r.11/3,5 f113v.49/3 f115r.32/3 f116r.8/3 f116r.17/2"
+B,qokeey,0 2 5,1,"f75v.45/7,8 f76r.19/2,3 f76r.56/3 f76v.11/4 f76v.24/0 f77r.19/6 f77r.21/4 f77r.31/2 f77v.40/0 f78r.24/2 f79r.38/3 f79v.8/5 f79v.25/0 f79v.38/1,4 f80r.33/1 f80r.36/0 f80r.43/6 f80v.24/1 f80v.33/5 f81r.8/1 f81r.12/4 f81r.20/3 f82r.7/5 f82r.23/2 f82v.35/3 f83r.20/2 f83v.7/0 f83v.16/3,5 f84v.6/4 f84v.37/4 f103r.36/4,7 f103r.39/1 f103r.44/1 f103r.53/4,6,7 f103v.26/1 f103v.36/2 f104v.20/3 f104v.21/4 f107v.11/5 f108r.27/4 f108r.42/1,3,6 f108r.49/7 f108v.6/6 f108v.17/0 f108v.35/6 f108v.43/4 f108v.45/2 f108v.47/4 f108v.49/8 f108v.52/5,10 f111r.10/6 f111r.17/5 f111r.23/4 f111r.41/4 f111r.47/1 f111v.5/6 f111v.30/5 f111v.40/6 f112r.11/3,5 f113v.49/3 f115r.32/3 f116r.8/3 f116r.17/2"
+B,qokeey,0 3,4,"f75v.45/7,8 f76r.19/2,3 f76r.56/3 f76v.11/4 f76v.24/0 f77r.19/6 f77r.21/4 f77r.31/2 f77v.40/0 f78r.24/2 f79r.38/3 f79v.8/5 f79v.25/0 f79v.38/1,4 f80r.33/1 f80r.36/0 f80r.43/6 f80v.24/1 f80v.33/5 f81r.8/1 f81r.12/4 f81r.20/3 f82r.7/5 f82r.23/2 f82v.35/3 f83r.20/2 f83v.7/0 f83v.16/3,5 f84v.6/4 f84v.37/4 f103r.36/4,7 f103r.39/1 f103r.44/1 f103r.53/4,6,7 f103v.26/1 f103v.36/2 f104v.20/3 f104v.21/4 f107v.11/5 f108r.27/4 f108r.42/1,3,6 f108r.49/7 f108v.6/6 f108v.17/0 f108v.35/6 f108v.43/4 f108v.45/2 f108v.47/4 f108v.49/8 f108v.52/5,10 f111r.10/6 f111r.17/5 f111r.23/4 f111r.41/4 f111r.47/1 f111v.5/6 f111v.30/5 f111v.40/6 f112r.11/3,5 f113v.49/3 f115r.32/3 f116r.8/3 f116r.17/2"
+B,qokeey,0 5,2,"f75v.45/7,8 f76r.19/2,3 f76r.56/3 f76v.11/4 f76v.24/0 f77r.19/6 f77r.21/4 f77r.31/2 f77v.40/0 f78r.24/2 f79r.38/3 f79v.8/5 f79v.25/0 f79v.38/1,4 f80r.33/1 f80r.36/0 f80r.43/6 f80v.24/1 f80v.33/5 f81r.8/1 f81r.12/4 f81r.20/3 f82r.7/5 f82r.23/2 f82v.35/3 f83r.20/2 f83v.7/0 f83v.16/3,5 f84v.6/4 f84v.37/4 f103r.36/4,7 f103r.39/1 f103r.44/1 f103r.53/4,6,7 f103v.26/1 f103v.36/2 f104v.20/3 f104v.21/4 f107v.11/5 f108r.27/4 f108r.42/1,3,6 f108r.49/7 f108v.6/6 f108v.17/0 f108v.35/6 f108v.43/4 f108v.45/2 f108v.47/4 f108v.49/8 f108v.52/5,10 f111r.10/6 f111r.17/5 f111r.23/4 f111r.41/4 f111r.47/1 f111v.5/6 f111v.30/5 f111v.40/6 f112r.11/3,5 f113v.49/3 f115r.32/3 f116r.8/3 f116r.17/2"
+B,qokeo,0,1,f108r.49/4
+B,qokeochy,0,1,f104v.15/2
+B,qokeody,0,4,"f31r.8/4 f66r.54/1,2 f66r.71/7"
+B,qokeody,0 1,1,"f31r.8/4 f66r.54/1,2 f66r.71/7"
+B,qokeol,0,2,f111v.5/8 f112v.21/8
+B,qokeoly,0,1,f84v.30/5
+B,qokeory,0,1,f103v.44/8
+B,qoker,0,1,f80v.33/1
+B,qokesdy,0,1,f81r.28/0
+B,qokeshdy,0,1,f108v.17/7
+B,qokeshey,0,1,f111r.23/2
+B,qokey,0,27,"f66r.77/0 f75r.31/1 f76r.20/4 f76r.30/5 f76r.40/2 f76r.43/2 f77v.13/9 f77v.18/3 f78v.13/3 f80r.21/1 f80v.24/2 f80v.33/4 f81r.26/1 f81v.21/1 f82v.8/4 f84r.19/0 f84v.30/0,4 f84v.33/1 f103r.30/2 f107v.40/1 f108r.49/6 f108v.37/4 f108v.45/7 f112v.11/4 f115v.44/2 f116r.47/4"
+B,qokey,0 4,1,"f66r.77/0 f75r.31/1 f76r.20/4 f76r.30/5 f76r.40/2 f76r.43/2 f77v.13/9 f77v.18/3 f78v.13/3 f80r.21/1 f80v.24/2 f80v.33/4 f81r.26/1 f81v.21/1 f82v.8/4 f84r.19/0 f84v.30/0,4 f84v.33/1 f103r.30/2 f107v.40/1 f108r.49/6 f108v.37/4 f108v.45/7 f112v.11/4 f115v.44/2 f116r.47/4"
+B,qokl,0,3,f79r.7/3 f107r.36/8 f111v.24/7
+B,qoklaiin,0,1,f107v.17/6
+B,qokod,0,2,f114v.15/4 f114v.24/3
+B,qokody,0,1,f50v.3/1
+B,qokoin,0,1,f79v.40/5
+B,qokol,0,14,f66r.80/7 f78r.12/2 f79r.8/0 f80v.7/2 f82v.8/6 f82v.26/2 f86v6.9/4 f95r2.3/3 f104v.20/7 f107v.8/3 f107v.38/5 f114v.15/5 f114v.20/2 f115r.42/3
+B,qokoldy,0,1,f82v.13/7
+B,qokolkain,0,1,f80r.44/2
+B,qokor,0,4,f84v.18/3 f106r.7/5 f107r.35/4 f115v.6/5
+B,qoksh,0,1,f95v1.2/2
+B,qokshd,0,1,f106v.18/4
+B,qokshdy,0,1,f106v.18/1
+B,qokshedy,0,4,f79r.24/0 f83r.4/0 f83r.14/3 f111v.20/8
+B,qokshy,0,1,f106v.18/2
+B,qoky,0,31,f43v.16/5 f66r.69/5 f66r.77/8 f75v.45/10 f76r.48/3 f77r.22/9 f77v.26/5 f78r.8/7 f78r.11/0 f79v.4/6 f79v.17/7 f80r.32/1 f80v.23/8 f80v.24/8 f81v.5/5 f81v.18/9 f82r.7/6 f82v.29/2 f83r.6/8 f83r.8/3 f83r.20/7 f84r.31/9 f84v.8/5 f84v.18/5 f103r.21/7 f107v.30/10 f111r.6/2 f111v.19/8 f112r.35/3 f112v.4/7 f116r.15/7
+B,qol,0,31,"f76v.13/2 f76v.14/1 f76v.41/5 f77r.38/5,8 f77r.44/2 f77v.12/8 f77v.36/6 f78v.11/0,2 f78v.13/4 f78v.29/2 f79v.16/2,6 f79v.17/0 f80r.26/4 f80v.3/6 f80v.18/1 f81r.20/1 f81r.26/3 f81v.12/0 f81v.21/7 f81v.24/4 f82v.26/4 f83v.32/0 f84v.39/1 f104v.4/7 f107r.33/5 f111v.21/3 f115r.17/0 f116r.17/6"
+B,qol,0 2,1,"f76v.13/2 f76v.14/1 f76v.41/5 f77r.38/5,8 f77r.44/2 f77v.12/8 f77v.36/6 f78v.11/0,2 f78v.13/4 f78v.29/2 f79v.16/2,6 f79v.17/0 f80r.26/4 f80v.3/6 f80v.18/1 f81r.20/1 f81r.26/3 f81v.12/0 f81v.21/7 f81v.24/4 f82v.26/4 f83v.32/0 f84v.39/1 f104v.4/7 f107r.33/5 f111v.21/3 f115r.17/0 f116r.17/6"
+B,qol,0 3,1,"f76v.13/2 f76v.14/1 f76v.41/5 f77r.38/5,8 f77r.44/2 f77v.12/8 f77v.36/6 f78v.11/0,2 f78v.13/4 f78v.29/2 f79v.16/2,6 f79v.17/0 f80r.26/4 f80v.3/6 f80v.18/1 f81r.20/1 f81r.26/3 f81v.12/0 f81v.21/7 f81v.24/4 f82v.26/4 f83v.32/0 f84v.39/1 f104v.4/7 f107r.33/5 f111v.21/3 f115r.17/0 f116r.17/6"
+B,qol,0 4,1,"f76v.13/2 f76v.14/1 f76v.41/5 f77r.38/5,8 f77r.44/2 f77v.12/8 f77v.36/6 f78v.11/0,2 f78v.13/4 f78v.29/2 f79v.16/2,6 f79v.17/0 f80r.26/4 f80v.3/6 f80v.18/1 f81r.20/1 f81r.26/3 f81v.12/0 f81v.21/7 f81v.24/4 f82v.26/4 f83v.32/0 f84v.39/1 f104v.4/7 f107r.33/5 f111v.21/3 f115r.17/0 f116r.17/6"
+B,qolaiin,0,1,f82v.23/2
+B,qolchedy,0,4,f76r.19/9 f80v.3/1 f82v.27/2 f83v.19/0
+B,qolcheedy,0,1,f77r.16/5
+B,qolcheor,0,1,f115r.41/3
+B,qolchey,0,6,f76r.19/1 f76r.20/5 f76r.40/0 f79r.9/5 f82v.23/1 f82v.28/3
+B,qoldar,0,1,f34v.4/6
+B,qolkaiin,0,1,f112r.2/2
+B,qolkeedy,0,3,f76v.18/3 f79r.24/2 f84v.27/3
+B,qolkeey,0,3,f79r.24/1 f82v.34/6 f84r.19/3
+B,qolky,0,1,f81v.21/5
+B,qolshey,0,1,f80r.36/7
+B,qoltedy,0,1,f79v.12/5
+B,qolteedy,0,1,f83v.19/1
+B,qoly,0,1,f79r.16/2
+B,qoolkeedy,0,1,f115r.13/1
+B,qop,0,1,f114r.4/5
+B,qopalor,0,1,f80v.14/8
+B,qoparaiin,0,1,f104r.27/10
+B,qopchar,0,1,f104r.36/8
+B,qopchcfhy,0,1,f107v.11/9
+B,qopchdy,0,5,f76v.10/2 f95r2.5/7 f108v.17/6 f112r.35/2 f113r.34/6
+B,qopchear,0,1,f113r.34/4
+B,qopcheddy,0,1,f115v.21/8
+B,qopchedy,0,5,"f81r.20/0 f107v.20/7 f108r.29/2 f114v.14/3,4"
+B,qopchedy,0 1,1,"f81r.20/0 f107v.20/7 f108r.29/2 f114v.14/3,4"
+B,qopcheedy,0,1,f104r.39/8
+B,qopcheos,0,1,f114v.23/1
+B,qopchy,0,1,f106r.18/7
+B,qopdain,0,1,f114r.14/6
+B,qopol,0,1,f112r.23/5
+B,qopshedy,0,3,f77v.6/6 f80v.14/5 f80v.23/3
+B,qor,0,4,f75v.45/3 f79v.35/0 f107r.2/5 f115v.2/4
+B,qorain,0,1,f116r.47/2
+B,qorchain,0,1,f111v.28/0
+B,qorchedy,0,1,f79v.2/6
+B,qorshy,0,1,f115r.42/5
+B,qot,0,1,f43v.3/2
+B,qotaiin,0,15,f77r.16/1 f86v6.41/6 f95r1.9/8 f104r.27/2 f105v.3/10 f107r.35/7 f107v.11/6 f108r.29/5 f114v.6/4 f114v.8/8 f114v.10/2 f114v.11/1 f114v.14/7 f115r.17/7 f115r.32/7
+B,qotain,0,20,"f75v.46/1 f76r.20/6 f76v.32/2 f77r.20/0 f79r.41/2 f79v.4/2 f79v.25/3 f80r.40/3 f80r.45/4 f81r.10/4 f103r.24/6 f103v.25/4 f104v.34/2 f107r.2/9 f111v.20/4,6,9 f112v.39/7 f115v.6/4 f115v.9/6"
+B,qotain,0 2,1,"f75v.46/1 f76r.20/6 f76v.32/2 f77r.20/0 f79r.41/2 f79v.4/2 f79v.25/3 f80r.40/3 f80r.45/4 f81r.10/4 f103r.24/6 f103v.25/4 f104v.34/2 f107r.2/9 f111v.20/4,6,9 f112v.39/7 f115v.6/4 f115v.9/6"
+B,qotain,0 2 5,1,"f75v.46/1 f76r.20/6 f76v.32/2 f77r.20/0 f79r.41/2 f79v.4/2 f79v.25/3 f80r.40/3 f80r.45/4 f81r.10/4 f103r.24/6 f103v.25/4 f104v.34/2 f107r.2/9 f111v.20/4,6,9 f112v.39/7 f115v.6/4 f115v.9/6"
+B,qotain,0 3,1,"f75v.46/1 f76r.20/6 f76v.32/2 f77r.20/0 f79r.41/2 f79v.4/2 f79v.25/3 f80r.40/3 f80r.45/4 f81r.10/4 f103r.24/6 f103v.25/4 f104v.34/2 f107r.2/9 f111v.20/4,6,9 f112v.39/7 f115v.6/4 f115v.9/6"
+B,qotain,0 5,1,"f75v.46/1 f76r.20/6 f76v.32/2 f77r.20/0 f79r.41/2 f79v.4/2 f79v.25/3 f80r.40/3 f80r.45/4 f81r.10/4 f103r.24/6 f103v.25/4 f104v.34/2 f107r.2/9 f111v.20/4,6,9 f112v.39/7 f115v.6/4 f115v.9/6"
+B,qotair,0,1,f104r.39/9
+B,qotal,0,16,"f66r.76/7 f77r.29/4 f80r.14/6 f80r.21/8 f83r.3/1,8 f83v.2/7 f86v6.41/3 f86v5.32/3 f103r.39/3 f103r.43/4 f104r.39/4 f108r.36/5 f111v.35/6 f113r.32/10 f114v.9/9"
+B,qotal,0 7,1,"f66r.76/7 f77r.29/4 f80r.14/6 f80r.21/8 f83r.3/1,8 f83v.2/7 f86v6.41/3 f86v5.32/3 f103r.39/3 f103r.43/4 f104r.39/4 f108r.36/5 f111v.35/6 f113r.32/10 f114v.9/9"
+B,qotaly,0,2,f104r.36/3 f106v.18/8
+B,qotar,0,10,f76v.31/8 f80r.14/10 f80r.21/3 f82v.29/7 f82v.34/7 f104r.36/1 f105r.36/6 f114r.32/9 f114r.40/6 f114v.31/8
+B,qotary,0,1,f77r.31/5
+B,qotchd,0,1,f115r.13/3
+B,qotchdar,0,1,f114v.23/4
+B,qotchdy,0,3,f85r1.8/2 f94r.6/2 f104v.15/9
+B,qotched,0,4,f104v.4/4 f104v.19/7 f114v.2/9 f114v.28/2
+B,qotchedy,0,8,"f104v.8/7 f104v.20/6 f111r.6/11 f114v.6/3 f114v.23/3 f115r.5/9 f115r.19/2,7"
+B,qotchedy,0 5,1,"f104v.8/7 f104v.20/6 f111r.6/11 f114v.6/3 f114v.23/3 f115r.5/9 f115r.19/2,7"
+B,qotcheedy,0,2,f104v.20/5 f114v.9/5
+B,qotcheo,0,2,"f104v.15/4,5"
+B,qotcheo,0 1,1,"f104v.15/4,5"
+B,qotchey,0,2,f79r.26/2 f114v.22/3
+B,qotcho,0,2,f114r.32/6 f115r.13/5
+B,qotchody,0,1,f114v.20/1
+B,qotchy,0,6,f77v.36/0 f80r.14/5 f80r.26/7 f115r.17/2 f115v.9/4 f115v.33/1
+B,qoteal,0,2,f111v.20/3 f113v.38/9
+B,qotechy,0,1,f104r.36/5
+B,qotedaiin,0,1,f83r.22/5
+B,qotedal,0,1,f111v.5/10
+B,qotedar,0,2,f83v.2/4 f114v.1/8
+B,qotedor,0,1,f104v.10/6
+B,qotedy,0,19,"f43r.9/1 f76v.13/7 f77r.14/7 f77r.20/6 f77r.27/5 f77r.31/3,4 f77v.6/7,8 f78r.9/6 f79v.12/6 f81r.9/1 f83r.23/1 f84r.19/4 f85r1.3/5 f107v.8/6 f112v.27/9 f112v.36/8 f114v.11/3"
+B,qotedy,0 1,2,"f43r.9/1 f76v.13/7 f77r.14/7 f77r.20/6 f77r.27/5 f77r.31/3,4 f77v.6/7,8 f78r.9/6 f79v.12/6 f81r.9/1 f83r.23/1 f84r.19/4 f85r1.3/5 f107v.8/6 f112v.27/9 f112v.36/8 f114v.11/3"
+B,qoteed,0,1,f84v.10/0
+B,qoteedy,0,28,"f76v.13/5,9 f76v.14/6 f77r.11/0 f77r.14/3 f77r.22/0 f77r.26/0 f77r.37/2 f78r.11/3 f79v.2/0 f79v.8/6 f79v.12/3 f80v.23/4 f81r.19/3 f82r.27/5 f82v.8/2 f83r.20/1 f104v.4/0 f104v.10/3 f107v.11/8 f108v.38/8 f111r.17/3 f111r.29/11 f111r.47/3 f113r.34/7 f114v.8/1 f115r.4/9 f115r.5/5"
+B,qoteedy,0 4,1,"f76v.13/5,9 f76v.14/6 f77r.11/0 f77r.14/3 f77r.22/0 f77r.26/0 f77r.37/2 f78r.11/3 f79v.2/0 f79v.8/6 f79v.12/3 f80v.23/4 f81r.19/3 f82r.27/5 f82v.8/2 f83r.20/1 f104v.4/0 f104v.10/3 f107v.11/8 f108v.38/8 f111r.17/3 f111r.29/11 f111r.47/3 f113r.34/7 f114v.8/1 f115r.4/9 f115r.5/5"
+B,qoteeedy,0,1,f114r.40/5
+B,qoteeo,0,1,f104v.8/10
+B,qoteeos,0,1,f86v6.9/9
+B,qoteesy,0,1,f81r.9/0
+B,qoteey,0,5,f77r.20/3 f112r.11/1 f112v.39/6 f115v.5/2 f115v.36/2
+B,qoteody,0,3,f86v5.29/1 f114v.2/1 f114v.24/2
+B,qoteoly,0,1,f66r.80/2
+B,qoteos,0,1,f107r.2/1
+B,qoteosam,0,1,f112v.26/5
+B,qotey,0,7,f77r.28/1 f79v.8/1 f81r.8/3 f103v.32/2 f114r.40/1 f114v.8/7 f116r.16/7
+B,qotir,0,1,f104r.37/9
+B,qotody,0,2,f114v.15/7 f116r.8/5
+B,qotoky,0,1,f106r.10/8
+B,qotol,0,8,f77v.6/2 f80r.18/7 f80v.23/5 f80v.24/4 f86v6.42/8 f104v.4/3 f104v.19/4 f105v.3/4
+B,qotolchy,0,1,f106r.18/8
+B,qotshedy,0,1,f82v.23/5
+B,qotsheod,0,1,f104r.36/4
+B,qotshey,0,1,f80v.7/4
+B,qoty,0,11,f79r.7/8 f79r.9/6 f79v.2/2 f80v.14/6 f80v.24/3 f80v.27/9 f82r.31/4 f82v.25/3 f86v5.36/1 f86v3.21/6 f106r.18/9
+B,qoy,0,1,f103r.19/2
+B,qsain,0,1,f82v.35/2
+B,qsolkeedy,0,1,f84r.29/4
+B,qykaiin,0,1,f77r.39/4
+B,r,0,11,f46r.12/4 f55r.12/9 f76v.9/4 f76v.41/6 f77r.22/3 f78v.27/3 f80r.32/2 f81v.15/6 f82v.37/2 f105r.15/2 f108v.24/4
+B,raiin,0,8,f66r.80/3 f77v.36/7 f82v.16/3 f106r.11/5 f106v.14/1 f107v.18/6 f111r.41/1 f115r.42/1
+B,rain,0,2,f81r.20/5 f103v.44/5
+B,ral,0,4,f76v.9/2 f82v.25/4 f104r.27/4 f115v.44/5
+B,ralkchedy,0,1,f86v3.21/4
+B,ram,0,2,f104v.15/10 f115r.19/9
+B,rar,0,4,f84r.29/5 f103v.30/9 f111v.21/4 f115v.13/2
+B,raram,0,2,f108v.17/10 f112v.36/9
+B,rched,0,1,f77v.34/7
+B,rchedar,0,1,f115v.30/4
+B,rchedy,0,3,f26r.6/0 f113r.18/10 f113r.34/8
+B,rchees,0,1,f115v.13/7
+B,rcheetey,0,1,f108v.43/3
+B,rchey,0,2,f79v.4/5 f80r.36/1
+B,rchos,0,1,f115v.44/6
+B,rchy,0,1,f77v.26/2
+B,reeey,0,1,f111r.10/5
+B,rkeey,0,1,f107r.36/3
+B,rky,0,1,f111r.29/3
+B,rl,0,1,f104r.22/2
+B,rlaiin,0,1,f113r.19/2
+B,ro,0,2,f103v.44/10 f115r.5/10
+B,rokaix,0,1,f105v.19/9
+B,rol,0,3,f77v.40/1 f81v.2/10 f116r.5/11
+B,rolkeedy,0,1,f83v.8/0
+B,ror,0,3,f79v.13/8 f111r.1/8 f115v.9/9
+B,rshdy,0,1,f81v.16/5
+B,rsheal,0,1,f82r.27/1
+B,rshedy,0,1,f82r.27/4
+B,rsheedy,0,2,f77v.8/5 f82r.31/2
+B,ry,0,1,f105v.26/11
+B,s,0,3,f46r.8/8 f78v.29/6 f80r.46/6
+B,saiin,0,24,f31r.7/1 f76r.48/0 f76v.13/0 f76v.33/0 f77r.29/0 f77v.40/5 f79r.9/0 f80r.50/2 f81v.3/0 f82v.26/0 f83r.20/8 f85r1.3/9 f94r.6/0 f103v.36/0 f105r.21/5 f107v.17/0 f108r.30/6 f108v.49/0 f108v.52/0 f111v.17/7 f112r.2/0 f112v.21/0 f112v.34/0 f115r.28/3
+B,saiir,0,1,f66r.71/0
+B,sain,0,12,f76r.30/10 f77r.14/1 f77v.27/5 f78v.30/2 f79v.25/7 f81r.15/0 f103v.25/0 f108r.28/0 f108v.37/0 f112r.35/0 f112r.36/0 f112v.5/0
+B,sair,0,4,f26v.7/4 f76v.31/0 f107r.17/0 f111v.21/0
+B,sairy,0,1,f105v.1/8
+B,sal,0,4,f78v.30/0 f81v.24/6 f83v.26/0 f86v5.11/3
+B,salchedy,0,1,f84r.19/7
+B,salkeedy,0,1,f111r.29/0
+B,salshcthdy,0,1,f81v.15/4
+B,saltar,0,1,f80r.16/8
+B,saly,0,2,f80v.7/5 f116r.3/8
+B,sar,0,7,f76v.17/0 f77r.28/4 f81v.2/4 f83v.16/8 f86v3.17/5 f106r.11/0 f106v.25/0
+B,sarain,0,1,f104v.18/6
+B,schedaiir,0,1,f85r1.25/0
+B,schedair,0,1,f83r.22/0
+B,schedy,0,4,f78r.9/0 f80v.3/0 f83r.6/0 f106v.14/0
+B,shaiin,0,3,f106r.40/0 f107v.14/1 f111v.50/0
+B,shain,0,3,f79r.16/0 f111v.20/0 f111v.36/0
+B,shal,0,3,f80v.27/8 f103v.32/4 f111r.44/6
+B,shar,0,8,f77v.34/1 f80r.27/1 f80v.43/3 f104r.26/0 f106v.25/3 f107r.23/1 f111r.1/1 f111v.20/2
+B,shckhar,0,1,f66r.81/4
+B,shckhedy,0,3,f76v.33/2 f78r.11/5 f81v.27/5
+B,shckhey,0,1,f80r.21/2
+B,shckhy,0,10,f50v.3/3 f76r.20/8 f76r.40/1 f76r.48/1 f79r.16/1 f80r.44/1 f83v.12/1 f84v.18/7 f84v.39/7 f111v.24/6
+B,shcthedy,0,1,f76v.14/7
+B,shcthey,0,4,f31r.9/2 f77r.11/5 f83r.11/4 f111v.19/7
+B,shcthy,0,12,f66r.76/6 f66r.80/5 f76r.30/2 f80r.18/6 f80r.40/4 f83r.14/7 f103r.24/7 f103r.32/6 f103r.38/2 f111v.20/7 f116r.16/6 f116r.22/7
+B,shdaiin,0,1,f39r.9/4
+B,shdar,0,2,f85r1.8/9 f106v.18/6
+B,shdo,0,1,f114v.28/1
+B,shdpchy,0,1,f103v.33/7
+B,shdy,0,11,f46r.8/4 f66v.5/0 f76r.40/6 f76r.56/5 f86v5.32/4 f86v3.21/3 f103r.36/5 f103r.53/3 f113r.16/3 f115v.23/4 f116r.15/11
+B,she,0,1,f111v.17/10
+B,sheal,0,6,f77r.20/1 f80r.25/1 f82v.27/1 f103r.43/5 f103r.44/3 f108v.45/4
+B,shear,0,4,f77r.21/6 f106r.25/7 f111r.1/6 f111r.14/5
+B,sheckhal,0,1,f83v.20/5
+B,sheckhdy,0,1,f79v.38/6
+B,sheckhedy,0,2,f81r.11/2 f111v.40/5
+B,sheckhey,0,3,f77r.39/2 f83v.16/2 f108v.37/3
+B,sheckhy,0,13,"f46r.12/9 f75v.46/2 f80r.32/4 f80r.36/6 f80r.43/1,5 f82v.9/4 f103r.23/1 f103r.30/1 f108r.45/1 f108v.38/6 f113v.8/6 f116r.42/2"
+B,sheckhy,0 4,1,"f46r.12/9 f75v.46/2 f80r.32/4 f80r.36/6 f80r.43/1,5 f82v.9/4 f103r.23/1 f103r.30/1 f108r.45/1 f108v.38/6 f113v.8/6 f116r.42/2"
+B,shecphy,0,1,f76v.10/7
+B,shecthedchy,0,1,f83r.8/2
+B,shecthedy,0,1,f83r.23/5
+B,shecthy,0,6,f80r.16/6 f80r.18/8 f80r.26/2 f80r.33/6 f83r.23/6 f111r.48/3
+B,shed,0,4,f79r.8/3 f104r.22/3 f111r.6/5 f115v.6/6
+B,shedaiiin,0,1,f112v.36/3
+B,shedain,0,3,f108v.47/2 f113r.36/2 f114v.11/7
+B,shedal,0,2,f76v.10/1 f77v.12/1
+B,shedaldy,0,1,f78v.19/5
+B,shedam,0,2,f76v.11/9 f111r.12/9
+B,shedar,0,1,f113r.37/2
+B,shedefam,0,1,f66v.5/1
+B,shedy,0,111,"f31r.8/0 f34v.4/2 f66r.70/4 f75r.31/4 f76r.17/6 f76r.19/6,7 f76r.48/8 f76r.52/7 f76r.56/2 f76v.10/4 f76v.11/7 f76v.41/8 f77r.11/2,4 f77r.14/5 f77r.16/4 f77r.21/1 f77r.27/3 f77r.38/1,7 f77v.6/1 f77v.8/1 f77v.12/6 f77v.13/5 f77v.16/3 f77v.26/1 f77v.36/2 f77v.40/6 f78r.4/2 f78r.8/4,6 f78v.19/3 f78v.21/6 f78v.24/1 f78v.26/5 f78v.29/9 f79r.9/1 f79r.41/1 f79v.38/3 f80r.21/0 f80r.45/1 f80r.46/3 f80v.6/4 f80v.7/3 f80v.14/2 f80v.22/6 f81r.26/5 f81v.12/3 f81v.16/1 f81v.18/5 f82r.7/3 f82v.26/7 f82v.27/5 f82v.29/3 f82v.38/1 f83r.4/6 f83r.11/1 f83r.14/2 f83r.23/3 f83r.24/5 f83v.2/1,3 f83v.25/6 f83v.26/4 f83v.27/2 f84r.19/6 f84r.31/3,6 f84v.8/4 f84v.12/3 f84v.18/4 f84v.27/2 f84v.28/1,3 f84v.33/0 f86v5.3/0 f95v1.5/1 f103r.24/2 f103r.30/4 f103r.32/1 f103r.38/7 f103r.39/4 f103v.7/7,8 f103v.44/7 f104r.7/5 f106r.25/5 f106r.40/6 f107r.2/3 f107v.10/6 f107v.11/2 f107v.35/5 f107v.45/5 f108r.35/4 f108v.37/8 f108v.43/2 f108v.45/1 f111r.6/1 f111r.10/2 f111v.5/9 f111v.35/7 f112r.25/1 f112v.21/7 f114r.4/7 f114v.2/8 f114v.5/4 f114v.6/6 f114v.20/3 f116r.22/1 f116r.42/6"
+B,shedy,0 1,2,"f31r.8/0 f34v.4/2 f66r.70/4 f75r.31/4 f76r.17/6 f76r.19/6,7 f76r.48/8 f76r.52/7 f76r.56/2 f76v.10/4 f76v.11/7 f76v.41/8 f77r.11/2,4 f77r.14/5 f77r.16/4 f77r.21/1 f77r.27/3 f77r.38/1,7 f77v.6/1 f77v.8/1 f77v.12/6 f77v.13/5 f77v.16/3 f77v.26/1 f77v.36/2 f77v.40/6 f78r.4/2 f78r.8/4,6 f78v.19/3 f78v.21/6 f78v.24/1 f78v.26/5 f78v.29/9 f79r.9/1 f79r.41/1 f79v.38/3 f80r.21/0 f80r.45/1 f80r.46/3 f80v.6/4 f80v.7/3 f80v.14/2 f80v.22/6 f81r.26/5 f81v.12/3 f81v.16/1 f81v.18/5 f82r.7/3 f82v.26/7 f82v.27/5 f82v.29/3 f82v.38/1 f83r.4/6 f83r.11/1 f83r.14/2 f83r.23/3 f83r.24/5 f83v.2/1,3 f83v.25/6 f83v.26/4 f83v.27/2 f84r.19/6 f84r.31/3,6 f84v.8/4 f84v.12/3 f84v.18/4 f84v.27/2 f84v.28/1,3 f84v.33/0 f86v5.3/0 f95v1.5/1 f103r.24/2 f103r.30/4 f103r.32/1 f103r.38/7 f103r.39/4 f103v.7/7,8 f103v.44/7 f104r.7/5 f106r.25/5 f106r.40/6 f107r.2/3 f107v.10/6 f107v.11/2 f107v.35/5 f107v.45/5 f108r.35/4 f108v.37/8 f108v.43/2 f108v.45/1 f111r.6/1 f111r.10/2 f111v.5/9 f111v.35/7 f112r.25/1 f112v.21/7 f114r.4/7 f114v.2/8 f114v.5/4 f114v.6/6 f114v.20/3 f116r.22/1 f116r.42/6"
+B,shedy,0 2,4,"f31r.8/0 f34v.4/2 f66r.70/4 f75r.31/4 f76r.17/6 f76r.19/6,7 f76r.48/8 f76r.52/7 f76r.56/2 f76v.10/4 f76v.11/7 f76v.41/8 f77r.11/2,4 f77r.14/5 f77r.16/4 f77r.21/1 f77r.27/3 f77r.38/1,7 f77v.6/1 f77v.8/1 f77v.12/6 f77v.13/5 f77v.16/3 f77v.26/1 f77v.36/2 f77v.40/6 f78r.4/2 f78r.8/4,6 f78v.19/3 f78v.21/6 f78v.24/1 f78v.26/5 f78v.29/9 f79r.9/1 f79r.41/1 f79v.38/3 f80r.21/0 f80r.45/1 f80r.46/3 f80v.6/4 f80v.7/3 f80v.14/2 f80v.22/6 f81r.26/5 f81v.12/3 f81v.16/1 f81v.18/5 f82r.7/3 f82v.26/7 f82v.27/5 f82v.29/3 f82v.38/1 f83r.4/6 f83r.11/1 f83r.14/2 f83r.23/3 f83r.24/5 f83v.2/1,3 f83v.25/6 f83v.26/4 f83v.27/2 f84r.19/6 f84r.31/3,6 f84v.8/4 f84v.12/3 f84v.18/4 f84v.27/2 f84v.28/1,3 f84v.33/0 f86v5.3/0 f95v1.5/1 f103r.24/2 f103r.30/4 f103r.32/1 f103r.38/7 f103r.39/4 f103v.7/7,8 f103v.44/7 f104r.7/5 f106r.25/5 f106r.40/6 f107r.2/3 f107v.10/6 f107v.11/2 f107v.35/5 f107v.45/5 f108r.35/4 f108v.37/8 f108v.43/2 f108v.45/1 f111r.6/1 f111r.10/2 f111v.5/9 f111v.35/7 f112r.25/1 f112v.21/7 f114r.4/7 f114v.2/8 f114v.5/4 f114v.6/6 f114v.20/3 f116r.22/1 f116r.42/6"
+B,shedy,0 3,1,"f31r.8/0 f34v.4/2 f66r.70/4 f75r.31/4 f76r.17/6 f76r.19/6,7 f76r.48/8 f76r.52/7 f76r.56/2 f76v.10/4 f76v.11/7 f76v.41/8 f77r.11/2,4 f77r.14/5 f77r.16/4 f77r.21/1 f77r.27/3 f77r.38/1,7 f77v.6/1 f77v.8/1 f77v.12/6 f77v.13/5 f77v.16/3 f77v.26/1 f77v.36/2 f77v.40/6 f78r.4/2 f78r.8/4,6 f78v.19/3 f78v.21/6 f78v.24/1 f78v.26/5 f78v.29/9 f79r.9/1 f79r.41/1 f79v.38/3 f80r.21/0 f80r.45/1 f80r.46/3 f80v.6/4 f80v.7/3 f80v.14/2 f80v.22/6 f81r.26/5 f81v.12/3 f81v.16/1 f81v.18/5 f82r.7/3 f82v.26/7 f82v.27/5 f82v.29/3 f82v.38/1 f83r.4/6 f83r.11/1 f83r.14/2 f83r.23/3 f83r.24/5 f83v.2/1,3 f83v.25/6 f83v.26/4 f83v.27/2 f84r.19/6 f84r.31/3,6 f84v.8/4 f84v.12/3 f84v.18/4 f84v.27/2 f84v.28/1,3 f84v.33/0 f86v5.3/0 f95v1.5/1 f103r.24/2 f103r.30/4 f103r.32/1 f103r.38/7 f103r.39/4 f103v.7/7,8 f103v.44/7 f104r.7/5 f106r.25/5 f106r.40/6 f107r.2/3 f107v.10/6 f107v.11/2 f107v.35/5 f107v.45/5 f108r.35/4 f108v.37/8 f108v.43/2 f108v.45/1 f111r.6/1 f111r.10/2 f111v.5/9 f111v.35/7 f112r.25/1 f112v.21/7 f114r.4/7 f114v.2/8 f114v.5/4 f114v.6/6 f114v.20/3 f116r.22/1 f116r.42/6"
+B,shedy,0 6,1,"f31r.8/0 f34v.4/2 f66r.70/4 f75r.31/4 f76r.17/6 f76r.19/6,7 f76r.48/8 f76r.52/7 f76r.56/2 f76v.10/4 f76v.11/7 f76v.41/8 f77r.11/2,4 f77r.14/5 f77r.16/4 f77r.21/1 f77r.27/3 f77r.38/1,7 f77v.6/1 f77v.8/1 f77v.12/6 f77v.13/5 f77v.16/3 f77v.26/1 f77v.36/2 f77v.40/6 f78r.4/2 f78r.8/4,6 f78v.19/3 f78v.21/6 f78v.24/1 f78v.26/5 f78v.29/9 f79r.9/1 f79r.41/1 f79v.38/3 f80r.21/0 f80r.45/1 f80r.46/3 f80v.6/4 f80v.7/3 f80v.14/2 f80v.22/6 f81r.26/5 f81v.12/3 f81v.16/1 f81v.18/5 f82r.7/3 f82v.26/7 f82v.27/5 f82v.29/3 f82v.38/1 f83r.4/6 f83r.11/1 f83r.14/2 f83r.23/3 f83r.24/5 f83v.2/1,3 f83v.25/6 f83v.26/4 f83v.27/2 f84r.19/6 f84r.31/3,6 f84v.8/4 f84v.12/3 f84v.18/4 f84v.27/2 f84v.28/1,3 f84v.33/0 f86v5.3/0 f95v1.5/1 f103r.24/2 f103r.30/4 f103r.32/1 f103r.38/7 f103r.39/4 f103v.7/7,8 f103v.44/7 f104r.7/5 f106r.25/5 f106r.40/6 f107r.2/3 f107v.10/6 f107v.11/2 f107v.35/5 f107v.45/5 f108r.35/4 f108v.37/8 f108v.43/2 f108v.45/1 f111r.6/1 f111r.10/2 f111v.5/9 f111v.35/7 f112r.25/1 f112v.21/7 f114r.4/7 f114v.2/8 f114v.5/4 f114v.6/6 f114v.20/3 f116r.22/1 f116r.42/6"
+B,sheeckhy,0,2,f83v.20/6 f111r.23/1
+B,sheed,0,2,f115r.5/3 f116r.5/1
+B,sheedy,0,26,"f50r.3/2 f66r.80/4 f76v.11/1 f76v.13/1,3 f77r.35/4 f77r.39/5 f78v.24/3 f78v.26/2 f79v.8/4 f79v.21/2 f81r.12/3 f81r.19/1 f82v.26/5 f83r.11/7 f83v.12/8 f84v.10/2 f103r.43/7 f104v.19/5 f104v.21/1 f106r.40/5 f106v.36/1 f111r.47/0 f113v.38/5 f114v.9/8 f116r.16/2"
+B,sheedy,0 2,1,"f50r.3/2 f66r.80/4 f76v.11/1 f76v.13/1,3 f77r.35/4 f77r.39/5 f78v.24/3 f78v.26/2 f79v.8/4 f79v.21/2 f81r.12/3 f81r.19/1 f82v.26/5 f83r.11/7 f83v.12/8 f84v.10/2 f103r.43/7 f104v.19/5 f104v.21/1 f106r.40/5 f106v.36/1 f111r.47/0 f113v.38/5 f114v.9/8 f116r.16/2"
+B,sheeeky,0,1,f113r.30/4
+B,sheek,0,1,f111r.1/5
+B,sheekain,0,1,f111v.30/2
+B,sheeky,0,3,f76r.30/7 f80v.3/5 f82v.28/2
+B,sheeo,0,2,f31r.9/1 f104v.20/1
+B,sheeodees,0,1,f105v.26/1
+B,sheeol,0,2,f66r.78/2 f77r.14/2
+B,sheeoldy,0,1,f76r.43/4
+B,sheet,0,1,f115v.23/1
+B,sheety,0,3,f78r.11/2 f78v.30/3 f103v.26/2
+B,sheey,0,24,f26v.7/9 f31r.12/3 f76v.32/1 f77r.20/5 f77r.44/0 f77v.30/2 f78v.27/6 f79r.16/5 f79r.27/1 f79v.16/1 f79v.17/1 f81v.15/3 f86v6.9/3 f103r.43/3 f104r.26/1 f106r.40/3 f108v.24/7 f108v.37/2 f108v.45/8 f111r.47/2 f111v.17/3 f112v.15/5 f113r.7/1 f115v.44/1
+B,shek,0,2,f81v.3/5 f113v.31/3
+B,shekaiiin,0,1,f76v.31/1
+B,shekaiin,0,1,f80r.36/5
+B,shekain,0,2,f111r.10/1 f116r.42/4
+B,shekal,0,1,f111r.23/7
+B,shekaly,0,1,f66r.81/3
+B,shekchy,0,1,f116r.22/2
+B,shekedy,0,1,f78r.12/1
+B,shekeefy,0,1,f66r.70/5
+B,shekol,0,1,f66r.78/6
+B,sheky,0,5,f66r.54/4 f79v.21/3 f79v.40/6 f84v.6/3 f95r1.7/1
+B,sheo,0,2,f111r.44/4 f111v.21/10
+B,sheockhy,0,1,f46r.12/2
+B,sheocphy,0,1,f113r.37/3
+B,sheod,0,2,f103r.34/0 f115r.4/8
+B,sheodaiin,0,1,f66r.56/2
+B,sheody,0,6,f43v.8/6 f66r.71/3 f66r.77/7 f104r.26/3 f106v.6/3 f113r.36/1
+B,sheoeed,0,1,f114v.24/4
+B,sheokaiin,0,1,f86v5.3/4
+B,sheol,0,21,"f31r.7/3 f66r.70/7 f66r.76/1 f77v.8/7 f77v.13/1 f77v.18/1 f78v.32/2 f79r.9/4 f79r.38/2 f80r.18/1 f80r.21/7 f82v.8/1 f82v.25/1 f83v.32/2,5 f86v6.41/5 f103r.42/1 f106r.7/4 f106v.25/1 f108v.17/4 f108v.45/0"
+B,sheol,0 3,1,"f31r.7/3 f66r.70/7 f66r.76/1 f77v.8/7 f77v.13/1 f77v.18/1 f78v.32/2 f79r.9/4 f79r.38/2 f80r.18/1 f80r.21/7 f82v.8/1 f82v.25/1 f83v.32/2,5 f86v6.41/5 f103r.42/1 f106r.7/4 f106v.25/1 f108v.17/4 f108v.45/0"
+B,sheolkeedy,0,1,f115v.21/1
+B,sheolol,0,1,f76v.17/3
+B,sheolor,0,1,f107r.1/1
+B,sheopchy,0,1,f106r.18/6
+B,sheor,0,5,f76v.9/0 f77v.26/3 f80r.50/5 f81r.26/4 f108v.37/1
+B,sheos,0,2,f95v1.8/1 f104r.7/1
+B,shepchy,0,1,f80r.40/2
+B,shes,0,1,f82v.16/4
+B,shetar,0,1,f83r.4/5
+B,shetcheodchs,0,1,f43v.8/0
+B,shets,0,1,f76v.31/2
+B,shety,0,3,f76v.31/4 f80r.50/3 f103r.32/4
+B,shey,0,37,"f46r.12/7 f66r.80/1 f76r.17/2 f76r.43/1 f76v.41/1 f77v.30/0 f78v.24/5 f79r.7/2 f79r.16/7 f79v.2/5 f80v.23/2 f80v.27/3 f82v.9/5 f82v.26/1 f82v.28/5 f83v.25/1 f83v.26/2 f84v.22/3 f84v.32/1 f84v.37/2 f86v5.38/6 f94v.7/1 f103r.19/3 f103r.44/2 f103v.7/1 f103v.36/1 f103v.44/1 f107v.10/1 f108v.37/6 f111r.1/7,10 f111v.17/1 f111v.19/4 f111v.39/7 f112v.28/0 f116r.3/6 f116r.42/7"
+B,shey,0 3,1,"f46r.12/7 f66r.80/1 f76r.17/2 f76r.43/1 f76v.41/1 f77v.30/0 f78v.24/5 f79r.7/2 f79r.16/7 f79v.2/5 f80v.23/2 f80v.27/3 f82v.9/5 f82v.26/1 f82v.28/5 f83v.25/1 f83v.26/2 f84v.22/3 f84v.32/1 f84v.37/2 f86v5.38/6 f94v.7/1 f103r.19/3 f103r.44/2 f103v.7/1 f103v.36/1 f103v.44/1 f107v.10/1 f108v.37/6 f111r.1/7,10 f111v.17/1 f111v.19/4 f111v.39/7 f112v.28/0 f116r.3/6 f116r.42/7"
+B,sheytchdy,0,1,f82v.25/6
+B,shkaiin,0,1,f113r.32/1
+B,shkain,0,2,f80v.43/2 f116r.42/5
+B,shkair,0,1,f113r.34/5
+B,shkar,0,1,f106v.6/5
+B,shkchedy,0,1,f113r.30/8
+B,shky,0,2,f80v.37/2 f116r.47/1
+B,shl,0,2,f80r.14/1 f107r.35/1
+B,sho,0,1,f104v.19/8
+B,shocfhy,0,1,f113r.34/3
+B,shocthy,0,1,f107v.4/4
+B,shod,0,2,f105r.15/9 f114v.22/1
+B,shodaiin,0,3,f106r.46/1 f107v.10/0 f113r.32/0
+B,shodain,0,1,f108v.43/0
+B,shody,0,8,f86v5.27/4 f86v5.29/3 f86v5.36/0 f95r2.4/1 f105r.21/7 f106v.6/1 f112v.4/0 f114v.14/6
+B,shokaiin,0,1,f76v.17/2
+B,shokal,0,1,f80v.43/6
+B,shokar,0,1,f111v.30/0
+B,shokchey,0,1,f104v.21/3
+B,shokeedar,0,1,f108r.8/2
+B,shokey,0,1,f103r.43/9
+B,shol,0,8,f39r.9/1 f66r.70/8 f66r.71/6 f78v.24/7 f78v.30/1 f79r.26/6 f103r.23/4 f104v.10/0
+B,sholdy,0,1,f82v.38/3
+B,sholkeedy,0,1,f108v.35/3
+B,shos,0,1,f50r.2/3
+B,shr,0,1,f78v.27/2
+B,shty,0,1,f112r.27/7
+B,shy,0,3,f46r.8/3 f80v.23/6 f108r.8/1
+B,skaiin,0,1,f114v.9/7
+B,sodar,0,1,f77r.48/0
+B,soes,0,1,f114v.9/0
+B,soiiin,0,1,f83r.24/0
+B,sokal,0,1,f113r.7/3
+B,sokcheey,0,1,f77r.14/0
+B,sokedy,0,1,f103r.21/1
+B,sokeey,0,1,f107r.42/1
+B,sokol,0,1,f78r.11/6
+B,sol,0,11,f76v.41/0 f78v.26/6 f79v.4/3 f80r.25/4 f80r.31/2 f80v.39/0 f82v.37/0 f83r.20/4 f84r.19/1 f86v5.38/0 f106v.36/0
+B,solaiin,0,1,f40v.5/0
+B,solain,0,1,f107v.15/0
+B,solchedy,0,3,f77r.27/0 f80r.16/0 f113v.12/0
+B,solchey,0,2,f80r.32/0 f80r.33/0
+B,solkaiin,0,1,f115v.6/8
+B,solkain,0,2,f80r.14/0 f111v.17/0
+B,solkchedy,0,1,f77v.34/0
+B,solkchy,0,1,f50r.5/0
+B,solkedy,0,1,f108r.33/0
+B,solkeedy,0,1,f83r.20/0
+B,solkeey,0,1,f77r.35/0
+B,solpchd,0,1,f114r.14/0
+B,solshedy,0,2,f82r.7/4 f82v.9/0
+B,soly,0,1,f84v.39/8
+B,sor,0,10,f50r.2/0 f76r.40/9 f76r.43/0 f77v.13/0 f78r.14/0 f80r.43/0 f80v.43/0 f83r.11/0 f114v.25/0 f115r.32/0
+B,soraiin,0,2,f106r.25/0 f115v.12/3
+B,soral,0,1,f107v.19/0
+B,sotaiin,0,1,f82r.7/1
+B,sotchdaiin,0,1,f106r.46/0
+B,sshedy,0,1,f77r.16/0
+B,ssheedal,0,1,f108v.3/0
+B,sshey,0,1,f103r.53/0
+B,stolpchy,0,1,f80v.7/7
+B,sy,0,2,f80r.15/9 f83r.14/9
+B,taiiin,0,1,f77v.8/6
+B,taiin,0,5,f76v.32/6 f81r.28/4 f104r.22/10 f105v.19/5 f107v.7/0
+B,taim,0,1,f112r.4/5
+B,tain,0,5,f76v.32/0 f80r.36/2 f107r.42/7 f107v.10/5 f111v.19/2
+B,tair,0,1,f111r.54/0
+B,tal,0,1,f86v5.29/7
+B,talshdy,0,1,f106v.6/7
+B,tam,0,1,f86v3.21/8
+B,tar,0,7,f33v.11/0 f85r1.22/1 f86v5.29/8 f95r1.9/3 f103r.43/0 f112r.30/0 f113r.30/7
+B,tarair,0,1,f107r.1/6
+B,tarairy,0,1,f107v.15/8
+B,taral,0,1,f86v5.11/0
+B,tarar,0,1,f85r1.3/0
+B,tchal,0,1,f82v.28/0
+B,tchar,0,1,f108v.24/9
+B,tchcthy,0,1,f80v.33/6
+B,tchdaiin,0,1,f34v.4/0
+B,tchdarol,0,1,f82v.25/5
+B,tchdy,0,4,f80v.39/8 f86v3.21/2 f95r1.9/0 f104v.15/8
+B,tchede,0,1,f112v.36/0
+B,tchedy,0,14,f39r.9/0 f40v.10/1 f76v.10/5 f76v.15/0 f78r.4/3 f82v.13/0 f83r.16/0 f83r.23/0 f85r1.5/0 f112r.11/0 f113r.50/0 f114v.11/0 f114v.28/0 f115r.13/0
+B,tcheodaiin,0,1,f114r.32/0
+B,tcheodl,0,1,f115r.42/0
+B,tcheody,0,1,f115v.13/3
+B,tcheol,0,2,f80v.6/0 f107r.20/0
+B,tchey,0,3,f80r.50/6 f80v.7/1 f86v5.29/5
+B,tchkaiin,0,1,f40v.10/0
+B,tchodls,0,1,f104v.8/0
+B,tchoky,0,1,f103r.24/0
+B,tchor,0,2,f95r1.9/1 f112v.11/0
+B,tdam,0,1,f85r1.5/9
+B,techy,0,1,f46r.12/0
+B,ted,0,1,f105r.36/5
+B,tedaiin,0,1,f114v.11/4
+B,tedain,0,2,f111r.48/2 f112r.25/0
+B,tedal,0,1,f77v.16/0
+B,tedam,0,2,f108r.17/9 f111r.14/7
+B,tedcheo,0,1,f114v.6/0
+B,tedy,0,10,f43v.7/4 f78r.12/6 f81r.12/1 f81v.27/3 f83v.20/4 f84v.22/1 f84v.32/5 f85r1.5/8 f107r.5/1 f108v.17/5
+B,tedyol,0,1,f79v.8/3
+B,teear,0,1,f113v.38/7
+B,teedam,0,1,f84v.12/8
+B,teedy,0,6,f43v.3/1 f77v.8/8 f108r.29/4 f111r.6/8 f112r.23/4 f114r.40/4
+B,teeedy,0,1,f112v.27/2
+B,teeo,0,1,f113v.49/1
+B,teeoar,0,1,f113v.31/2
+B,teeodain,0,1,f111v.44/1
+B,teeol,0,1,f82v.9/6
+B,teeolain,0,1,f77r.37/0
+B,teey,0,1,f76v.36/2
+B,teodaiin,0,1,f95r1.3/0
+B,teodarody,0,1,f112v.39/0
+B,teody,0,1,f86v5.32/10
+B,teol,0,3,f80r.21/6 f80r.25/11 f81v.24/7
+B,teolkedain,0,1,f111r.44/5
+B,tey,0,1,f86v5.34/2
+B,toar,0,1,f40r.11/0
+B,tockhy,0,1,f112r.26/0
+B,tocthey,0,1,f83v.20/0
+B,todaiin,0,1,f95r2.3/0
+B,todeeey,0,1,f66r.70/0
+B,tody,0,1,f43v.3/0
+B,toky,0,2,f94v.7/0 f113v.8/10
+B,tol,0,4,f34v.2/0 f75v.46/8 f86v5.31/0 f115v.13/6
+B,tolkshey,0,1,f104v.15/0
+B,tor,0,1,f95r2.4/2
+B,torolshsdy,0,1,f80r.40/0
+B,tosheo,0,1,f66r.69/0
+B,tshedain,0,1,f114v.20/0
+B,tshedar,0,1,f104r.22/0
+B,tshedy,0,5,f77v.27/0 f80v.14/0 f107v.11/0 f113r.37/0 f115v.21/0
+B,tsheodar,0,1,f114v.14/0
+B,tshey,0,3,f82r.26/0 f103r.42/0 f108r.12/0
+B,tshod,0,1,f95r2.5/0
+B,tshol,0,1,f50r.3/0
+B,tshor,0,1,f95v1.2/1
+B,y,0,8,f50r.5/6 f79r.24/7 f83v.25/0 f84v.27/0 f104r.42/0 f111v.35/11 f114r.18/2 f115r.45/0
+B,yaiin,0,1,f107r.33/0
+B,ychdy,0,1,f106v.10/5
+B,ycheain,0,1,f107r.25/0
+B,yched,0,1,f78r.22/0
+B,ychedain,0,1,f108r.27/0
+B,ychedal,0,2,f112v.26/0 f115v.33/0
+B,ychedar,0,1,f114v.22/0
+B,ychedy,0,6,f79v.8/0 f80v.18/0 f81r.12/0 f85r1.22/4 f86v5.34/5 f106r.7/2
+B,ycheedaiin,0,1,f115v.30/0
+B,ycheedy,0,1,f115r.5/0
+B,ycheekeey,0,1,f40v.12/0
+B,ycheeo,0,2,f105v.7/0 f106r.26/0
+B,ycheeodaiin,0,1,f114r.26/0
+B,ychees,0,1,f115v.9/0
+B,ycheey,0,3,f105v.19/0 f108v.47/0 f111r.41/0
+B,ycheo,0,2,f104v.34/0 f105r.21/0
+B,ycheod,0,2,f113r.18/0 f114r.3/0
+B,ycheodain,0,1,f107r.44/0
+B,ycheody,0,1,f113v.8/0
+B,ycheol,0,1,f108r.34/0
+B,yches,0,1,f31r.12/1
+B,ychey,0,2,f75v.46/0 f108r.44/0
+B,ychor,0,1,f106r.9/0
+B,yckhey,0,1,f82v.34/0
+B,ydair,0,1,f85r1.22/0
+B,yfchedy,0,1,f84v.32/4
+B,yhal,0,1,f113r.19/0
+B,ykaiin,0,5,f39r.5/2 f40r.11/1 f43v.3/8 f86v6.9/1 f105v.1/3
+B,ykain,0,2,f78r.41/0 f86v5.24/2
+B,ykal,0,1,f78v.11/4
+B,ykar,0,4,f34v.2/8 f43v.8/7 f86v5.38/5 f106r.46/5
+B,ykarain,0,1,f106r.25/10
+B,ykchdar,0,1,f84r.31/0
+B,ykchdy,0,1,f66r.77/5
+B,ykchedy,0,3,f79r.8/4 f85r1.25/4 f95r1.7/0
+B,ykchey,0,1,f107r.42/4
+B,ykchy,0,1,f50v.11/2
+B,ykdair,0,1,f85r1.3/3
+B,ykechey,0,1,f115r.18/4
+B,ykedckhy,0,1,f114v.22/7
+B,ykedy,0,3,f78r.8/5 f84v.18/2 f112r.25/4
+B,ykeear,0,1,f107v.17/2
+B,ykeedaiin,0,1,f111r.10/0
+B,ykeedar,0,1,f31r.7/0
+B,ykeedy,0,8,f31r.7/5 f41r.11/1 f78r.32/6 f82v.18/0 f84v.6/0 f103r.39/0 f104v.8/5 f115v.39/2
+B,ykeeeos,0,1,f111r.14/3
+B,ykeeey,0,2,f50v.3/5 f111v.40/0
+B,ykeeochody,0,1,f115v.2/0
+B,ykeeol,0,2,f107r.1/2 f113r.51/0
+B,ykeeor,0,1,f113r.33/0
+B,ykeeshy,0,1,f86v5.38/2
+B,ykeey,0,2,"f112v.28/6,8"
+B,ykeey,0 2,1,"f112v.28/6,8"
+B,ykeod,0,1,f41r.11/0
+B,ykeody,0,1,f43v.7/1
+B,ykeol,0,1,f108r.30/0
+B,ykeshy,0,1,f86v5.31/8
+B,ykey,0,1,f26v.7/8
+B,ykl,0,1,f105r.34/5
+B,ykoldy,0,1,f95r1.9/6
+B,yoky,0,1,f79r.8/6
+B,ypcheddy,0,1,f105v.1/7
+B,ypchedy,0,1,f114r.4/2
+B,ypchor,0,1,f86v5.27/1
+B,yqokain,0,1,f84r.19/2
+B,yry,0,1,f77v.8/9
+B,yshedy,0,2,f80v.24/0 f82v.23/0
+B,ysheed,0,1,f115v.12/0
+B,ysheedy,0,1,f86v5.34/4
+B,ysheoar,0,1,f86v5.29/0
+B,ysheody,0,1,f106v.10/0
+B,yshey,0,4,f75v.45/0 f103v.33/0 f113v.49/0 f114v.35/0
+B,yshor,0,1,f104v.21/0
+B,ytaiin,0,6,f43v.7/8 f78v.24/0 f86v5.34/6 f86v5.38/7 f104v.18/4 f107r.7/0
+B,ytain,0,4,f76r.48/5 f86v6.41/7 f86v5.31/5 f106v.10/4
+B,ytal,0,2,f77v.34/2 f86v5.11/5
+B,ytar,0,4,f86v5.5/7 f86v5.27/6 f107r.1/9 f115v.36/0
+B,ytchdy,0,2,f86v5.31/2 f95v1.2/8
+B,ytchey,0,1,f86v5.38/3
+B,ytchol,0,1,f86v3.21/5
+B,ytchy,0,2,f86v5.29/6 f86v5.32/1
+B,ytedy,0,4,"f81v.12/5,8 f86v5.31/4 f105r.36/9"
+B,ytedy,0 3,1,"f81v.12/5,8 f86v5.31/4 f105r.36/9"
+B,yteedy,0,5,f78v.21/7 f114r.40/0 f114v.24/6 f115v.2/2 f116r.8/1
+B,yteeey,0,1,f114v.35/2
+B,yteey,0,1,f103v.26/0
+B,ytey,0,1,f81v.24/0
+B,ytody,0,3,f86v6.41/8 f86v5.31/7 f86v5.36/3
+B,ytoiin,0,1,f105v.3/2
+B,ytshedy,0,1,f43v.7/0
