@@ -1,0 +1,17 @@
+edition,policy,direction,mode,n,possible,chosen,coherent,sufficient,predictions,correct,pass6,accepted,complete
+ZL,join,direct,strict,1136,0,0,0,0,0,0,0,0,0
+ZL,join,direct,loose,1136,19,13,0,4,27,0,0,0,
+ZL,join,reverse,strict,1136,0,0,0,0,0,0,0,0,0
+ZL,join,reverse,loose,1136,19,13,0,4,27,0,0,0,
+ZL,split,direct,strict,1136,0,0,0,0,0,0,0,0,0
+ZL,split,direct,loose,1136,12,6,0,1,9,0,0,0,
+ZL,split,reverse,strict,1136,0,0,0,0,0,0,0,0,0
+ZL,split,reverse,loose,1136,12,6,0,1,9,0,0,0,
+IT,join,direct,strict,1118,0,0,0,0,0,0,0,0,0
+IT,join,direct,loose,1118,9,6,0,0,1,0,0,0,
+IT,join,reverse,strict,1118,0,0,0,0,0,0,0,0,0
+IT,join,reverse,loose,1118,9,6,0,0,1,0,0,0,
+IT,split,direct,strict,1118,0,0,0,0,0,0,0,0,0
+IT,split,direct,loose,1118,9,6,0,0,1,0,0,0,
+IT,split,reverse,strict,1118,0,0,0,0,0,0,0,0,0
+IT,split,reverse,loose,1118,9,6,0,0,1,0,0,0,
