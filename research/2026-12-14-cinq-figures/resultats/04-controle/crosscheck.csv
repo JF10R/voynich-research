@@ -1,0 +1,11 @@
+reprise,scope,restriction,bound,qualifying_starts,count,total
+0,named,same_ring,0.8652596,1408,2,192
+0,named,same_sign,0.8652596,1408,3,900
+0,named,same_ring,4.2014085,1408 1427,17,192
+0,named,same_sign,4.2014085,1408 1427,47,900
+0,any,same_ring,0.8652596,1408,22033,405504
+0,any,same_ring,4.2014085,1317 1336 1355 1370 1408 1427 1499,246779,405504
+1,named,same_ring,4.2014085,1408,5,192
+1,named,same_sign,4.2014085,1408,27,900
+1,any,same_ring,4.2014085,1317 1336 1408,132793,405504
+1,any,same_ring,2.8818231,1336,24200,405504
