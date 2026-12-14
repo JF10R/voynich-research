@@ -1,0 +1,52 @@
+{
+  "GC": {
+    "known": 268,
+    "multiplicity": {
+      "2": 11,
+      "3": 1,
+      "4": 2,
+      "5": 1
+    },
+    "repeated": 15,
+    "uses": 38
+  },
+  "IT": {
+    "known": 295,
+    "multiplicity": {
+      "2": 15,
+      "3": 4,
+      "4": 2
+    },
+    "repeated": 21,
+    "uses": 50
+  },
+  "ZL": {
+    "known": 257,
+    "multiplicity": {
+      "2": 19,
+      "3": 2,
+      "4": 2,
+      "5": 1
+    },
+    "repeated": 24,
+    "uses": 57
+  },
+  "three": {
+    "known": 167,
+    "multiplicity": {
+      "2": 6,
+      "3": 3
+    },
+    "repeated": 9,
+    "uses": 21
+  },
+  "two": {
+    "known": 177,
+    "multiplicity": {
+      "2": 11,
+      "3": 5
+    },
+    "repeated": 16,
+    "uses": 37
+  }
+}
