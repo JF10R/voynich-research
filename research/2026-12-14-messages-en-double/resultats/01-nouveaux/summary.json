@@ -1,0 +1,24 @@
+{
+  "hard": {
+    "false": 0,
+    "hits": 52,
+    "rank": 79,
+    "recovered": 1,
+    "truth": 96
+  },
+  "mild": {
+    "false": 0,
+    "hits": 96,
+    "rank": 111,
+    "recovered": 96,
+    "truth": 96
+  },
+  "none": {
+    "false": 0,
+    "hits": 0,
+    "rank": 76,
+    "recovered": 0,
+    "truth": 0
+  },
+  "qualified": true
+}
