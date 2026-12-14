@@ -52,6 +52,16 @@ La migration vérifie les archives ZIP utilisées, les octets des fichiers séle
 
 La copie locale ZIP de phase 5 était illisible au moment de la consolidation. Les 285 fichiers de phase 5 présents dans l'archive valide de phase 6 ont servi de source de récupération. La provenance de chaque fichier est enregistrée, et le PDF de phase 5 a été conservé séparément. Aucun contenu absent n'a été inventé.
 
+## Étude 89 du 14 décembre 2026
+
+Le [guide des gestes du scribe](../research/2026-12-14-gestes-du-scribe/REPRODUCTION.md) sépare la vérification des résultats archivés, le recalcul à partir des 106 fichiers externes et la planche locale des 18 détails de Yale. Depuis la racine, cette commande vérifie les tables avec Python seul.
+
+```bash
+python3 -B research/2026-12-14-gestes-du-scribe/verify89.py
+```
+
+Les deux recalculs complets avec votes visuels conservés ont retrouvé les [75 fichiers de résultats](../research/2026-12-14-gestes-du-scribe/REPLAY.json) à l’identique. Le mode utilisant le registre déjà publié en reprend sept et en recalcule 68.
+
 ## Études 86 à 88 du 13 décembre 2026
 
 Le [guide des trois études](../research/2026-12-13-coupures-obligatoires/REPRODUCTION.md) précise les versions, les 58 fichiers externes, les contrôles sans connexion et les commandes complètes. Les [421](../research/2026-12-13-signes-aux-espaces/REPLAY.json), [36](../research/2026-12-13-retour-au-repere/REPLAY.json) et [63](../research/2026-12-13-coupures-obligatoires/REPLAY.json) fichiers de résultats ont été reproduits deux fois à l’identique. Pour contrôler les résultats archivés depuis la racine, avec Python et NumPy, sans réseau ni compilation, utiliser ces trois commandes.

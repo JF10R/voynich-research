@@ -43,6 +43,12 @@ La phase 17 utilise les 22 captures de f116v. Ses transformations améliorent le
 - [Koen Gheuens, discussion des formes de f116v, 2023](https://herculeaf.wordpress.com/2023/08/28/f116v-most-likely-readings-based-on-glyph-shapes/).
 - Peter Murray Jones et Lea T. Olsan, [Performative Rituals for Conception and Childbirth in England, 900-1500](https://doi.org/10.1353/bhm.2015.0076), [texte intégral](https://pmc.ncbi.nlm.nih.gov/articles/PMC4696514/). La formule de la figure 1 est une analogie de genre, pas un texte clair assuré du Voynich.
 
+## Gestes du scribe, 14 décembre 2026
+
+[Sources, versions et attributions de l’étude 89](../research/2026-12-14-gestes-du-scribe/SOURCES.md) · [Manifeste des 106 fichiers](../research/2026-12-14-gestes-du-scribe/sources.csv) · [Coordonnées des exemples](../research/2026-12-14-gestes-du-scribe/exemples.csv) · [Empreintes des détails IIIF](../research/2026-12-14-gestes-du-scribe/regions.csv)
+
+Les contrôles emploient des trajectoires d’Omniglot, les clichés de Yale et du projet Lazarus, la carte de Ryan Allen, les transcriptions ZL et IT, des textes latins et italiens, et les appariements de PEN. Les trajectoires sont enregistrées. Les changements d’encre et les interruptions sont simulés.
+
 ## Vérifications des 12 et 13 décembre
 
 - [Photographies de Yale](https://collections.library.yale.edu/catalog/2002046), [détails et cadrages](../research/2026-12-12-unites-de-lecture/lectures/cartes/regions.csv) et [registre des 93 panneaux](../research/2026-12-12-unites-de-lecture/images/SOURCES.json).

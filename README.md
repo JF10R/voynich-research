@@ -1,12 +1,12 @@
 # Voynich : carnet de recherche et expériences
 
-**Mise à jour du 13 décembre 2026.** 51 phases et 88 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
+**Mise à jour du 14 décembre 2026.** 51 phases et 89 études. [Résultats et rapports](DECOUVERTES.md) · [Mots et dessins, photos à l’appui](research/2026-12-12-unites-de-lecture/images/RAPPORT.md) · [Contraintes sur les clés](research/2026-12-12-unites-de-lecture/RAPPORT.md)
 
-**Aucun passage déchiffré.** [Bilan des quatre derniers essais](research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) · [Inscriptions et preuves en images](research/2026-12-13-coupures-obligatoires/EXEMPLES.md) · [Bilan précédent](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [34 fragments à lire sans les réponses / Blind reading sheet](research/2026-12-12-unites-de-lecture/lectures/ESSAI.md)
+**Aucun passage déchiffré.** [Les gestes du scribe et la décision d’arrêt](research/2026-12-14-gestes-du-scribe/RAPPORT.md) · [Vingt emplacements en images](research/2026-12-14-gestes-du-scribe/EXEMPLES.md) · [Bilan des études 86 à 88](research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) · [Inscriptions et preuves en images](research/2026-12-13-coupures-obligatoires/EXEMPLES.md) · [Bilan précédent](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [34 fragments à lire sans les réponses / Blind reading sheet](research/2026-12-12-unites-de-lecture/lectures/ESSAI.md)
 
 **Documentation sur Google Drive : [ouvrir le dossier partagé](https://drive.google.com/drive/folders/1bHdug2Ng5kM1uNuCQiDq9LqFK9kDE2hm?usp=sharing).** Ce dossier a été fourni par Alex pour centraliser la documentation de recherche. Ses autorisations de partage sont gérées dans Google Drive.
 
-Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les cinq études des 12 et 13 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
+Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, leurs sources, les résultats négatifs et les corrections. Les phases 1 à 51 et les 67 premières études ont bénéficié de l’assistance de ChatGPT/Codex, les 16 études des 8 et 9 décembre de celle de Claude (Anthropic), et les six études du 12 au 14 décembre de celle de Codex. Ce carnet exploratoire reste à confronter à une expertise paléographique et à une évaluation indépendantes.
 
 ## Commencer
 
@@ -17,13 +17,19 @@ Ce dépôt conserve les expériences sur le manuscrit Voynich, Beinecke MS 408, 
 - [Journal et corrections](docs/JOURNAL.md) : évolution des hypothèses et traçabilité de cette migration.
 - [Veille de décembre 2026](docs/VEILLE_2026-12.md) : travaux récents des autres équipes, non reproduits ici.
 - [Pistes ouvertes](docs/PISTES.md) : tests possibles et critères de réussite.
-- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 88 études qui prolongent les phases numérotées.
+- [Découvertes et études thématiques](DECOUVERTES.md) pour retrouver les 89 études qui prolongent les phases numérotées.
 
 ## Ce que nous avons établi
 
 Les transcriptions possèdent une organisation graphique prédictible. Des solveurs récupèrent des textes artificiellement chiffrés dans les familles qu'ils savent modéliser, mais n'ont fourni aucune lecture validée du Voynich. Les scores de couverture, les correspondances de motifs et les proximités lexicales ne suffisent pas à attribuer un sens.
 
 Les espaces incertains restent des variantes. Les rapprochements entre les marges et le texte principal restent des hypothèses. Le traitement de 22 captures multispectrales de f116v n'a pas levé de façon sûre l'ambiguïté initiale `oror/aror sheey`.
+
+## Résultats du 14 décembre
+
+Sur [une ligne de f22r](research/2026-12-14-gestes-du-scribe/EXEMPLES.md#une-tendance-et-son-contraire), une forme horizontale traverse les montants d’un signe haut puis apparaît à côté d’un autre. Dans les groupes comparables en tête de mot, ZL donne 39 formes traversées sur 46 pour `t`, contre 5 sur 32 pour `k`. Après un préfixe, on relève 15 sur 31 et 17 sur 33. Cette ventilation par place a été faite après le test principal. Elle aide à repérer les cas qui portent la différence.
+
+L’[étude 89](research/2026-12-14-gestes-du-scribe/RAPPORT.md) écarte, sous ses hypothèses, une règle qui rend la superposition indifférente au type de signe haut. Le lecteur destiné à retrouver l’ordre des signes échoue aux validations sur textes connus. Les deux découpages de `octhey` restent possibles. La recherche s’arrête ici faute de preuve pour départager les lectures. [Méthode](research/2026-12-14-gestes-du-scribe/METHODS.md) · [Recalcul et planche hors ligne](research/2026-12-14-gestes-du-scribe/REPRODUCTION.md)
 
 ## Résultats des 12 et 13 décembre
 

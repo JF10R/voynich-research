@@ -2,7 +2,7 @@
 
 Les rapports distinguent les lectures des signes, les ressemblances visuelles et les essais où une règle devait prédire un élément tenu à l’écart. Aucun passage du manuscrit ne dispose encore d’une traduction vérifiée. Les identifiants en caractères latins, tels que `okol`, désignent la forme des signes dans une translittération.
 
-[Bilan final des études 86 à 88](research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) · [Bilan précédent](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [Ordre des signes](research/2026-12-12-unites-de-lecture/grille/RAPPORT.md) · [Étiquettes et conduits](research/2026-12-12-unites-de-lecture/images/VOISINAGE.md) · [Le *Lapidario*](research/2026-12-12-unites-de-lecture/images/lapidaire/RAPPORT.md) · [Lectures concurrentes](research/2026-12-12-unites-de-lecture/lectures/RAPPORT.md)
+[Étude 89 et décision d’arrêt](research/2026-12-14-gestes-du-scribe/RAPPORT.md) · [Bilan des études 86 à 88](research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) · [Bilan précédent](research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) · [Ordre des signes](research/2026-12-12-unites-de-lecture/grille/RAPPORT.md) · [Étiquettes et conduits](research/2026-12-12-unites-de-lecture/images/VOISINAGE.md) · [Le *Lapidario*](research/2026-12-12-unites-de-lecture/images/lapidaire/RAPPORT.md) · [Lectures concurrentes](research/2026-12-12-unites-de-lecture/lectures/RAPPORT.md)
 
 ## Phases numérotées
 
@@ -27,10 +27,11 @@ Les rapports distinguent les lectures des signes, les ressemblances visuelles et
 
 ## Études thématiques
 
-**Note sur les dates.** Les cinq études en tête ont été conduites les 12 et 13 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
+**Note sur les dates.** Les six études en tête ont été conduites du 12 au 14 décembre 2026. Les seize études suivantes ont été faites les 8 et 9 décembre 2026, malgré des noms de dossiers allant jusqu’au 2 janvier 2027. [Journal](docs/JOURNAL.md)
 
 | Étude | Observation ou état |
 |---|---|
+| [Les gestes du scribe et l’ordre des signes](research/2026-12-14-gestes-du-scribe/RAPPORT.md) | Deux formes hautes ne se combinent pas aussi souvent avec le trait bas dans les groupes appariés. La différence vient surtout des débuts de mots. Le lecteur d’ordre ne passe pas ses contrôles. Aucun des deux découpages de `octhey` ne s’impose. [Vingt passages](research/2026-12-14-gestes-du-scribe/EXEMPLES.md) |
 | [Coupures imposées et clé des étoiles](research/2026-12-13-coupures-obligatoires/RAPPORT.md) | Deux tables qui couvrent les 43 groupes hors ajustement donnent quatre ou cinq lettres à `octhey`. Le découpage des mots mélangés réussit plus souvent que celui des vrais textes chiffrés. [Images et exemples](research/2026-12-13-coupures-obligatoires/EXEMPLES.md) |
 | [Retour à un repère commun](research/2026-12-13-retour-au-repere/RAPPORT.md) | Les 78 systèmes additifs imposent un mouvement nul. Les permutations de trois états sont aussi exclues sur les lignes concordantes avec cette condition de fin. Les permutations générales par ligne restent possibles. |
 | [Jonctions et choix binaires](research/2026-12-13-signes-aux-espaces/RAPPORT.md) | Les blocs de cinq bits nécessitent au moins 29 codes. Pour les jonctions IT-B, le plafond de 9 259 changements est inférieur au minimum de 10 020 des extraits comparés. Aucune lecture du manuscrit ne franchit les seuils. |

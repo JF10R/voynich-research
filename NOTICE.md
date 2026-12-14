@@ -22,4 +22,6 @@ Les degrés du [*Lapidario* d’Alphonse X](https://www.cervantesvirtual.com/obr
 
 Voir le [registre des références](research/2026-12-12-unites-de-lecture/SOURCES.json) pour les éditions IVTFF ZL, IT, GC, CD et FG et les bibliothèques de comparaison. Les textes intégraux et les scans téléchargés pour les deux études restent hors de l’historique de ces ajouts.
 
+La [notice de l’étude 89](research/2026-12-14-gestes-du-scribe/SOURCES.md) détaille les attributions et transformations de la carte de Ryan Allen et du corpus PEN de Thibault Clérice et collaborateurs (CC BY 4.0), les trajectoires Omniglot de Brenden Lake et collaborateurs (MIT), les textes de comparaison, les photographies Yale et les vues du projet Lazarus sur f8r, f71r et f93r. Les fichiers photographiques et les archives de ces sources ne sont pas ajoutés à ce dossier d’étude.
+
 Recherche exploratoire assistée par ChatGPT/Codex et, pour les seize études des 8 et 9 décembre, par Claude (Anthropic). Les contrôles internes de calcul ne constituent pas une évaluation par les pairs ou une lecture indépendante par un spécialiste humain.

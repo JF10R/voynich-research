@@ -1,10 +1,12 @@
 # Pistes ouvertes et critères de progrès
 
-## État au 13 décembre 2026
+## État au 14 décembre 2026
 
-Les 51 phases et 88 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 89 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
 
-**Arrêt après les études 86 à 88.** Le [dernier bilan](../research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) expose quatre essais et les conditions d’une reprise. Deux tables compatibles avec les mêmes exemples donnent encore des longueurs différentes pour [une inscription de f68r1](../research/2026-12-13-coupures-obligatoires/EXEMPLES.md). Aucun mot ne reçoit de traduction vérifiée.
+**Arrêt après l’[étude 89](../research/2026-12-14-gestes-du-scribe/RAPPORT.md).** La disposition des traits dépend du type de potence dans les ensembles testés. Aucune des tables concurrentes n’impose une trajectoire propre. Il faudrait une correspondance indépendante et attestée, une observation matérielle prédite différemment par les deux lectures, ou un lecteur qui réussisse à l’aveugle sur de véritables abréviations. Les [contrôles déjà tentés](../research/2026-12-14-gestes-du-scribe/LECTEUR.md) n’autorisent pas l’application au manuscrit. Un changement de seuil après coup ne justifierait pas une reprise.
+
+Le [bilan des études 86 à 88](../research/2026-12-13-coupures-obligatoires/BILAN_FINAL.md) expose quatre essais et les conditions d’une reprise. Deux tables compatibles avec les mêmes exemples donnent encore des longueurs différentes pour [une inscription de f68r1](../research/2026-12-13-coupures-obligatoires/EXEMPLES.md). Aucun mot ne reçoit de traduction vérifiée.
 
 Le [bilan précédent](../research/2026-12-12-unites-de-lecture/BILAN_FINAL.md) distingue les contradictions précises, les recherches infructueuses et les tests trop peu sensibles. Les idées ci-dessous décrivent aussi des limites. Les rouvrir demanderait une preuve nouvelle, une prédiction distincte et une méthode qui retrouve les contrôles positifs.
 
