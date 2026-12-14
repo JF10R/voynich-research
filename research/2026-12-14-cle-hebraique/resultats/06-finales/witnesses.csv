@@ -1,0 +1,13 @@
+scope,kind,n,positions,unusual_order,two_finals,medial_only,impossible,one_final
+WLC,source,305507,1197042,5,0,2,2,76376
+WLC,permutation,305507,1197042,86561,0,2,2,76376
+WLC,boundary_loss,274957,1197042,83364,2030,1,2031,72316
+WLC,forced_pairs,1000,8580,1000,1000,0,1000,0
+MT,source,16110,61316,389,0,219,219,4159
+MT,permutation,16110,61316,4771,0,219,219,4159
+MT,boundary_loss,14500,61316,4579,133,179,312,3893
+MT,forced_pairs,1000,8921,1000,1000,0,1000,0
+MT_joined,source,15492,61316,118,0,53,53,4159
+MT_joined,permutation,15492,61316,4607,0,53,53,4159
+MT_joined,boundary_loss,13943,61316,4429,132,43,175,3895
+MT_joined,forced_pairs,1000,8785,1000,1000,0,1000,0
