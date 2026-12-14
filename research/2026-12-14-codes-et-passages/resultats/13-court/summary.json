@@ -1,0 +1,18 @@
+{
+  "A": {
+    "decisions": {
+      "capacity": 4,
+      "line": 25,
+      "shape": 3946
+    },
+    "open": []
+  },
+  "B": {
+    "decisions": {
+      "line": 108,
+      "other": 3,
+      "shape": 3864
+    },
+    "open": []
+  }
+}
