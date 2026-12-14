@@ -1,0 +1,48 @@
+{
+  "pass_controls": false,
+  "sources": [
+    {
+      "input": "raoul",
+      "language": "la",
+      "masked": 18274,
+      "reference": 18273,
+      "sha256": "611ccb4aa9d5beef57a59eb1c0a0b615246b8b5fc9597d3d9ea70bbac99d3e49"
+    },
+    {
+      "input": "solinus5",
+      "language": "la",
+      "masked": 16434,
+      "reference": 16433,
+      "sha256": "60dd39cbdc99015cbf3282a6b35cf53e0790a0f60caa8ab2a06370553e404115"
+    },
+    {
+      "input": "petronius1",
+      "language": "la",
+      "masked": 15311,
+      "reference": 15311,
+      "sha256": "0684c4d46718017ee8627f3bc7957df6458788ceeb20108553f61d2e153b4c9a"
+    },
+    {
+      "input": "gregdecretals3",
+      "language": "la",
+      "masked": 47086,
+      "reference": 47086,
+      "sha256": "507fabf8ea5fdc258642dc71087102e697b889b9c8f5cf9128a066c428bb514e"
+    },
+    {
+      "input": "holberg",
+      "language": "la",
+      "masked": 14359,
+      "reference": 14359,
+      "sha256": "49e1fe558911ffc352b55f62824722d2aa29d9a2ec0d15866d80855d6b82a911"
+    },
+    {
+      "input": "pg69898",
+      "language": "it",
+      "masked": 34080,
+      "reference": 34080,
+      "sha256": "93a5609136cae1102a83d4da046e8192467eac98f6aa3f34aaf2183946392d27"
+    }
+  ],
+  "swapped": 576
+}
