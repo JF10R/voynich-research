@@ -1,0 +1,13 @@
+edition,sector,locus,file_line,slot1,word1,between,slot2,word2
+ZL3b,N,f86v3.6,5600,2,aiin,chcthy,4,ykaiin
+ZL3b,E,f86v3.27,5625,2,aiin,,3,yteey
+ZL3b,S,f86v3.34,5633,5,yteey,qokar,7,am
+ZL3b,W,f86v3.10,5605,9,ykaiin,qotaiior,11,am
+IT2a,N,f86v3.6,3625,2,aiin,chcthy,4,ykaiin
+IT2a,E,f86v3.27,3646,2,aiin,,3,yteey
+IT2a,S,f86v3.34,3653,5,yteey,qotar,7,am
+IT2a,W,f86v3.10,3629,10,ykaiin,qotaiior,12,am
+GC2a,N,f86v3.6,3944,3,am,1K9,5,9ham
+GC2a,E,f86v3.27,3965,2,am,,3,9kC9
+GC2a,S,f86v3.34,3972,5,9kcc9,4okay,7,ap
+GC2a,W,f86v3.10,3948,10,9ham,4okaIoy,12,ap
