@@ -1,0 +1,94 @@
+{
+  "both_editions": [
+    {
+      "both": 0,
+      "rate": 10
+    },
+    {
+      "both": 54,
+      "rate": 25
+    },
+    {
+      "both": 100,
+      "rate": 50
+    },
+    {
+      "both": 100,
+      "rate": 100
+    }
+  ],
+  "verification": [
+    {
+      "assignments": 65536,
+      "edition": "ZL",
+      "exact": 19441,
+      "scheme": "main",
+      "tied_at_zero": 1,
+      "windows": 363
+    },
+    {
+      "assignments": 16384,
+      "edition": "ZL",
+      "exact": 4484,
+      "scheme": "before",
+      "tied_at_zero": 1,
+      "windows": 280
+    },
+    {
+      "assignments": 4096,
+      "edition": "ZL",
+      "exact": 1878,
+      "scheme": "cut",
+      "tied_at_zero": 1,
+      "windows": 226
+    },
+    {
+      "assignments": 4096,
+      "edition": "ZL",
+      "exact": 3114,
+      "scheme": "matched",
+      "tied_at_zero": 1,
+      "windows": 226
+    },
+    {
+      "assignments": 262144,
+      "edition": "IT",
+      "exact": 201745,
+      "scheme": "main",
+      "tied_at_zero": 1,
+      "windows": 494
+    },
+    {
+      "assignments": 262144,
+      "edition": "IT",
+      "exact": 187870,
+      "scheme": "before",
+      "tied_at_zero": 1,
+      "windows": 425
+    },
+    {
+      "assignments": 131072,
+      "edition": "IT",
+      "exact": 97963,
+      "scheme": "cut",
+      "tied_at_zero": 1,
+      "windows": 411
+    },
+    {
+      "assignments": 131072,
+      "edition": "IT",
+      "exact": 110106,
+      "scheme": "matched",
+      "tied_at_zero": 1,
+      "windows": 411
+    },
+    {
+      "assignments": 32768,
+      "edition": "common",
+      "exact": 10068,
+      "scheme": "main",
+      "tied_at_zero": 1,
+      "windows": 251
+    }
+  ]
+}
