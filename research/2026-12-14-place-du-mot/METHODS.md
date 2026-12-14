@@ -1,0 +1,7 @@
+# 91 · Fitting words around illustrations
+
+[Design and sources](PROTOCOLE.md), [distance cards](MESURE.md), [decisions](DECISION.md) and [power check](ETALONNAGE.md) were separate stages. [Site selection](cases91.py) keeps one interruption per line and requires two candidate continuations. [Mirrored cards](cards91.py) display the 41-pixel middle strip. The blinded readings are stored in `lectures`. Neither reader received the widths. Shared boxes, images and model family limit independence.
+
+[Statistics](stats91.py) compare ranks within panels before averaging by bifolium. [Observed tests](obstacle91.py) distinguish an imbalance between two sides, a uniform position within the unplaced word plus gap, and an association with the identity of the successor. For each candidate, use max(left readings) + 10 and (box width − 10)/4, count missing left sides as non-events, and apply the one-sided Hoeffding bound to sheet means under independence and the 0.25 ceiling. This is a conditional bound, not an estimated frequency. The [separate readable check](ramuz91.py) uses bytes 927735961–927789897 inclusive from the [CFRAMUZ archive](https://www.epfl.ch/labs/ivrl/research/handwriting-recognition/cframuz/), 10 pages and 188 line transitions. Its true reading direction is known, its intended right edge is uncertain. [Replay](replay91.py) checks hashes, layouts, synthetic cases and direct counts.
+
+See the [offline reproduction guide](../2026-12-14-alphabet-de-ligne/REPRODUCTION.md) for input layout, versions and commands.

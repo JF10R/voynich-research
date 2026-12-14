@@ -1,0 +1,13 @@
+# 91 · Après le dessin ou à la ligne suivante ?
+
+**Nous n'avons pas identifié le successeur.** Une tige laisse parfois une place trop petite pour écrire le groupe que l'on voit à droite. Elle laisse souvent trop peu de place aussi pour celui du début de la ligne suivante. Lequel des deux était prévu ? La mesure d'un blanc ne suffit pas.
+
+Sur [349 interruptions de départ](resultats/01-sites/counts.json), 168 offrent les positions prévues sur 64 panneaux de 31 bifeuillets. Deux lectures IA de demi-images orientées vers l'obstacle donnent chacune 32/32 distances artificielles à huit pixels près et 8/8 fonds vides. Les deux valeurs se rejoignent à dix pixels près sur [326 des 329 côtés doublement chiffrés](resultats/03-accord/quality.json). Elles partagent la même photo et les mêmes boîtes.
+
+- **Place perdue.** Sur 159 interruptions mesurées des deux côtés, le blanc gauche dépasse le droit de 0,59 pixel en moyenne brute et de 5,94 pixels en donnant le même poids à chacun des 30 bifeuillets. L'intervalle à 99 % va de −0,65 à +14,58. La probabilité de 0,04276 dépasse le seuil de 0,01. Sur les 55 cas codés T des deux côtés, 9 bifeuillets ont chaque signe. [Tableau](resultats/06-mesures/margins.csv).
+- **Report mécanique.** Avec l'espace médian local, ni le premier groupe à droite H ni celui du dessous V ne tient dans aucun des 162 blancs gauches mesurés. À [f6r.5](EXTREMES.md), V (`or`) mesure 56 pixels. Il y en a 80 de disponibles, mais il en faudrait 88 en comptant un espace ordinaire. Un ajustement de huit pixels changerait la conclusion locale. Le test conservateur des blancs inférieurs au quart de la largeur donne des bornes de probabilité de 0,166 pour H et 0,0171 pour V, toutes deux au-dessus de 0,01. Il détecte les 1 000 simulations de serrage extrême dans chaque direction. [Comptages](resultats/06-mesures/packing.json).
+- **Direction.** Seules 141 positions se comparent sur la même page. La [différence de concordance](resultats/06-mesures/associations.csv) H−V vaut +0,0555, avec p = 0,767. La règle échoue déjà [à l'étalonnage](ETALONNAGE.md) sur la main connue de Ramuz et ne choisit correctement que 26 et 49 fois sur 1 000 dans les deux simulations réalistes. Le constat est une insuffisance du test.
+
+Le [contrôle sur huit vues](EXTREMES.md) explique pourquoi les formes des feuilles, les traits faibles, les boîtes calculées et la hauteur de bande comptent. Il reste possible que la plume ajuste l'espace, qu'un mot soit coupé ou que le dessin se soit adapté au texte. L'[étude 92](../2026-12-14-autour-des-tiges/RAPPORT.md) examine directement la coupure.
+
+[Méthode et reproduction](METHODS.md) · [Bilan des douze études](../2026-12-14-alphabet-de-ligne/BILAN_FINAL.md)

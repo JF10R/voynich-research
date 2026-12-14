@@ -1,0 +1,16 @@
+# Huit vues contrôlées après mesure
+
+Sur chaque page j'ai revu une vignette d'ensemble, la ligne avec son voisinage et un gros plan séparé du début de la ligne suivante. Le [choix des huit](DECISION.md) précède les mesures. Les [valeurs](resultats/06-mesures/selected.csv) ont déterminé les cas, sans modifier ensuite les lectures. Les [coordonnées](resultats/06-mesures/observations.csv) et [photographies de Yale](resultats/01-sites/images.csv) permettent de retrouver les traits. Les liens pointent vers les vues entières. Les identifiants après # comptent le dernier groupe avant l'interruption.
+
+| Lieu | Vérification sur l'image | Limite de l'interprétation |
+|---|---|---|
+| [f90v1.4#5](https://collections.library.yale.edu/iiif/2/1006237/full/full/0/default.jpg) | Une branche bleue oblique s'élargit en descendant. La brève reprise `sy` se trouve entre deux traits bleus. | Le manque de 5,5 pixels devant ce groupe sans espace est très inférieur à un espace usuel. |
+| [f93v.1#5](https://collections.library.yale.edu/iiif/2/1006239/full/full/0/default.jpg) | Les bords ronds des disques rouges montent de gauche à droite sous les lettres. | La courbure et la descente des traits rendent le résultat sensible à la bande de mesure. E reste manquant. |
+| [f27v.4#6](https://collections.library.yale.edu/iiif/2/1006127/full/full/0/default.jpg) | Plusieurs traits minces rayonnent au-dessus d'un disque rouge. Un petit rond isolé apparaît à droite. | L'épaisseur des rayons et la segmentation du petit rond comptent face au blanc de 13 pixels. |
+| [f6r.5#5](https://collections.library.yale.edu/iiif/2/1006086/full/full/0/default.jpg) | La forme verte pleine se rétrécit. Le groupe à droite est intégré à une zone d'écriture étroite. | Seul cas où V tient sans blanc. L'écart est de 24 pixels et l'intervalle médian de 32. La boîte de V est placée automatiquement. |
+| [f27r.4#6](https://collections.library.yale.edu/iiif/2/1006126/full/full/0/default.jpg) | Des pointes vertes montent des deux côtés du contour double de la tige. | La base d'une lettre basse descendrait plus près du dessin que son centre. |
+| [f8r.19#4](https://collections.library.yale.edu/iiif/2/1006090/full/full/0/default.jpg) | Deux traits parallèles descendent vers une bifurcation brune. Le texte apparaît des deux côtés de la partie droite de la tige. | La reprise sous le blanc n'a pas la même distance aux racines. Le dessin change entre les lignes. |
+| [f56r.18#3](https://collections.library.yale.edu/iiif/2/1006184/full/full/0/default.jpg) | À gauche, une pointe très pâle remonte jusqu'au dernier signe. Une autre entre dans la bande du côté droit. | La mesure de 111,5 pixels à gauche ignore la pointe près du dernier signe si elle reste juste sous la bande. L'asymétrie maximale D−E est fragile. |
+| [f8v.7#2](https://collections.library.yale.edu/iiif/2/1006091/full/full/0/default.jpg) | Une large feuille et plusieurs branches longent le blanc de 559 pixels entre boîtes. À droite, le groupe est près de la marge. | Le plus grand E−D correspond à une zone complexe. L'interprétation comme tige unique serait fausse. |
+
+Les cas dépendent d'un contour local et d'une hauteur conventionnelle. Aucun de ces huit examens n'établit que le scribe aurait pu poser le groupe entier à taille et espacement constants, ni qu'il a d'abord dessiné la plante.
