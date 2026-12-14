@@ -1,0 +1,10 @@
+# Compléments après les résultats des dispositions
+
+Le tableau des 75 comparaisons est publié dans le commit précédent. Les anomalies suivantes ont été constatées. Le modèle par décans échoue même sans ordre. Les trois versions des termes refusent les deux `okaly` des Gémeaux même en déplaçant l’emplacement libre. La période de sept devient possible si l’on déplace le blanc et n’impose alors aucun nom aux répétitions communes. Une seule des deux inscriptions dans les Gémeaux relâchée suffit pour certains refus. On ne connaît pas la répartition réelle des erreurs.
+
+Ces observations motivent les vérifications annoncées et ces deux compléments.
+
+- Répertorier tous les conflits entre les ensembles de trois maîtres de décan des dix signes. Pour chacun des deux critères communs, minimiser le nombre d’occurrences à libérer quand l’ordre est complètement libre. Une même occurrence ne peut servir à corriger deux classes. Vérifier l’existence d'au moins une disposition ordonnée lorsque le même minimum est applicable, ou signaler la borne et le manque éventuel. Confronter les conflits sur les classes communes aux trois éditions aux images de Yale.
+- Pour les degrés en période de sept, donner le détail des emplacements du blanc qui rendent les deux répétitions des Gémeaux localement compatibles. Chercher aussi ceux qui fonctionnent dans les dix signes simultanément. Une autre convention, sans prétention historique supplémentaire, consiste à faire avancer le compte aux seules étiquettes écrites, avec 15 positions suivies et une place du signe omise hors de ce bloc. Ce contraste renseigne sur la portée d’un refus lié à une seule case. Rapporter la sensibilité et la vérification par pas constants prévues avant la mesure.
+
+Les coordonnées et orientations sont des aides à la vérification, sans nouvelle correction des éditions. Aucun ajustement ne permettra l'attribution d'un nom à une figure. Les témoins de faible densité montrent en particulier que deux conventions d'une même famille de termes survivent ensemble à de nombreuses simulations.
