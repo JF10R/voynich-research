@@ -1,0 +1,43 @@
+{
+  "A": {
+    "lines": 344,
+    "open": [],
+    "positions": 1861,
+    "states": {
+      "length": 1321,
+      "line": 47,
+      "local": 21,
+      "pair": 3,
+      "pool": 2580,
+      "word": 3
+    }
+  },
+  "B": {
+    "lines": 569,
+    "open": [],
+    "positions": 4846,
+    "states": {
+      "length": 2090,
+      "line": 25,
+      "local": 2,
+      "pool": 1858
+    }
+  },
+  "different_markup": [
+    "f19v.13",
+    "f22v.15",
+    "f26v.7",
+    "f27r.12",
+    "f28v.5",
+    "f80r.18",
+    "f84v.6",
+    "f86v5.38",
+    "f96r.9",
+    "f105r.36",
+    "f108v.52",
+    "f111v.30",
+    "f111v.31",
+    "f114r.21",
+    "f114v.8"
+  ]
+}
