@@ -1,0 +1,24 @@
+{
+  "aligned": 23,
+  "all": 28,
+  "bars": 23,
+  "height": {
+    "above_05": 0.0,
+    "gate": true,
+    "median_factor_error": 1.00775,
+    "median_ratio": 1.00279,
+    "n": 22,
+    "within_08": 0.954545,
+    "within_10": 1.0
+  },
+  "same_bar": 22,
+  "span": {
+    "above_05": 0.130435,
+    "gate": true,
+    "median_factor_error": 1.008507,
+    "median_ratio": 1.003757,
+    "n": 23,
+    "within_08": 0.913043,
+    "within_10": 0.956522
+  }
+}

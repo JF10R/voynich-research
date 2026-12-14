@@ -119,7 +119,7 @@ def upper(patch, top, start=32):
     mid, axes, strength = fit
     span = axes[1][0]-axes[0][0]
     if not 7.5<=span<=39:
-        return "span"
+        return "span_rejected"
     # Seek the cross-junction nearest the expected lower edge of the upper loop.
     y = np.arange(max(start+1,top-39),top-7)
     z = joint_score(high,start,mid,axes,y)
