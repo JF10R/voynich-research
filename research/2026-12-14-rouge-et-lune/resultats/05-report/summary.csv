@@ -1,0 +1,7 @@
+series,n,red,continuous,reset,best_free,lower_count,exact,alternating,adjacent_equal,witnesses,split_free,pages,alternating_exact,segment_extra,n_windows_no_f103r
+main,304,156,160,166,98,37,0,24,10,0,149,22,17,0,268
+small_pale,305,156,149,160,97,37,0,26,11,0,149,22,16,0,269
+small_red,305,157,148,161,98,38,0,27,11,0,148,22,16,0,269
+matched_only,303,155,155,165,97,36,0,24,10,0,148,22,17,0,267
+ZL_dark_or_dot,303,157,155,165,97,37,0,22,12,0,148,22,17,0,267
+pixels,304,144,158,164,90,29,0,34,30,0,147,22,13,0,268

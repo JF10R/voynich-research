@@ -87,7 +87,7 @@ def centres():
             q=(int(row['image']),int(row['rank']))
             tag=row['centre']
             x,y=int(row['x']),int(row['y'])
-            src[q]=(x,y,int(tag=='R' or tag.startswith('rouge')))
+            src[q]=(x,y,'' if tag=='indéterminé' else int(tag=='R' or tag.startswith('rouge')))
         maps[k]=src
     assert maps['a'].keys()==maps['b'].keys() and not maps['a'].keys()&maps['c'].keys()
     assert len(maps['a'])==35 and len(maps['c'])==46
