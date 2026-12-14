@@ -1,0 +1,24 @@
+{
+  "IT2a-n.txt": {
+    "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5"
+  },
+  "ZL3b-n.txt": {
+    "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc"
+  },
+  "carre.jpg": {
+    "sha256": "ab3483c57a878152ba20631cf35d991a0d4be93985f6a7c0730395eff9a9a3c5",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00105698_00222/pct:6,7,64,62/1250,/0/default.jpg"
+  },
+  "gloses.jpg": {
+    "sha256": "98f4d391ef014b8979e4571b50ee837be93db05012715dd3d3065acbedb95f31",
+    "url": "https://archive.org/download/diealthochdeuts03stei/page/n623_w1350.jpg"
+  },
+  "roue.jpg": {
+    "sha256": "9d26fb793d9bb13d49bd9827ec7e432209629fc47c7f6af1cb040e1d85d22778",
+    "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00065180_00005/pct:22,30,39,30/full/0/default.jpg"
+  },
+  "yale.jpg": {
+    "sha256": "6e9521ac319bf78c400e36c6107104ff854a9d365b8830cdfa75cb0fd5e73892",
+    "url": "https://collections.library.yale.edu/iiif/2/1006197/3400,528,2300,2330/1350,/0/default.jpg"
+  }
+}
