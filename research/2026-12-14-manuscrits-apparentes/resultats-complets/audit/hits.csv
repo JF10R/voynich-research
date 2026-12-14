@@ -1,0 +1,9 @@
+id,order,one,two,three,four,leaves,book,candidates,rank1,rank2,rank3,rank4,size,worst
+S01,bound,yale-0077,yale-0078,yale-0079,yale-0080,39r 40r,jac,jac-0130 jac-0131 jac-0132 jac-0133,21,3,10,11,383,21/383
+S02,bound,yale-0081,yale-0082,yale-0083,yale-0084,41r 42r,jac,jac-0101 jac-0102 jac-0103 jac-0104,20,29,5,11,383,29/383
+S03,bound,yale-0083,yale-0084,yale-0085,yale-0086,42r 43r,jac,jac-0256 jac-0257 jac-0258 jac-0259,8,3,30,26,383,30/383
+S04,bound,yale-0027,yale-0028,yale-0029,yale-0030,14r 15r,nap,nap-0369 nap-0371 nap-0370 nap-0374,32,33,5,9,405,11/135
+S05,bound,yale-0013,yale-0014,yale-0015,yale-0016,6r 7r,nap,nap-0161 nap-0162 nap-0164 nap-0163,29,10,36,16,405,4/45
+S06,bound,yale-0021,yale-0022,yale-0023,yale-0024,10r 11r,nap,nap-0342 nap-0343 nap-0345 nap-0346,29,9,33,37,405,37/405
+S07,bound,yale-0007,yale-0008,yale-0009,yale-0010,3r 4r,ox,ox-0049 ox-0050 ox-0051 ox-0052,11,7,16,2,164,4/41
+S08,sheet,yale-0005,yale-0006,yale-0015,yale-0016,2r 7r,nap,nap-0084 nap-0085 nap-0086 nap-0087,4,40,34,1,405,8/81
