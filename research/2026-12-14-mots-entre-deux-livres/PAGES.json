@@ -1,0 +1,155 @@
+{
+  "ZL": {
+    "total_doublets": 92,
+    "in_scope": {
+      "anchors": 61,
+      "panel_pairs": 60,
+      "unordered_pairs_together": 1,
+      "multiplicities": {
+        "1": 59,
+        "2": 1
+      }
+    },
+    "primary": {
+      "anchors": 29,
+      "panel_pairs": 28,
+      "unordered_pairs_together": 1,
+      "multiplicities": {
+        "1": 27,
+        "2": 1
+      }
+    },
+    "cells": [
+      {
+        "origin": "f46r",
+        "target": "f104r",
+        "entries": [
+          {
+            "anchor": "qotsheod",
+            "first": "f46r.5",
+            "second": "f104r.36",
+            "status": "keep",
+            "common_next": false
+          },
+          {
+            "anchor": "tshedar",
+            "first": "f46r.4",
+            "second": "f104r.22",
+            "status": "keep",
+            "common_next": false
+          }
+        ]
+      }
+    ]
+  },
+  "IT": {
+    "total_doublets": 112,
+    "in_scope": {
+      "anchors": 85,
+      "panel_pairs": 83,
+      "unordered_pairs_together": 2,
+      "multiplicities": {
+        "1": 81,
+        "2": 2
+      }
+    },
+    "primary": {
+      "anchors": 45,
+      "panel_pairs": 43,
+      "unordered_pairs_together": 2,
+      "multiplicities": {
+        "1": 41,
+        "2": 2
+      }
+    },
+    "cells": [
+      {
+        "origin": "f39r",
+        "target": "f108r",
+        "entries": [
+          {
+            "anchor": "qokalchdy",
+            "first": "f39r.3",
+            "second": "f108r.35",
+            "status": "keep",
+            "common_next": false
+          },
+          {
+            "anchor": "tedo",
+            "first": "f39r.1",
+            "second": "f108r.39",
+            "status": "keep",
+            "common_next": false
+          }
+        ]
+      },
+      {
+        "origin": "f46r",
+        "target": "f104r",
+        "entries": [
+          {
+            "anchor": "qotsheod",
+            "first": "f46r.5",
+            "second": "f104r.36",
+            "status": "keep",
+            "common_next": false
+          },
+          {
+            "anchor": "tshedar",
+            "first": "f46r.4",
+            "second": "f104r.22",
+            "status": "keep",
+            "common_next": false
+          }
+        ]
+      }
+    ]
+  },
+  "witness_full": {
+    "total_doublets": 71,
+    "in_scope": {
+      "anchors": 71,
+      "panel_pairs": 58,
+      "unordered_pairs_together": 22,
+      "multiplicities": {
+        "1": 50,
+        "2": 6,
+        "4": 1,
+        "5": 1
+      }
+    },
+    "primary": {
+      "anchors": 28,
+      "panel_pairs": 26,
+      "unordered_pairs_together": 3,
+      "multiplicities": {
+        "1": 25,
+        "3": 1
+      }
+    }
+  },
+  "witness_body": {
+    "total_doublets": 54,
+    "in_scope": {
+      "anchors": 54,
+      "panel_pairs": 42,
+      "unordered_pairs_together": 22,
+      "multiplicities": {
+        "1": 36,
+        "2": 3,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    "primary": {
+      "anchors": 16,
+      "panel_pairs": 14,
+      "unordered_pairs_together": 3,
+      "multiplicities": {
+        "1": 13,
+        "3": 1
+      }
+    }
+  }
+}
