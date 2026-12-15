@@ -87,10 +87,13 @@ def run():
                 table=Table(cipher)
                 best=table.bound(mode,k)
                 ratio=max(table.clumps(mode,k,[silent])[silent][0],table.star(mode,k,silent)[0])
-                assert len(best)>=22 and ratio<=share
+                projected=table.clumps(mode,k,[silent],12)[silent][0]
+                applied=max(projected,table.star(mode,k,silent)[0],
+                        ratio if not silent else Fraction(0))
+                assert len(best)>=22 and projected<=applied<=ratio<=share
                 log.append(dict(book=name,block=num,mode=mode,altered=int(noise),
                                 glyphs=len(table.chars),silent=silent,discard=k,real_letters=22,
-                                upper=len(best),real_share=round(float(share),6),lower=round(float(ratio),6),
+                                upper=len(best),real_share=round(float(share),6),lower=round(float(ratio),6),applied=round(float(applied),6),
                                 sha256=fingerprint(cipher)))
     summary=[]
     for mode in MODES:

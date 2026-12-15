@@ -97,7 +97,9 @@ def check():
                 counts[mode+'_rank_checks']+=1
                 counts[mode+'_rank_tight']+=int(len(bound)==mx[k])
                 clumps=table.clumps(mode,k,bs)
+                restricted=table.clumps(mode,k,bs,2)
                 for b in bs:
+                    assert restricted[b][0]<=clumps[b][0]
                     share=max(clumps[b][0],table.star(mode,k,b)[0])
                     assert share<=mn[k,b],(mode,words,k,b,share,mn[k,b])
                     counts[mode+'_share_checks']+=1
