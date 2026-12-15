@@ -2,6 +2,8 @@
 
 **Aucune traduction validée.** Ce tableau résume les rapports archivés. Il ne constitue pas une nouvelle réplication des expériences.
 
+**15 décembre 2026 · [Études 119 et 120](../research/2026-12-14-ordre-des-signes/BILAN.md).** La force de la traverse ne permet pas de généraliser une distinction m/n à d’autres groupes identiques. Pour réunir les occurrences de chaque lettre en un bloc circulaire par mot, même avec 20 % de signes muets et jusqu’à 20 % pour une même lettre, il faut écarter plus de 3,5 % des groupes de chacun des ensembles A et B en Currier CD.
+
 **14 décembre 2026 · [Études 116 à 118](../research/2026-12-14-cle-hebraique/BILAN.md).** La roue des qualités ne se ferme pas sur f85r2 avec les répétitions exigées. Les marges échouent au double message de la diversité d’Aldhelm. Une version de la ligne hébraïque contredit une clé fixe. La seconde ne donne aucune prédiction validée.
 
 **14 décembre 2026 · [Études 113 à 115](../research/2026-12-14-herbier-en-vers/BILAN.md).** Les deux meilleurs alignements lunaires ne prédisent pas les autres absences d’étoile. Pour l’éclipse de 1415, compter les légendes déplace le résultat d’un personnage. Sur 58 faces par transcription, aucune suite de 18 lignes ne conserve le nombre de mots par vers d’un extrait de même longueur dans une notice du *Macer*. Les adaptations libres échappent à ce test.
@@ -72,7 +74,7 @@ Le [bilan des deux premières études des 12 et 13 décembre](../research/2026-1
 | 50 | Moteur phonétique de Luo retrouvé et exécuté. | `ExtractModelV2` tourne sur CPU ; trois apprentissages courts sur mots artificiels. | Capacité d'exécution, pas reproduction de l'expérience publiée. |
 | 51 | Calibration du moteur de Luo sur langues connues. | Deux des cinq essais atteignent 3 000 étapes après relance à budget accru. | Critère à cinq essais indéterminé ; le Voynich n'entre pas dans l'essai. |
 
-Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 118 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
+Les lignes 18 à 51 résument l’en-tête de chaque `RAPPORT.md`. Les 120 études thématiques sont dans [DECOUVERTES](../DECOUVERTES.md).
 
 Les pourcentages de contrôles ne décrivent jamais le pourcentage de Voynich décodé.
 

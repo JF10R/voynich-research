@@ -87,3 +87,7 @@ Conserver les hypothèses abandonnées, expliquer chaque changement de protocole
 ## 14 décembre 2026 UTC · Études 116 à 118
 
 [Deux dessins, les bords des lignes et le début du texte](../research/2026-12-14-cle-hebraique/BILAN.md). Contrôles sur le Walters W.73, la préface d’Aldhelm et les strophes du Vatican repérées via MiDRASH. Le transfert à Maïmonide échoue au seuil de précision, d’où l’abstention sur les mots de f1r. Le contrôle orthographique a été défini après la comparaison lexicale. Les 50 résultats ont été reproduits à l’identique sur des extractions séparées.
+
+## 14–15 décembre 2026 UTC · Études 119 et 120
+
+[Deux vérifications sur les photographies](../research/2026-12-14-ordre-des-signes/BILAN.md). Trois lectures masquées et un calcul de la force apparente de la barre. Sur l’ordre des signes, les calculs complémentaires ont été décidés après les premiers plafonds. Le contrôle commun des retraits renforce la première borne de 241 à 244 groupes pour CD A avec 20 % de signes muets. En CD B, elle reste à 334. Les quinze photos font aussi apparaître des désaccords sur les unités.

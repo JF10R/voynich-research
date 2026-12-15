@@ -1,8 +1,10 @@
 # Pistes ouvertes et critères de progrès
 
-## État au 14 décembre 2026
+## État au 15 décembre 2026
 
-Les 51 phases et 118 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+Les 51 phases et 120 études ont dégagé des contraintes sur les écritures possibles. Aucune traduction n’a été validée. [Bilan](BILAN.md) · [Rapports](../DECOUVERTES.md)
+
+**Après l’étude 120.** La [force d’un trait](../research/2026-12-14-barre-du-scribe/RAPPORT.md) est mesurable sans attribuer de valeur à la lettre. Le [rangement circulaire](../research/2026-12-14-ordre-des-signes/RAPPORT.md) rencontre des contradictions même avec une liberté considérable sur l’ordre. Une vraie lecture sous réarrangement libre doit prédire les correspondances entre mots sans utiliser leur ordre interne ni choisir le sens après coup.
 
 **Après l’étude 118.** [Deux mots de la ligne hébraïque](../research/2026-12-14-cle-hebraique/RAPPORT.md) suffisent à tester l’équivalence littérale. Il faudrait retrouver l’entrée exacte de 2016 pour attribuer l’écart, puis prédire un passage sans choisir ses anagrammes. La correction d’une lettre n’apporte pas cette preuve.
 
@@ -33,7 +35,7 @@ Suites directes, par ordre d'utilité :
 - Refaire le test en italien et dans d'autres langues avec un modèle de lettres construit sur plusieurs auteurs. Vérifier d'abord, sur le témoin apparié, que le test a de la puissance.
 - Autres découpages : [fait le 13 décembre](../research/2026-12-13-autres-decoupages/RAPPORT.md). Les signes composés sont écartés avec un test puissant ; le mot entier et les trois morceaux restent sans puissance.
 - Signes nuls et abréviations de deux lettres : [faits le 14 décembre](../research/2026-12-14-nuls-et-abreviations/RAPPORT.md), écartés avec des tests puissants.
-- Transposition : [faite le 15 décembre](../research/2026-12-15-transposition/RAPPORT.md). Mots à l'envers, signes déplacés et anagrammes sont écartés.
+- Transposition : [faite le 15 décembre](../research/2026-12-15-transposition/RAPPORT.md). Les ordres fixes essayés échouent. Le score des anagrammes latines et italiennes ne départage pas le manuscrit du témoin sans message.
 - [Grilles par ligne de 2 à 12 colonnes](../research/2026-12-12-unites-de-lecture/grille/RAPPORT.md) testées dans les deux sens. L’ordre écrit gagne partout. Cette conclusion ne couvre pas des parcours libres entre pages ou des abréviations dépendantes du contexte.
 - L’[ancien rapport de répétitions](../research/2026-12-16-repertoire/RAPPORT.md) ne suffit pas à écarter un répertoire avec plusieurs graphies par mot. Les [conditions de l’étude 104](../research/2026-12-14-codes-et-passages/RAPPORT.md) bornent les copies exactes de textes précis.
 - Listes et nombres : [testés le 18 décembre](../research/2026-12-18-listes-et-nombres/RAPPORT.md). Table en colonnes et liste à formules écartées.
